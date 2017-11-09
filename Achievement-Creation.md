@@ -1,0 +1,102 @@
+**Welcome to the world of Achievement Creation!**
+
+## First Steps
+
+Before start ensure you have an RA emulator from the [RetroAchievements Download Page](http://retroachievements.org/download.php) first and [create an account](http://retroachievements.org/createaccount.php) so you can log in using the emulator.
+
+In this guide we'll be using RAGens to demonstrate, and the game [Sonic the Hedgehog](http://retroachievements.org/Game/1). You can use whatever you like, but I'll refer to RAGens as the emulator I'm using; the same applies for the other emulators.
+
+To begin, run the RAGens executable, and login when prompted. Next, use File -> Open and select whatever ROM you would like to find achievements for.
+
+## Memory Inspector
+
+You should now have your main window running Sonic. There are 3 other dialogs we'll be using, which can be found under **RetroAchievements** in the menu. We'll be dealing with the **Memory Inspector** first:
+
+![memory_inspector](https://user-images.githubusercontent.com/8508804/32601361-83b8d962-c529-11e7-9e90-85fe2edc6f45.png)
+
+The Memory Inspector can be used to find addresses in RAM for us to use. Essentially you are on a treasure hunt for memory locations - this dialog will help you examine and filter the game's RAM while the game is running. To start or restart a test, click **New 8-bit Test** near the top middle.
+
+To keep things simple, we'll start by looking for the memory address which holds the number of rings we have collected. Our steps will be the following:
+
+1. Load the ROM and start a new game.
+
+2. Reset the memory dialog: click **New 8-bit Test**.
+
+3. Return to the game and change the number of rings in memory. For example, collect a ring.
+
+4. In the memory dialog, we now want to filter for values that are 'greater than previous values' (symbol `>`). We select this, then hit **Filter**.
+
+Each time you perform 3 then 4, the number of possibilities or 'candidates' will get smaller. We will continue doing this until the number of candidates reaches a very small number (as few as possible), it might take 4-5 attempts. Next we can click in the results window, and monitor the memory address in the memory viewer at the bottom. Continue using the game and you should see the values in memory change as you collect rings. If you don't, or if something doesn't look right, try another value. With the first Sonic the Hedgehog, the memory address for the number of rings should be `0xfe20`.
+
+**Note**: Using save states (F5 to save state, F8 to load state, F6-F7 to toggle which state to use), you can switch back and forth between different states allowing you to alter what is in RAM, and use this to filter out bad candidates. You can search for values that remain the same (I.e. If you know the value didn't change, use `=`), or values that are different (use 'not equal', symbol `!=`).
+
+**Note**: There's unfortunately no guarantee from game to game on how the developers have stored their data (4-bit, 8-bit, 16-bit, binary-coded decimals, negative/inverted, i.e. using 0xff/0xffff to represent 'set', or plain randomly), but eventually you should come across some good address. Note if you are struggling to find good values, post in these forums, or see the note at the end of this post. There are plenty of people who will be very happy to help!!
+
+**Tip**: if you'd like to experiment with memory, try entering new values directly into the RAM viewer. This can have devastating effects on the game, or it might do exactly what you expect, (or nothing at all!) It can be useful though, to see if you can enter a value and get the result you expect. Use with caution!
+
+When you've found an address you're happy with, you can write a short note for what it is and hit **Save Note**, this will store it on database, and will be automatically restored next time you load up the memory viewer for this game, wherever you are! Note that after clicking 'Save Note', the note will be automatically stored on the database, and shared so all developers will share access to these memory notes. They will all be downloaded afresh when you load a ROM. If you try to overwrite a note, it will check with you first before submitting.
+
+## Achievement Sets
+
+OK so the memory location for the number of rings is stored at `0xfe20` (note to a non-programmer, we're dealing in hexadecimal which can be daunting, but don't worry, essentially its just letters instead of numbers), and not forgetting `0x` at the start to show that it's a memory location in hex. We've found an address we're interested in and stored it using **Save Note**. We now want to create a new achievement. We will now move to the **Achievement Set** dialog:
+
+![achievement_set_dialog](https://user-images.githubusercontent.com/8508804/32601360-83970cba-c529-11e7-9e24-d6547e361128.png)
+
+Here we group all the achievements we know about into three sets:
+1. Core Achievements (the main, public Achievement set),
+2. Unofficial/User Achievements (public, but will not award you points: for peer review),
+3. Local Achievements (personal to your PC).
+
+In the Achievements dialog, click **Local Achievements** (top left), then **Add New Achievement** (bottom left). This will add a blank entry to the list in the center. Double click on it: if it's not already open, this should select it and open the **Achievement Editor** dialog.
+
+## Achievement Editor
+
+This is how it looks:
+
+![achievement_editor](https://user-images.githubusercontent.com/8508804/32601359-8373419a-c529-11e7-9958-fbdb28dcc44d.png)
+
+This is the final dialog where we bring all the data together. Most of the top fields are self explanatory, I.e. Title, Description, Points. The main one is the 'Requirements' part.
+
+Lets say we want to add an achievement for collecting a certain number of rings. Lets say 15 rings for simplicity. After filling out the fields at the top and selecting a suitable icon (you can upload a new one, I'll just select the gold trophy badge (00136) for now), we need to fill out Requirements. I have one requirement, **that the number of rings is at least 15**. Next click is **Add New Requirement**.
+
+Clicking this button will add several default values to the Requirements list. These defaults just ensure that something relatively sensible is added to the list. For now, ignoring the field 'Special?', what this says is, 'please check that this value of memory is equal to the value 10.' (10 is just a default value). When we clicked create, the default memory value will be whatever value you last left in the memory dialog.
+
+Next we will change these values to the following:
+
+* Size: `16-bit`
+* Memory: `0xfe20`
+* Cmp: `>=` - this is the comparison to make. We could have any comparison here, but it's sensible to have "greater than or equal to". This is important because if we get 10 rings then a super ring box to have 20, we would miss out having *exactly* 15 rings.
+* Type: `Value` - we're comparing this memory value to a fixed value: 15
+* Size: `Empty` - this is only relevant when comparing memory to memory
+* Mem/Val: `15` - the number of rings required: the value we are comparing the memory to
+* Hit Count: `0` - ignore this for now, its useful for when something needs to happen a certain number of times
+
+With that set, we don't have any more conditions to add, so we return to the **Achievements Dialog**. To be safe, we should save our progress by hitting **Save Local**! This saves everything to file locally to ensure that we won't lose any progress. 
+
+## Testing the Achievement
+
+We can now 'activate' this achievement locally by hitting **Activate** on the right-hand side. This will start monitoring these memory locations and will award the achievement once all the conditions are true. Now we can go ahead and test to see if this achievement works!
+
+![testing_achievements](https://user-images.githubusercontent.com/8508804/32601362-83dcb788-c529-11e7-8df9-b79038408909.png)
+
+If we press ESCAPE in-game, you will see the achievement show up as a demonstration of what it would look like in the in-game overlay!
+
+![testing_achievements2](https://user-images.githubusercontent.com/8508804/32601363-83fced8c-c529-11e7-885f-97d64b0384e5.png)
+
+## OK, the Achievement works. Now What?
+
+Once we have tested that the achievement works locally, there is a two-step commit process that's (mostly) pain-free! First in the Achievements Dialog, we select our achievement and press 'Commit Selected', and agree to the dialog. This will push our achievement to the server and store it under 'Unofficial User-submitted Achievements'. Note that our achievement still exists in this dialog, it's just moved to a different tab.
+
+For the achievement to be enjoyed by many, it must be pushed into the Core Achievement set. For your few first achievements, it must be reviewed by a staff member before it can be pushed to Core. Once you have uploaded a set of achievements, you may be given *Developer* status, in which case you can push any achievement to Core yourself.
+
+Naturally, it's best only to submit achievements that are unique and interesting into the Core Achievements group. If there are duplicates in the Core group, the most recently added duplicates will be manually moderated and deleted. If you don't want your achievement in the Core group, or you think it might not be appropriate for the Core group (i.e. if it's incomplete, or if sometimes it appears to trigger when it's not supposed to, like when the game is showing a demo), leave it in the Unofficial/User Submitted section.
+
+## Extra Stuff
+
+When finding addresses, there is potentially a bit of a shortcut. PAR files can come in very useful, see http://bsfree.shadowflareindustries.com/?s=11&d=5 for examples of PAR codes. PAR codes are commonly used to force an address in RAM to stay a certain value. The addresses are easily decoded: if it begins 'ff', that means 'keep a value stuck in this address'. The next four digits are the address, and after the colon is the value that should be used. For example:
+
+`FFFE20:00C8`
+
+This code is for Sonic 1, and the Action Replay would ensure that the value 00c8 is stuck in the address 0xfe20. This causes sonic to permanently have (hex)c8 rings, which is 200.
+
+Note that it is only Action Replay (PAR) codes that will be useful to get addresses for use with RetroAchievements: Game Genie codes modify ROM rather than RAM and aren't what we're looking for.
