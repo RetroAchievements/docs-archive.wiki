@@ -14,11 +14,11 @@
 
 ## What is RetroAchievements.org?
 
-RetroAchievements.org is a community who collaborate and compete to earn custom-made achievements in classic games through emulation. Achievements are made by and for the community. We provide various custom-built emulators for you to use which will detect when you have completed various challenges. Once logged in, the emulators will post the achievements you've completed back to the site, so you can check and compare your progress to your friends.
+**RetroAchievements.org** is a community who collaborate and compete to earn custom-made achievements in classic games through emulation. Achievements are made by and for the community. We provide various custom-built emulators for you to use which will detect when you have completed various challenges. Once logged in, the emulators will post the achievements you've completed back to the site, so you can check and compare your progress to your friends.
 
 Here's an example of RAGens, playing Streets of Rage 2. You will see two leaderboard attempt counters (bottom-right), one achievement popping and finally the overlay (press ESC):
 
-![sor2](https://imgur.com/gallery/p2y9bDH)
+![sor2](https://m.imgur.com/p2y9bDH)
 
 
 ## Where can I find ROMs?
@@ -30,6 +30,7 @@ Not here. Unfortunately it is illegal to host or distribute copyright ROMs. To e
 
 Please download the emulator of your choice from the download page, log in using your username and password, then load a ROM and play! See the following video for a demonstration:
 
+https://www.youtube.com/watch?v=rKY2mZjurJw
 
 ## How do I access that overlay?
 
