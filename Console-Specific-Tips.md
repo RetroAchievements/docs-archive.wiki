@@ -35,3 +35,43 @@ For more info see: http://gameboy.mongenel.com/dmg/asmmemmap.html
 Similarly to the NES, certain variables may show up twice when searching in the Memory Inspector. The second result is in what's called the ECHO RAM, which is a mirror of the actual memory. Since some emulators tend to ignore this area or emulate it incorrectly, it's recommended to NOT use it at all and always use the first result.
 
 The Game Boy has 4KB of RAM starting at 0xC000. ECHO RAM starts at 0xE000, so if your address begins with an E you'll want to replace the first non-zero character with a C. Remember: C is correct, E is echo!
+
+## Nintendo 64 (RAP64)
+
+### Using GameShark Codes for Addresses
+
+GameShark codes can be a valuable resource for finding addresses you can't or don't feel like finding. They have 12 characters per line and are fairly easy to parse.
+
+`[AA][BBBBBB] [CCCC]`
+
+[AA] is the codetype. This is a short instruction to the GameShark that defines what to do with the next value. If you understand what the GameShark code does you can use it to help with condition-making.
+
+* **80, 88:** The address is 8-bit. Sets the value [00CC] to the address [BBBBBB].
+* **81, 89:** The address is 16-bit. Sets the value [CCCC] to the address [BBBBBB].
+* **D0:** The address is 8-bit. Checks if [00CC] is equal to the value at address [BBBBBB] then executes the next line if it is.
+* **D2:** The address is 8-bit. Checks if [00CC] is DIFFERENT to the value at address [BBBBBB] then executes the next line if it is.
+* **D1:** The address is 16-bit. Checks if [CCCC] is equal to the value at address [BBBBBB] then executes the next line if it is.
+* **D3:** The address is 16-bit. Checks if [CCCC] is DIFFERENT to the value at address [BBBBBB] then executes the next line if it is.
+
+Here are some examples:
+* Paper Mario: Infinite HP:
+
+`[80][10F292] [0032]`
+
+Sets the 8-bit value at 0x10F292 to 0x32 (50). So this means Mario's HP is an 8-bit value at 0x10F292.
+
+* Donkey Kong 64: Play as Rambi: 
+
+`[80][74E77C] [0006]`
+
+Sets the 8-bit value at 0x74E77C to 6. So this means the character you're playing as is an 8-bit value at 0x74E77C.
+
+* Chameleon Twist 2: Hold L to Moon Jump:
+
+`[D0][18BAB5] [0020] <- Looking at this one`
+
+`[81][18B9E0] [4200]`
+
+Checks if the 8-bit value at 0x18BAB5 is equal to 0x20. This means 0x18BAB5 contains a button press variable and Bit5 (0x20) corresponds to L.
+
+[Anti-GSC](http://viper.shadowflareindustries.com/antigsc/index.php?codes&dev=gs&system=n64) and [GameHacking](https://gamehacking.org/system/n64) are both good resources for finding GameShark codes.
