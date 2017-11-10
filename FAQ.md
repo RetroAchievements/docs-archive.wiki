@@ -28,9 +28,10 @@ Not here. Unfortunately it is illegal to host or distribute copyright ROMs. To e
 
 ## How do I use the emulator?
 
-Please download the emulator of your choice from the download page, log in using your username and password, then load a ROM and play! See the following video for a demonstration:
+Please download the emulator of your choice from [the download page](http://retroachievements.org/download.php), log in using your username and password, then load a ROM and play! See the following video for a demonstration:
 
 https://www.youtube.com/watch?v=rKY2mZjurJw
+
 
 ## How do I access that overlay?
 
@@ -39,12 +40,14 @@ Normally, this will be set up on 'ESC' keyboard key, or the pause function in th
 
 ## What is hardcore mode?
 
-Hardcore mode is an additional feature to separate out the good gamers from the great gamers: Hardcore mode disables *all* savestate ability in the emulator: you would not be able to save and reload at any time. You would have to complete the game and get the achievements first time, just like it were on the original console. In reward for this, you will earn both the standard and the hardcore achievement, in effect earning double points! A regular game worth 400 points, is now worth 800 if you complete it fully on hardcore! For example: if you complete the game fully for 400 points, you then have the opportunity to earn another 400 on hardcore.
+Hardcore mode is an additional feature to separate out the good gamers from the great gamers: Hardcore mode disables **all** savestate ability in the emulator: you would not be able to save and reload at any time. You would have to complete the game and get the achievements first time, just like it were on the original console. In reward for this, you will earn both the standard and the hardcore achievement, in effect earning double points! A regular game worth 400 points, is now worth 800 if you complete it fully on hardcore! For example: if you complete the game fully for 400 points, you then have the opportunity to earn another 400 on hardcore.
 
 
 ## I want to make achievements!
 
-Good to hear! There are various resources that are available to help; first I'd recommend having a look in the Developer forum for further information, specifically this tutorial. Also the following video may be useful:
+Good to hear! There are various resources that are available to help; first I'd recommend having a look in [the Developer forum](http://retroachievements.org/forum.php?c=7) for further information, specifically [this tutorial](http://retroachievements.org/viewtopic.php?t=12). Also the following video may be useful:
+
+https://www.youtube.com/watch?v=8nYb_5cgQHY
 
 Please don't hesitate to ask if you need help, don't struggle! The only recommendation I have is to make sure you're enjoying whatever it is you're doing. If you're not having fun, don't do it :) if you get frustrated, just drop a message on the forums or in the chat and someone will get back to you shortly.
 
@@ -66,12 +69,12 @@ We have a new feature built-in to the emulators now that will allow you to repor
 
 ## I want to stream on my twitch channel/make a fan site/buy a T-Shirt with RetroAchievements!
 
-Enjoy! Do whatever you like; here's a link to a high-resolution logo. Please enjoy responsibly and spread the word about RA as you wish ;)
+Enjoy! Do whatever you like; here's a [link to a high-resolution logo](http://i.retroachievements.org/Images/RA_LogoLarge.png). Please enjoy responsibly and spread the word about RA as you wish ;)
 
 
 ## How can I assign a controller button to view the achievement overlay?
 
-Some of the emulators should already be setup for this. Generally ESC on the keyboard should activate it, but if you want to assign it to a controller, see this link.
+Some of the emulators should already be setup for this. Generally ESC on the keyboard should activate it, but if you want to assign it to a controller, see [this link](http://retroachievements.org/viewtopic.php?t=2323&c=12084).
 
 
 ## I have another question!
