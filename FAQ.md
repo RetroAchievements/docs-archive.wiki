@@ -1,15 +1,15 @@
-- [What is RetroAchievements.org?](faq#what-is-retroachievementsorg)
-- [Where can I find ROMs?](faq.md#where-can-i-find-roms)
-- [How do I use the emulator?](faq.md#how-do-i-use-the-emulator)
-- [How do I access that overlay?](faq.md#how-do-i-access-that-overlay)
-- [What is hardcore mode?](faq.md#what-is-hardcore-mode)
-- [I want to make achievements!](faq.md#i-want-to-make-achievements)
-- [These emulators are GPL protected! Where is the source code?](faq.md#these-emulators-are-gpl-protected-where-is-the-source-code)
-- [My welcome email has gone missing!](faq.md#my-welcome-email-has-gone-missing)
-- [This achievement didn't trigger!](faq.md#this-achievement-didnt-trigger)
-- [I want to tell the world about RetroAchievements!](faq.md#i-want-to-stream-on-my-twitch-channelmake-a-fan-sitebuy-a-t-shirt-with-retroachievements)
-- [How can I assign a controller button to view the achievement overlay?](faq.md#how-can-i-assign-a-controller-button-to-view-the-achievement-overlay)
-- [I have another question!](faq.md#i-have-another-question)
+- [What is RetroAchievements.org?](FAQ#what-is-retroachievementsorg)
+- [Where can I find ROMs?](FAQ#where-can-i-find-roms)
+- [How do I use the emulator?](FAQ#how-do-i-use-the-emulator)
+- [How do I access that overlay?](FAQ#how-do-i-access-that-overlay)
+- [What is hardcore mode?](FAQ#what-is-hardcore-mode)
+- [I want to make achievements!](FAQ#i-want-to-make-achievements)
+- [These emulators are GPL protected! Where is the source code?](FAQ#these-emulators-are-gpl-protected-where-is-the-source-code)
+- [My welcome email has gone missing!](FAQ#my-welcome-email-has-gone-missing)
+- [This achievement didn't trigger!](FAQ#this-achievement-didnt-trigger)
+- [I want to tell the world about RetroAchievements!](FAQ#i-want-to-stream-on-my-twitch-channelmake-a-fan-sitebuy-a-t-shirt-with-retroachievements)
+- [How can I assign a controller button to view the achievement overlay?](FAQ#how-can-i-assign-a-controller-button-to-view-the-achievement-overlay)
+- [I have another question!](FAQ#i-have-another-question)
 
 
 ## What is RetroAchievements.org?
@@ -80,3 +80,4 @@ Some of the emulators should already be setup for this. Generally ESC on the key
 ## I have another question!
 
 If you have any further questions, just ask! We'd love to hear from you, whether good or bad: you are very welcome in the chat, on the forums, to message us on Facebook or Twitter, however you like, and we'll get back to you ASAP!
+
