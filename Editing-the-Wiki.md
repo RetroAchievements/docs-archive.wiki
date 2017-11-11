@@ -39,7 +39,7 @@ Links to images should follow the same syntax as the example below:
 ![Image](http://url/a.png) 
 ```
 
-In order to host images for this documentation project, you can post them in [this issue thread here](https://github.com/RetroAchievements/RetroAchievements.github.io/issues/1) and use the *github image hosting hack*.
+In order to host images for this documentation project, you can post them in [this issue thread here](https://github.com/RetroAchievements/docs/issues/1) and use the *github image hosting hack*.
 
 
 ### Code Blocks
