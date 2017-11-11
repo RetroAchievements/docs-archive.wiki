@@ -9,7 +9,7 @@
 - [FAQ](FAQ)
 
 
-## Development docs
+## Developer docs
 
 - [Achievement Creation](Achievement-Creation)
 - [Developer Toolset](Developer-Toolset)
