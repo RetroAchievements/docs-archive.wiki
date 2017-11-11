@@ -1,6 +1,6 @@
 
 ***
-![ra_logo_large](http://i.retroachievements.org/Images/RA_LogoLarge.png)
+[![ra_logo_large](http://i.retroachievements.org/Images/RA_LogoLarge.png)](http://retroachievements.org)
 ***
 
 Welcome to the [RetroAchievements documentation project](https://retroachievements.github.io/docs/)!
