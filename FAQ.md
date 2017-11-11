@@ -1,17 +1,3 @@
-- [What is RetroAchievements.org?](FAQ#what-is-retroachievementsorg)
-- [Where can I find ROMs?](FAQ#where-can-i-find-roms)
-- [How do I use the emulator?](FAQ#how-do-i-use-the-emulator)
-- [How do I access that overlay?](FAQ#how-do-i-access-that-overlay)
-- [What is hardcore mode?](FAQ#what-is-hardcore-mode)
-- [I want to make achievements!](FAQ#i-want-to-make-achievements)
-- [These emulators are GPL protected! Where is the source code?](FAQ#these-emulators-are-gpl-protected-where-is-the-source-code)
-- [My welcome email has gone missing!](FAQ#my-welcome-email-has-gone-missing)
-- [This achievement didn't trigger!](FAQ#this-achievement-didnt-trigger)
-- [I want to tell the world about RetroAchievements!](FAQ#i-want-to-stream-on-my-twitch-channelmake-a-fan-sitebuy-a-t-shirt-with-retroachievements)
-- [How can I assign a controller button to view the achievement overlay?](FAQ#how-can-i-assign-a-controller-button-to-view-the-achievement-overlay)
-- [I have another question!](FAQ#i-have-another-question)
-
-
 ## What is RetroAchievements.org?
 
 **RetroAchievements.org** is a community who collaborate and compete to earn custom-made achievements in classic games through emulation. Achievements are made by and for the community. We provide various custom-built emulators for you to use which will detect when you have completed various challenges. Once logged in, the emulators will post the achievements you've completed back to the site, so you can check and compare your progress to your friends.
