@@ -15,7 +15,7 @@ Not here. Unfortunately it is illegal to host or distribute copyright ROMs. To e
 
 Please download the emulator of your choice from [the download page](http://retroachievements.org/download.php), log in using your username and password, then load a ROM and play! See the following video for a demonstration:
 
-https://www.youtube.com/watch?v=rKY2mZjurJw
+[https://www.youtube.com/watch?v=rKY2mZjurJw](https://www.youtube.com/watch?v=rKY2mZjurJw)
 
 
 ## How do I access that overlay?
@@ -32,7 +32,7 @@ Hardcore mode is an additional feature to separate out the good gamers from the 
 
 Good to hear! There are various resources that are available to help; first I'd recommend having a look in [the Developer forum](http://retroachievements.org/forum.php?c=7) for further information, specifically [this tutorial](http://retroachievements.org/viewtopic.php?t=12). Also the following video may be useful:
 
-https://www.youtube.com/watch?v=8nYb_5cgQHY
+[https://www.youtube.com/watch?v=8nYb_5cgQHY](https://www.youtube.com/watch?v=8nYb_5cgQHY)
 
 Please don't hesitate to ask if you need help, don't struggle! The only recommendation I have is to make sure you're enjoying whatever it is you're doing. If you're not having fun, don't do it :) if you get frustrated, just drop a message on the forums or in the chat and someone will get back to you shortly.
 
