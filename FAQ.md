@@ -4,7 +4,7 @@
 
 Here's an example of RAGens, playing Streets of Rage 2. You will see two leaderboard attempt counters (bottom-right), one achievement popping and finally the overlay (press ESC):
 
-![sor](http://i.imgur.com/p2y9bDH.gif)
+![sor2-cheevos](https://user-images.githubusercontent.com/8508804/32685494-854ad72a-c679-11e7-9bef-6717a5bad046.gif)
 
 ## Where can I find ROMs?
 
