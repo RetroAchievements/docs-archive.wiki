@@ -1,4 +1,7 @@
+
+***
 ![ra_logo_large](http://i.retroachievements.org/Images/RA_LogoLarge.png)
+***
 
 Welcome to the [RetroAchievements documentation project](https://retroachievements.github.io/docs/)!
 
