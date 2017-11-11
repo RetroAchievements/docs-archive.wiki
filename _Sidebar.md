@@ -1,6 +1,9 @@
 # [Wiki Home Page](https://github.com/RetroAchievements/docs/wiki)
 
 
+## [Editing the Wiki](Editing-the-Wiki)
+
+
 ## User docs
 
 - [FAQ](FAQ)
@@ -13,6 +16,3 @@
 - [Beginner Tips](Beginner-Tips)
 - [Console Specific Tips](Console-Specific-Tips)
 - [Badge Creation](Badge-Creation)
-
-
-## [Editing the Wiki](Editing-the-Wiki)
