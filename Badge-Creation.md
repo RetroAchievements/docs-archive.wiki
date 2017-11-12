@@ -29,3 +29,4 @@ Having this in considerations, in relation to badges, one of the following:
 - annotating the old badge ID (number displayed on the badge image's URL) 
 
 is recommended, to help keep everything orderly so that in cases when rollbacks or change backs are appropriate it is much easier to do them.
+
