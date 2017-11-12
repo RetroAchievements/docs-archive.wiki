@@ -7,7 +7,7 @@ Here's an example of RAGens, playing Streets of Rage 2. You will see two leaderb
 ![sor2-cheevos](https://user-images.githubusercontent.com/8508804/32685494-854ad72a-c679-11e7-9bef-6717a5bad046.gif)
 
 
-### Which emulator do I need to use?
+## Which emulator do I need to use?
 
 The official RetroAchievements.org emulators are all Windows-based and can be found [here](http://retroachievements.org/download.php). For other Operational Systems you need to use [RetroArch](http://retroarch.com/).
 
