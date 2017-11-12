@@ -7,9 +7,27 @@ Here's an example of RAGens, playing Streets of Rage 2. You will see two leaderb
 ![sor2-cheevos](https://user-images.githubusercontent.com/8508804/32685494-854ad72a-c679-11e7-9bef-6717a5bad046.gif)
 
 
+### Which emulator do I need to use?
+
+The official RetroAchievements.org emulators are all Windows-based and can be found [here](http://retroachievements.org/download.php). For other Operational Systems you need to use [RetroArch](http://retroarch.com/).
+
+Currently you can earn achievements via RetroArch on these platforms:
+
+- Windows
+- Linux
+- Mac
+- Android
+- PS Vita (needs to be hacked with henkaku)
+- Wii U (needs to be hacked)
+- Raspberry Pi (recommended systems: [RetroPie](http://retropie.org.uk/), [lakka](http://lakka.tv/) and [RecalBox](https://www.recalbox.com/)
+
+**Keep in mind that not every RetroArch core is compatible with RetroAchievements. [Check this list to see wich one to choose](https://buildbot.libretro.com/docs/guides/retroachievements/).**
+
+
+
 ## My welcome email has gone missing!
 
-Unfortunately sometimes the welcome email has been known to go missing. If this happens, please log in with your username/password you registered with, then visit your settings page. At the top you'll find the option to resend your registration email. If you still have trouble after this point, please drop me a message at Scott@RetroAchievements.org and I'll get back to you as soon I can!
+Unfortunately sometimes the welcome email has been known to go missing. If this happens, please log in with your username/password you registered with, then visit your settings page. At the top you'll find the option to resend your registration email.
 
 
 ## Where can I find ROMs?
