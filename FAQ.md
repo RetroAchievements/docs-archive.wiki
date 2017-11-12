@@ -28,10 +28,7 @@ Please download the emulator of your choice from [the download page](http://retr
 
 Normally, this will be set up on 'ESC' keyboard key, or the pause function in the game. In most emulators, a game must be active for it to be functional.
 
-
-## How can I assign a controller button to view the achievement overlay?
-
-Some of the emulators should already be setup for this. Generally ESC on the keyboard should activate it, but if you want to assign it to a controller, see [this link](http://retroachievements.org/viewtopic.php?t=2323&c=12084).
+Some of the emulators should already be setup assigning a controller button to view the achievement overlay. Generally ESC on the keyboard should activate it, but if you want to assign it to a controller, see [this link](http://retroachievements.org/viewtopic.php?t=2323&c=12084).
 
 
 
