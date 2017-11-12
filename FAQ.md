@@ -9,20 +9,37 @@ Here's an example of RAGens, playing Streets of Rage 2. You will see two leaderb
 
 ## Which emulator do I need to use?
 
-The official RetroAchievements.org emulators are all Windows-based and can be found [here](http://retroachievements.org/download.php). For other Operational Systems you need to use [RetroArch](http://retroarch.com/).
+The official RetroAchievements.org emulators are all Windows-based. For other Operational Systems you can use RetroArch. More information below:
 
-Currently you can earn achievements via RetroArch on these platforms:
+### Official RetroAchievements.org emulators
+
+Please download the emulator of your choice from [the download page](http://retroachievements.org/download.php), log in using your username and password, then load a ROM and play! See the following video for a demonstration:
+
+[https://www.youtube.com/watch?v=rKY2mZjurJw](https://www.youtube.com/watch?v=rKY2mZjurJw)
+
+#### How do I access the Achievement Overlay?
+
+Normally, this will be set up on 'ESC' keyboard key, or the pause function in the game. In most emulators, a game must be active for it to be functional.
+
+Some of the emulators should already be setup assigning a controller button to view the achievement overlay. Generally ESC on the keyboard should activate it, but if you want to assign it to a controller, see [this link](http://retroachievements.org/viewtopic.php?t=2323&c=12084).
+
+### RetroArch emulators
+
+For non-Windows Operational Systems you need to use [RetroArch](http://retroarch.com/).
+
+Currently you can earn achievements via RetroArch on the following platforms:
 
 - Windows
 - Linux
 - Mac
-- Android
-- PS Vita (needs to be hacked with henkaku)
+- Android (yes! you can earn cheevos on-the-go with your Android phone!)
+- PS Vita (needs to be hacked with [HENkaku](http://henkaku.xyz/))
 - Wii U (needs to be hacked)
 - Raspberry Pi (recommended systems: [RetroPie](http://retropie.org.uk/), [lakka](http://lakka.tv/) and [RecalBox](https://www.recalbox.com/)
 
-**Keep in mind that not every RetroArch core is compatible with RetroAchievements. [Check this list to see wich one to choose](https://buildbot.libretro.com/docs/guides/retroachievements/).**
+Once you installed RetroArch, follow this guide to setup Achievements: [https://buildbot.libretro.com/docs/guides/retroachievements/](https://buildbot.libretro.com/docs/guides/retroachievements/)
 
+**Keep in mind that not every RetroArch core is compatible with RetroAchievements. [Check this list to see wich one to choose](https://buildbot.libretro.com/docs/guides/retroachievements/#cores-compatibility).**
 
 
 ## My welcome email has gone missing!
@@ -45,21 +62,6 @@ Either:
 For more details read here: [http://retroachievements.org/viewtopic.php?t=5422&c=27355](http://retroachievements.org/viewtopic.php?t=5422&c=27355)
 
 If you are a Linux user, you can use this tool to check if your ROM is OK for RetroAchievements: [https://github.com/meleu/hascheevos](https://github.com/meleu/hascheevos)
-
-
-## How do I use the emulator?
-
-Please download the emulator of your choice from [the download page](http://retroachievements.org/download.php), log in using your username and password, then load a ROM and play! See the following video for a demonstration:
-
-[https://www.youtube.com/watch?v=rKY2mZjurJw](https://www.youtube.com/watch?v=rKY2mZjurJw)
-
-
-## How do I access that overlay?
-
-Normally, this will be set up on 'ESC' keyboard key, or the pause function in the game. In most emulators, a game must be active for it to be functional.
-
-Some of the emulators should already be setup assigning a controller button to view the achievement overlay. Generally ESC on the keyboard should activate it, but if you want to assign it to a controller, see [this link](http://retroachievements.org/viewtopic.php?t=2323&c=12084).
-
 
 
 ## What is hardcore mode?
@@ -92,7 +94,3 @@ White points are secondary based on how hard an achievement is. Explained [here 
 
 Anything that modifies the normal console gameplay experience **with the allowed exception of fast forward**. We live by an honor code most of all. If you find an evidence of a cheater, send the evidence to an active admin member.
 
-
-## How do I setup achievements for Retroarch? What cores are compatible?
-
-You can get all these answers here: [https://buildbot.libretro.com/docs/guides/retroachievements/](https://buildbot.libretro.com/docs/guides/retroachievements/)
