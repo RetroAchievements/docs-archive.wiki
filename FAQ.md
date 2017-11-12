@@ -71,7 +71,8 @@ You can get all these answers here: [https://buildbot.libretro.com/docs/guides/r
 ## Why is my game not loading up achievement?
 
 Either:
-1. It doesn't have achievements
+
+1. It doesn't have achievements,
 2. You have the incorrect rom.
 
 For more details read here: [http://retroachievements.org/viewtopic.php?t=5422&c=27355](http://retroachievements.org/viewtopic.php?t=5422&c=27355)
