@@ -93,6 +93,6 @@ White points are secondary based on how hard an achievement is. Explained [here 
 Anything that modifies the normal console gameplay experience **with the allowed exception of fast forward**. We live by an honor code most of all. If you find an evidence of a cheater, send the evidence to an active admin member.
 
 
-## How Do I setup achievements for Retroarch? What cores are compatible?
+## How do I setup achievements for Retroarch? What cores are compatible?
 
 You can get all these answers here: [https://buildbot.libretro.com/docs/guides/retroachievements/](https://buildbot.libretro.com/docs/guides/retroachievements/)
