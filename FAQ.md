@@ -17,6 +17,18 @@ Unfortunately sometimes the welcome email has been known to go missing. If this 
 Not here. Unfortunately it is illegal to host or distribute copyright ROMs. To extract the ROM file from your cartridges, you can use a tool such as the Retrode or similar, then you can use the ROM file with our emulators. Other websites host ROM files that you could use with our emulators, but we do not condone downloading or playing ROMs for games you do not own.
 
 
+## Why is my game not loading up achievement?
+
+Either:
+
+1. It doesn't have achievements,
+2. You have the incorrect rom.
+
+For more details read here: [http://retroachievements.org/viewtopic.php?t=5422&c=27355](http://retroachievements.org/viewtopic.php?t=5422&c=27355)
+
+If you are a Linux user, you can use this tool to check if your ROM is OK for RetroAchievements: [https://github.com/meleu/hascheevos](https://github.com/meleu/hascheevos)
+
+
 ## How do I use the emulator?
 
 Please download the emulator of your choice from [the download page](http://retroachievements.org/download.php), log in using your username and password, then load a ROM and play! See the following video for a demonstration:
@@ -66,15 +78,3 @@ Anything that modifies the normal console gameplay experience **with the allowed
 ## How Do I setup achievements for Retroarch? What cores are compatible?
 
 You can get all these answers here: [https://buildbot.libretro.com/docs/guides/retroachievements/](https://buildbot.libretro.com/docs/guides/retroachievements/)
-
-
-## Why is my game not loading up achievement?
-
-Either:
-
-1. It doesn't have achievements,
-2. You have the incorrect rom.
-
-For more details read here: [http://retroachievements.org/viewtopic.php?t=5422&c=27355](http://retroachievements.org/viewtopic.php?t=5422&c=27355)
-
-If you are a Linux user, you can use this tool to check if your ROM is OK for RetroAchievements: [https://github.com/meleu/hascheevos](https://github.com/meleu/hascheevos)
