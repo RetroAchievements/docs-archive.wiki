@@ -16,4 +16,5 @@
 - [Beginner Tips](Beginner-Tips)
 - [Using Hit Counts and Delta Values](Using-Hit-Counts-and-Delta-Values)
 - [Badge Creation](Badge-Creation)
+- [Set Creation Guidelines](Set-Creation-Guidelines)
 - [Console Specific Tips](Console-Specific-Tips)
