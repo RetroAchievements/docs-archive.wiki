@@ -12,7 +12,7 @@
 ## Developer docs
 
 - [Achievement Creation](Achievement-Creation)
-- [Developer Toolset](Developer-Toolset)
 - [Beginner Tips](Beginner-Tips)
-- [Console Specific Tips](Console-Specific-Tips)
+- [Developer Toolset](Developer-Toolset)
 - [Badge Creation](Badge-Creation)
+- [Console Specific Tips](Console-Specific-Tips)
