@@ -51,6 +51,7 @@ Unfortunately sometimes the welcome email has been known to go missing. If this 
 
 We have a new feature built-in to the emulators now that will allow you to report broken achievements that occur at the wrong time, or not at all. Veteran developer Jackolantern explains how to use it in this video:
 
+[https://www.youtube.com/watch?v=TTHbm700Y-Y](https://www.youtube.com/watch?v=TTHbm700Y-Y)
 
 ## I want to stream on my twitch channel/make a fan site/buy a T-Shirt with RetroAchievements!
 
