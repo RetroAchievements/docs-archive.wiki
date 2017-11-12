@@ -1,6 +1,9 @@
 
 When you are creating achievements you may want to have a little more flexibility with when your achievements trigger. While features are being added all the time, it's possible to make most achievements using the current feature set.
 
+
+## Example 1
+
 I'll take [Streets of Rage 2 (Mega Drive)](http://retroachievements.org/Game/3)
 as a case study, and [Steel Grip (20)](http://retroachievements.org/Achievement/55) achievement. This relies on four conditions:
 
@@ -40,7 +43,8 @@ For this condition, we are saying that we wish to reset all our progress, if the
 
 Here we are saying reset **all** our progress, if the player is no longer carrying a weapon.
 
----
+
+## Example 2
 
 Another notable example is [Speed Freak (15)](http://retroachievements.org/Achievement/71). In this achievement, I'm saying that I wish for there to be a fact or condition that is true 600 times consecutively. The reason for this is that the genesis is locked into processing 60 frames of logic per second (NTSC at least?). And the fact I'm looking for is 'that the speed is over 300'.
 
