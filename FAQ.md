@@ -80,7 +80,7 @@ We have a new feature built-in to the emulators now that will allow you to repor
 
 ## I want to make achievements!
 
-Good to hear! There are various resources that are available to help; first I'd recommend having a look in [the Developer forum](http://retroachievements.org/forum.php?c=7) for further information, specifically [this tutorial](http://retroachievements.org/viewtopic.php?t=12). Also the following video may be useful:
+Good to hear! There are various resources that are available to help; first I'd recommend having a look in [the Developer forum](http://retroachievements.org/forum.php?c=7) for further information, specifically [this tutorial](Achievement-Creation). Also the following video may be useful:
 
 [https://www.youtube.com/watch?v=8nYb_5cgQHY](https://www.youtube.com/watch?v=8nYb_5cgQHY)
 
