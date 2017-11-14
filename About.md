@@ -1,6 +1,6 @@
 This project is an attempt to put together the guides, tutorials, tips and tricks about RetroAchievements development.
 
-Before this project started the knowledge about cheevos development was scattered in several RetroAchievements.org forum posts, making the learning experience a harder for a novice developer. In fact most part of what we have here were originally taken from those RetroAchievements forum posts, but ordered in a somewhat more coherent sequence.
+Before this project started the knowledge about cheevos development was scattered in several RetroAchievements.org forum posts, making the learning experience harder for a novice developer. In fact most part of what we have here were originally taken from those RetroAchievements forum posts, but ordered in a somewhat more coherent sequence.
 
 The **RetroAchievements Documentation Project** is divided into two parts:
 
