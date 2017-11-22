@@ -4,7 +4,7 @@
 
 Before start ensure you have an RA emulator from the [RetroAchievements Download Page](http://retroachievements.org/download.php) first and [create an account](http://retroachievements.org/createaccount.php) so you can log in using the emulator.
 
-In this guide we'll be using RAGens to demonstrate, and the game [Sonic the Hedgehog](http://retroachievements.org/Game/1). You can use whatever you like, but I'll refer to RAGens as the emulator I'm using; the same applies for the other emulators.
+In this guide we'll be using RAGens to demonstrate, and the game [Sonic the Hedgehog](http://retroachievements.org/Game/1). We are using RAGens but the same applies for the other emulators.
 
 To begin, run the RAGens executable, and login when prompted. Next, use File -> Open and select whatever ROM you would like to find achievements for.
 
@@ -12,7 +12,7 @@ To begin, run the RAGens executable, and login when prompted. Next, use File -> 
 
 You should now have your main window running Sonic. There are 3 other dialogs we'll be using, which can be found under **RetroAchievements** in the menu. We'll be dealing with the **Memory Inspector** first:
 
-![memory_inspector](https://user-images.githubusercontent.com/8508804/32601361-83b8d962-c529-11e7-9e90-85fe2edc6f45.png)
+![memory_inspector](https://user-images.githubusercontent.com/8508804/33128665-55ae87e2-cf74-11e7-8085-17b3dd528b64.png)
 
 The Memory Inspector can be used to find addresses in RAM for us to use. Essentially you are on a treasure hunt for memory locations - this dialog will help you examine and filter the game's RAM while the game is running. To start or restart a test, click **New 8-bit Test** near the top middle.
 
@@ -28,19 +28,21 @@ To keep things simple, we'll start by looking for the memory address which holds
 
 Each time you perform 3 then 4, the number of possibilities or 'candidates' will get smaller. We will continue doing this until the number of candidates reaches a very small number (as few as possible), it might take 4-5 attempts. Next we can click in the results window, and monitor the memory address in the memory viewer at the bottom. Continue using the game and you should see the values in memory change as you collect rings. If you don't, or if something doesn't look right, try another value. With the first Sonic the Hedgehog, the memory address for the number of rings should be `0xfe20`.
 
-**Note**: Using save states (F5 to save state, F8 to load state, F6-F7 to toggle which state to use), you can switch back and forth between different states allowing you to alter what is in RAM, and use this to filter out bad candidates. You can search for values that remain the same (I.e. If you know the value didn't change, use `=`), or values that are different (use 'not equal', symbol `!=`).
+- **Note**: Using save states (F5 to save state, F8 to load state, F6-F7 to toggle which state to use), you can switch back and forth between different states allowing you to alter what is in RAM, and use this to filter out bad candidates. You can search for values that remain the same (I.e. If you know the value didn't change, use `=`), or values that are different (use 'not equal', symbol `!=`).
 
-**Note**: There's unfortunately no guarantee from game to game on how the developers have stored their data (4-bit, 8-bit, 16-bit, binary-coded decimals, negative/inverted, i.e. using 0xff/0xffff to represent 'set', or plain randomly), but eventually you should come across some good address. Note if you are struggling to find good values, post in these forums, or see the note at the end of this post. There are plenty of people who will be very happy to help!!
+- **Note**: There's unfortunately no guarantee from game to game on how the developers have stored their data (4-bit, 8-bit, 16-bit, binary-coded decimals, negative/inverted, i.e. using 0xff/0xffff to represent 'set', or plain randomly), but eventually you should come across some good address. Note if you are struggling to find good values, post [RetroAchievements.org Development Help forum](http://retroachievements.org/viewforum.php?f=15), or [RetroAchievements Discord server](https://discord.gg/TdfC3r7), or see the [Extra Stuff](#extra-stuff) at the end of this tutorial. There are plenty of people who will be very happy to help!!
 
-**Tip**: if you'd like to experiment with memory, try entering new values directly into the RAM viewer. This can have devastating effects on the game, or it might do exactly what you expect, (or nothing at all!) It can be useful though, to see if you can enter a value and get the result you expect. Use with caution!
+- **Tip**: if you'd like to experiment with memory, try entering new values directly into the RAM viewer. This can have devastating effects on the game, or it might do exactly what you expect, (or nothing at all!) It can be useful though, to see if you can enter a value and get the result you expect. Use with caution!
 
 When you've found an address you're happy with, you can write a short note for what it is and hit **Save Note**, this will store it on database, and will be automatically restored next time you load up the memory viewer for this game, wherever you are! Note that after clicking 'Save Note', the note will be automatically stored on the database, and shared so all developers will share access to these memory notes. They will all be downloaded afresh when you load a ROM. If you try to overwrite a note, it will check with you first before submitting.
 
 ## Achievement Sets
 
-OK so the memory location for the number of rings is stored at `0xfe20` (note to a non-programmer, we're dealing in hexadecimal which can be daunting, but don't worry, essentially its just letters instead of numbers), and not forgetting `0x` at the start to show that it's a memory location in hex. We've found an address we're interested in and stored it using **Save Note**. We now want to create a new achievement. We will now move to the **Achievement Set** dialog:
+OK so the memory location for the number of rings is stored at `0xfe20` - note to a non-programmer, we're dealing in [hexadecimal numeral system](https://simple.wikipedia.org/wiki/Hexadecimal_numeral_system) which can be daunting, but don't worry, essentially its just numbers and letters instead of only numbers, and not forgetting `0x` at the start to show that it's a memory location in hex. We've found an address we're interested in and stored it using **Save Note**. We now want to create a new achievement.
 
-![achievement_set_dialog](https://user-images.githubusercontent.com/8508804/32601360-83970cba-c529-11e7-9e24-d6547e361128.png)
+Go to the **RetroAchievements** in the menu, choose **Achievement Sets** and you'll see this dialog:
+
+![achievement_sets](https://user-images.githubusercontent.com/8508804/33129271-7d562cbc-cf76-11e7-8346-c19400975d40.png)
 
 Here we group all the achievements we know about into three sets:
 1. Core Achievements (the main, public Achievement set),
@@ -53,13 +55,13 @@ In the Achievements dialog, click **Local Achievements** (top left), then **Add 
 
 This is how it looks:
 
-![achievement_editor](https://user-images.githubusercontent.com/8508804/32601359-8373419a-c529-11e7-9958-fbdb28dcc44d.png)
+![achievement_editor](https://user-images.githubusercontent.com/8508804/33130013-0eb07d96-cf79-11e7-8f73-6d737dfe5e16.png)
 
 This is the final dialog where we bring all the data together. Most of the top fields are self explanatory, I.e. Title, Description, Points. The main one is the 'Requirements' part.
 
-Lets say we want to add an achievement for collecting a certain number of rings. Lets say 15 rings for simplicity. After filling out the fields at the top and selecting a suitable icon (you can upload a new one, I'll just select the gold trophy badge (00136) for now), we need to fill out Requirements. I have one requirement, **that the number of rings is at least 15**. Next click is **Add New Requirement**.
+Let's say we want to add an achievement for collecting a certain number of rings. Let's say 15 rings for simplicity. After filling out the fields at the top and selecting a suitable icon (in this example we used the gold trophy badge (00136), but you can upload a new one), we need to fill out Requirements. We have one requirement, **that the number of rings is at least 15**. Next click is **Add New Requirement**.
 
-Clicking this button will add several default values to the Requirements list. These defaults just ensure that something relatively sensible is added to the list. For now, ignoring the field 'Special?', what this says is, 'please check that this value of memory is equal to the value 10.' (10 is just a default value). When we clicked create, the default memory value will be whatever value you last left in the memory dialog.
+Clicking this button will add several default values to the Requirements list. These defaults just ensure that something relatively sensible is added to the list. For now, ignoring the field 'Special?'. When we clicked create, the default memory value will be whatever value you last left in the memory dialog.
 
 Next we will change these values to the following:
 
@@ -93,7 +95,7 @@ Naturally, it's best only to submit achievements that are unique and interesting
 
 ## Extra Stuff
 
-When finding addresses, there is potentially a bit of a shortcut. PAR files can come in very useful, see http://bsfree.shadowflareindustries.com/?s=11&d=5 for examples of PAR codes. PAR codes are commonly used to force an address in RAM to stay a certain value. The addresses are easily decoded: if it begins 'ff', that means 'keep a value stuck in this address'. The next four digits are the address, and after the colon is the value that should be used. For example:
+When finding addresses, there is potentially a bit of a shortcut. PAR files can come in very useful, see [http://bsfree.shadowflareindustries.com/?s=11&d=5](http://bsfree.shadowflareindustries.com/?s=11&d=5) for examples of PAR codes. PAR codes are commonly used to force an address in RAM to stay a certain value. The addresses are easily decoded: if it begins 'ff', that means 'keep a value stuck in this address'. The next four digits are the address, and after the colon is the value that should be used. For example:
 
 `FFFE20:00C8`
 
