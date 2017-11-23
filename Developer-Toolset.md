@@ -1,4 +1,4 @@
-There are several tools and options available to a developer. Knowing how to properly utilize them will improve the quality of your sets. For more help regarding these, our Discord channel is always open for assistance.
+There are several tools and options available to a developer. Knowing how to properly utilize them will improve the quality of your sets. For more help regarding these, our [Discord server](https://discord.gg/TdfC3r7) is always open for assistance.
 
 ## Achievement Tools
 ### Groups
