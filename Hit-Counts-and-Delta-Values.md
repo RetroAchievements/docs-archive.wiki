@@ -4,8 +4,8 @@ When you are creating achievements you may want to have a little more flexibilit
 
 ## Example 1
 
-I'll take [Streets of Rage 2 (Mega Drive)](http://retroachievements.org/Game/3)
-as a case study, and [Steel Grip (20)](http://retroachievements.org/Achievement/55) achievement. This relies on four conditions:
+Let's take [Streets of Rage 2 (Mega Drive)](http://retroachievements.org/Game/3)
+as a case study, and [Steel Grip (20) - Defeat 10 enemies without dropping your weapon](http://retroachievements.org/Achievement/55) achievement. This relies on four conditions:
 
 1. `8-bit 0xef33 = 1` (1 time)
 2. `16-bit 0xef4e > delta 16-bit 0xef4e` (10 times)
@@ -29,7 +29,7 @@ The memory value shown twice here is the number of KOs that the player has made.
 
 Every time the current value is bigger than the previous value, the hit count will go up by one. The next frame, the 'delta' value will have increased to be the same as the current value, this ensures that after every kill, the KO counter will go up by one, and the hit count will go up by one.
 
-There is a slight caviat with this... if the number of KOs goes up by two in the same frame, the hit count will only go up by one. It's a slight flaw that does happen a little more often than I would have liked... in future there may be a way around this but for now it's a fairly close estimate to your number of kills.
+There is a slight caviat with this... if the number of KOs goes up by two in the same frame, the hit count will only go up by one. It's a slight flaw that does happen a little more often than expected... in future there may be a way around this but for now it's a fairly close estimate to your number of kills.
 
 
 3. **`Reset If: 8-bit 0xef37 != delta 0xef37`**
@@ -46,7 +46,7 @@ Here we are saying reset **all** our progress, if the player is no longer carryi
 
 ## Example 2
 
-Another notable example is [Speed Freak (15)](http://retroachievements.org/Achievement/71). In this achievement, I'm saying that I wish for there to be a fact or condition that is true 600 times consecutively. The reason for this is that the genesis is locked into processing 60 frames of logic per second (NTSC at least?). And the fact I'm looking for is 'that the speed is over 300'.
+Another notable example is the [Super Hang-On](http://retroachievements.org/Game/16)'s achievement [Speed Freak (15) - Maintain at least 300kph for 10 seconds](http://retroachievements.org/Achievement/71). In this achievement, we wish for there to be a fact or condition that is true 600 times consecutively. The reason for this is that the genesis is locked into processing 60 frames of logic per second (NTSC at least?). And the fact we're looking for is 'that the speed is over 300'.
 
 1. `16-bit 0x055a >= 0x300` (600)
 2. `Reset If 0x055a < 0x300`
