@@ -7,8 +7,8 @@ When you are creating achievements you may want to have a little more flexibilit
 Let's take [Streets of Rage 2 (Mega Drive)](http://retroachievements.org/Game/3)
 as a case study, and [Steel Grip (20) - Defeat 10 enemies without dropping your weapon](http://retroachievements.org/Achievement/55) achievement. This relies on four conditions:
 
-1. `8-bit 0xef33 = 1` (1 time)
-2. `16-bit 0xef4e > delta 16-bit 0xef4e` (10 times)
+1. `8-bit 0xef33 = 1 (1 time)`
+2. `16-bit 0xef4e > delta 16-bit 0xef4e (10 times)`
 3. `Reset If: 8-bit 0xef37 != delta 0xef37`
 4. `Reset If: 8-bit 0xef33 != 1`
 
