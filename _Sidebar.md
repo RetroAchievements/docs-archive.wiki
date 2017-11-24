@@ -12,9 +12,9 @@
 ## Developer docs
 
 - [Achievement Creation](Achievement-Creation)
+- [Hit Counts and Delta Values](Hit-Counts-and-Delta-Values)
 - [Developer Toolset](Developer-Toolset)
 - [Beginner Tips](Beginner-Tips)
-- [Hit Counts and Delta Values](Hit-Counts-and-Delta-Values)
 - [Badge Creation](Badge-Creation)
 - [Set Creation Guidelines](Set-Creation-Guidelines)
 - [Console Specific Tips](Console-Specific-Tips)
