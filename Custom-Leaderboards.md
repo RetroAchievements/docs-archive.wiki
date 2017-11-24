@@ -32,7 +32,7 @@ Finally, the **Value** (**VAL**) is a special case, and will be taken from memor
 
 ## Example
 
-The best place to start is to look at one of the existing leaderboards [http://retroachievements.org/leaderboardList.php](http://retroachievements.org/leaderboardList.php) and break it down to see how it works. We're going to use the [Green Hill Act 1 (Sonic the Hedgehog) Leaderboard](http://retroachievements.org/leaderboardinfo.php?i=2) for this purpose. Then let's see that again:
+The best place to start is to look at one of the existing leaderboards [http://retroachievements.org/leaderboardList.php](http://retroachievements.org/leaderboardList.php) and break it down to see how it works. We're going to use the [Green Hill Act 1 (Sonic the Hedgehog) Leaderboard](http://retroachievements.org/leaderboardinfo.php?i=2) for this purpose. Then let's see how it looks:
 
 ![new_leaderboard2](https://user-images.githubusercontent.com/8508804/33169120-90ddd7b2-d02a-11e7-8667-a659c980e7e5.png)
 
@@ -40,7 +40,7 @@ The **Title/Description** fields are quite obvious.
 
 The **Type** is "Time (Frames)". In Sonic every 60 frames is 1 second, then we'll monitor the time using the frames.
 
-The **Lower Is Better** flag is checked, than the one who makes the shortest time will be the #1.
+The **Lower Is Better** flag is checked, then the one who makes the shortest time will be the #1.
 
 Now we're going to break down the most important parts.
 
