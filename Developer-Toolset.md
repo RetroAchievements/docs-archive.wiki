@@ -17,7 +17,10 @@ A unique property of flagged achievement conditions are that they are always con
 
 * `PauseIf` - This will pause activity for all conditions in the same group. Keep in mind this will **not** pause conditions in other groups.
 * `ResetIf` - This will reset the hit value of all conditions. Unlike *PauseIf*, this will reset conditions in **all groups.**
-***
+
+
+#### N64 Special Flags
+
 When developing for **N64**, there are additional *"arithmetic flag operations"* that can be used. These flags are currently exclusive to N64. Please note, any condition with arithmetic flags are always considered **true**, regardless of their comparison values.
 
 * `Add Source` - Will add the value of the source in the field labeled `Memory` to the next achievement condition. The total value will be used in the next achievement condition.
