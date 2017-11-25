@@ -1,5 +1,3 @@
-# Code of Conduct
-
 ## Our Standards
 
 We want an open, positive and welcoming environment.
