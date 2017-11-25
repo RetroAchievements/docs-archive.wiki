@@ -99,4 +99,4 @@ Anything that modifies the normal console gameplay experience **with the allowed
 ## How do I reset my password?
 
 Right Here:
-http://retroachievements.org/resetPassword.php
+[http://retroachievements.org/resetPassword.php](http://retroachievements.org/resetPassword.php)
