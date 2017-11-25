@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 Rich Presence is a feature in Xbox Live/PSN that gives you a very, very brief overview of what the player is currently doing in their game. Normally speaking it's only visible to friends of this player as well, and is a short summary containing the level or mode the player is currently on. 
 
@@ -14,7 +14,7 @@ The Rich Presence scripts for each game can be found under the development secti
 
 ![RP shown](https://i.imgur.com/pkLpIjU.png)
  
-# Example
+## Example
 
 ```Lookup:LevelName  
 0x0000=Green Hill Zone Act 1  
@@ -49,7 +49,7 @@ Display:
 
 It breaks down into a series of Lookup objects, Format objects and one Display object. 
 
-# Lookups 
+## Lookups 
 
 Lookups are defined like this: 
 
@@ -60,7 +60,7 @@ etc.
 
 We give the Lookup a value, consisting of a series of memory addresses and modifiers. More about this later. 
 
-# Format 
+## Format 
 
 Format tables are defined like this: 
 Format:Score 
@@ -74,7 +74,7 @@ TIME/FRAMES = value describes the number of frames elapsed, and will be turned i
 SECS = value describes the number of seconds elapsed, and will be turned into 00:00 
 MILLISECS = value describes the number of millisecs elapsed, and will be turned into 00:00.00 
 
-# Display
+## Display
 
 Finally, display will be a string that gets shown in the 'Active Players' box on the front page. It refers to the previously defined Lookup and Format objects using a single '@'. It then specifies a name for the lookup or format (case sensitive!), and immediately after, in brackets, a series of memory values specifying what to send to that lookup or format object. I.e. 
 
@@ -91,9 +91,9 @@ This means use the Lookup or Format 'Score', and give it the sum of:
 
 This is similar formatting to the leaderboards formatting.
 
-# Limits
+## Limits
 - 2500 character limit for script
 - 100 character limit for what is displayed
 - Unicode characters are allowed
 
-# Tips and Tricks
+## Tips and Tricks
