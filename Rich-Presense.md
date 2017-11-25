@@ -13,9 +13,7 @@ The script should look more or less like this:
 
 Lookup:LevelName 
 0x0000=Green Hill Zone Act 1  
-
 0x0001=Green Hill Zone Act 2  
-
 0x0002=Green Hill Zone Act 3  
 
 0x0100=Labyrinth Zone Act 1 
