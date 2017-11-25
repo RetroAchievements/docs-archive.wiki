@@ -20,7 +20,6 @@ Examples of unacceptable behavior by participants include:
 * Attempting to intentionally disrupt the stability of the community: Inciting witch-hunts,  
   bandwagoning, or "site drama", where such arguments and disagreements should be handled
   in private.
-
 * Excessive trolling, insulting/derogatory comments, and personal or political attacks.
 * The use of sexualized imagery and unwelcome sexual attention or
   advances.
@@ -48,5 +47,3 @@ contacting the RetroAchievements admins team at [Discord Server]
 red names).
 
 Complaints will be reviewed, investigated and responded to as fitting to the circumstances.
-
-Users who have had admin action against them which they feel are unjust can appeal by sending an email to [admin group email address].
