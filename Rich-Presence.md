@@ -91,9 +91,9 @@ This means use the Lookup or Format 'Score', and give it the sum of:
 
 This is similar formatting to the leaderboards formatting.
 
-#Limits
+# Limits
 - 2500 character limit for script
 - 100 character limit for what is displayed
 - Unicode characters are allowed
 
-#Tips and Tricks
+# Tips and Tricks
