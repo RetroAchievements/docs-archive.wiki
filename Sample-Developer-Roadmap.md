@@ -7,11 +7,11 @@
 	Partimes	check if they exist
 	Speedruns	check if they exist
 		
-**Conceptual Design**		
-- Achievements 1	Brainstorm, include ideas from similar sets, manual, etc.
-- Note secrets, progress, key events, collectibles, scores benchmarks, Easter eggs, bosses, key items, par times. internal rewards
-- Research 2	Check/test that designs are possible.
-- Memory 1	Estimate needed addresses for achievements.
+## Conceptual Design		
+	Achievements 1	Brainstorm, include ideas from similar sets, manual, etc.
+		- Note secrets, progress, key events, collectibles, scores benchmarks, Easter eggs, bosses, key items, par times. internal rewards
+	Research 2	Check/test that designs are possible.
+	Memory 1	Estimate needed addresses for achievements.
 		
 **Memory hunt**		
 - Memory 2	Search for needed memory addresses.
