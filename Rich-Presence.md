@@ -9,6 +9,10 @@ Please note - the data will be about 10-minutes out of date. Rich Presence isn't
 Every time a game is launched, it fetches the achievements in a 'patch' file for the ROM which details all the achievements and memory addresses (and leaderboards) that can be watched for. It will now also request a Rich Presence script for the currently loaded ROM. 
 
 The Rich Presence scripts for each game can be found under the development section on each game's page: 
+
+![Dev click](https://i.imgur.com/hkkpvhr.png)
+
+![RP shown](https://i.imgur.com/pkLpIjU.png)
  
 # Example
 
