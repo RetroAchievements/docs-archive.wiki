@@ -11,27 +11,26 @@ The Rich Presence scripts for each game can be found under the development secti
  
 The script should look more or less like this: 
 
-Lookup:LevelName 
+Lookup:LevelName  
 0x0000=Green Hill Zone Act 1  
 0x0001=Green Hill Zone Act 2  
 0x0002=Green Hill Zone Act 3  
-
-0x0100=Labyrinth Zone Act 1 
-0x0101=Labyrinth Zone Act 2 
-0x0102=Labyrinth Zone Act 3 
-0x0200=Marble Zone Act 1 
-0x0201=Marble Zone Act 2 
-0x0202=Marble Zone Act 3 
-0x0300=Star Light Zone Act 1 
-0x0301=Star Light Zone Act 2 
-0x0302=Star Light Zone Act 3 
-0x0400=Spring Yard Zone Act 1 
-0x0401=Spring Yard Zone Act 2 
-0x0402=Spring Yard Zone Act 3 
-0x0500=Scrap Brain Zone Act 1 
-0x0501=Scrap Brain Zone Act 2 
-0x0103=Scrap Brain Zone Act 3 
-0x0502=Final Zone 
+0x0100=Labyrinth Zone Act 1  
+0x0101=Labyrinth Zone Act 2  
+0x0102=Labyrinth Zone Act 3  
+0x0200=Marble Zone Act 1  
+0x0201=Marble Zone Act 2  
+0x0202=Marble Zone Act 3  
+0x0300=Star Light Zone Act 1  
+0x0301=Star Light Zone Act 2  
+0x0302=Star Light Zone Act 3  
+0x0400=Spring Yard Zone Act 1  
+0x0401=Spring Yard Zone Act 2  
+0x0402=Spring Yard Zone Act 3  
+0x0500=Scrap Brain Zone Act 1  
+0x0501=Scrap Brain Zone Act 2  
+0x0103=Scrap Brain Zone Act 3  
+0x0502=Final Zone  
 
 Format:Score 
 FormatType=VALUE 
@@ -44,7 +43,7 @@ Display:
 
 It breaks down into a series of Lookup objects, Format objects and one Display object. 
 
-Lookups 
+**Lookups** 
 
 Lookups are defined like this: 
 
@@ -55,7 +54,7 @@ etc.
 
 We give the Lookup a value, consisting of a series of memory addresses and modifiers. More about this later. 
 
-Format 
+**Format** 
 
 Format tables are defined like this: 
 Format:Score 
@@ -69,7 +68,8 @@ TIME/FRAMES = value describes the number of frames elapsed, and will be turned i
 SECS = value describes the number of seconds elapsed, and will be turned into 00:00 
 MILLISECS = value describes the number of millisecs elapsed, and will be turned into 00:00.00 
 
-Display 
+**Display**
+
 Finally, display will be a string that gets shown in the 'Active Players' box on the front page. It refers to the previously defined Lookup and Format objects using a single '@'. It then specifies a name for the lookup or format (case sensitive!), and immediately after, in brackets, a series of memory values specifying what to send to that lookup or format object. I.e. 
 
 @LevelName(0xfe10) 
