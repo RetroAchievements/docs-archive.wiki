@@ -13,7 +13,7 @@
 
 Limit your work-in-progress to no more than 3 sets at any given time.
 
-Working on a set includes designing the set conceptually, adding code notes, making achievements, making badges and game images, set testing, and achievement bug fixing. A further work is making leaderboards and coding rich presence.
+Working on a set includes designing the set conceptually, adding code notes, making achievements, [making badges](Badge-Creation) and game images, set testing, and achievement bug fixing. A further work is making leaderboards and coding rich presence.
 
 Any developer is free to add code notes to any set at any time, **so long as the information is accurate.**
 
