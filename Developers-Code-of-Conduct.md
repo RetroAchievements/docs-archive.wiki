@@ -1,3 +1,5 @@
+**Note**: also be aware of [Users Code of Conduct](Users-Code-of-Conduct).
+
 ## Goal of this Document
 
 - To keep all devs on a fair playing field.
