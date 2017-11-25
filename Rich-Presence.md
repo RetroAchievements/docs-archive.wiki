@@ -95,5 +95,3 @@ This is similar formatting to the leaderboards formatting.
 - 2500 character limit for script
 - 100 character limit for what is displayed
 - Unicode characters are allowed
-
-## Tips and Tricks
