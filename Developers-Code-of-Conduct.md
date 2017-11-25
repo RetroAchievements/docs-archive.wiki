@@ -3,52 +3,48 @@
 ## Goal of this Document
 
 - To keep all devs on a fair playing field.
-- To spell out what is expected and allowed so that developers will have confidence, stability, fairness, and structue in the developement process.
+- To spell out what is expected and allowed so that developers will have confidence, stability, fairness, and structure in the development process.
 - To ensure that developer's efforts will not be wasted.
-- To encourage set responsiblity and good ticket practice.
+- To encourage set responsibility and good ticket practice.
 - To allow sets to improve over time via revisions, and to prevent stealth changes from happening.
 
 
-## Work in Progress
+## Working on empty sets
 
-Limit your work-in-progress to no more than 3 sets at any given time.
+Empty sets (sets without existing achievements) can be worked on by any developer. You're free to add any code notes you discover without declaring intentions to work on the game. But if you intend to add achievements to a game you must declare your intentions publicly in the forum.
 
-Working on a set includes designing the set conceptually, adding code notes, making achievements, [making badges](Badge-Creation) and game images, set testing, and achievement bug fixing. A further work is making [leaderboards](Leaderboards) and coding [rich presence](Rich-Presence).
+There is no game claiming allowed for set development, meaning you cannot block other's from working on achievements. Any developer allowed to work on any game empty they wish. Every dev has the right to contribute. If more than one person is interested in working on a game they need to plan a way to work it out together. That doesn't give you the right to slip under someone else's hard work and make achievements, it means if someone is actively working on a game you need to talk with them about it, and find ways that everyone can contribute. If there is indication of developer(s) working on set, current or previously, please attempt contact them before you begin their work. If they are unresponsive feel free to proceed.
 
-Any developer is free to add code notes to any set at any time, **so long as the information is accurate.**
-
-Work-in-progress declarations are made on a first-come-first-serve basis and one cannot make such a claim on a set that doesn't have a working RA emulator.
-
-While you're working on a set you can expect that you hold command of its direction. It's recommended to get direction from the community on what would make a good set, but it's up to you. If there are others that would also like to work on the set, you may considering collaborating.
-
-As a note the point of work-in-progress should not be to block other developers from working on sets, but to give you the developer space to work on the set without fear of having your efforts wasted by others overwriting or undermining your efforts.
-
-If a set developer can't show that they are actively working on a set for a month the set is returned to the community and any interested developer can claim work-in-progress status, making use of all previously unpublished work and continue the process until they are able to publish the set themselves. Active work is shown by: having new code notes, new or updated achievements in unofficial, new descriptions of your set designs in the game forum topic, new [leaderboards](Leaderboards) or [rich presence](Rich-Presence).
-
-To claim work-in-progress status, please make a note on the game's page, in the forum, and in the code notes on the first line. Beyond your work-in-progress sets making declarations of games that you are interested in working on in a place such as a developer's thread or on a game page is completely acceptable so long as it is clear you are not making a work-in-progress declaration.
+Games and sets are not owned by developers, before or after being published. When you publish work you are giving it over to the community. You are still expected to maintain work that you've created (see **ticket** below), and can claim full credit for your work in the forum on the game page and in other places.
 
 
-## Tickets
+## Working on Sets with Existing Achievements / Revisions
 
-Once you've published a set you hold the continued responsibility for your work.
+Revisions include reworking and upgrading existing achievements, adding new achievements, reworking rich presence, adding or reworking leaderboards, re-scoring the set, demoting achievements.
+
+You are able to make minor upgrades to existing achievements without approval. This includes upgrading badges, fixing typos or working, adding cheat/password/battery save protection. What is essential is that you log **ANY** changes and create a backup of the previous developers work, your back-up must be sufficient so it can be restored to it's previous state without significant effort. This can be done by copying the text of the achievement and saving it in the forum page, by saving a duplicate of the original in unofficial, or by noting carefully what changes you've made. This gives you room to improve content while respecting the previous work that you're building upon.
+
+If you feel that certain achievements deserve demotion or major reworking, such enriching the concept with more depth OR rebuilding the core concept of the achievement you will need **admin approval** for such changes. It is expected that you make a case for your changes and present why you feel these changes are valid to and will improve the quality of the set overall. Active admin not involved in that set's production will review and approve whether the changes are appropriate.
+
+While revising a set as a rule of thumb it's best to make use of as much of the previous developer(s) work as possible. It's generally better to update or improve existing achievements than code new ones.
+
+
+## Standards for Achievements making
+
+New Sets need to have protection Built in cheat codes, password systems, battery save protection, where possible. See [achievement types](achievement-types) for techniques.
+
+See [best practices] for recommended things to consider while making achievements.
+
+
+### Tickets
+
+Once you've published a set or achievements you hold the continued responsibility for your creations.
 
 Please respond to all tickets as soon as possible. If it's found that tickets are piling up and you're not taking responsibility for your work you may have your developer status suspended or even revoked if the problem persists.
 
 When resolving all tickets, please leave a brief summary, one short line is fine, of how you resolved the player's report. **Do not close tickets without such a report.** When you're unable to resolve the problem or have indication of false report leave a message showing what conclusions you've made, and then close the ticket. If the problem resurfaces you'll be able to proceed from where you left off.
 
 This is for keeping good records, showing work and helping identify repeat issues.
-
-
-
-## Revisions
-
-After a new set has been published for three months the set is open for revisions. A developer can declare work-in-progress on that set and proceed with revisions.
-
-Revisions include reworking and upgrading existing achievements, adding new achievements, reworking rich presence, adding or reworking leaderboards, re-scoring the set, demoting achievements.
-
-If you feel that certain achievements deserve demotion or reworking it is expected that you will sample the community via the forum or [Discord server](https://discord.gg/TdfC3r7) and make a case for why you feel these changes are valid and will improve the quality of the set overall. If there is any strong disagreement on the revisions active admin not involved in that set's production can make the final verdict on whether the changes are appropriate.
-
-While revising a set as a rule of thumb it's best to make use of as much of the previous developer(s) work as possible. It's generally better to update or improve existing achievements than duplicate and modify, or code new ones.
 
 
 ## Rich Presence
