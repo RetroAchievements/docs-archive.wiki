@@ -2,23 +2,21 @@
 
 ## Goal of this Document
 
-- To keep all devs on a fair playing field.
 - To spell out what is expected and allowed so that developers will have confidence, stability, fairness, and structure in the development process.
-- To ensure that developer's efforts will not be wasted.
-- To encourage set responsibility and good ticket practice.
-- To allow sets to improve over time via revisions, and to prevent stealth changes from happening.
+- To allow sets to become their best over time.
+- To ensure that developer's efforts will not be wasted and to prevent stealth changes from taking place.
+- To keep all devs on a fair playing field.
+- To encourage responsibility for one's work through standards of quality and proper ticket handling.
 
 
-## Working on empty sets
+## Developing Achievements
+### Working on empty sets
 
 Empty sets (sets without existing achievements) can be worked on by any developer. You're free to add any code notes you discover without declaring intentions to work on the game. But if you intend to add achievements to a game you must declare your intentions publicly in the forum.
 
 There is no game claiming allowed for set development, meaning you cannot block other's from working on achievements. Any developer allowed to work on any game empty they wish. Every dev has the right to contribute. If more than one person is interested in working on a game they need to plan a way to work it out together. That doesn't give you the right to slip under someone else's hard work and make achievements, it means if someone is actively working on a game you need to talk with them about it, and find ways that everyone can contribute. If there is indication of developer(s) working on set, current or previously, please attempt contact them before you begin their work. If they are unresponsive feel free to proceed.
 
-Games and sets are not owned by developers, before or after being published. When you publish work you are giving it over to the community. You are still expected to maintain work that you've created (see **ticket** below), and can claim full credit for your work in the forum on the game page and in other places.
-
-
-## Working on Sets with Existing Achievements / Revisions
+### Working on Sets with Existing Achievements / Revisions
 
 Revisions include reworking and upgrading existing achievements, adding new achievements, reworking rich presence, adding or reworking leaderboards, re-scoring the set, demoting achievements.
 
@@ -28,15 +26,13 @@ If you feel that certain achievements deserve demotion or major reworking, such 
 
 While revising a set as a rule of thumb it's best to make use of as much of the previous developer(s) work as possible. It's generally better to update or improve existing achievements than code new ones.
 
-
-## Standards for Achievements making
+### Standards for Achievements making
 
 New Sets need to have protection Built in cheat codes, password systems, battery save protection, where possible. See [achievement types](achievement-types) for techniques.
 
-See [best practices] for recommended things to consider while making achievements.
+See [best practices](best-practices) for recommended things to consider while making achievements.
 
-
-## Tickets
+### Tickets
 
 Once you've published a set or achievements you hold the continued responsibility for your creations.
 
@@ -47,12 +43,23 @@ When resolving all tickets, please leave a brief summary, one short line is fine
 This is for keeping good records, showing work and helping identify repeat issues.
 
 
-## Rich Presence
+### Rich Presence
 
-If you find a published set without rich presence you're free to add rich presence to it at any time (as in before the 3 month revision period is over), but please credit yourself in the forum topic.
+You are expected to add at least a basic rich presence script to every new set. If you find a published set without rich or with limited rich presence free free to add it or upgrade it, please credit yourself in the forum topic.
 
 More info about [Rich Presence here](Rich-Presence).
 
+### Leaderboards
+
+More info about [Leaderboards Here](Leaderboards).
+
+## Achievement/Set Ownership
+
+Games and sets are not owned by developers, before or after being published. When you publish work you are giving it over to the community. You are still expected to maintain work that you've created (see **ticket** above), and can claim full credit for your work in the forum on the game page and in other places.
+
+## Becoming a developer
+
+While a user has decided they would like to become a developer they are free to follow the process of creating achievements. They will be expected to present their efforts to admin who will, using their judgement and personal standards of quality to approve the set and approve the user in becoming a developer.
 
 ## Logging Changes
 
