@@ -28,7 +28,7 @@ Examples of unacceptable behavior by participants include:
 
 **Note**: if you're a dev, be aware of [Developers Code of Conduct](Developers-Code-of-Conduct).
 
-## Our Responsibilities
+## Admins Responsibilities
 
 Admins have the right and responsibility to remove, edit, or reject comments,
 achievements, badges, forum posts, and other contributions that are not aligned to
@@ -44,6 +44,7 @@ or permanent repercussions as determined by other members of the project's leade
 
 Instances of abusive, harassing, cheating or otherwise unacceptable behavior may be reported by
 contacting the RetroAchievements admins team at [Discord Server](https://discord.gg/TdfC3r7)
-and sending a Direct Message to an active admin (Users with red names).
+and sending a Direct Message to an active admin (Users with red names). You can also send a
+Private Message to an admin on the [official website](http://retroachievements.org/).
 
 Complaints will be reviewed, investigated and responded to as fitting to the circumstances.
