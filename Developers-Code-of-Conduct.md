@@ -47,7 +47,7 @@ While revising a set as a rule of thumb it's best to make use of as much of the 
 
 ## Rich Presence
 
-If you find a published set without rich presence you're free add rich presence to it at any time (as in before the 3 month revision period is over), but please credit yourself in the forum topic.
+If you find a published set without rich presence you're free to add rich presence to it at any time (as in before the 3 month revision period is over), but please credit yourself in the forum topic.
 
 
 ## Logging Changes
