@@ -96,3 +96,7 @@ White points are secondary based on how hard an achievement is. Explained [here 
 
 Anything that modifies the normal console gameplay experience **with the allowed exception of fast forward**. We live by an honor code most of all. If you find an evidence of a cheater, send the evidence to an active admin member.
 
+## How do I reset my password?
+
+Right Here:
+http://retroachievements.org/resetPassword.php
