@@ -5,7 +5,7 @@ The goal of this document:
 - To spell out what is expected and allowed so that developers will have confidence, stability, fairness, and structue in the developement process.
 - To ensure that developer's efforts will not be wasted.
 - To encourage set responsiblity and good ticket practice.
-- To allow sets to improve over time via revisions, and to prevent ninja changes from happening.
+- To allow sets to improve over time via revisions, and to prevent stealth changes from happening.
 
 
 ## Work in Progress
