@@ -18,7 +18,7 @@
 - [Badge Creation](Badge-Creation)
 - [Set Creation Guidelines](Set-Creation-Guidelines)
 - [Console Specific Tips](Console-Specific-Tips)
-- [Custom Leaderboards](Custom-Leaderboards)
+- [Leaderboards](Leaderboards)
 
 
 ## [About](About)
