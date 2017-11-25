@@ -13,7 +13,7 @@
 
 Limit your work-in-progress to no more than 3 sets at any given time.
 
-Working on a set includes designing the set conceptually, adding code notes, making achievements, [making badges](Badge-Creation) and game images, set testing, and achievement bug fixing. A further work is making leaderboards and coding rich presence.
+Working on a set includes designing the set conceptually, adding code notes, making achievements, [making badges](Badge-Creation) and game images, set testing, and achievement bug fixing. A further work is making [leaderboards](Leaderboards) and coding [rich presence](Rich-Presence).
 
 Any developer is free to add code notes to any set at any time, **so long as the information is accurate.**
 
@@ -23,12 +23,12 @@ While you're working on a set you can expect that you hold command of its direct
 
 As a note the point of work-in-progress should not be to block other developers from working on sets, but to give you the developer space to work on the set without fear of having your efforts wasted by others overwriting or undermining your efforts.
 
-If a set developer can't show that they are actively working on a set for a month the set is returned to the community and any interested developer can claim work-in-progress status, making use of all previously unpublished work and continue the process until they are able to publish the set themselves. Active work is shown by: having new code notes, new or updated achievements in unofficial, new descriptions of your set designs in the game forum topic, new leaderboards or rich presence.
+If a set developer can't show that they are actively working on a set for a month the set is returned to the community and any interested developer can claim work-in-progress status, making use of all previously unpublished work and continue the process until they are able to publish the set themselves. Active work is shown by: having new code notes, new or updated achievements in unofficial, new descriptions of your set designs in the game forum topic, new [leaderboards](Leaderboards) or [rich presence](Rich-Presence).
 
 To claim work-in-progress status, please make a note on the game's page, in the forum, and in the code notes on the first line. Beyond your work-in-progress sets making declarations of games that you are interested in working on in a place such as a developer's thread or on a game page is completely acceptable so long as it is clear you are not making a work-in-progress declaration.
 
 
-### Tickets
+## Tickets
 
 Once you've published a set you hold the continued responsibility for your work.
 
@@ -54,6 +54,8 @@ While revising a set as a rule of thumb it's best to make use of as much of the 
 ## Rich Presence
 
 If you find a published set without rich presence you're free to add rich presence to it at any time (as in before the 3 month revision period is over), but please credit yourself in the forum topic.
+
+More info about [Rich Presence here](Rich-Presence).
 
 
 ## Logging Changes
