@@ -40,7 +40,8 @@ Format:Lives
 FormatType=VALUE 
 
 Display: 
-@LevelName(0xfe10), @Score(0xfe28*10_0xfe29*1000_0xfe26*100000) points, @Lives(0xhfe13) lives ```
+@LevelName(0xfe10), @Score(0xfe28*10_0xfe29*1000_0xfe26*100000) points, @Lives(0xhfe13) lives
+```
 
 It breaks down into a series of Lookup objects, Format objects and one Display object. 
 
