@@ -10,7 +10,7 @@ This doc has some suggestions about difficulty, set balance and on keeping a set
 3. Med-hard
 4. Hard
 5. Very-Hard
-6. Kaizo
+6. Super-Hard
 
 More details on these [at the bottom](#definitions-of-difficulty).
 
@@ -99,7 +99,7 @@ Only the rarest of players can complete these on a first attempt. Most can compl
 
 **Examples:** Beating Contra in one life. Escaping Zebes (Super Metroid) in under two minutes. Beating many of the Megaman bosses without taking damage. Many damagless stages, depending on the game.
 
-### 6 - Kaizo
+### 6 - Super Hard
 
 Most players are not able to complete this after dozens of attempts. Many players will never be able to complete it as it could require beyond normal reaction speeds. The top-most skilled players still consider these blisteringly hard. It may take marathon efforts to restart.
 
