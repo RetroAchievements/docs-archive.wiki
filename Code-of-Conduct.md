@@ -21,8 +21,7 @@ Examples of unacceptable behavior by participants include:
   bandwagoning, or "site drama", where such arguments and disagreements should be handled
   in private.
 * Excessive trolling, insulting/derogatory comments, and personal or political attacks.
-* The use of sexualized imagery and unwelcome sexual attention or
-  advances.
+* The use of sexualized imagery and unwelcome sexual attention or advances.
 * Public or private harassment.
 * Publishing others' private information, such as a physical or electronic address,
   without explicit permission.
@@ -34,14 +33,14 @@ achievements, badges, forum posts, and other contributions that are not aligned 
 this Code of Conduct, or to ban temporarily or permanently any participant for other
 behaviors that they deem inappropriate, threatening, offensive, or harmful. When the
 inappropriate behavior is not very clear, the admins will discuss among themselves
-what attitude should be taken.
+what action should be taken.
 
 Admins who do not follow or enforce the Code of Conduct in good faith may face temporary
 or permanent repercussions as determined by other members of the project's leadership.
 
 ## Reporting
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported by
+Instances of abusive, harassing, cheating or otherwise unacceptable behavior may be reported by
 contacting the RetroAchievements admins team at [Discord Server](https://discord.gg/TdfC3r7)
 and sending a Direct Message to an active admin (Users with red names).
 
