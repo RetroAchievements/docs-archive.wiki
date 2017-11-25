@@ -36,7 +36,7 @@ New Sets need to have protection Built in cheat codes, password systems, battery
 See [best practices] for recommended things to consider while making achievements.
 
 
-### Tickets
+## Tickets
 
 Once you've published a set or achievements you hold the continued responsibility for your creations.
 
