@@ -26,8 +26,6 @@ Examples of unacceptable behavior by participants include:
 * Publishing others' private information, such as a physical or electronic address,
   without explicit permission.
 
-**Note**: if you're a dev, be aware of [Developers Code of Conduct](Developers-Code-of-Conduct).
-
 ## Admins Responsibilities
 
 Admins have the right and responsibility to remove, edit, or reject comments,
