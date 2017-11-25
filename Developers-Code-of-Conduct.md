@@ -34,6 +34,11 @@ Once you've published a set you hold the continued responsibility for your work.
 
 Please respond to all tickets as soon as possible. If it's found that tickets are piling up and you're not taking responsibility for your work you may have your developer status suspended or even revoked if the problem persists.
 
+When resolving all tickets, please leave a brief summary, one short line is fine, of how you resolved the player's report. **Do not close tickets without such a report.** When you're unable to resolve the problem or have indication of false report leave a message showing what conclusions you've made, and then close the ticket. If the problem resurfaces you'll be able to proceed from where you left off.
+
+This is for keeping good records, showing work and helping identify repeat issues.
+
+
 
 ## Revisions
 
