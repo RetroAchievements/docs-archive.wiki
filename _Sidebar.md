@@ -19,6 +19,7 @@
 - [Set Creation Guidelines](Set-Creation-Guidelines)
 - [Console Specific Tips](Console-Specific-Tips)
 - [Leaderboards](Leaderboards)
+- [Rich Presence](Rich-Presence)
 
 
 ## [About](About)
