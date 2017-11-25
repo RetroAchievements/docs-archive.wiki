@@ -1,6 +1,5 @@
 ## Goal of this Document
 
-The goal of this document:
 - To keep all devs on a fair playing field.
 - To spell out what is expected and allowed so that developers will have confidence, stability, fairness, and structue in the developement process.
 - To ensure that developer's efforts will not be wasted.
