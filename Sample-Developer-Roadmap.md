@@ -1,11 +1,11 @@
-**Initial Research**		
-- Game manual	Review
-- Game Faqs	Read/check
-- Game Cheats	Find, note
-- Longplay	Review/watch
-- Similar sets	Compare, note favorite ideas
-- Partimes	check if they exist
-- Speedruns	check if they exist
+## Initial Research		
+Game manual	Review
+Game Faqs	Read/check
+Game Cheats	Find, note
+Longplay	Review/watch
+Similar sets	Compare, note favorite ideas
+Partimes	check if they exist
+Speedruns	check if they exist
 		
 **Conceptual Design**		
 - Achievements 1	Brainstorm, include ideas from similar sets, manual, etc.
