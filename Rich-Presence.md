@@ -16,7 +16,8 @@ The Rich Presence scripts for each game can be found under the development secti
  
 ## Example
 
-```Lookup:LevelName  
+```
+Lookup:LevelName  
 0x0000=Green Hill Zone Act 1  
 0x0001=Green Hill Zone Act 2  
 0x0002=Green Hill Zone Act 3  
@@ -52,39 +53,42 @@ It breaks down into a series of Lookup objects, Format objects and one Display o
 ## Lookups 
 
 Lookups are defined like this: 
-
+```
 Lookup:NameOfLookup 
 Value1=Text When This Value 
 Value2=Text When Another Value 
-etc. 
+...
+``` 
 
 We give the Lookup a value, consisting of a series of memory addresses and modifiers. More about this later. 
 
 ## Format 
 
-Format tables are defined like this: 
+Format tables are defined like this:
+```
 Format:Score 
 FormatType=VALUE 
+```
 
-Begin with 'Format:', then the name of the format type. On the next line, give 'FormatType=', then one of the following: VALUE, SCORE (or POINTS), TIME (or FRAMES), SECS, MILLISECS, or OTHER. 
+Begin with `Format:`, then the name of the format type. On the next line, give `FormatType=`, then one of the following: `VALUE`, `SCORE` (or `POINTS`), `TIME` (or `FRAMES`), `SECS`, `MILLISECS`, or `OTHER`. 
 
-VALUE = generic value, no leading zeroes. 
-SCORE/POINTS = "000130 points" 
-TIME/FRAMES = value describes the number of frames elapsed, and will be turned into 00:00.00 
-SECS = value describes the number of seconds elapsed, and will be turned into 00:00 
-MILLISECS = value describes the number of millisecs elapsed, and will be turned into 00:00.00 
+- `VALUE`: generic value, no leading zeroes. 
+- `SCORE`/`POINTS`: "000130 points" 
+- `TIME`/`FRAMES`: value describes the number of frames elapsed, and will be turned into 00:00.00 
+- `SECS`: value describes the number of seconds elapsed, and will be turned into 00:00 
+- `MILLISECS`: value describes the number of millisecs elapsed, and will be turned into 00:00.00 
 
 ## Display
 
 Finally, display will be a string that gets shown in the 'Active Players' box on the front page. It refers to the previously defined Lookup and Format objects using a single '@'. It then specifies a name for the lookup or format (case sensitive!), and immediately after, in brackets, a series of memory values specifying what to send to that lookup or format object. I.e. 
 
-``@LevelName(0xfe10)`` 
+`@LevelName(0xfe10)` 
 
-This means use the Lookup or Format that's called 'LevelName', and give it whatever value is in 0xfe10. 
+This means use the Lookup or Format that's called `LevelName`, and give it whatever value is in 0xfe10. 
 
-``@Score(0xfe28*10_0xfe29*1000_0xfe26*100000) points`` 
+`@Score(0xfe28*10_0xfe29*1000_0xfe26*100000) points` 
 
-This means use the Lookup or Format 'Score', and give it the sum of: 
+This means use the Lookup or Format `Score`, and give it the sum of: 
 - 0xfe28 times 10, ADD 
 - 0xfe29 times 1000, ADD 
 - 0xfe26 times 100000 
@@ -92,6 +96,7 @@ This means use the Lookup or Format 'Score', and give it the sum of:
 This is similar formatting to the leaderboards formatting.
 
 ## Limits
+
 - 2500 character limit for script
 - 100 character limit for what is displayed
 - Unicode characters are allowed
