@@ -17,11 +17,11 @@
 - Memory 2	Search for needed memory addresses.
 		
 **Achievement Design**		
--Balance 1	Balance set for difficulty distribution, remove or redesign those that don't fit.
--Achievements 2	Build the list, push complete to unofficial (not required).
--Memory 3	Search for solutions missing, depending on the game's memory.
--Achievements 3	Add new ideas as they come.
--Achievements 4	Rework or remove ideas that are impossible.
+- Balance 1	Balance set for difficulty distribution, remove or redesign those that don't fit.
+- Achievements 2	Build the list, push complete to unofficial (not required).
+- Memory 3	Search for solutions missing, depending on the game's memory.
+- Achievements 3	Add new ideas as they come.
+- Achievements 4	Rework or remove ideas that are impossible.
 		
 **Pre-release Final steps**
 - Titles and Descriptions	Finalize
