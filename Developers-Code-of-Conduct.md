@@ -22,9 +22,9 @@ Revisions include reworking and upgrading existing achievements, adding new achi
 
 You are able to make minor upgrades to existing achievements without approval. This includes upgrading badges, fixing typos or working, adding cheat/password/battery save protection. What is essential is that you log **ANY** changes and create a backup of the previous developers work, your back-up must be sufficient so it can be restored to it's previous state without significant effort. This can be done by copying the text of the achievement and saving it in the forum page, by saving a duplicate of the original in unofficial, or by noting carefully what changes you've made. This gives you room to improve content while respecting the previous work that you're building upon.
 
-If you feel that certain achievements deserve demotion or major reworking, such as enriching the concept with more depth OR rebuilding the core concept of the achievement you will need **admin approval** for such changes. It is expected that you make a case for your changes and present why you feel these changes are valid to and will improve the quality of the set overall. Active admin not involved in that set's production will review and approve whether the changes are appropriate.
+If you feel that certain achievements deserve demotion or major rework, such as enriching the concept with more depth OR rebuilding the core concept of the achievement you will need **admin approval** for such changes. It is expected that you make a case for your changes and present why you feel these changes are valid to and will improve the quality of the set overall. Active admin not involved in that set's production will review and approve whether the changes are appropriate.
 
-While revising a set as a rule of thumb it's best to make use of as much of the previous developer(s) work as possible. It's generally better to update or improve existing achievements than code new ones.
+While revising a set as a rule of thumb it's **much** better to make use of as much of the previous developer(s) work as much as possible. It's typically better to update or improve existing achievements than code new ones. Coding new achievements that are mirrors of old ones is almost never acceptable.
 
 ### Standards for Achievements making
 
