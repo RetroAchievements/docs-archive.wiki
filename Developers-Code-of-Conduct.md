@@ -14,7 +14,7 @@
 
 Empty sets (sets without existing achievements) can be worked on by any developer. You're free to add any code notes you discover without declaring intentions to work on the game. But if you intend to add achievements to a game you must declare your intentions publicly in the forum.
 
-There is no game claiming allowed for set development, meaning you cannot block other's from working on achievements. Any developer allowed to work on any game empty they wish. Every dev has the right to contribute. If more than one person is interested in working on a game they need to plan a way to work it out together. That doesn't give you the right to slip under someone else's hard work and make achievements, it means if someone is actively working on a game you need to talk with them about it, and find ways that everyone can contribute. If there is indication of developer(s) working on set, current or previously, please attempt contact them before you begin their work. If they are unresponsive feel free to proceed.
+There is no game claiming allowed for set development, meaning you cannot block other's from working on achievements. Any developer allowed to work on any game empty they wish. Every dev has the right to contribute. If more than one person is interested in working on a game they need to plan a way to work it out together. That doesn't give you the right to slip under someone else's hard work and make achievements, it means if someone is actively working on a game you need to talk with them about it, and find ways that everyone can contribute. If there is indication of developer(s) working on set, current or previously, please attempt contact them before you begin your work. If they are unresponsive feel free to proceed.
 
 ### Working on Sets with Existing Achievements / Revisions
 
@@ -60,6 +60,18 @@ Games and sets are not owned by developers, before or after being published. Whe
 ## Becoming a developer
 
 While a user has decided they would like to become a developer they are free to follow the process of creating achievements. They will be expected to present their efforts to admin who will, using their judgement and personal standards of quality to approve the set and approve the user in becoming a developer.
+
+## Disallowed Types of Sets
+
+There should be one official set per licenced game. This would disallowed:
+- Sprite swap sets
+- Sets for alternative versions including language versions
+
+If a rom hack makes enough sufficient changes where the feel of the the game is entirely different than such a set is acceptable.
+
+## Disallowed Types of Achievemnts
+
+- Achievements for starting the game
 
 ## Logging Changes
 
