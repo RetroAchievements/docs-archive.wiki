@@ -63,13 +63,13 @@ Games and sets are not owned by developers, before or after being published. Whe
 
 While a user has decided they would like to become a developer they are free to follow the process of creating achievements. They will be expected to present their efforts to admin who will, using their judgement and personal standards of quality to approve the set and approve the user in becoming a developer.
 
-## Disallowed Types of Sets
+## Disallowed Sets
 
-There should be one official set per licenced game. This would disallow:
+There should be one official set per licenced game. The following types of sets are not allowed:
 - Sprite swap sets
 - Sets for alternative versions including language versions
 
-If a rom hack has enough sufficient differences from the licenced game to the point where the game can be considered an entirely different game than such a set is usually acceptable. Consult admin for specific approval.
+If a rom hack has sufficient enough differences from the licenced game insomuch that the game can be considered an entirely different game than such a set is usually acceptable. Consult admin for specific approval.```
 
 ## Disallowed Types of Achievements
 
