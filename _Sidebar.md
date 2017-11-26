@@ -13,14 +13,17 @@
 ## Developer docs
 
 - [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
-- [Hit Counts and Delta Values](Hit-Counts-and-Delta-Values)
-- [Developer Toolset](Developer-Toolset)
 - [Beginner Tips](Beginner-Tips)
-- [Badge Creation](Badge-Creation)
+- [Set Development Roadmap](Set-Development-Roadmap)
 - [Set Creation Guidelines](Set-Creation-Guidelines)
-- [Console Specific Tips](Console-Specific-Tips)
+- [Alt Groups and Flags](Alt Groups and Flags)
+- [Hit Counts and Delta Values](Hit-Counts-and-Delta-Values)
+- [Example Achievement Types](Example-Achievement-Types)
+- [Badge Creation](Badge-Creation)
 - [Leaderboards](Leaderboards)
 - [Rich Presence](Rich-Presence)
-
+- [Difficulty Scale and Balance](Difficulty-Scale and-Balance)
+- [Achievement-Design](Achievement Design)
+- [Console Specific Tips](Console-Specific-Tips)
 
 ## [About](About)
