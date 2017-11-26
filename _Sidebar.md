@@ -22,7 +22,7 @@
 - [Leaderboards](Leaderboards)
 - [Rich Presence](Rich-Presence)
 - [Difficulty Scale and Balance](Difficulty-Scale-and-Balance)
-- [Achievement-Design](Achievement-Design)
+- [Achievement Design](Achievement-Design)
 - [Console Specific Tips](Console-Specific-Tips)
 
 ## [About](About)
