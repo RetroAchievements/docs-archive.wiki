@@ -100,3 +100,15 @@ Anything that modifies the normal console gameplay experience **with the allowed
 
 Right Here:
 [http://retroachievements.org/resetPassword.php](http://retroachievements.org/resetPassword.php)
+
+## What do I do when I completed the achievement but didn't get the popup or points?
+In simple, make a ticket and show evidence of completion, contact an admin and it can be manually awarded to you.
+
+**Explained:**
+1) please make a reports for the achievment(s) not working. [https://media.giphy.com/media/xUA7aZDdbSvB0hctpe/giphy.gif](How to report). This is necessary for our system so that the devs know where there is a problem.
+
+1a) In the ticket report add as many details of the state of your game when it triggered/didn't trigger, what game mode, where you were when it happened/didn't happen, if you had reset the game recently, anything else you think may be relevant to the achievement, to help the dev who will work on this.
+
+2) Make proof and post in this channel with the tag @ admin. 
+**Qualified proof:** Screenshots that show that one is playing in hardcore and have completed the achievment. **Video of such (even better)**. Examples of achievements you've earned that supersede this achievment, e.g. You got the achievment for 10k points but the one for 5k points didn't trigger.
+Here's a [perfect example of idea proof provided by gr1nya](https://youtu.be/uqD-GTkZbLo).
