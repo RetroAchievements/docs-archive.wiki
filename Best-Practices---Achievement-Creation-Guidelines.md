@@ -465,40 +465,5 @@ However--thinking about what is needed to create an achievement becomes easier t
 
 This is why these types of achievements can be added later. They can often be built onto existing Progression or Sidequest/Optional Achievements. If you have a game with only Progression and Optional Achievements, perhaps now is the time to revisit them and see if you can bolster your lists with a few Challenge achievements. 
 
-### ROM hacks: 
 
-I'm sure you've noticed that you can patch a ROM and it becomes a totally different ROM with a different checksum, and you can create a separate achievement set for it. In general, we prefer that achievement sets are not made for patched ROMs, with the exception of Translation Patches. This may change in the future as we near the 100% mark on a given console. 
-
-If you do have your sights set on dev'ing for a ROM hack, you should probably make sure the official unpatched game already has a complete list and that you have at least 5 complete games under your belt. You should also make sure the hack is more than just something that changes the main character sprite, or just injects cusswords into the dialogue. There are a lot buggy, junky hacks out there, and on the flipside of the coin there are some hacks that truly improve the core game. If you really want spend the time supporting a buggy, junky hack, or a hack that's in bad taste, more power to you, but don't expect much support from the community.
-
-ALSO, if you're going to do something like this, you're going to need to make sure that you have an official forum post for that game with instructions on how to patch the ROM, and you risk that the person who created the ROM hack may come out with later revisions which can make your achievement list no longer work. Worse yet, if the .IPS or .Ninja patch file came from some obscure website and is not hosted anywhere else, you can imagine how this could become a problem should that website disappear. 
-
-### I want to discuss possible new guidelines for becoming a Developer: 
-
-Developers that have only 100 or so achievement points under their belts make no sense. 
-
-I suggest that in order for a member of this site to be promoted to a Developer, they must have earned at least 2500 achievement points. This will give players a good feel for what kind of achievements we are looking for in lists, and what's possible to create using the RetroAchievements system. 
-
-### I want to discuss possible new guidelines for becoming an Administrator: 
-
-I have seen folks request to become an Admin on their first day here and be granted that wish. Now I know that Scott keeps incremental backups of everything and can restore anything and everything we've got, but having admins running rampant and promoting their friends has already started to get out of control. 
-
-Brainstorming: 
-
-- We need a way to easily identify if a member is an admin, such as their name being a different color in the chatroom and feed. 
-
-- We need folks who become admins to have previously been devs and have shown some level of dedication to the website. 
-
-- We need folks who become admins to be members here for at least half a year. 
-
-- We need the existing admins to be able to vote on if a member should be allowed to become an administrator. 
-
-- We need an accessible list of known admins. If a new admin is added without such a vote, it needs to be scrutinized. 
-
-- We need some rules on what constitutes behavior for promotion and demotion. 
-
-### Where I want this discussion to lead: 
-
-I want your feedback. I want to discuss these items with you so that we can create a separate post, a brief, bullet-pointed list of guidelines for devs. I want to emphasize again, guidelines are not hard rules. This will just be a list of what is considered best practice to follow. 
-
-Thank you!
+[Source](http://retroachievements.org/viewtopic.php?t=1235.)
