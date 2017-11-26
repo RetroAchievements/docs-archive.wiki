@@ -1,3 +1,5 @@
+This is a guide on how to think about and design good achievements. Not the technical side but the conceptual, written by cirellio.
+
 ## Progression Based Achievements
 
 There are different schools of thought on this. 
