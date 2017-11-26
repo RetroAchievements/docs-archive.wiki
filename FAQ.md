@@ -104,7 +104,8 @@ Right Here:
 ## What do I do when I completed the achievement but didn't get the popup or points?
 In simple, make a ticket and show evidence of completion, contact an admin and it can be manually awarded to you.
 
-**Explained:**  1) please make a reports for the achievment(s) not working. How to report: ![how to report](https://media.giphy.com/media/xUA7aZDdbSvB0hctpe/giphy.gif).  
+**Explained:**
+1) please make a reports for the achievment(s) not working. How to report: ![how to report](https://media.giphy.com/media/xUA7aZDdbSvB0hctpe/giphy.gif).  
 This is necessary for our system so that the devs know where there is a problem.
 
 2) In the ticket report add as many details of the state of your game when it triggered/didn't trigger, what game mode, where you were when it happened/didn't happen, if you had reset the game recently, anything else you think may be relevant to the achievement, to help the dev who will work on this.
