@@ -65,11 +65,11 @@ While a user has decided they would like to become a developer they are free to 
 
 ## Disallowed Types of Sets
 
-There should be one official set per licenced game. This would disallowed:
+There should be one official set per licenced game. This would disallow:
 - Sprite swap sets
 - Sets for alternative versions including language versions
 
-If a rom hack makes enough sufficient changes where the feel of the the game is entirely different than such a set is acceptable. In this case ask admin for approval.
+If a rom hack has enough sufficient differences from the licenced game to the point where the game can be considered an entirely different game than such a set is usually acceptable. Consult admin for specific approval.
 
 ## Disallowed Types of Achievements
 
