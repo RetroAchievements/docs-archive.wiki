@@ -14,7 +14,7 @@
 
 Empty sets (sets without existing achievements) can be worked on by any developer. You're free to add any code notes you discover without declaring intentions to work on the game. But if you intend to add achievements to a game you must declare your intentions publicly in the forum.
 
-There is no game claiming allowed for set development, meaning you cannot block other's from working on achievements. Any developer allowed to work on any game empty they wish. Every dev has the right to contribute. If more than one person is interested in working on a game they need to plan a way to work it out together. That doesn't give you the right to slip under someone else's hard work and make achievements, it means if someone is actively working on a game you need to talk with them about it, and find ways that everyone can contribute. If two developers are unable to come to agreement while working on the set they can appeal to the admin for arbitration. If there is indication of developer(s) working on set, current or previously, please attempt contact them before you begin your work. If they are unresponsive feel free to proceed.
+There is no game claiming allowed for set development, meaning you cannot block other's from working on achievements. Any developer allowed to work on any game empty they wish. Every dev has the right to contribute. If more than one person is interested in working on a game they need to plan a way to work it out together. That doesn't give you the right to slip under someone else's hard work and make achievements, it means if someone is actively working on a game you need to talk with them about it, and find ways where everyone can contribute. If two developers are unable to come to agreement while working on the set they can appeal to the admin for arbitration. If there is indication of developer(s) working on set, current or previously, please attempt contact them before you begin your work. If they are unresponsive feel free to proceed.
 
 ### Working on Sets with Existing Achievements / Revisions
 
@@ -57,9 +57,9 @@ More info about [Leaderboards Here](Leaderboards).
 
 ## Achievement/Set Ownership
 
-Games and sets are not owned by developers, before or after being published. When you publish work you are giving it over to the community. You are still expected to maintain work that you've created (see **ticket** above), and can claim full credit for your work in the forum on the game page and in other places.
+Games and sets are not owned by developers, before or after being published. When you publish work you are giving it over to the community. You are still expected to maintain work that you've created to maintain developer status (see **ticket** above), and can claim full credit for your work in the forum on the game page and in other places.
 
-## Becoming a developer
+## Becoming a Developer
 
 While a user has decided they would like to become a developer they are free to follow the process of creating achievements. They will be expected to present their efforts to admin who will, using their judgement and personal standards of quality to approve the set and approve the user in becoming a developer.
 
@@ -71,19 +71,21 @@ There should be one official set per licenced game. This would disallowed:
 
 If a rom hack makes enough sufficient changes where the feel of the the game is entirely different than such a set is acceptable. In this case ask admin for approval.
 
-## Disallowed Types of Achievemnts
+## Disallowed Types of Achievements
 
 - Achievements for starting the game
+- Achievements that require glitches (acceptable in Bonus sets)
+- Achievements that require perfection all game. (There are cases when this doesn't apply, and they are acceptable in Bonus sets)
 
 ## Logging Changes
 
-It's expected that you will make a note in the forum of the game for the following changes:
+It's expected that you will make a note and a visible backup of the previous version in the **forum** (just the game page wall isn't enough) of the game for the following changes to work made by other developers:
 
 - Changing existing game details or game art on a game page;
+- Changing achievements in any way;
 - Changing rich presence;
-- Changing or adding leaderboards on a set that's not your work-in-progress;
-- Demoting an achievement on a set that's not your work-in-progress set
+- Changing or adding leaderboards;
 - Re-scoring a set;
 - Changing the permissions of any existing forum topic.
 
-**Please do not delete forum topics.** Talk to an admin if you have any questions regarding this.
+**Please do not delete ANY forum topics.** Talk to an admin if you have any questions regarding this.
