@@ -1,4 +1,4 @@
-v0.1 of Dev Resources
+v0.1 Dev Resources
 
 http://datacrystal.romhacking.net/wiki/Main_Page  
 https://gamehacking.org/  
