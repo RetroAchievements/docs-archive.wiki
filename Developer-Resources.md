@@ -1,0 +1,12 @@
+v0.1 of Dev Resources
+
+http://datacrystal.romhacking.net/wiki/Main_Page
+https://gamehacking.org/
+https://www.romhacking.net/
+http://www.thealmightyguru.com/Games/Hacking/Wiki/index.php?title=Category:Games
+https://tcrf.net/The_Cutting_Room_Floor
+https://www.gamefaqs.com/
+https://wiki.nesdev.com/w/index.php/CPU_memory_map
+http://datacrystal.romhacking.net/wiki/Hashes
+https://emn178.github.io/online-tools/crc32_checksum.html
+https://www.getpaint.net/
