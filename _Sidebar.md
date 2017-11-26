@@ -12,7 +12,7 @@
 
 ## Developer docs
 
-- [Achievement Creation](Achievement-Creation)
+- [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
 - [Hit Counts and Delta Values](Hit-Counts-and-Delta-Values)
 - [Developer Toolset](Developer-Toolset)
 - [Beginner Tips](Beginner-Tips)
