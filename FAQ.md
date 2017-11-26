@@ -108,8 +108,8 @@ In simple, make a ticket and show evidence of completion, contact an admin and i
 1) please make a reports for the achievment(s) not working. How to report: ![how to report](https://media.giphy.com/media/xUA7aZDdbSvB0hctpe/giphy.gif).
 This is necessary for our system so that the devs know where there is a problem.
 
-1a) In the ticket report add as many details of the state of your game when it triggered/didn't trigger, what game mode, where you were when it happened/didn't happen, if you had reset the game recently, anything else you think may be relevant to the achievement, to help the dev who will work on this.
+2) In the ticket report add as many details of the state of your game when it triggered/didn't trigger, what game mode, where you were when it happened/didn't happen, if you had reset the game recently, anything else you think may be relevant to the achievement, to help the dev who will work on this.
 
-2) Make proof and post in the ``#help-me`` in Discord the tag @admin. Or send a PM (personal message) to an admin level user.
+3) Make proof and post in the ``#help-me`` in Discord the tag @admin. Or send a PM (personal message) to an admin level user.
 **Qualified proof:** Screenshots that show that one is playing in hardcore and have completed the achievment. **Video of such (even better)**. Examples of achievements you've earned that supersede this achievment, e.g. You got the achievment for 10k points but the one for 5k points didn't trigger.
 Here's a [perfect example of idea proof provided by gr1nya](https://youtu.be/uqD-GTkZbLo).
