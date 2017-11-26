@@ -1,3 +1,5 @@
+The following is a detailed road-map of most things you would want to consider while making an achievement set. It's not required to follow this exactly but is meant as a guide.
+
 ## Initial Research		
 	Game manual		Review
 	Game Faqs		Read/check
