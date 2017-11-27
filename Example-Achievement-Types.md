@@ -2,10 +2,10 @@
 
 | Special? | Type | Size | Memory   | Cmp | Type  | Size | Mem/Val  | Hits | Comments
 |----------|------|------|----------|-----|-------|------|----------|------|---------
-|          |      |      | 0x_LEVEL | =   | Value |      | 0x000000 | (1)  | value 0 means level 1
-|          |      |      | 0x_LEVEL | =   | Value |      | 0x000001 |      | value 1 means level 2
+|          |      |      | 0x_LEVEL | =   | Value |      | 0x000001 | (1)  | 
+|          |      |      | 0x_LEVEL | =   | Value |      | 0x000002 |      |
 |          |      |      | 0x_LEVEL | >   | Delta |      | 0x_LEVEL |      | level increased
-| PauseIf  |      |      | 0x_LEVEL | >   | Value |      | 0x000001 |      | level > 2
+| PauseIf  |      |      | 0x_LEVEL | >   | Value |      | 0x000002 |      | different level
 | ResetIf  |      |      | 0x_LEVEL | <=  | Value |      | 0x000000 |      | game Start
 
 
