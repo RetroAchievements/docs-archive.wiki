@@ -6,6 +6,8 @@
 
 - You can input values in the memory viewer to see if it affects the game.
 
+- If you find an address, also search the same region surrounding it and you could find many more useful addresses.
+
 - Even if something is visibly decreasing in-game, like health, the value isn't necessarily decreasing. It's possible for it to be increasing, so since it's uncommon for you to know for sure, you should just filter `!=` and `==`
 
 - Try to avoid achievement spam. If a game has 100 levels, do not make an achievement for each level. Do every 10 or so.
@@ -36,7 +38,6 @@
 
 - Use single bits(0-7) for things that only change a single bit. In the Memory Viewer, when an address is selected, there will be "bits 0 1 2 3 4 5 6 7" above the addresses, and below those numbers will be either "0" or "1" like "0 0 0 0 0 0 0 0" if bit3 has a 1 under it, bit3=1 for that address. Single bit usage is very common for game events/unlocks/etc.. You'll want to use these in games where you can do things in different orders, dialogues, events, unlocks.. If you check for "8-bit x = 7" and someone did something different like skip something or get something extra, their 8-bit value will very likely be different because the single bits within are different and the achievement won't unlock, so in this case you check for specific bits inside the 8-bit address. Now if for example, item unlocks use all 8 bits of the 8-bit address, and you want to do "unlock all items," you can just do "8-bit x = 0xff" This may be confusing, but it's very important to understand.
 
-- If you find an address, also search the same region surrounding it and you could find many more useful addresses.
 
 - If you absolutely cannot reduce the results of a filter, you can try guessing some values or at least how the value is acting(`>` or `<`). For example, no health is usually "0", Stage 1 is usually value "0", Stage 2 is usually value "1" depending on the type of game.
 
