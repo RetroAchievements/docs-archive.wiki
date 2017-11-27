@@ -22,6 +22,8 @@ Revisions include reworking and upgrading existing achievements, adding new achi
 
 For any changes to achievements made by other developers you need to inform previous developers that you are planning to make changes.
 
+-- Making additions to a set ___ . (vs changes/demotions)
+
 You are able to make minor upgrades to existing achievements without approval. This includes upgrading badges, fixing typos or wording, adding cheat/password/battery save protection. What is essential is that you log **ANY** changes and create a backup of the previous developers work, your back-up must be sufficient so it can be restored to it's previous state without significant effort. This can be done by copying the text of the achievement and saving it in the forum page, by saving a duplicate of the original in unofficial, or by noting carefully what changes you've made. This gives you room to improve content while respecting the previous work that you're building upon.
 
 If you would like to make major changes (enriching the concept with more depth OR rebuilding the core concept of the achievement) or demotions (removal), you will need **admin approval** for such changes. It is expected that you make a case for your changes and present why you feel these changes are valid to and will improve the quality of the set overall. Active admin not involved in that set's production will review and approve whether the changes are appropriate.
@@ -44,10 +46,12 @@ When resolving all tickets, please leave a brief summary, one short line is fine
 
 This is for keeping good records, showing work and helping identify repeat issues.
 
+-- Closing tickets without examining and attempting to solve the issue ____ .
+
 
 ### Rich Presence
 
-You are expected to add at least a basic rich presence script to every new set. If you find a published set without rich or with limited rich presence free free to add it or upgrade it, please credit yourself in the forum topic.
+You are expected to add at least a basic rich presence script to every new set. Basic means for example stage lookups or or some simple dynamic information relevant to the game. If you find a published set without rich or with limited rich presence free free to add it or upgrade it, please credit yourself in the forum topic.
 
 More info about [Rich Presence here](Rich-Presence).
 
@@ -89,3 +93,9 @@ It's expected that you will make a note and a visible backup of the previous ver
 - Changing the permissions of any existing forum topic.
 
 **Please do not delete ANY forum topics.** Talk to an admin if you have any questions regarding this.
+
+## Disciplinary process:
+
+-- 2 written warning
+-- demotion
+-- appeal process
