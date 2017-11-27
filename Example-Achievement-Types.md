@@ -66,11 +66,3 @@
 | ResetIf  | 0x000030 | =   | Value | 0x000040 |      | Reset on Status
 | PauseIf  | 0x000010 | !=  | Delta | 0x000020 |      | Pause until Event
 | ResetIf  | 0x000030 | !=  | Value | 0x000040 |      | Reset of Event/    
-
-
-## Template
-
-| Special? | Type | Size | Memory   | Cmp | Type  | Size | Mem/Val  | Hits | Comments
-|----------|------|------|----------|-----|-------|------|----------|------|---------
-|          |      |      |          |     |       |      |          |      |
-
