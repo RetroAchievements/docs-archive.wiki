@@ -26,7 +26,7 @@ For any changes to achievements made by other developers you need to inform prev
 
 You are able to make minor upgrades to existing achievements without approval. This includes upgrading badges, fixing typos or wording, adding cheat/password/battery save protection. What is essential is that you log **ANY** changes and create a backup of the previous developers work, your back-up must be sufficient so it can be restored to it's previous state without significant effort. This can be done by copying the text of the achievement and saving it in the forum page, by saving a duplicate of the original in unofficial, or by noting carefully what changes you've made. This gives you room to improve content while respecting the previous work that you're building upon.
 
-If you would like to make major changes (enriching the concept with more depth OR rebuilding the core concept of the achievement) or demotions (removal), you will need **admin approval** for such changes. It is expected that you make a case for your changes and present why you feel these changes are valid to and will improve the quality of the set overall. Active admin not involved in that set's production will review and approve whether the changes are appropriate.
+If you would like to make major changes to a set, including additions, achievement edits (enriching the concept with more depth OR rebuilding the core concept of the achievement) or demotions (removal), you will need **admin approval** for such changes. It is expected that you make a case for your changes and present why you feel these changes are valid to and will improve the quality of the set overall. Active admins not involved in that set's production will review and approve whether the changes are appropriate.
 
 While revising a set as a rule of thumb it's **much** better to make use of as much of the previous developer(s) work as much as possible. It's typically better to update or improve existing achievements than code new ones. Coding new achievements that are mirrors of old ones is almost never acceptable.
 
@@ -38,15 +38,15 @@ See [best practices](Best-Practices:-Achievement-Creation-Guidelines) for recomm
 
 ### Tickets
 
-Once you've published a set or achievements you hold the continued responsibility for your creations.
+Once you've published a set or achievements you're expected to ensure that it is bug free in order to keep in good standing as a developer. There are many reason players create tickets: Discovering actual bugs, desyncs (when the connection to the server is disrupted), the player is using the wrong ROM version, or the player doesn't understand the achievement.
 
-Please respond to all tickets as soon as possible. If it's found that tickets are piling up and you're not taking responsibility for your work you may have your developer status suspended or even revoked if the problem persists.
+Respond to all tickets as soon as possible, ideally within a week. This is important as the problem is fresh in the player's mind and you can use them to help discover and resolve the problem. Tickets older than a month are "late".
 
-When resolving all tickets, please leave a brief summary, one short line is fine, of how you resolved the player's report. **Do not close tickets without such a report.** When you're unable to resolve the problem or have indication of false report leave a message showing what conclusions you've made, and then close the ticket. If the problem resurfaces you'll be able to proceed from where you left off.
+While resolving all tickets, leave a brief summary, one short line is fine, of how you resolved the player's report.  When you're unable to resolve the problem or have indication of false report leave a message showing what conclusions you've made, and then close the ticket. If the problem resurfaces you'll be able to proceed from where you left off. This is essential for keeping good records, showing work and helping identify repeat issues.
 
-This is for keeping good records, showing work and helping identify repeat issues.
+**Always** leave an honest record of your actions/conclusions while closing tickets.
 
--- Closing tickets without examining and attempting to solve the issue ____ .
+If it's found that tickets are piling up and you're not taking responsibility for your work, that you are closing tickets without leaving proper notes, or you are closing tickets claiming they are resolved when they are not, you may have your developer status revoked if the problem persists. (see **Disciplinary Process** below)
 
 
 ### Rich Presence
