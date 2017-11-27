@@ -14,8 +14,8 @@
 
 - [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
 - [Beginner Tips](Beginner-Tips)
-- [Alt Groups and Flags](Alt-Groups-and-Flags)
 - [Hit Counts and Delta Values](Hit-Counts-and-Delta-Values)
+- [Alt Groups and Flags](Alt-Groups-and-Flags)
 - [Set Development Roadmap](Set-Development-Roadmap)
 - [Example Achievement Types](Example-Achievement-Types)
 - [Badge Creation](Badge-Creation)
