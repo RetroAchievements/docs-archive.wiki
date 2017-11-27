@@ -40,13 +40,13 @@
 
 | Special? | Type | Size | Memory   | Cmp | Type  | Size | Mem/Val  | Hits | Comments
 |----------|------|------|----------|-----|-------|------|----------|------|---------
-|          |      |      | 0x_LEVEL | =   | Value |      | 0x000001    (1)
+|          |      |      | 0x_LEVEL | =   | Value |      | 0x000001 | (1)
 |          |      |      | 0x_LEVEL | =   | Value |      | 0x000002
 |          |      |      | 0x_LEVEL | >   | Delta |      | 0x_LEVEL
-|          |      |      | 0x__ITEM | =   | Value |      | 0x000001    (1)
-| PauseIf  |      |      | 0x_LEVEL | >   | Value |      | 0x000002        ; Different Level
-| ResetIf  |      |      | 0x__LIFE | <   | Value |      | 0x000003        ; Life decreased
-| ResetIf  |      |      | 0x_LEVEL | <=  | Value |      | 0x000000        ; Game Start
+|          |      |      | 0x__ITEM | =   | Value |      | 0x000001 | (1)
+| PauseIf  |      |      | 0x_LEVEL | >   | Value |      | 0x000002 |      | Different Level
+| ResetIf  |      |      | 0x__LIFE | <   | Value |      | 0x000003 |      | Life decreased
+| ResetIf  |      |      | 0x_LEVEL | <=  | Value |      | 0x000000 |      | Game Start
 
 
 
@@ -62,18 +62,14 @@
 | PauseIf  |      |      | 0x_LEVEL | >   | Value |      | 0x000002 |      | Different Level
 | ResetIf  |      |      | 0xWEAPON | =   | Value |      | 0x000010 |      | Weapon used
 | ResetIf  |      |      | 0x_LEVEL | <=  | Value |      | 0x000000 |      | Game Start
-| PauseIf  |      |      | 0x000010 | !=  | Value |      | 0x000020 |      | PauseIf until Status
-| ResetIf  |      |      | 0x000030 | =   | Value |      | 0x000040 |      | ResetIfon Status
-| PauseIf  |      |      | 0x000010 | !=  | Delta |      | 0x000020 |      | PauseIf until Event
-| ResetIf  |      |      | 0x000030 | !=  | Value |      | 0x000040 |      | ResetIfof Event/    
+| PauseIf  |      |      | 0x000010 | !=  | Value |      | 0x000020 |      | Pause until Status
+| ResetIf  |      |      | 0x000030 | =   | Value |      | 0x000040 |      | Reset on Status
+| PauseIf  |      |      | 0x000010 | !=  | Delta |      | 0x000020 |      | Pause until Event
+| ResetIf  |      |      | 0x000030 | !=  | Value |      | 0x000040 |      | Reset of Event/    
 
 
 ## Template
 
-If you want to add a template on this page, edit it on the wiki, use this table template:
-
-```
 | Special? | Type | Size | Memory   | Cmp | Type  | Size | Mem/Val  | Hits | Comments
 |----------|------|------|----------|-----|-------|------|----------|------|---------
 |          |      |      |          |     |       |      |          |      |
-```
