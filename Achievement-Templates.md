@@ -15,12 +15,19 @@ In these examples we use the following convention **0x_LEVEL** is the memory add
 
 In this example we want to award when the player finish the level `N` and goes to level `N+1`.
 
-|ID| Special? | Memory   | Cmp | Type  | Mem/Val  | Hits | Comments
-|--|----------|----------|-----|-------|----------|------|---------
-|1 |          | 0x_LEVEL | =   | Value | 0x_N     | (1)  | entered level `N` at least one time
-|2 |          | 0x_LEVEL | =   | Value | 0x_N+1   |      | currently at level `N+1`
-|3 |          | 0x_LEVEL | >   | Delta | 0x_LEVEL |      | the level has been increased
-|4 | ResetIf  | 0x_LEVEL | =   | Value | 0x_TITLE |      | reset the hit counter when back to title screen
+ID|Special?|Memory   |Cmp|Type  |Mem/Val  |Hits
+--|--------|---------|---|------|---------|----
+1 |        |0x_LEVEL |=  |Value |0x_N     |(1)
+2 |        |0x_LEVEL |=  |Value |0x_N+1   |
+3 |        |0x_LEVEL |>  |Delta |0x_LEVEL |
+4 |ResetIf |0x_LEVEL |=  |Value |0x_TITLE |
+
+**Conditions**
+
+1. on level `N` at least one time
+2. currently at level `N+1`
+3. the level has been increased
+4. reset the hit counter when back to title screen
 
 The value **0x_TITLE** means "at game's title screen". You need to `ResetIf` going to the title screen to avoid the awarding at a wrong time.
 
@@ -46,15 +53,21 @@ In this example we consider a game where the time decreases (e.g.: Super Mario B
 
 We want to award if the player finishes the level `N` while time is greater than `T`.
 
-|ID| Special? | Memory   | Cmp | Type  | Mem/Val  | Hits | Comments
-|--|----------|----------|-----|-------|----------|------|---------
-|1 |          | 0x_LEVEL | =   | Value | 0x_N     | (1)  | entered level `N` at least one time
-|2 |          | 0x_LEVEL | =   | Value | 0x_N+1   |      | currently at level `N+1`
-|3 |          | 0x_LEVEL | >   | Delta | 0x_LEVEL |      | the level has been increased
-|4 | ResetIf  | 0x_LEVEL | =   | Value | 0x_TITLE |      | reset the hit counter when back to title screen
-|5 |          | 0x_TIME  | >=  | Value | 0x_T     |      | time is greater than `T`
+ID|Special?|Memory   |Cmp|Type  |Mem/Val  |Hits
+--|--------|---------|---|------|---------|----
+1 |        |0x_LEVEL |=  |Value |0x_N     |(1)
+2 |        |0x_LEVEL |=  |Value |0x_N+1   |
+3 |        |0x_LEVEL |>  |Delta |0x_LEVEL |
+4 |ResetIf |0x_LEVEL |=  |Value |0x_TITLE |
+5 |        | 0x_TIME |>= |Value |0x_T     |
 
-**Keep in mind that in  to knowing how the time behaves in game you also need to research how it behaves in memory.**
+**Conditions**
+
+Conditions 1-4 are the same as [Finish Level N](#finish-level-n) template.
+
+5. time is greater than `T`
+
+**Keep in mind that besides knowing how the time behaves in game you also need to research how it behaves in memory.**
 
 
 ## Finish Level N without Dying
@@ -89,3 +102,4 @@ We want to award if the player finishes the level `N` while time is greater than
 |3 |          | 0x_LEVEL | >   | Delta | 0x_LEVEL |      | the level has been increased
 |4 | ResetIf  | 0x_LEVEL | =   | Value | 0x_TITLE |      | reset the hit counter when back to title screen
 |5 | ResetIf  | 0xWEAPON | =   | Value | 0x_TRUE  |      | Weapon used
+
