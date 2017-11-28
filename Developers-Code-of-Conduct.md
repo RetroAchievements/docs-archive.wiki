@@ -12,9 +12,18 @@
 ## Developing Achievements
 ### Working on Empty Sets
 
-Empty sets (sets without existing achievements) can be worked on by any developer. You're free to add any code notes you discover without declaring intentions to work on the game. But if you intend to add achievements to a game you must declare your intentions publicly in the forum.
+Empty sets (sets without existing achievements) can be worked on by any developer.
 
-There is no game claiming allowed for set development, meaning you cannot block other's from working on achievements. Any developer allowed to work on any game empty they wish. Every dev has the right to contribute. If more than one person is interested in working on a game they need to plan a way to work it out together. That doesn't give you the right to slip under someone else's hard work and make achievements, it means if someone is actively working on a game you need to talk with them about it, and find ways where everyone can contribute. If two developers are unable to come to agreement while working on the set they can appeal to the admin for arbitration. If there is indication of developer(s) working on set, current or previously, please attempt contact them before you begin your work. If they are unresponsive feel free to proceed.
+You're free to add any code notes you discover without declaring intentions to work on the game. But **if you intend to add achievements to a game you must declare your intentions publicly in the forum**.
+
+There is no game claiming allowed for set development, meaning you cannot block other's from working on achievements. Any developer is allowed to work on any game empty they wish. Every dev has the right to contribute.
+
+If more than one person is interested in working on a game they need to plan a way to work it out together. That doesn't give you the right to slip under someone else's hard work and make achievements, it means if someone is actively working on a game you need to talk with them about it, and find ways where everyone can contribute.
+
+If two developers are unable to come to agreement while working on the set they can appeal to the admin for arbitration.
+
+If there is indication of developer(s) working on set, current or previously, please attempt contact them before you begin your work. If they are unresponsive feel free to proceed.
+
 
 ### Working on Sets with Existing Achievements / Revisions
 
