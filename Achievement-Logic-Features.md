@@ -13,6 +13,7 @@ Examples of how it can be used:
 - Detect if the level has been increased: `level > delta level`. It means "current level  is greater than the previous frame's level".
 - Detect damage: `health < delta health`. It means "current health is smaller than the previous frame's health"
 
+You can see how it works in a [Real Example](Real-Example).
 
 ## Hit Counts
 
@@ -23,6 +24,8 @@ Zero is default, none. It means the condition must be true when the achievement 
 If you set a manual hit count, like 1, it means the condition must be true for at least 1 frame, and once that hit count is met, it doesn't need to be met again at any other time.
 
 **PLEASE NOTE**: if a condition has a hit count, and reaches the number required, this condition is no longer tested. It is true and remains true, **UNLESS** you have a `Reset If`, which we will discuss below.
+
+You can see how it works in a [Real Example](Real-Example).
 
 ## Special Flags
 
@@ -46,6 +49,7 @@ This will reset the hit count for conditions you set a manual hit count for. It'
 
 **Note**: Unlike *PauseIf*, this will reset conditions in **all groups**
 
+You can see how it works in a [Real Example](Real-Example).
 
 ### N64 Special Flags
 
