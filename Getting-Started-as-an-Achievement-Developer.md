@@ -65,13 +65,13 @@ Clicking this button will add several default values to the Requirements list. T
 
 Next we will change these values to the following:
 
-* Size: `16-bit`
-* Memory: `0xfe20`
-* Cmp: `>=` - this is the comparison to make. We could have any comparison here, but it's sensible to have "greater than or equal to". This is important because if we get 10 rings then a super ring box to have 20, we would miss out having *exactly* 15 rings.
-* Type: `Value` - we're comparing this memory value to a fixed value: 15
-* Size: `Empty` - this is only relevant when comparing memory to memory
-* Mem/Val: `15` - the number of rings required: the value we are comparing the memory to
-* Hit Count: `0` - ignore this for now, its useful for when something needs to happen a certain number of times
+* **Size**: `16-bit`
+* **Memory**: `0xfe20`
+* **Cmp**: `>=` - this is the comparison to make. We could have any comparison here, but it's sensible to have "greater than or equal to". This is important because if we get 10 rings then a super ring box to have 20, we would miss out having *exactly* 15 rings.
+* **Type**: `Value` - we're comparing this memory value to a fixed value: 15
+* **Size**: `Empty` - this is only relevant when comparing memory to memory
+* **Mem/Val**: `15` - the number of rings required: the value we are comparing the memory to
+* **Hit Count**: `0` - ignore this for now, its useful for when something needs to happen a certain number of times
 
 With that set, we don't have any more conditions to add, so we return to the **Achievements Dialog**. To be safe, we should save our progress by hitting **Save Local**! This saves everything to file locally to ensure that we won't lose any progress. 
 
