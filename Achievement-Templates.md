@@ -90,12 +90,6 @@ Conditions 1-4 are the same as [Finish Level N](#finish-level-n) template.
 
 ## Finish Level N with Item
 
-## Finish Level N before Time reaches T
-
-In this example we consider a game where the time decreases (e.g.: Super Mario Bros). Adapt it accordingly the time on your game has a different behavior.
-
-We want to award if the player finishes the level `N` while time is greater than `T`.
-
 ID | Special? | Memory   | Cmp | Type  | Mem/Val  | Hits
 ---|----------|----------|-----|-------|----------|-----
  1 |          | 0x_LEVEL | =   | Value | 0x_N     | (1)
