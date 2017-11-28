@@ -13,7 +13,7 @@
 ## Developer docs
 
 - [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
-- [Achievement-Logic-Features](Achievement-Logic-Features)
+- [Achievement Logic Features](Achievement-Logic-Features)
 - [Tips and Tricks](Tips-and-Tricks)
 - [Console Specific Tips](Console-Specific-Tips)
 - [Real Examples](Real-Examples)
