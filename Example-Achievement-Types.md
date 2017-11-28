@@ -71,32 +71,21 @@ We want to award if the player finishes the level `N` while time is greater than
 
 ## Finish Level N with Item
 
-| Special? | Memory   | Cmp | Type  | Mem/Val  | Hits | Comments
-|----------|----------|-----|-------|----------|------|---------
-|          | 0x_LEVEL | =   | Value | 0x000001 | (1)
-|          | 0x_LEVEL | =   | Value | 0x000002
-|          | 0x_LEVEL | >   | Delta | 0x_LEVEL
-|          | 0x__ITEM | =   | Value | 0x000001 | (1)
-| PauseIf  | 0x_LEVEL | >   | Value | 0x000002 |      | Different Level
-| ResetIf  | 0x__LIFE | <   | Value | 0x000003 |      | Life decreased
-| ResetIf  | 0x_LEVEL | <=  | Value | 0x000000 |      | Game Start
+|ID| Special? | Memory   | Cmp | Type  | Mem/Val  | Hits | Comments
+|--|----------|----------|-----|-------|----------|------|---------
+|1 |          | 0x_LEVEL | =   | Value | 0x_N     | (1)  | entered level `N` at least one time
+|2 |          | 0x_LEVEL | =   | Value | 0x_N+1   |      | currently at level `N+1`
+|3 |          | 0x_LEVEL | >   | Delta | 0x_LEVEL |      | the level has been increased
+|4 | ResetIf  | 0x_LEVEL | =   | Value | 0x_TITLE |      | reset the hit counter when back to title screen
+|5 |          | 0x_ITEM  | =   | Value | 0x_TRUE  |      | the player have the item
 
 
+## Finish Level N without using Weapon
 
-## Finish Level without using Weapon
-
-
-| Special? | Memory   | Cmp | Type  | Mem/Val  | Hits | Comments
-|----------|----------|-----|-------|----------|------|---------
-|          | 0x_LEVEL | =   | Value | 0x000001 |  (1)
-|          | 0x_LEVEL | =   | Value | 0x000002
-|          | 0x_LEVEL | >   | Delta | 0x_LEVEL
-|          | 0xHEALTH | =   | Value | 0x000000 |  (1) | Variable on dying
-| PauseIf  | 0x_LEVEL | >   | Value | 0x000002 |      | Different Level
-| ResetIf  | 0xWEAPON | =   | Value | 0x000010 |      | Weapon used
-| ResetIf  | 0x_LEVEL | <=  | Value | 0x000000 |      | Game Start
-| PauseIf  | 0x000010 | !=  | Value | 0x000020 |      | Pause until Status
-| ResetIf  | 0x000030 | =   | Value | 0x000040 |      | Reset on Status
-| PauseIf  | 0x000010 | !=  | Delta | 0x000020 |      | Pause until Event
-| ResetIf  | 0x000030 | !=  | Value | 0x000040 |      | Reset of Event/    
-
+|ID| Special? | Memory   | Cmp | Type  | Mem/Val  | Hits | Comments
+|--|----------|----------|-----|-------|----------|------|---------
+|1 |          | 0x_LEVEL | =   | Value | 0x_N     | (1)  | entered level `N` at least one time
+|2 |          | 0x_LEVEL | =   | Value | 0x_N+1   |      | currently at level `N+1`
+|3 |          | 0x_LEVEL | >   | Delta | 0x_LEVEL |      | the level has been increased
+|4 | ResetIf  | 0x_LEVEL | =   | Value | 0x_TITLE |      | reset the hit counter when back to title screen
+|5 | ResetIf  | 0xWEAPON | =   | Value | 0x_TRUE  |      | Weapon used
