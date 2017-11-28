@@ -14,9 +14,9 @@
 
 - [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
 - [Achievement Logic Features](Achievement-Logic-Features)
+- [Real Examples](Real-Examples)
 - [Tips and Tricks](Tips-and-Tricks)
 - [Console Specific Tips](Console-Specific-Tips)
-- [Real Examples](Real-Examples)
 - [Achievement Templates](Achievement-Templates)
 - [Difficulty Scale and Balance](Difficulty-Scale-and-Balance)
 - [Badge Creation](Badge-Creation)
