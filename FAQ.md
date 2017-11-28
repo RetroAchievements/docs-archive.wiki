@@ -80,11 +80,9 @@ We have a new feature built-in to the emulators now that will allow you to repor
 
 ## I want to make achievements!
 
-Good to hear! There are various resources that are available to help; first I'd recommend having a look in [the Developer forum](http://retroachievements.org/forum.php?c=7) for further information, specifically [this tutorial](Achievement-Creation). Also the following video may be useful:
+**Good to hear!** The best place to start is here: [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer). Once you're familiar with the Memory Inspector and the other Achievements related dialogs, you can go to other [Developer Docs](/#developer-docs).
 
-[https://www.youtube.com/watch?v=8nYb_5cgQHY](https://www.youtube.com/watch?v=8nYb_5cgQHY)
-
-Please don't hesitate to ask if you need help, don't struggle! The only recommendation I have is to make sure you're enjoying whatever it is you're doing. If you're not having fun, don't do it :) if you get frustrated, just drop a message on the forums or in the chat and someone will get back to you shortly.
+Please don't hesitate to ask if you need help, don't struggle! The most important thing is to make sure you're enjoying whatever it is you're doing. If you're not having fun, don't do it. But if you get frustrated and want to persist, just drop a message on the [forums](http://retroachievements.org/forum.php?c=7) or in [Discord server](https://discord.gg/TdfC3r7) and someone will get back to you shortly.
 
 
 ## What are the White points?
