@@ -1,13 +1,20 @@
 ## Using `ResetIf`
 
-In the [Super Hang-On](http://retroachievements.org/Game/16)'s achievement [Speed Freak (15) - Maintain at least 300kph for 10 seconds](http://retroachievements.org/Achievement/71). In this achievement, we wish for there to be a fact or condition that is true 600 times consecutively. The reason for this is that the genesis is locked into processing 60 frames of logic per second (NTSC at least?). And the fact we're looking for is 'that the speed is over 300'.
+Let's see how [Super Hang-On](http://retroachievements.org/Game/16)'s achievement [Speed Freak (15) - Maintain at least 300kph for 10 seconds](http://retroachievements.org/Achievement/71) looks like in Achievement Editor dialog:
 
-|ID| Special? | Size  | Memory | Cmp | Mem/Val| Hits |
-|--|----------|-------|--------|-----|--------|------|
-|1 |          |16-bit | 0x055a | >=  | 0x300  |(600) |
-|2 | ResetIf  |       | 0x055a | <   | 0x300  |      |
+![speedfreak-example](https://user-images.githubusercontent.com/8508804/33312584-77f7fb0e-d40f-11e7-9daf-827c0f8d7dc6.png)
 
-So once 600 frames or 10 seconds have passed, and the player's speed is above 300, the achievement will trigger.
+In this achievement, we wish for there to be a fact or condition that is true 600 times consecutively. The reason for this is that the genesis is locked into processing 60 frames of logic per second (NTSC at least?). And the fact we're looking for is "speed is over 300". Also, we want the player to keep the speed above 300 without pausing the game.
+
+**0x0055a**: is the speed.
+
+**0x0c757**: is 0x00 when the game is unpaused.
+
+**Condition 1**: player's speed is above 300 for 600 frames (or 10 seconds have passed).
+
+**Condition 2**: reset the hit counter if speed is under 300.
+
+**Condition 3**: reset the hit counter if the player pause the game.
 
 
 ## Delta Values and `ResetIf`
