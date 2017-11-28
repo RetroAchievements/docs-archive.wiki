@@ -20,7 +20,7 @@
 - Always use 8-bit view in the Memory Viewer, just remember that when adding a 16-bit address that the address to the right comes first. Example: AB CD WX YZ in 8-bit will becomes CDAB YZWX in 16-bit.
 
 
-## Achivements Creation Tips
+## Achivement Creation Tips
 
 - If the game has a demo mode (AI plays the game after you wait a while on the title screen), make sure to find the address for it and add `mode != demo` or something similar in your achievements.
 
