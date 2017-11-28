@@ -46,12 +46,4 @@
 
 - Alt groups (left side of editor) are used for "or" conditions. The core group is always there and must always be true with at least one alt group being completely true to get the achievement. The entire group is your "or" condition. See the forum thread for an image explanation of this.
 
-- In the Editor, the field on the far right side is Hit Count. 0 is default, none. It means the condition must be true when the achievement pops. If you set a manual hit count, like 1, it means the condition must be true for at least 1 frame, and once that hit count is met, it doesn't need to be met again at any other time.
-
-- `ResetIf` is much more common to use than `PauseIf` it's used to reset hit count for conditions you set a manual hit count for.
-
-- `ResetIf` and `PauseIf` conditions only work if you set a manual hit count for a condition.
-
-- `PauseIf` is used to pause hit count going up during a specific situation(like pausing the game). It's used when you want to keep previously earned hit count, but don't want to reset it when someone simply pauses, for example.
-
 - `Delta` is the previous frame's value. You can do `ResetIf health < delta health` and that would mean `ResetIf health is smaller than the previous frame's health` (AKA the player lost health). Or you can just make the previous frame's value a requirement. `health delta = 1` means "the previous frame's value for health must be 1 when the achievement pops up."
