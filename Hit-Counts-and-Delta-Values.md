@@ -16,14 +16,14 @@ as a case study, and [Steel Grip (20) - Defeat 10 enemies without dropping your 
 Detailing each condition:
 
 
-1. **`8-bit 0xef33 = 1` (1 time)**
+1. **`8-bit 0xef33 = 1 (1 time)`**
 
 This value is the flag to say whether the player is holding a weapon. We require this to be true, once. This is actually not necessary, but it's useful to show the progression. We are saying that require the player to hold a weapon, at least once.
 
 **PLEASE NOTE**: if a condition has a hit count, and reaches the number required, this condition is no longer tested. It is true and remains true, **UNLESS** you have a `Reset If`, which we will discuss below.
 
 
-2. **`16-bit 0xef4e > delta 16-bit 0xef4e` (10 times)**
+2. **`16-bit 0xef4e > delta 16-bit 0xef4e (10 times)`**
 
 The memory value shown twice here is the number of KOs that the player has made. It's 16-bit (meaning the value can be more than 255), and by using the delta and 'greater than' symbols, we are saying that we require the number of KOs to be bigger than the previous value, and we need this to happen 10 unique times.
 
@@ -48,7 +48,7 @@ Here we are saying reset **all** our progress, if the player is no longer carryi
 
 Another notable example is the [Super Hang-On](http://retroachievements.org/Game/16)'s achievement [Speed Freak (15) - Maintain at least 300kph for 10 seconds](http://retroachievements.org/Achievement/71). In this achievement, we wish for there to be a fact or condition that is true 600 times consecutively. The reason for this is that the genesis is locked into processing 60 frames of logic per second (NTSC at least?). And the fact we're looking for is 'that the speed is over 300'.
 
-1. `16-bit 0x055a >= 0x300` (600)
+1. `16-bit 0x055a >= 0x300 (600)`
 2. `Reset If 0x055a < 0x300`
 
 
