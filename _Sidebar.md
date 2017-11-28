@@ -10,7 +10,7 @@
 - [FAQ](FAQ)
 
 
-## [Developer docs](Developer-Docs)
+## Developer docs
 
 - [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
 - [Achievement Logic Features](Achievement-Logic-Features)
