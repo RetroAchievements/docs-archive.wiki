@@ -62,9 +62,10 @@ While revising a set as a rule of thumb it's **much** better to make use of as m
 
 ### Standards for Achievement Making
 
-New Sets need to have protection Built in cheat codes, password systems, battery save protection, where possible. See [achievement types](achievement-types) for techniques.
+New Sets need to have protection Built in cheat codes, password systems, battery save protection, where possible. See [the Achievement Templates page](Achievement-Templates) for some well known techniques.
 
-See [best practices](Best-Practices:-Achievement-Creation-Guidelines) for recommended things to consider while making achievements.
+See [the Set Development Roadmap page](Set-Development-Roadmap) for a list of steps to take in order to create a really neat set.
+
 
 ### Tickets
 
@@ -72,11 +73,11 @@ Once you've published a set or achievements you're expected to ensure that it is
 
 Respond to all tickets as soon as possible, ideally within a week. This is important as the problem is fresh in the player's mind and you can use them to help discover and resolve the problem. Tickets older than a month are "late".
 
-While resolving all tickets, leave a brief summary, one short line is fine, of how you resolved the player's report.  When you're unable to resolve the problem or have indication of false report leave a message showing what conclusions you've made, and then close the ticket. If the problem resurfaces you'll be able to proceed from where you left off. This is essential for keeping good records, showing work and helping identify repeat issues.
+While resolving all tickets, leave a brief summary, one short line is fine, of how you resolved the player's report.  When you're unable to resolve the problem or have indication of false report leave a message showing what conclusions you've made, and then close the ticket. If the problem resurfaces you'll be able to proceed from where you left off. This is essential for keeping good records, showing work and helping to identify repeat issues.
 
-**Always** leave an honest record of your actions/conclusions while closing tickets.
+**Always leave an honest record of your actions/conclusions while closing tickets.**
 
-If it's found that tickets are piling up and you're not taking responsibility for your work, that you are closing tickets without leaving proper notes, or you are closing tickets claiming they are resolved when they are not, you may have your developer status revoked if the problem persists. (see **Disciplinary Process** below)
+If it's found that tickets are piling up and you're not taking responsibility for your work, that you are closing tickets without leaving proper notes, or you are closing tickets claiming they are resolved when they are not, you may have your developer status revoked if the problem persists.
 
 
 ### Rich Presence
