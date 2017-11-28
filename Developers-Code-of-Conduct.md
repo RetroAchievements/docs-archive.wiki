@@ -9,6 +9,11 @@
 - To encourage responsibility for one's work through standards of quality and proper ticket handling.
 
 
+## Becoming a Developer
+
+While a user has decided they would like to become a developer they are free to follow the process of [creating achievements](Getting-Started-as-an-Achievement-Developer). They will be expected to present their efforts to an admin who will, using their judgement and personal standards of quality to approve the set and approve the user in becoming a developer.
+
+
 ## Developing Achievements
 
 ### Working on Empty Sets
@@ -92,11 +97,7 @@ More info about [Leaderboards Here](Leaderboards).
 
 ## Achievement/Set Ownership
 
-Games and sets are not owned by developers, before or after being published. When you publish work you are giving it over to the community. You are still expected to maintain work that you've created to maintain developer status (see **ticket** above), and can claim full credit for your work in the forum on the game page and in other places.
-
-## Becoming a Developer
-
-While a user has decided they would like to become a developer they are free to follow the process of creating achievements. They will be expected to present their efforts to admin who will, using their judgement and personal standards of quality to approve the set and approve the user in becoming a developer.
+Games and sets are not owned by developers, before or after being published. When you publish work you are giving it over to the community. You are still expected to maintain work that you've created to maintain developer status (see [ticket](#tickets) above), and can claim full credit for your work in the forum on the game page and in other places.
 
 ## Disallowed Sets
 
