@@ -13,7 +13,7 @@ Examples of how it can be used:
 - Detect if the level has been increased: `level > delta level`. It means "current level  is greater than the previous frame's level".
 - Detect damage: `health < delta health`. It means "current health is smaller than the previous frame's health"
 
-You can see how it works in a [Real Example](Real-Example).
+You can see how it works in the [Real Example page](Real-Examples).
 
 ## Hit Counts
 
@@ -25,7 +25,7 @@ If you set a manual hit count, like 1, it means the condition must be true for a
 
 **PLEASE NOTE**: if a condition has a hit count, and reaches the number required, this condition is no longer tested. It is true and remains true, **UNLESS** you have a `Reset If`, which we will discuss below.
 
-You can see how it works in a [Real Example](Real-Example).
+You can see how it works in the [Real Example page](Real-Examples).
 
 ## Special Flags
 
@@ -49,7 +49,7 @@ This will reset the hit count for conditions you set a manual hit count for. It'
 
 **Note**: Unlike *PauseIf*, this will reset conditions in **all groups**
 
-You can see how it works in a [Real Example](Real-Example).
+You can see how it works in the [Real Example page](Real-Examples).
 
 ### N64 Special Flags
 
