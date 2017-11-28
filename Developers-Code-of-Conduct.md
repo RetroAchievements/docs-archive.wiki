@@ -10,6 +10,7 @@
 
 
 ## Developing Achievements
+
 ### Working on Empty Sets
 
 Empty sets (sets without existing achievements) can be worked on by any developer.
@@ -25,19 +26,39 @@ If two developers are unable to come to agreement while working on the set they 
 If there is indication of developer(s) working on set, current or previously, please attempt contact them before you begin your work. If they are unresponsive feel free to proceed.
 
 
-### Working on Sets with Existing Achievements / Revisions
+### Working on Sets with Existing Achievements
 
-Revisions include reworking and upgrading existing achievements, adding new achievements, reworking rich presence, adding or reworking leaderboards, re-scoring the set, demoting achievements. As always any changes you made need to be logged publicly in the forum.
+#### Revisions
+
+Revisions include:
+
+- reworking and upgrading existing achievements
+- demoting achievements
+- adding new achievements
+- re-scoring the set
+- reworking rich presence
+- adding or reworking leaderboards
+
+**As always any changes you made need to be logged publicly in the forum.**
 
 For any changes to achievements made by other developers you need to inform previous developers that you are planning to make changes.
 
--- Making additions to a set ___ . (vs changes/demotions)
+#### Minor Changes
 
-You are able to make minor upgrades to existing achievements without approval. This includes upgrading badges, fixing typos or wording, adding cheat/password/battery save protection. What is essential is that you log **ANY** changes and create a backup of the previous developers work, your back-up must be sufficient so it can be restored to it's previous state without significant effort. This can be done by copying the text of the achievement and saving it in the forum page, by saving a duplicate of the original in unofficial, or by noting carefully what changes you've made. This gives you room to improve content while respecting the previous work that you're building upon.
+You are able to make minor upgrades to existing achievements without approval. This includes
+
+- upgrading badges,
+- fixing typos or wording,
+- adding cheat/password/battery save protection.
+
+What is essential is that you log **ANY** changes and create a backup of the previous developers work, your back-up must be sufficient so it can be restored to it's previous state without significant effort. This can be done by copying the text of the achievement and saving it in the forum page, by saving a duplicate of the original in unofficial, or by noting carefully what changes you've made. This gives you room to improve content while respecting the previous work that you're building upon.
+
+#### Major Changes
 
 If you would like to make major changes to a set, including additions, achievement edits (enriching the concept with more depth OR rebuilding the core concept of the achievement) or demotions (removal), you will need **admin approval** for such changes. It is expected that you make a case for your changes and present why you feel these changes are valid to and will improve the quality of the set overall. Active admins not involved in that set's production will review and approve whether the changes are appropriate.
 
 While revising a set as a rule of thumb it's **much** better to make use of as much of the previous developer(s) work as much as possible. It's typically better to update or improve existing achievements than code new ones. Coding new achievements that are mirrors of old ones is almost never acceptable.
+
 
 ### Standards for Achievement Making
 
