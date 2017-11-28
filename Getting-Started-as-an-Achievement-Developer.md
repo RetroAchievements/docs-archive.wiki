@@ -4,6 +4,17 @@
 
 Before start ensure you have an RA emulator from the [RetroAchievements Download Page](http://retroachievements.org/download.php) first and [create an account](http://retroachievements.org/createaccount.php) so you can log in using the emulator.
 
+Basically the process of creating an achievement involves 3 steps:
+
+1. Finding a place in the game's RAM where the information you want is stored (examples: level, life bar, time, coins, holding a weapon, get an item, etc.).
+
+2. Create conditions the must be met in order to award an Achievement.
+
+3. Test if your achievement is working as expected.
+
+Most likely you'll go back to step 2 and 3 many times to refine the logic of your Achievement.
+
+
 In this guide we'll be using RAGens to demonstrate, and the game [Sonic the Hedgehog](http://retroachievements.org/Game/1). We are using RAGens but the same applies for the other emulators.
 
 To begin, run the RAGens executable, and login when prompted. Next, use File -> Open and select whatever ROM you would like to find achievements for.
