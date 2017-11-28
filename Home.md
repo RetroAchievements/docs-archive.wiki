@@ -17,7 +17,7 @@ You can help to improve these docs editing/creating the pages at [RetroAchieveme
 
 1. [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer): it's for the very first contact with cheevos development tools (Memory Inspector and other Achievements dialogs). **IF YOU ARE A COMPLETE NEWBIE, START HERE!**
 
-2. [Achievement Logic Features](Achievement-Logic-Features): describes the available tools a developer have in order to improve the logic behind the achievements, such as delta values, hit counts, ResetIf, PauseIf, N64 Special flags, Alt groups, etc.
+2. [Achievement Logic Features](Achievement-Logic-Features): describes the available tools a developer have in order to improve the logic behind the achievements, such as delta values, hit counts, ResetIf, PauseIf, Alt groups, etc.
 
 3. [Real Examples](Real-Examples): showing real examples and breaking down the logic behind them. **AWESOME LEARNING RESOURCE!**
 
