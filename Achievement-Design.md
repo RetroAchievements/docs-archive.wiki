@@ -1,4 +1,4 @@
-This is a guide on how to think about and design good achievements. Not the technical side but the conceptual, written by cirellio.
+This is a guide on how to think about and design good achievements. Not the technical side but the conceptual, [originally written by cirellio](http://retroachievements.org/viewtopic.php?t=1235).
 
 ## Progression Based Achievements
 
@@ -50,7 +50,35 @@ Progression-based achievements are usually simpler than what is listed above, es
 
 **Cirellio's notes**: One of the worst things you can do is create achievement spam. Puzzle games are notorious for these kinds of problems, because the stages are short and often, there are one-hundred of them or more. As a result, the main page feed ends up with a lot of micro-updates, which spams other folks' achievements down and off the front page quickly. The way to come off as more professional in this matter is to space out the achievements a bit more, into groups of stages. For instance, if stages 1-10 are all fire themed, and stages 11-20 are all outer-space themed, you can create achievements around these themes. Be creative. 
 
-Next, I will talk about Sidequest/Optional Achievements.
+### PROGRESSION Pros and Cons 
+
+Progression Achievements are guaranteed to the player on a normal play-through. So why even have them? 
+
+#### Pros: 
+
+- A player deserves points for playing through a game! They do! Remember, a lot of folks are playing through these games for the very first time, and most games are quite hard to beat. Why shouldn't we reward players for a good ol' normal play-through? 
+
+- Periodic progression awards go a long way to encourage players to complete a game. 
+
+- Some scenes are so memorable, they deserve achievements all their own! People who grew up with these games and love them look for these scenes in achievement lists, and it might just warm their heart when they see it was acknowledged. 
+
+- Some players are more casual and don't intend to do much more than beat games on this website. Not everyone feels the need to Master every game in Hardcore mode. Many are perfectly happy grabbing whatever convenient side-achievements they can during a normal play-through, and there's nothing wrong with that. 
+
+- Progression Achievements help other people on the website gauge how far along a player is in a game, a bit like Rich Presence. We can drop a line to the player and say, "Good luck!" because we know the next section is pretty tricky. It encourages the community to interact. 
+
+- Order matters! Progression Achievements can tell us a lot about a play-through just by the order they occurred. If you pop that optional boss achievement and saved up a million dollars AFTER you've already done all the sidequests, that's much less impressive than if you manage to pull it off well before the mid-point of the game. In other words, Progression Achievements allow us to show-off a bit! We can show the world that we can beat that final boss before we've reached level 10, or that we can beat Expert mode on our first go before Easy and Normal. It can even reveal if we've used glitches or cheats to skip certain portions of the game. So, as you can see, Progression Achievements have great SYNERGY with other kinds of achievements. (More on that later.) 
+
+- These kinds of achievements are the easiest to code and are generally error-free. 
+
+#### Cons: 
+
+- Progression Achievements are 'freebies', to a certain extent. Players don't have to do anything beyond progressing through the game normally to earn these. 
+
+- These kinds of achievements are earned on a predictable schedule. It's no surprise to the player when yet another achievement pops up for beating yet another boss. 
+
+- Too many Progression Achievements can over-saturate a game with 'freebies', and that's a Very Bad Thing. 
+
+- If your entire game has nothing but these kinds of achievements, it's just another boring run through the game for players. Reach stage 2, Reach stage 3, Reach stage 4, Complete the Game. This is a great 'base' for you to start adding achievements from the other categories, but don't leave your list at just Progression Achievements if you can help it. Otherwise you're just rewarding players full points for going through the motions like they've done a million times before. 
 
 ## SIDEQUEST/OPTIONAL 
 
@@ -126,6 +154,39 @@ Let's look at some GOOD and BAD examples of these kinds of achievements:
 **Cirellio's notes**: You have to use your better judgment here and think of what the player would enjoy the most. As a rule of thumb, it's better to have a few Sidequest/Optional Achievements than none at all. But with a little extra effort, these achievements can make your list very memorable. 
 
 Next, it's time to roll up our sleeves as devs and get REALLY creative. Yep, I'm talking about Challenge Achievements, when the devs themselves challenge the player beyond the rules of the game.
+
+
+### SIDEQUEST/OPTIONAL Pros and Cons 
+
+Sidequest/Optional Achievements make fantastic supplements to Progression Achievements. 
+
+#### Pros: 
+
+- This is the bread-and-butter of achievement making. Chances are, a good deal of your achievements will come from this category. All games have optional things to do. Collect all the coins in a stage! Gain 99 lives! Creating achievements for this stuff is easy, and it rewards the player for their dedication. 
+
+- Game makers love appreciative players. They seem to enjoy rewarding folks with optional scenes and bonus modes. They like it when players bother to dig deeper into their games, appreciating their hard work, otherwise we wouldn't see hidden 'fun' things in games like Easter Eggs, bonus scenes, etc. If game makers reward the players for doing it, why shouldn't we? Us devs should also recognize that the player has gone the extra mile. By including Sidequest/Optional Achievements, we are showing that we appreciate that the player went out of their way to get more enjoyment out of the game by beating that bonus mode or segueing into that optional bonus scene. 
+
+- Game players love telling their friends when they find something unusual and off the beaten path in a game. With this site, they can show their friends that they did indeed slay the elusive 'yellow frog' rarely seen in the marsh, or found the warp to the 'mystery dimension'. If we include these curiosities in our achievement lists, we show the players that we are 'in the know', which builds confidence that we can competently guide them through the game. 
+
+- An extension on that last one -- Players want to show proof that they completed a challenge. (WoT warning ... this is going to get DEEP.) Vintage games, on their own, offer little-to-no incentive to beat a bonus mode, other than that it's something to do on a rainy day after you've beaten the game. Old games didn't have internet connectivity. And they had no social aspects other than ... 2-player mode ... and maybe telling your friends at school that you beat something. The only way your friends would know for sure that you bothered to slog through that bonus stage is if you boot up the game and prove it to them. This wasn't quite such a problem for those of us with siblings, who would often sit down with us and share the experience of playing games together. Well, for the rest of us, the advent of the internet changed all that. Finally, we could talk with other like-minded gamers about the things we pulled off. Here, at this website, the interactivity of the internet has been brought to the next level for vintage games, and it's been a long time coming. Here, we can display our vintage trophies (even though it requires us to redo what we've probably already done many years ago). These trophies are badges of honor. You can look at another member's Challenge Achievements and begin to understand how far they went, how skilled they are. Along with that comes respect from the other members. We socialize, we congratulate each other on a job well done. We feel like we belong, and we are in good company. Yes, in case you didn't catch on, this kind of achievement is deeply rooted in the third and fourth tiers of Maslow's Hierarchy of Needs (Belonging and Esteem, respectively. Told ya it was gonna get deep). 
+tl;dr - Players have deeply ingrained needs to show off what they've achieved, especially to their esteemed peers. 
+
+- Sidequest/Optional Achievements give players something to strive for after they've beaten the game. If you are the type of player who hates reaching the end credits of a game you love because it feels like it's all over, these achievements offer more motivation than ever for you to come back and try to pull off what you couldn't pull off before, and discover something new. Thanks to these types of achievements, the game doesn't have to be 'over'. 
+
+- These kinds of achievements can often be earned at any time and are not on a predictable schedule. Players feel an extra rush of endorphins when an achievement pops that they weren't expecting, but it was earned. 
+
+- These kinds of achievements are usually easy to code, second only to progression-style achievements. 
+
+#### Cons: 
+
+- Some players don't care to explore beyond what a typical play-through has to offer, so a high percentage of these types of achievements in a game can leave a player under-rewarded. (Granted, this type of gamer is a bit of a rare bird on a website centered around achievements.) 
+
+- Some people may feel a specific challenge is too hard, even if it's something the original game developers included in-game for players to achieve. 
+
+- When you create a Sidequest/Optional Achievement for, say, running away from 999 battles (or other stat-maxing achievements), you risk that the people on this website may not feel this particular achievement offers a challenge and is just a 'grind-fest'. Achievements like this may very well end up getting demoted unless they serve a second purpose, like in Final Fantasy V where running away from battles actually powers up a weapon called the 'Chicken Knife'. This has SYNERGY with the game, as opposed to creating an achievement based upon raising a stat that has no other use (More on this later, too). 
+
+- If your entire list consists of nothing but Progression Achievements and Sidequest/Optional Achievements, you've got a very strong base. You may even have an almost complete game at this point, especially if you've added rewards for fun things to do in the game, such as Mini-games, side quests, and finding Easter Eggs. But you really should consider adding Challenge Achievements and Unique Achievements, even if just a few! Just a sprinkling, just a dash! Maybe a bit more than that. It depends on the game. Sure, devs can always go the easy route and just code very simple "safe" achievements that are not prone to errors, such as reach level 10, reach level 20, reach level 30, get item x, get item y, get item z. But that would be boring. I strongly encourage you to go further. 
+
 
 ## CHALLENGE 
 
@@ -209,6 +270,31 @@ Examples of Timer/Pressure Challenges:
 
 Just one more achievement type to talk about: Unique Achievements are your best opportunity to be creative and innovate.
 
+
+### CHALLENGE Pros and Cons 
+
+Challenge Achievements are your chance as devs to challenge the player beyond what the original game developers intended; It's our chance to show players how to play their favorite games in different, unique, and even mind-bending ways. While these achievements can breathe life into an otherwise dull achievement set, you generally only want a small handful of these to be in your final list. 
+
+#### Pros: 
+
+- Hardcore players love sinking their teeth into these kinds of achievements. 
+
+- If some players are too hardcore, you can find a happy medium by implementing Leaderboards, which satisfies both the casual achievement hunters and the hardcore players all at once. 
+
+- This is your chance to be very creative and come up with new challenges for players they never expected. This can be a pleasant surprise and really make your lists memorable. 
+
+#### Cons: 
+
+- These types of achievements require a fair amount of creativity to dream up, though there are many ways to research unusual ways to play games by watching things like speed runs. 
+
+- May require research. 
+
+- These can be notoriously difficult to code. In most cases quite a bit more difficult than Challenge achievements, and they require you to make a lot of code notes, make tons of game mechanic observations, and often times they require bug testing before they even work. In fact, you may not even be ready to tackle achievements like this until you've had a few games under your belt with a set of baseline achievements. Fortunately, Challenge Achievements can always be added later. 
+
+- You may come up with one of these and even go as far as coding it out, then discover it doesn't work due to game limitations, tool limitations, or maybe it just wasn't as challenging a goal as you'd hoped, and that could mean your hard work ends up being scrapped. But, as they say, you have to crack a few eggs to make an omelet. 
+
+
+
 ## UNIQUE ACHIEVEMENTS 
 
 This is going to be a shorter section, simply because it's such a broad topic I could talk about it forever. But I'd much rather just offer you a snapshot of what these achievements typically look like and let your creativity guide you from there. 
@@ -235,118 +321,6 @@ Examples of Unique Achievements:
 
 **Another Fair Warning**: Try not to be too obscure with your references if you can help it. Inside jokes with your friends or references to indie films may help your own appreciation of the set, but it won't help other people so much as leave them confused. Also pop culture references that work today will certainly date your achievements 10+ years from now, so be careful and think twice when you go to make that set of 'Lady Gaga' achievements. I also recommend being mindful of people who do not live in the same country as you. 
 
-'Why Retro Achievements Matter' is up next, followed by a summation and my personal conclusions.
-
-
-## WHY RETRO ACHIEVEMENTS MATTER 
-
-**Do achievements even matter?**
-
-The answer to that question varies from person to person. 
-
-For a lot of people, the answer is no. Why have "arbitrary" achievements when the entire game is already there? 
-
-And to a certain extent, they're right-- 
-Achievements are not here to provide more than what the game has to offer. 
-
-Instead, they allow us to encourage players to have a richer experience with their favorite titles, or help them discover new things about the games from their childhood. It's all about extending the life of our favorite games. Giving us a good reason to revisit our past. And we do that simply by showing what's been hiding in the depths of the gamecode all along. 
-
-(Now, I do understand that I'm preaching to the choir here, but if we take a moment to understand why achievements matter, we can better understand how we should go about creating better achievement lists for our games.) 
-
-We are tour guides. Our goal should be to give players more than what a typical play-through has to offer. We want players to see what they may not have seen before, explore where they may never have explored, and not just beat that boss, but utterly destroy him. And if it's their first time playing, great! We want to try and show them why we love this game so much, and why they should, too. 
-
-Us devs are here to showcase the rich, beautiful worlds that our favorite game developers (for many of us, our heroes) created while we were growing up. Our goal should be to prove that we love the games we're working on. We shouldn't be giving players the five dollar bus tour--We should be helping them climb every mountain, ford every stream, and even let them catch a glimpse of the colorful backstreets (tastefully!). 
-
-In the end, we want the player to feel like they've truly mastered the game. 
-
-If done right, we make a connection to the player by sharing the game experience with them. Then the player finds a new-found, or even richer, connection to the game. And the achievement list itself becomes greater than the sum of its parts. And--even if just as a footnote--it all becomes part of the game's history. 
-
-## PROS AND CONS OF EACH ACHIEVEMENT TYPE 
-
-This is a long section, so please bare with me as we weigh the pros and cons of each type of achievement. This will help us determine how many or what percentage of each type of achievement should be recommended for a gamelist. 
-
-### PROGRESSION Pros and Cons 
-
-Progression Achievements are guaranteed to the player on a normal play-through. So why even have them? 
-
-#### Pros: 
-
-- A player deserves points for playing through a game! They do! Remember, a lot of folks are playing through these games for the very first time, and most games are quite hard to beat. Why shouldn't we reward players for a good ol' normal play-through? 
-
-- Periodic progression awards go a long way to encourage players to complete a game. 
-
-- Some scenes are so memorable, they deserve achievements all their own! People who grew up with these games and love them look for these scenes in achievement lists, and it might just warm their heart when they see it was acknowledged. 
-
-- Some players are more casual and don't intend to do much more than beat games on this website. Not everyone feels the need to Master every game in Hardcore mode. Many are perfectly happy grabbing whatever convenient side-achievements they can during a normal play-through, and there's nothing wrong with that. 
-
-- Progression Achievements help other people on the website gauge how far along a player is in a game, a bit like Rich Presence. We can drop a line to the player and say, "Good luck!" because we know the next section is pretty tricky. It encourages the community to interact. 
-
-- Order matters! Progression Achievements can tell us a lot about a play-through just by the order they occurred. If you pop that optional boss achievement and saved up a million dollars AFTER you've already done all the sidequests, that's much less impressive than if you manage to pull it off well before the mid-point of the game. In other words, Progression Achievements allow us to show-off a bit! We can show the world that we can beat that final boss before we've reached level 10, or that we can beat Expert mode on our first go before Easy and Normal. It can even reveal if we've used glitches or cheats to skip certain portions of the game. So, as you can see, Progression Achievements have great SYNERGY with other kinds of achievements. (More on that later.) 
-
-- These kinds of achievements are the easiest to code and are generally error-free. 
-
-#### Cons: 
-
-- Progression Achievements are 'freebies', to a certain extent. Players don't have to do anything beyond progressing through the game normally to earn these. 
-
-- These kinds of achievements are earned on a predictable schedule. It's no surprise to the player when yet another achievement pops up for beating yet another boss. 
-
-- Too many Progression Achievements can over-saturate a game with 'freebies', and that's a Very Bad Thing. 
-
-- If your entire game has nothing but these kinds of achievements, it's just another boring run through the game for players. Reach stage 2, Reach stage 3, Reach stage 4, Complete the Game. This is a great 'base' for you to start adding achievements from the other categories, but don't leave your list at just Progression Achievements if you can help it. Otherwise you're just rewarding players full points for going through the motions like they've done a million times before. 
-
-### SIDEQUEST/OPTIONAL Pros and Cons 
-
-Sidequest/Optional Achievements make fantastic supplements to Progression Achievements. 
-
-#### Pros: 
-
-- This is the bread-and-butter of achievement making. Chances are, a good deal of your achievements will come from this category. All games have optional things to do. Collect all the coins in a stage! Gain 99 lives! Creating achievements for this stuff is easy, and it rewards the player for their dedication. 
-
-- Game makers love appreciative players. They seem to enjoy rewarding folks with optional scenes and bonus modes. They like it when players bother to dig deeper into their games, appreciating their hard work, otherwise we wouldn't see hidden 'fun' things in games like Easter Eggs, bonus scenes, etc. If game makers reward the players for doing it, why shouldn't we? Us devs should also recognize that the player has gone the extra mile. By including Sidequest/Optional Achievements, we are showing that we appreciate that the player went out of their way to get more enjoyment out of the game by beating that bonus mode or segueing into that optional bonus scene. 
-
-- Game players love telling their friends when they find something unusual and off the beaten path in a game. With this site, they can show their friends that they did indeed slay the elusive 'yellow frog' rarely seen in the marsh, or found the warp to the 'mystery dimension'. If we include these curiosities in our achievement lists, we show the players that we are 'in the know', which builds confidence that we can competently guide them through the game. 
-
-- An extension on that last one -- Players want to show proof that they completed a challenge. (WoT warning ... this is going to get DEEP.) Vintage games, on their own, offer little-to-no incentive to beat a bonus mode, other than that it's something to do on a rainy day after you've beaten the game. Old games didn't have internet connectivity. And they had no social aspects other than ... 2-player mode ... and maybe telling your friends at school that you beat something. The only way your friends would know for sure that you bothered to slog through that bonus stage is if you boot up the game and prove it to them. This wasn't quite such a problem for those of us with siblings, who would often sit down with us and share the experience of playing games together. Well, for the rest of us, the advent of the internet changed all that. Finally, we could talk with other like-minded gamers about the things we pulled off. Here, at this website, the interactivity of the internet has been brought to the next level for vintage games, and it's been a long time coming. Here, we can display our vintage trophies (even though it requires us to redo what we've probably already done many years ago). These trophies are badges of honor. You can look at another member's Challenge Achievements and begin to understand how far they went, how skilled they are. Along with that comes respect from the other members. We socialize, we congratulate each other on a job well done. We feel like we belong, and we are in good company. Yes, in case you didn't catch on, this kind of achievement is deeply rooted in the third and fourth tiers of Maslow's Hierarchy of Needs (Belonging and Esteem, respectively. Told ya it was gonna get deep). 
-tl;dr - Players have deeply ingrained needs to show off what they've achieved, especially to their esteemed peers. 
-
-- Sidequest/Optional Achievements give players something to strive for after they've beaten the game. If you are the type of player who hates reaching the end credits of a game you love because it feels like it's all over, these achievements offer more motivation than ever for you to come back and try to pull off what you couldn't pull off before, and discover something new. Thanks to these types of achievements, the game doesn't have to be 'over'. 
-
-- These kinds of achievements can often be earned at any time and are not on a predictable schedule. Players feel an extra rush of endorphins when an achievement pops that they weren't expecting, but it was earned. 
-
-- These kinds of achievements are usually easy to code, second only to progression-style achievements. 
-
-#### Cons: 
-
-- Some players don't care to explore beyond what a typical play-through has to offer, so a high percentage of these types of achievements in a game can leave a player under-rewarded. (Granted, this type of gamer is a bit of a rare bird on a website centered around achievements.) 
-
-- Some people may feel a specific challenge is too hard, even if it's something the original game developers included in-game for players to achieve. 
-
-- When you create a Sidequest/Optional Achievement for, say, running away from 999 battles (or other stat-maxing achievements), you risk that the people on this website may not feel this particular achievement offers a challenge and is just a 'grind-fest'. Achievements like this may very well end up getting demoted unless they serve a second purpose, like in Final Fantasy V where running away from battles actually powers up a weapon called the 'Chicken Knife'. This has SYNERGY with the game, as opposed to creating an achievement based upon raising a stat that has no other use (More on this later, too). 
-
-- If your entire list consists of nothing but Progression Achievements and Sidequest/Optional Achievements, you've got a very strong base. You may even have an almost complete game at this point, especially if you've added rewards for fun things to do in the game, such as Mini-games, side quests, and finding Easter Eggs. But you really should consider adding Challenge Achievements and Unique Achievements, even if just a few! Just a sprinkling, just a dash! Maybe a bit more than that. It depends on the game. Sure, devs can always go the easy route and just code very simple "safe" achievements that are not prone to errors, such as reach level 10, reach level 20, reach level 30, get item x, get item y, get item z. But that would be boring. I strongly encourage you to go further. 
-
-### CHALLENGE Pros and Cons 
-
-Challenge Achievements are your chance as devs to challenge the player beyond what the original game developers intended; It's our chance to show players how to play their favorite games in different, unique, and even mind-bending ways. While these achievements can breathe life into an otherwise dull achievement set, you generally only want a small handful of these to be in your final list. 
-
-#### Pros: 
-
-- Hardcore players love sinking their teeth into these kinds of achievements. 
-
-- If some players are too hardcore, you can find a happy medium by implementing Leaderboards, which satisfies both the casual achievement hunters and the hardcore players all at once. 
-
-- This is your chance to be very creative and come up with new challenges for players they never expected. This can be a pleasant surprise and really make your lists memorable. 
-
-#### Cons: 
-
-- These types of achievements require a fair amount of creativity to dream up, though there are many ways to research unusual ways to play games by watching things like speed runs. 
-
-- May require research. 
-
-- These can be notoriously difficult to code. In most cases quite a bit more difficult than Challenge achievements, and they require you to make a lot of code notes, make tons of game mechanic observations, and often times they require bug testing before they even work. In fact, you may not even be ready to tackle achievements like this until you've had a few games under your belt with a set of baseline achievements. Fortunately, Challenge Achievements can always be added later. 
-
-- You may come up with one of these and even go as far as coding it out, then discover it doesn't work due to game limitations, tool limitations, or maybe it just wasn't as challenging a goal as you'd hoped, and that could mean your hard work ends up being scrapped. But, as they say, you have to crack a few eggs to make an omelet. 
 
 ### UNIQUE Pros and Cons 
 
@@ -372,7 +346,30 @@ Unique Achievements represent your best opportunity to do something unexpected o
 
 Just one more section to go! I'd like to share some of the conclusions I've drawn from all of this, and open this up into discussion. From this thread, I'd really like to debate some of the ideas here and ultimately make a separate post that lays out some clear, easy to follow rules. 
 
-Thanks for sticking around so far!
+
+## WHY RETRO ACHIEVEMENTS MATTER 
+
+**Do achievements even matter?**
+
+The answer to that question varies from person to person. 
+
+For a lot of people, the answer is no. Why have "arbitrary" achievements when the entire game is already there? 
+
+And to a certain extent, they're right-- 
+Achievements are not here to provide more than what the game has to offer. 
+
+Instead, they allow us to encourage players to have a richer experience with their favorite titles, or help them discover new things about the games from their childhood. It's all about extending the life of our favorite games. Giving us a good reason to revisit our past. And we do that simply by showing what's been hiding in the depths of the gamecode all along. 
+
+(Now, I do understand that I'm preaching to the choir here, but if we take a moment to understand why achievements matter, we can better understand how we should go about creating better achievement lists for our games.) 
+
+We are tour guides. Our goal should be to give players more than what a typical play-through has to offer. We want players to see what they may not have seen before, explore where they may never have explored, and not just beat that boss, but utterly destroy him. And if it's their first time playing, great! We want to try and show them why we love this game so much, and why they should, too. 
+
+Us devs are here to showcase the rich, beautiful worlds that our favorite game developers (for many of us, our heroes) created while we were growing up. Our goal should be to prove that we love the games we're working on. We shouldn't be giving players the five dollar bus tour--We should be helping them climb every mountain, ford every stream, and even let them catch a glimpse of the colorful backstreets (tastefully!). 
+
+In the end, we want the player to feel like they've truly mastered the game. 
+
+If done right, we make a connection to the player by sharing the game experience with them. Then the player finds a new-found, or even richer, connection to the game. And the achievement list itself becomes greater than the sum of its parts. And--even if just as a footnote--it all becomes part of the game's history. 
+
 
 ## CIRELLIO'S CONCLUSIONS 
 
@@ -466,6 +463,3 @@ As you can see, things can get complicated very fast. And this is just for a bas
 However--thinking about what is needed to create an achievement becomes easier the more you create basic achievements. Doing things like this becomes second-nature. 
 
 This is why these types of achievements can be added later. They can often be built onto existing Progression or Sidequest/Optional Achievements. If you have a game with only Progression and Optional Achievements, perhaps now is the time to revisit them and see if you can bolster your lists with a few Challenge achievements. 
-
-
-[Source](http://retroachievements.org/viewtopic.php?t=1235.)
