@@ -84,7 +84,7 @@ ID | Special? | Memory   | Cmp | Type  | Mem/Val  | Hits
 
 Conditions 1-4 are the same as [Finish Level N](#finish-level-n) template.
 
-5. life decreased
+5. reset hit cout if life decreased
 
 
 
@@ -120,5 +120,5 @@ ID | Special? | Memory   | Cmp | Type  | Mem/Val  | Hits
 
 Conditions 1-4 are the same as [Finish Level N](#finish-level-n) template.
 
-5. weapon used
+5. reset hit count if the weapon was used
 
