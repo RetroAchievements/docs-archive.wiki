@@ -35,4 +35,4 @@ You can help to improve these docs editing/creating the pages at [RetroAchieveme
 
 10. [Rich Presence](Rich-Presence)
 
-11. [Set Development Roadmap](Set-Development-Roadmap): suggestions of steps to take in order to create a really good achievement set.
+11. [Set Development Roadmap](Set-Development-Roadmap): suggestions of steps to take in order to create a really neat achievement set.
