@@ -39,7 +39,7 @@ Revisions include:
 - reworking rich presence
 - adding or reworking leaderboards
 
-**Any changes you made *ALWAYS need to be logged publicly in the forum.**
+**Any changes you made *ALWAYS* need to be logged publicly in the forum.**
 
 For any changes to achievements made by other developers you need to inform previous developers that you are planning to make changes.
 
