@@ -16,7 +16,7 @@
 - [Beginner Tips](Beginner-Tips)
 - [Hit Counts and Delta Values](Hit-Counts-and-Delta-Values)
 - [Alt Groups and Flags](Alt-Groups-and-Flags)
-- [Achievement Examples](Achievement-Examples)
+- [Achievement Templates](Achievement-Templates)
 - [Set Development Roadmap](Set-Development-Roadmap)
 - [Badge Creation](Badge-Creation)
 - [Leaderboards](Leaderboards)
