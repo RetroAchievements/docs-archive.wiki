@@ -4,7 +4,7 @@ Basically the process of creating an achievement involves 3 steps:
 
 1. Finding a place in the game's RAM where the information you want is stored (examples: level, life bar, time, coins, holding a weapon, get an item, etc.).
 
-2. Create conditions the must be met in order to award an Achievement.
+2. Create conditions that must be met in order to award an Achievement.
 
 3. Test if your achievement is working as expected.
 
