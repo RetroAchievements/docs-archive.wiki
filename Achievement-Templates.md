@@ -8,7 +8,7 @@ Here you'll see examples of some typical achievements. You can use them as inspi
 So do **NOT** take these examples as a rule. They are here just for educational purposes.
 
 
-In these examples we use the following convention **0x_LEVEL** is the memory address with the level ID; **0x_LIFE** is the address used for the character life; **0x_TIME** for time, **0x_ITEM** for getting an item, etc...
+In these examples we use the following convention **0xLEVEL** is the memory address with the level ID; **0xLIFE** is the address used for the character life; **0xTIME** for time, **0xITEM** for getting an item, etc...
 
 
 ## Finish Level N
@@ -53,13 +53,13 @@ In this example we consider a game where the time decreases (e.g.: Super Mario B
 
 We want to award if the player finishes the level `N` while time is greater than `T`.
 
-ID | Special? | Memory   | Cmp | Type  | Mem/Val  | Hits
----|----------|----------|-----|-------|----------|-----
- 1 |          | 0x_LEVEL | =   | Value | 0x_N     | (1)
- 2 |          | 0x_LEVEL | =   | Value | 0x_N+1   |
- 3 |          | 0x_LEVEL | >   | Delta | 0x_LEVEL |
- 4 | ResetIf  | 0x_LEVEL | =   | Value | 0x_TITLE |
- 5 |          | 0x_TIME  | >=  | Value | 0x_T     |
+ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
+---|----------|----------|-----|-------|---------|-----
+ 1 |          | 0xLEVEL  | =   | Value | N       | (1)
+ 2 |          | 0xLEVEL  | =   | Value | N+1     |
+ 3 |          | 0xLEVEL  | >   | Delta | 0xLEVEL |
+ 4 | ResetIf  | 0xLEVEL  | =   | Value | TITLE   |
+ 5 |          | 0xTIME   | >=  | Value | T       |
 
 **Conditions**
 
@@ -72,13 +72,13 @@ Conditions 1-4 are the same as [Finish Level N](#finish-level-n) template.
 
 ## Finish Level N without Dying
 
-ID | Special? | Memory   | Cmp | Type  | Mem/Val  | Hits
----|----------|----------|-----|-------|----------|-----
- 1 |          | 0x_LEVEL | =   | Value | 0x_N     | (1)
- 2 |          | 0x_LEVEL | =   | Value | 0x_N+1   |
- 3 |          | 0x_LEVEL | >   | Delta | 0x_LEVEL |
- 4 | ResetIf  | 0x_LEVEL | =   | Value | 0x_TITLE |
- 5 | ResetIf  | 0x_LIFE  | <   | Delta | 0x_LIFE  |
+ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
+---|----------|----------|-----|-------|---------|-----
+ 1 |          | 0xLEVEL  | =   | Value | N       | (1)
+ 2 |          | 0xLEVEL  | =   | Value | N+1     |
+ 3 |          | 0xLEVEL  | >   | Delta | 0xLEVEL |
+ 4 | ResetIf  | 0xLEVEL  | =   | Value | TITLE   |
+ 5 | ResetIf  | 0xLIFE   | <   | Delta | 0xLIFE  |
 
 **Conditions**
 
@@ -90,13 +90,13 @@ Conditions 1-4 are the same as [Finish Level N](#finish-level-n) template.
 
 ## Finish Level N with Item
 
-ID | Special? | Memory   | Cmp | Type  | Mem/Val  | Hits
----|----------|----------|-----|-------|----------|-----
- 1 |          | 0x_LEVEL | =   | Value | 0x_N     | (1)
- 2 |          | 0x_LEVEL | =   | Value | 0x_N+1   |
- 3 |          | 0x_LEVEL | >   | Delta | 0x_LEVEL |
- 4 | ResetIf  | 0x_LEVEL | =   | Value | 0x_TITLE |
- 5 |          | 0x_ITEM  | =   | Value | 0x_TRUE  |
+ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
+---|----------|----------|-----|-------|---------|-----
+ 1 |          | 0xLEVEL  | =   | Value | N       | (1)
+ 2 |          | 0xLEVEL  | =   | Value | N+1     |
+ 3 |          | 0xLEVEL  | >   | Delta | 0xLEVEL |
+ 4 | ResetIf  | 0xLEVEL  | =   | Value | TITLE   |
+ 5 |          | 0xITEM   | =   | Value | TRUE    |
 
 **Conditions**
 
@@ -108,13 +108,13 @@ Conditions 1-4 are the same as [Finish Level N](#finish-level-n) template.
 
 ## Finish Level N without using Weapon
 
-ID | Special? | Memory   | Cmp | Type  | Mem/Val  | Hits
----|----------|----------|-----|-------|----------|-----
- 1 |          | 0xLEVEL  | =   | Value | 0x_N     | (1)
- 2 |          | 0xLEVEL  | =   | Value | 0x_N+1   |
- 3 |          | 0xLEVEL  | >   | Delta | 0x_LEVEL |
- 4 | ResetIf  | 0xLEVEL  | =   | Value | 0x_TITLE |
- 5 | ResetIf  | 0xWEAPON | =   | Value | 0x_TRUE  |
+ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
+---|----------|----------|-----|-------|---------|-----
+ 1 |          | 0xLEVEL  | =   | Value | N       | (1)
+ 2 |          | 0xLEVEL  | =   | Value | N+1     |
+ 3 |          | 0xLEVEL  | >   | Delta | 0xLEVEL |
+ 4 | ResetIf  | 0xLEVEL  | =   | Value | TITLE   |
+ 5 | ResetIf  | 0xWEAPON | =   | Value | TRUE    |
 
 **Conditions**
 
@@ -129,9 +129,9 @@ Here's a way to check if an item is collected in the level it is supposed to be 
 
 ID | Special? | Memory   | Cmp | Type  | Mem/Val      | Hits
 ---|----------|----------|-----|-------|--------------|-----
- 1 |          | 0xITEM   | =   | Value | false        | (1)
+ 1 |          | 0xITEM   | =   | Value | FALSE        | (1)
  2 | ResetIf  | 0xLEVEL  | !=  | Value | collect level|
- 3 |          | 0xITEM   | =   | Value | true         |
+ 3 |          | 0xITEM   | =   | Value | TRUE         |
 
 
 **Conditions**
