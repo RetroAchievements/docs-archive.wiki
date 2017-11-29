@@ -15,12 +15,12 @@ In these examples we use the following convention **0x_LEVEL** is the memory add
 
 In this example we want to award when the player finish the level `N` and goes to level `N+1`.
 
-ID | Special? | Memory   | Cmp | Type  | Mem/Val  | Hits
----|----------|----------|-----|-------|----------|-----
- 1 |          | 0x_LEVEL | =   | Value | 0x_N     | (1)
- 2 |          | 0x_LEVEL | =   | Value | 0x_N+1   |
- 3 |          | 0x_LEVEL | >   | Delta | 0x_LEVEL |
- 4 | ResetIf  | 0x_LEVEL | =   | Value | 0x_TITLE |
+ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
+---|----------|----------|-----|-------|---------|-----
+ 1 |          | 0xLEVEL  | =   | Value | N       | (1)
+ 2 |          | 0xLEVEL  | =   | Value | N+1     |
+ 3 |          | 0xLEVEL  | >   | Delta | 0xLEVEL |
+ 4 | ResetIf  | 0xLEVEL  | =   | Value | TITLE   |
 
 **Conditions**
 
@@ -110,10 +110,10 @@ Conditions 1-4 are the same as [Finish Level N](#finish-level-n) template.
 
 ID | Special? | Memory   | Cmp | Type  | Mem/Val  | Hits
 ---|----------|----------|-----|-------|----------|-----
- 1 |          | 0x_LEVEL | =   | Value | 0x_N     | (1)
- 2 |          | 0x_LEVEL | =   | Value | 0x_N+1   |
- 3 |          | 0x_LEVEL | >   | Delta | 0x_LEVEL |
- 4 | ResetIf  | 0x_LEVEL | =   | Value | 0x_TITLE |
+ 1 |          | 0xLEVEL  | =   | Value | 0x_N     | (1)
+ 2 |          | 0xLEVEL  | =   | Value | 0x_N+1   |
+ 3 |          | 0xLEVEL  | >   | Delta | 0x_LEVEL |
+ 4 | ResetIf  | 0xLEVEL  | =   | Value | 0x_TITLE |
  5 | ResetIf  | 0xWEAPON | =   | Value | 0x_TRUE  |
 
 **Conditions**
@@ -122,17 +122,26 @@ Conditions 1-4 are the same as [Finish Level N](#finish-level-n) template.
 
 5. reset hit count if the weapon was used
 
+
 ## Battery Save Protected Collect Item
 
-ID | Special? | Memory    | Cmp | Type  | Mem/Val      | Hits
----|----------|-----------|-----|-------|--------------|-----
- 1 |          | 0xITEM    | =   | Value | Not True     | (1)
- 2 |          | 0xITEM    | =   | Value | True         | (0)
- 3 | ResetIf  | 0xROOMID  | !=  | Value | Collect Room |
+Here's a way to check if an item is collected in the level it is supposed to be collected. It avoids awarding an "get item X" by loading a savestate where the item was already collected.
 
-**Logic**  
+ID | Special? | Memory   | Cmp | Type  | Mem/Val      | Hits
+---|----------|----------|-----|-------|--------------|-----
+ 1 |          | 0xITEM   | =   | Value | false        | (1)
+ 2 | ResetIf  | 0xLEVEL  | !=  | Value | collect level|
+ 3 |          | 0xITEM   | =   | Value | true         |
 
-ID 3. Achievement processing and hits are only accepted in the room where the item is collected.  
-ID 1-2, checks for both both not having the item and having it. Even if the player loads a save and goes to this room they will not be able to add hits to ID 1, thus they can't get it except in normal gameplay.  
 
-It does not have to be room id. There are other ways to approach this problem, for example a unique Mem/Val that only occur on collection. Etc.
+**Conditions**
+
+1. do not have the item at least once
+2. reset hit counter if in a level different than the one where the item must be obtained
+3. have the item
+
+Conditions 1 and 2 together mean "arrived the level without the item". And then the condition 3 checks if the player has the item.
+
+Even if the player loads a savestate and goes to the required level they will not be able to add hits to condition 1, thus they can't get it except in normal gameplay.  
+
+It does not necessarily have to be level id. There are other ways to approach this problem, for example a unique Mem/Val that only occur on collection. Etc.
