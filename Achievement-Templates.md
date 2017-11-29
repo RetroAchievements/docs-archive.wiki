@@ -130,6 +130,6 @@ ID | Special? | Memory    | Cmp | Type  | Mem/Val      | Hits
  2 |          | 0xITEM    | =   | Value | True         | (0)
  3 | ResetIf  | 0xROOMID  | !=  | Value | Collect Room |
 
-**Logic**
+**Logic**  
 ID 3. Achievement processing and hits are only accepted in the room where the item is collected.  
 ID 1-2, checks for both both not having the item and having it. Even if the player loads a save and goes to this room they will not be able to add hits to ID 1, thus they can't get it except in normal gameplay.
