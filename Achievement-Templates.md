@@ -24,25 +24,25 @@ ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
 
 **Conditions**
 
-1. on level `N` at least one time
-2. currently at level `N+1`
-3. the level has been increased
-4. reset the hit counter when back to title screen
+1. On level `N` at one time
+2. Currently at level `N+1`
+3. The level has been increased
+4. Reset the hit counter when back to title screen
 
 The value **0x_TITLE** means "at game's title screen". You need to `ResetIf` going to the title screen to avoid the awarding at a wrong time.
 
 Here is an example of game flow that could make the achievement trigger at a wrong time if it wasn't for that ReseIf:
 
-1. start the game and reach level 2 (this make the hit counter goes to 1)
-2. get a game over while on level 2
-3. go back to the title screen
-4. use a password for level 3
+1. Start the game and reach level 2 (this make the hit counter goes to 1)
+2. Get a game over while on level 2
+3. Go back to the title screen
+4. Use a password for level 3
 
 If not using the ResetIf we will have these conditions:
 
-1. hit level 2: TRUE
-2. current level = level 3: TRUE
-3. level increased (from title/password screen to level 3): TRUE
+1. Hit level 2: TRUE
+2. Current level = level 3: TRUE
+3. Level increased (from title/password screen to level 3): TRUE
 
 And it would be enough to trigger the cheevo (at a wrong time). That's why we're using the `ResetIf` in this example.
 
@@ -84,7 +84,7 @@ ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
 
 Conditions 1-4 are the same as [Finish Level N](#finish-level-n) template.
 
-5. reset hit cout if life decreased
+5. reset hit count if life decreased
 
 
 
@@ -125,23 +125,24 @@ Conditions 1-4 are the same as [Finish Level N](#finish-level-n) template.
 
 ## Battery Save Protected Collect Item
 
-Here's a way to check if an item is collected in the level it is supposed to be collected. It avoids awarding an "get item X" by loading a savestate where the item was already collected.
+Here's a way to check if an item is collected in the level/room ID it is supposed to be collected. It avoids awarding an "get item X" by loading a savestate where player already has the item.
 
 ID | Special? | Memory   | Cmp | Type  | Mem/Val      | Hits
 ---|----------|----------|-----|-------|--------------|-----
  1 |          | 0xITEM   | =   | Value | FALSE        | (1)
- 2 | ResetIf  | 0xLEVEL  | !=  | Value | collect level|
- 3 |          | 0xITEM   | =   | Value | TRUE         |
+ 2 |          | 0xITEM   | =   | Value | TRUE         |
+ 3 | ResetIf  | 0xLEVEL  | !=  | Value | collect level|
 
 
 **Conditions**
 
-1. do not have the item at least once
-2. reset hit counter if in a level different than the one where the item must be obtained
-3. have the item
+1. Do not have the item while on the collect level, the hit is a checkpoint so 1&2 can both be true at once.
+2. Have the item while on the collect level
+3. Reset hit counter if in a level different than the one where the item must be obtained
 
-Conditions 1 and 2 together mean "arrived the level without the item". And then the condition 3 checks if the player has the item.
+
+Conditions 1 and 3 together mean "arrived the level/Room ID without the item".
 
 Even if the player loads a savestate and goes to the required level they will not be able to add hits to condition 1, thus they can't get it except in normal gameplay.  
 
-It does not necessarily have to be level id. There are other ways to approach this problem, for example a unique Mem/Val that only occur on collection. Etc.
+It does not necessarily have to be level/Room ID. There are other ways to approach this problem, for example a unique Mem/Val that only occurs on collection. Etc.
