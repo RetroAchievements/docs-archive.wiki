@@ -137,7 +137,7 @@ ID | Special? | Memory   | Cmp | Type  | Mem/Val      | Hits
 **Conditions**
 
 1. Do not have the item while on the collect level, the hit is a checkpoint so 1&2 can both be true at once.
-2. Have the item while on the collect level
+2. Have the item
 3. Reset hit counter if in a level different than the one where the item must be obtained
 
 
