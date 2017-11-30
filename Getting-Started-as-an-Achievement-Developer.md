@@ -106,12 +106,3 @@ For the achievement to be enjoyed by many, it must be pushed into the Core Achie
 
 Naturally, it's best only to submit achievements that are unique and interesting into the Core Achievements group. If there are duplicates in the Core group, the most recently added duplicates will be manually moderated and deleted. If you don't want your achievement in the Core group, or you think it might not be appropriate for the Core group (i.e. if it's incomplete, or if sometimes it appears to trigger when it's not supposed to, like when the game is showing a demo), leave it in the Unofficial/User Submitted section.
 
-## Extra Stuff
-
-When finding addresses, there is potentially a bit of a shortcut. PAR files can come in very useful, see [http://bsfree.shadowflareindustries.com/?s=11&d=5](http://bsfree.shadowflareindustries.com/?s=11&d=5) for examples of PAR codes. PAR codes are commonly used to force an address in RAM to stay a certain value. The addresses are easily decoded: if it begins 'ff', that means 'keep a value stuck in this address'. The next four digits are the address, and after the colon is the value that should be used. For example:
-
-`FFFE20:00C8`
-
-This code is for Sonic 1, and the Action Replay would ensure that the value 00c8 is stuck in the address 0xfe20. This causes sonic to permanently have (hex)c8 rings, which is 200.
-
-Note that it is only Action Replay (PAR) codes that will be useful to get addresses for use with RetroAchievements: Game Genie codes modify ROM rather than RAM and aren't what we're looking for.
