@@ -1,28 +1,35 @@
-v0.1 Dev Resources
+v0.2 Dev Resources
 
-- http://datacrystal.romhacking.net/wiki/Main_Page  
+- http://datacrystal.romhacking.net/wiki/Main_Page  - Defined RAM maps of many games.  
 
-- https://gamehacking.org/  
+- http://www.thealmightyguru.com/Games/Hacking/Wiki/index.php?title=Category:Games - Defined RAM maps of many NES games.  
 
-- https://www.romhacking.net/  
+- https://gamehacking.org/ - Action Replay codes can be used to get defined memory address:  
 
-- http://www.thealmightyguru.com/Games/Hacking/Wiki/index.php?title=Category:Games  
+Y – Address, X – Value
+1-2 digit value will always be 8 bit – use 2 in front – 22YYYYYY 000000XX
+3-4 digit value will always be 16 bit – use 1 in front – 12YYYYYY 0000XXXX
+5-8 digit value will always be 32 bit – use 0 in front – 02YYYYYY XXXXXXXX
+This will only work for RAW codes not Game Genie codes.
 
-- https://tcrf.net/The_Cutting_Room_Floor
+- https://www.romhacking.net/ - biggest repository of hacked roms.  
 
-- https://www.gamefaqs.com/  
+- https://tcrf.net/The_Cutting_Room_Floor - Great place to find Easter Eggs for your set plans.
 
-- https://wiki.nesdev.com/w/index.php/CPU_memory_map  
+- https://www.gamefaqs.com/ - Great place to find game guides, finding almost all you could want to know about game content, find cheat codes, for development utility and also for making proper protections against the codes.
 
-- http://datacrystal.romhacking.net/wiki/Hashes  
+- https://wiki.nesdev.com/w/index.php/CPU_memory_map - Shows sections of the NES memory so you'll know what area of the memory you're examining. For nes most useful addresses will be between 0x0000--0x07FF.
 
-- https://emn178.github.io/online-tools/crc32_checksum.html  
+- http://datacrystal.romhacking.net/wiki/Hashes - Explains what hashes are. If you don't know what they are you should probably read this.
 
-- https://www.getpaint.net/
+- https://emn178.github.io/online-tools/crc32_checksum.html - Drag and drop checksum checker utility. You can also get the checksum from the rom you have loaded from the retroachievements menu in the emulators.
 
-- http://www.marcrobledo.com/RomPatcher.js/
+- https://www.getpaint.net/ - Excellent freeware image editor. You can use it for making badges and icons.
+
+- http://www.marcrobledo.com/RomPatcher.js/ - An online ROM patcher utility.
 
 ## Achievement Syntax
 
 This is a good reference sheet, it's especially useful for Rich Presence and Leaderboards, getting your deltas and bit labels right.
 ![achievement syntax](https://i.imgur.com/WKNo3MJ.png)
+For full size, right click an save image.
