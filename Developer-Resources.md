@@ -21,3 +21,8 @@ v0.1 Dev Resources
 - https://www.getpaint.net/
 
 - http://www.marcrobledo.com/RomPatcher.js/
+
+## Achievement Syntax
+
+This is a good reference sheet, it's especially useful for Rich Presence and Leaderboards, getting your deltas and bit labels right.
+![achievement syntax](https://i.imgur.com/WKNo3MJ.png)
