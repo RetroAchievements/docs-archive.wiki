@@ -13,7 +13,7 @@ Y – Address, X – Value
 This will work for Action replay codes.  
 
 For getting addresses out of GameGenie codes use this:
-- http://www.d.umn.edu/~bold0070/projects/game_genie_codes/javascript_game_genie_encoders-decoders.html
+-- http://www.d.umn.edu/~bold0070/projects/game_genie_codes/javascript_game_genie_encoders-decoders.html
 
 - https://www.romhacking.net/ - biggest repository of hacked roms.  
 
