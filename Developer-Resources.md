@@ -10,7 +10,10 @@ Y – Address, X – Value
 1-2 digit value will always be 8 bit – use 2 in front – 22YYYYYY 000000XX
 3-4 digit value will always be 16 bit – use 1 in front – 12YYYYYY 0000XXXX
 5-8 digit value will always be 32 bit – use 0 in front – 02YYYYYY XXXXXXXX
-This will only work for RAW codes not Game Genie codes.
+This will work for Action replay codes.  
+
+For getting addresses out of GameGenie codes use this:
+- http://www.d.umn.edu/~bold0070/projects/game_genie_codes/javascript_game_genie_encoders-decoders.html
 
 - https://www.romhacking.net/ - biggest repository of hacked roms.  
 
