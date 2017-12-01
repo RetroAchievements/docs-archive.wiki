@@ -57,7 +57,7 @@ In this example the developer wants to make sure the player went through all lev
 
 - `0x06e9`: level ID
 
-Zooming Secretary has 7 levels and a bonus stage. The address for level ID is `0x06e9`, the values are:
+The values are:
 
 0. level 1
 1. level 2
