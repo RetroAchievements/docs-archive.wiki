@@ -46,7 +46,7 @@ as a case study, and [Steel Grip - Defeat 10 enemies without dropping your weapo
 4. reset **all** our progress, if the player is no longer carrying a weapon.
 
 
-## Using Delta Values and `ResetIf` to avoid load state abusing
+## Example of how to avoid load state abusing
 
 In this example the game is [Zooming Secretary (NES)](http://retroachievements.org/Game/4650), and the Achievement is [Great Job! - Now you can take a rest](http://retroachievements.org/Achievement/55102), for beating the game.
 
