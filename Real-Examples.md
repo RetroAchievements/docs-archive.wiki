@@ -48,7 +48,7 @@ as a case study, and [Steel Grip - Defeat 10 enemies without dropping your weapo
 
 ## Using Delta Values and `ResetIf` to avoid load state abusing
 
-In this example the game is [Zooming Secretary (NES)](http://retroachievements.org/Game/4650), and the Achievement is [Great Job!](http://retroachievements.org/Achievement/55102), for beating the game.
+In this example the game is [Zooming Secretary (NES)](http://retroachievements.org/Game/4650), and the Achievement is [Great Job! - Now you can take a rest](http://retroachievements.org/Achievement/55102), for beating the game.
 
 In this example the developer wants to make sure the player went through all levels to beat the game in order to earn the achievement. If the player uses a save state to go directly to the last stage and finish it, the achievement won't pop up.
 
