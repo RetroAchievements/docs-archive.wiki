@@ -39,6 +39,12 @@ Turns this:
 Into this:
 ![after](https://i.imgur.com/3q6O6iC.png)
 
+Or get a plugin for notepad++:
+- http://jsminnpp.sourceforge.net/ to do similar
+
+Speaking of notepad++
+- https://notepad-plus-plus.org/download/v7.5.2.html - One of the best text editors and it's freeware.
+
 ## Achievement Syntax
 
 This is a good reference sheet, it's especially useful for Rich Presence and Leaderboards, getting your deltas and bit labels right.
