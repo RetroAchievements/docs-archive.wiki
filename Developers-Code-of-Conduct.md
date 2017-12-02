@@ -112,6 +112,8 @@ If a rom hack has sufficient enough differences from the licenced game insomuch 
 - Achievements for starting the game
 - Achievements that require glitches (acceptable in Bonus sets)
 - Achievements that require perfection all game. (There are cases when this doesn't apply, and they are acceptable in Bonus sets)
+- Achievements for dying (simply), or playing bad without any purpose.
+- Achievements for viewing, selecting or using stuff that is accessible from the start with no meaningful purpose.
 
 ## Logging Changes
 
