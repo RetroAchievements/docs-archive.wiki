@@ -31,6 +31,14 @@ http://www.d.umn.edu/~bold0070/projects/game_genie_codes/javascript_game_genie_e
 
 - http://www.marcrobledo.com/RomPatcher.js/ - An online ROM patcher utility.
 
+- http://jsonviewer.stack.hu/ - Excellent for viewing raw achievements
+
+Turns this:
+![before](https://i.imgur.com/3q6O6iC.png)
+
+Into this:
+![after](https://i.imgur.com/3q6O6iC.png)
+
 ## Achievement Syntax
 
 This is a good reference sheet, it's especially useful for Rich Presence and Leaderboards, getting your deltas and bit labels right.
