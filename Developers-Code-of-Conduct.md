@@ -105,7 +105,7 @@ There should be one official set per licenced game. The following types of sets 
 - Sprite swap sets
 - Sets for alternative versions including language versions
 
-If a rom hack has sufficient enough differences from the licenced game insomuch that the game can be considered an entirely different game than such a set is usually acceptable. Consult admin for specific approval.```
+If a rom hack has sufficient enough differences from the licenced game insomuch that the game can be considered an entirely different game than such a set is usually acceptable. Consult admin for specific approval.
 
 ## Disallowed Types of Achievements
 
