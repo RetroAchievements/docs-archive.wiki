@@ -33,10 +33,10 @@ http://www.d.umn.edu/~bold0070/projects/game_genie_codes/javascript_game_genie_e
 
 - http://jsonviewer.stack.hu/ - Excellent for viewing raw achievements
 
-Turns this:
+Turns this:  
 ![before](https://i.imgur.com/aetGpCd.png)
 
-Into this:
+Into this:  
 ![after](https://i.imgur.com/prwO5C6.png)
 
 Or get a plugin for notepad++:
