@@ -24,7 +24,7 @@ ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
 
 **Conditions**
 
-1. On level `N` at one time
+1. On level `N` at least one time
 2. Currently at level `N+1`
 3. The level has been increased
 4. Reset the hit counter when back to title screen
