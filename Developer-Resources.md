@@ -37,7 +37,7 @@ Turns this:
 ![before](https://i.imgur.com/3q6O6iC.png)
 
 Into this:
-![after](https://i.imgur.com/3q6O6iC.png)
+![after](https://i.imgur.com/7HOzKsB.png)
 
 ## Achievement Syntax
 
