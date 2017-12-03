@@ -50,3 +50,5 @@ Speaking of notepad++
 This is a good reference sheet, it's especially useful for Rich Presence and Leaderboards, getting your deltas and bit labels right.
 ![achievement syntax](https://i.imgur.com/WKNo3MJ.png)
 For full size, right click an save image.
+
+A 32bit requires the prefix "X" as in 0xX63
