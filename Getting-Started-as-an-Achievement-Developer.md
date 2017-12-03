@@ -2,7 +2,11 @@
 
 ## Basic Concepts
 
-Basically the process of creating an achievement involves 3 steps:
+Technically **an achievement is a group of conditions that must be met in a particular frame of the video game**.
+
+When you launch a game on an emulator with the RetroAchievements feature, the emulator is always checking if those conditions are met in the current frame. When all conditions for a particular achievement are met, the achievement is awarded and the emulator stops checking this particular group of conditions.
+
+The process of creating an achievement basically involves 3 steps:
 
 1. Finding a place in the game's RAM where the information you want is stored (examples: level, life bar, time, coins, holding a weapon, get an item, etc.).
 
@@ -12,7 +16,9 @@ Basically the process of creating an achievement involves 3 steps:
 
 Most likely you'll go back to step 2 and 3 many times to refine the logic of your Achievement.
 
-After you're sure your achievement is triggering at the conditions you want, you have to submit them to the server. We'll see more about it later in this doc.
+In this doc we'll see how to accomplish the steps above.
+
+After you're sure your achievement is triggering at the conditions you want, you can submit it to the server. We'll see more about it later.
 
 
 ## First Steps
