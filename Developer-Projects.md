@@ -6,63 +6,63 @@ A list of games that need save protection
 https://docs.google.com/spreadsheets/d/1mPRtmQAPuvvxWY0FO9BmP8Hy65Tv3l5_Cok1egD1zQM/edit?usp=sharing
 
 **Current Documented list of games that need protection:**
-A Link to the Past
-Super Mario 74
-Castlevania Cotm?
-Castlevania AoS
-Pokemon Red/Blue/Yellow
-Pokemon (General)
-Mario Kart Super Circuit?
-yoshis island
-donkey kong country 2
-Pokemon Pinball 1+R/S
-F-Zero GP Legend/Climax
-Zelda:LTTP - Four Swords (GBA)
-Urban Champion (might have been hacked instead, needs testing
-Final Fantasy V (J2E)
-Harvest Moon
-Diddy Kong Racing
-Pokemon Silver
-Metroid
-Super Mario RPG
-Final Fantasy III
-Zelda 2: The Adventure of Link
-Dragon Ball Z: Legacy of Goku
-Wonder Boy in Monster World
-Final Fantasy Mystic Quest
-Picross NP Vol. 1
-Picross NP Vol. 2
-Mario no Super Picross
-Mario Party Advance
-Metroid Fusion
-Golden Sun: The Lost Age
-Kirby and the Amazing Mirror
+A Link to the Past  
+Super Mario 74  
+Castlevania Cotm?  
+Castlevania AoS  
+Pokemon Red/Blue/Yellow  
+Pokemon (General)  
+Mario Kart Super Circuit?  
+yoshis island  
+donkey kong country 2  
+Pokemon Pinball 1+R/S  
+F-Zero GP Legend/Climax  
+Zelda:LTTP - Four Swords (GBA)  
+Urban Champion (might have been hacked instead, needs testing  
+Final Fantasy V (J2E)  
+Harvest Moon  
+Diddy Kong Racing  
+Pokemon Silver  
+Metroid  
+Super Mario RPG  
+Final Fantasy III  
+Zelda 2: The Adventure of Link  
+Dragon Ball Z: Legacy of Goku  
+Wonder Boy in Monster World  
+Final Fantasy Mystic Quest  
+Picross NP Vol. 1  
+Picross NP Vol. 2  
+Mario no Super Picross  
+Mario Party Advance  
+Metroid Fusion  
+Golden Sun: The Lost Age  
+Kirby and the Amazing Mirror  
 
-Compiled by the Dev community
+Compiled by the Dev community  
 
 
 ##Outstanding Ticket Project
-The goal is to properly resolve all tickets in time and then keep outstanding ticket at a low count.
+The goal is to properly resolve all tickets in time and then keep outstanding ticket at a low count.  
 http://retroachievements.org/viewtopic.php?t=5195&c=28352
 
-From this topic: 
-15 Top Games with most outstanding (open) tickets: 
+From this topic:  
+15 Top Games with most outstanding (open) tickets:  
 
-1 Final Fantasy III (SNES)	31 
-2 The Legend of Zelda: Link's Awakening DX (Gameboy Color)	25 
-3 Alien 3 (SNES) 25 
-4 StarCraft 64 (Nintendo 64)	23 
-5 Toadette's Christmas Adventure (NES) 23 
-6 Dragon View (SNES)	22 
-7 Show do Milhao (Mega Drive)	21 
-8 rChrono Trigger (SNES)	20 
-9 Pinball (NES)	18 
-10 Mega Man II (Gameboy)	18 
-11 Zelda II: The Adventure Of Link (Classic NES Series) (Gameboy Advance)	17 
-12 Final Fantasy V Advance (Gameboy Advance)	17 
-13 Mega Man V (Gameboy)	17 
-14 The Legend of Zelda (NES)	16 
-15 Illusion of Gaia (SNES)	16 
+1 Final Fantasy III (SNES)	31  
+2 The Legend of Zelda: Link's Awakening DX (Gameboy Color)	25  
+3 Alien 3 (SNES) 25  
+4 StarCraft 64 (Nintendo 64)	23  
+5 Toadette's Christmas Adventure (NES) 23  
+6 Dragon View (SNES)	22  
+7 Show do Milhao (Mega Drive)	21  
+8 rChrono Trigger (SNES)	20  
+9 Pinball (NES)	18  
+10 Mega Man II (Gameboy)	18  
+11 Zelda II: The Adventure Of Link (Classic NES Series) (Gameboy Advance)	17  
+12 Final Fantasy V Advance (Gameboy Advance)	17  
+13 Mega Man V (Gameboy)	17  
+14 The Legend of Zelda (NES)	16  
+15 Illusion of Gaia (SNES)	16  
 
 
 15 Top Games with oldest outstanding (open) tickets: 
