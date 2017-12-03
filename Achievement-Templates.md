@@ -2,7 +2,7 @@
 
 Here you'll see examples of some typical achievements. You can use them as inspiration to create your own achievement. But keep in mind the following:
 
-**EVERY GAME IS DIFFERENT! The memory has a different behavior from game to game. **
+**EVERY GAME IS DIFFERENT! The memory has a different behavior from game to game.**
 
 
 So do **NOT** take these examples as a rule. They are here just for educational purposes.
@@ -29,7 +29,7 @@ ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
 3. The level has been increased
 4. Reset the hit counter when back to title screen
 
-The value **0x_TITLE** means "at game's title screen". You need to `ResetIf` going to the title screen to avoid the awarding at a wrong time.
+The value **0xTITLE** means "at game's title screen". You need to `ResetIf` going to the title screen to avoid the awarding at a wrong time.
 
 Here is an example of game flow that could make the achievement trigger at a wrong time if it wasn't for that ReseIf:
 
