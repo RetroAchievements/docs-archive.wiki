@@ -2,8 +2,7 @@ This page will be out of date quickly and is intended to be a snapshot. Current 
 
 ## Save/Code Protection
 The goal is implement protections so that no one can unlock groups of achievements from a save file or by using passwords.
-A list of games that need save protection
-https://docs.google.com/spreadsheets/d/1mPRtmQAPuvvxWY0FO9BmP8Hy65Tv3l5_Cok1egD1zQM/edit?usp=sharing
+A list of games that need save protection: [Open gSheet master list](https://docs.google.com/spreadsheets/d/1mPRtmQAPuvvxWY0FO9BmP8Hy65Tv3l5_Cok1egD1zQM/edit?usp=sharing)
 
 **Current Documented list of games that need protection:**  
 A Link to the Past  
@@ -43,7 +42,7 @@ Compiled by the Dev community
 
 ## Outstanding Ticket Project
 The goal is to properly resolve all tickets in time and then keep outstanding ticket at a low count.  
-http://retroachievements.org/viewtopic.php?t=5195&c=28352
+[Ticket Project forum topic](http://retroachievements.org/viewtopic.php?t=5195&c=28352)
 
 **From this topic:**  
 **15 Top Games with most outstanding (open) tickets:**  
