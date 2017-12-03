@@ -1,6 +1,6 @@
 This page will be out of date quickly and is intended to be a snapshot. Current as of 3 December 2017
 
-## Save/Code Protection
+## Battery Save/Code Protection
 The goal is implement protections so that no one can unlock groups of achievements from a save file or by using passwords.
 A list of games that need save protection:  
 **[Open gSheet master list](https://docs.google.com/spreadsheets/d/1mPRtmQAPuvvxWY0FO9BmP8Hy65Tv3l5_Cok1egD1zQM/edit?usp=sharing)**
