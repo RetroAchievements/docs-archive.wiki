@@ -120,3 +120,14 @@ Once we have tested that the achievement works locally, there is a two-step comm
 
 Naturally, it's best only to submit achievements that are unique and interesting into the Core Achievements group. If there are duplicates in the Core group, the most recently added duplicates will be manually moderated and deleted. If you don't want your achievement in the Core group, or you think it might not be appropriate for the Core group (i.e. if it's incomplete, or if sometimes it appears to trigger when it's not supposed to, like when the game is showing a demo), leave it in the Unofficial/User Submitted section.
 
+## Next Steps
+
+Now that you know how to use the Memory Inspector, and the Achievement Editor. It's time to learn new techniques and practice:
+
+- In order to refine your achievement logic, you can see what features you have in the [Achievement Logic Features](Achievement-Logic-Features) page.
+
+- You can learn by looking at existing Achievements that other devs made with an extra explanation in the [Real Examples](Real-Examples) page.
+
+- You can also see some generic examples in the [Achievement Templates](Achievement-Templates) page.
+
+Have fun!
