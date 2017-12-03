@@ -1,5 +1,7 @@
 **Welcome to the world of Achievement Creation!**
 
+## Basic Concepts
+
 Basically the process of creating an achievement involves 3 steps:
 
 1. Finding a place in the game's RAM where the information you want is stored (examples: level, life bar, time, coins, holding a weapon, get an item, etc.).
@@ -49,6 +51,8 @@ Each time you perform 3 then 4, the number of possibilities or 'candidates' will
 
 When you've found an address you're happy with, you can write a short note for what it is and hit **Save Note**, this will store it on database, and will be automatically restored next time you load up the memory viewer for this game, wherever you are! Note that after clicking 'Save Note', the note will be automatically stored on the database, and shared so all developers will share access to these memory notes. They will all be downloaded afresh when you load a ROM. If you try to overwrite a note, it will check with you first before submitting.
 
+You can find more useful [Memory Digging Tips here](../Tips-and-Tricks#memory-digging-tips).
+
 ## Achievement Sets
 
 OK so the memory location for the number of rings is stored at `0xfe20` - note to a non-programmer, we're dealing in [hexadecimal numeral system](https://simple.wikipedia.org/wiki/Hexadecimal_numeral_system) which can be daunting, but don't worry, essentially its just numbers and letters instead of only numbers, and not forgetting `0x` at the start to show that it's a memory location in hex. We've found an address we're interested in and stored it using **Save Note**. We now want to create a new achievement.
@@ -86,7 +90,9 @@ Next we will change these values to the following:
 * **Mem/Val**: `15` - the number of rings required: the value we are comparing the memory to
 * **Hit Count**: `0` - ignore this for now, its useful for when something needs to happen a certain number of times
 
-With that set, we don't have any more conditions to add, so we return to the **Achievements Dialog**. To be safe, we should save our progress by hitting **Save Local**! This saves everything to file locally to ensure that we won't lose any progress. 
+With that set, we don't have any more conditions to add, so we return to the **Achievements Dialog**. To be safe, we should save our progress by hitting **Save Local**! This saves everything to file locally to ensure that we won't lose any progress.
+
+- **Note**: usually achievements have more than one requirement to avoid it triggering in a wrong time (i.e. playing demo mode). In this example we are using only one requirement just to simplify the explanation. See more [Achievement Creation Tips here](../Tips-and-Tricks#achivement-creation-tips).
 
 ## Testing the Achievement
 
@@ -104,7 +110,7 @@ Once we have tested that the achievement works locally, there is a two-step comm
 
 1. First in the Achievements Dialog, we select our achievement and press **Commit Selected**, and agree to the dialog. This will push our achievement to the server and store it under **Unofficial User-submitted Achievements**.
 
-2. For the achievement to be enjoyed by many, it must be pushed into the **Core Achievement set**. For your few first achievements, it must be reviewed by a staff member before it can be pushed to Core. Once you have uploaded a set of achievements to Unofficial, you need to contact an admin who will, using their judgement and personal standards of quality to approve the set and give you a "Developer" status on the site. In which case you can push any achievement to Core yourself.
+2. For the achievement to be enjoyed by many, it must be pushed into the **Core Achievement set**. For your few first achievements, it must be reviewed by a staff member before it can be pushed to Core. Once you have uploaded a set of achievements to Unofficial, you need to contact an admin who will, using their judgement and personal standards of quality to approve the set and give you a **Developer status** on the site. In which case you can push any achievement to Core yourself.
 
 Naturally, it's best only to submit achievements that are unique and interesting into the Core Achievements group. If there are duplicates in the Core group, the most recently added duplicates will be manually moderated and deleted. If you don't want your achievement in the Core group, or you think it might not be appropriate for the Core group (i.e. if it's incomplete, or if sometimes it appears to trigger when it's not supposed to, like when the game is showing a demo), leave it in the Unofficial/User Submitted section.
 
