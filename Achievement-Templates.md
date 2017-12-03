@@ -2,7 +2,7 @@
 
 Here you'll see examples of some typical achievements. You can use them as inspiration to create your own achievement. But keep in mind the following:
 
-**The memory has different behavior from game to game. EVERY GAME IS DIFFERENT!**
+**EVERY GAME IS DIFFERENT! The memory has a different behavior from game to game. **
 
 
 So do **NOT** take these examples as a rule. They are here just for educational purposes.
