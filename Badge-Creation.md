@@ -26,7 +26,7 @@ As the site does not in most cases have a permanent _changelog/git-style-rollbac
 
 ---
 
-Taking this into account, in relation to badges, one of the following:
+Taking this into account, in relation to badges, post in the Game's forum page one of the following:
 - leaving an old copy of the badge in the game thread (example: ``[img="http://retroarchievement.org/badge/1234]``)
 - annotating the old badge ID (number displayed on the badge image's URL) 
 
