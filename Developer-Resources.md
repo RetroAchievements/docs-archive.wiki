@@ -1,4 +1,4 @@
-v0.2 Dev Resources
+## Helpful Website Links
 
 - http://datacrystal.romhacking.net/wiki/Main_Page  - Defined RAM maps of many games.  
 
