@@ -4,7 +4,7 @@
 
 Technically **an achievement is a group of conditions that must be met in a particular frame of the video game**.
 
-When you launch a game on an emulator with the RetroAchievements feature, the emulator is always checking if those conditions are met in the current frame. When all conditions for a particular achievement are met, the achievement is awarded and the emulator stops checking this particular group of conditions.
+When you launch a game on an emulator with the RetroAchievements feature, the emulator is always checking if those conditions are met in the current frame. When all conditions for a particular achievement are met, it is awarded and the emulator stops checking the conditions for that achievement.
 
 The process of creating an achievement basically involves 3 steps:
 
