@@ -95,6 +95,12 @@ More info about [Rich Presence here](Rich-Presence).
 
 More info about [Leaderboards Here](Leaderboards).
 
+##Every Set Needs (Where applicable)
+
+- Cheat code protection, where there are cheat codes that will allow the player to get achievements without effort
+- (For games with battery saves) Battery Save protection. Protection that prevents the player from loading a battery save and instantly unlocking one or many achievements.
+
+
 ## Achievement/Set Ownership
 
 Games and sets are not owned by developers, before or after being published. When you publish work you are giving it over to the community. You are still expected to maintain work that you've created to maintain developer status (see [ticket](#tickets) above), and can claim full credit for your work in the forum on the game page and in other places.
