@@ -65,9 +65,13 @@ If you would like to make major changes to a set, including additions, achieveme
 While revising a set as a rule of thumb it's **much** better to make use of as much of the previous developer(s) work as much as possible. It's typically better to update or improve existing achievements than code new ones. Coding new achievements that are mirrors of old ones is almost never acceptable.
 
 
-### Standards for Achievement Making
+### Every Set Needs (Where applicable)
 
-New Sets need to have protection Built in cheat codes, password systems, battery save protection, where possible. See [the Achievement Templates page](Achievement-Templates) for some well known techniques.
+- Cheat code protection, where there are cheat codes that will allow the player to get achievements without effort
+- (For games with battery saves) Battery Save protection. Protection that prevents the player from loading a battery save and instantly unlocking one or many achievements.
+- Protection from unlocking instantly one or many achievements using password systems (where possible)
+
+See [the Achievement Templates page](Achievement-Templates) for some well known techniques.
 
 See [the Set Development Roadmap page](Set-Development-Roadmap) for a list of steps to take in order to create a really neat set.
 
@@ -94,11 +98,6 @@ More info about [Rich Presence here](Rich-Presence).
 ### Leaderboards
 
 More info about [Leaderboards Here](Leaderboards).
-
-##Every Set Needs (Where applicable)
-
-- Cheat code protection, where there are cheat codes that will allow the player to get achievements without effort
-- (For games with battery saves) Battery Save protection. Protection that prevents the player from loading a battery save and instantly unlocking one or many achievements.
 
 
 ## Achievement/Set Ownership
