@@ -135,6 +135,7 @@ It's expected that you will make a note and a visible backup of the previous ver
 
 ## Disciplinary process:
 
+*wip
 -- 2 written warning
 -- demotion
 -- appeal process
