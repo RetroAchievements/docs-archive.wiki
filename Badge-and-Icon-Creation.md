@@ -9,7 +9,7 @@ Icons are stored on the site in the following manner and place: i.retroachieveme
 
 When uploaded, your file is converted into the following:
 
-- 64x64 32-bit colour PNG 
+- 64x64 32-bit colour PNG  
 - 64x64 greyscale and blurred PNG 
 
 It's not entirely important how the file is formatted before uploading, but as long as it's square, the file will upload and be converted pretty easily. Naturally it is important not to break any copyright law, or upload anything vulgar, offensive or pornographic, with the possible consequences of being cautioned, potentially reported and potentially removed from RetroAchievements.
