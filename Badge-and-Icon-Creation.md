@@ -1,20 +1,37 @@
-Badges are the images associated to each achievement from each game, and are used across the site and in the app.
+Badges and Icon are used across the site, and are a good way to represent achievement in the game.
 
-## Format
+Badges are the images for the achievements of a game. They are stored on site in the following manner and place: i.retroachievements.org/Badge/00136.png; the number coincidences with the badge ID found in the Achievement editor. 
+
+Icons are stored on the site in the following manner and place: i.retroachievements.org/Images/000705.png, stored in the same folder as other game images such as the game box and game screenshots. 
+
+
+## Badge Format
 
 When uploaded, your file is converted into the following:
 
-- 96x96 32-bit colour PNG
-- 64x64 32-bit colour PNG
-- 64x64 greyscale and blurred PNG
-- 32x32 32-bit colour PNG
-- 32x32 greyscale and blurred PNG 
+- 64x64 32-bit colour PNG 
+- 64x64 greyscale and blurred PNG 
 
 It's not entirely important how the file is formatted before uploading, but as long as it's square, the file will upload and be converted pretty easily. Naturally it is important not to break any copyright law, or upload anything vulgar, offensive or pornographic, with the possible consequences of being cautioned, potentially reported and potentially removed from RetroAchievements.
+
+
+# Icon Format
+
+When uploaded, your Icon images are reduced to a maximum 96x96 32-bit colour PNG. If you upload an Icon that is smaller than 96x96 the image uploaded will retain it's original size. 
+
+Places and sizes Icons are displayed: 
+- On leaderboards: 96x96 
+- Game Pages: 64x64 
+- User Pages: 48x48 
+- Currently Playing and Global Feed: 32x32 
+
+Same thing as with badges, the actual image is not being resized only the display size, if you use android or increase your browser zoom you will see the images more clearly. 
 
 ## Guidelines
 
 - Uploaded images for badges should be square, as an equal number of x & y, otherwise the resulting image will be distorted and ugly.
+
+- It's recommended to make Badges at 64x64 for sharpest clarity. Icons should be made in a way that the subject is clear even when sized at 32x32.
 
 - Badges should refer in some way to what the achievement is about, i.e. a picture of the boss, level or collectible that the achievement requires the player to get to. 
 
@@ -31,4 +48,3 @@ Taking this into account, in relation to badges, post in the Game's forum page o
 - annotating the old badge ID (number displayed on the badge image's URL) 
 
 is recommended, to help keep everything orderly so that in cases when rollbacks or change backs are appropriate it is much easier to do them.
-
