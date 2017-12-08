@@ -4,7 +4,7 @@ Badges are the images associated to each achievement from each game, and are use
 
 When uploaded, your file is converted into the following:
 
-- 128x128 32-bit colour PNG *(Is this correct? 96x96 seems more accurate, needs to be checked -kdecks)*
+- 96x96 32-bit colour PNG
 - 64x64 32-bit colour PNG
 - 64x64 greyscale and blurred PNG
 - 32x32 32-bit colour PNG
