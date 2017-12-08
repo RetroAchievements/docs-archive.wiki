@@ -47,4 +47,6 @@ Taking this into account, in relation to badges, post in the Game's forum page o
 - leaving an old copy of the badge in the game thread (example: ``[img="http://retroarchievement.org/badge/1234]``)
 - annotating the old badge ID (number displayed on the badge image's URL) 
 
+Here is a perfect example of [how to properly back up changed badges](http://retroachievements.org/viewtopic.php?t=612&o=17).
+
 is recommended, to help keep everything orderly so that in cases when rollbacks or change backs are appropriate it is much easier to do them.
