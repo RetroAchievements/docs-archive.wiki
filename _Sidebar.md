@@ -19,7 +19,7 @@
 - [Console Specific Tips](Console-Specific-Tips)
 - [Achievement Templates](Achievement-Templates)
 - [Difficulty Scale and Balance](Difficulty-Scale-and-Balance)
-- [Badge Creation](Badge-Creation)
+- [Badge and Icon Creation](Badge-and-Icon-Creation)
 - [Leaderboards](Leaderboards)
 - [Rich Presence](Rich-Presence)
 - [Set Development Roadmap](Set-Development-Roadmap)
