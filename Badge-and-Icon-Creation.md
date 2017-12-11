@@ -1,8 +1,10 @@
+## Intro
+
 Badges and Icon are used across the site, and are a good way to represent achievement in the game.
 
-Badges are the images for the achievements of a game. They are stored on site in the following manner and place: i.retroachievements.org/Badge/00136.png; the number coincidences with the badge ID found in the Achievement editor. 
+Badges are the images for the achievements of a game. They are stored on site in the following manner and place: `i.retroachievements.org/Badge/00136.png`; the number coincidences with the badge ID found in the Achievement editor. 
 
-Icons are stored on the site in the following manner and place: i.retroachievements.org/Images/000705.png, stored in the same folder as other game images such as the game box and game screenshots. 
+Icons are stored on the site in the following manner and place: `i.retroachievements.org/Images/000705.png`, stored in the same folder as other game images such as the game box and game screenshots. 
 
 
 ## Badge Format
@@ -15,7 +17,7 @@ When uploaded, your file is converted into the following:
 It's not entirely important how the file is formatted before uploading, but as long as it's square, the file will upload and be converted pretty easily. Naturally it is important not to break any copyright law, or upload anything vulgar, offensive or pornographic, with the possible consequences of being cautioned, potentially reported and potentially removed from RetroAchievements.
 
 
-# Icon Format
+## Icon Format
 
 When uploaded, your Icon images are reduced to a maximum 96x96 32-bit colour PNG. If you upload an Icon that is smaller than 96x96 the image uploaded will retain it's original size. 
 
