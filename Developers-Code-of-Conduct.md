@@ -1,4 +1,4 @@
-**Note**: This Document is a work in progress and is in an unofficial state.
+**Note**: This Document is a work in progress and is in an unofficial state.  
 **Note**: also be aware of [Users Code of Conduct](Users-Code-of-Conduct).
 
 ## Goal of this Document
