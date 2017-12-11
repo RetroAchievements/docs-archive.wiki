@@ -41,10 +41,8 @@ Same thing as with badges, the actual image is not being resized only the displa
 
 As the site does not in most cases have a permanent _changelog/git-style-rollback/wiki-style-rollback_ for all actions taken on a set it's recommended that when a developer makes changes of any kind to a set that they make a note of it in the forum for that game. 
 
----
-
-Taking this into account, in relation to badges, post in the Game's forum page one of the following:
-- leaving an old copy of the badge in the game thread (example: ``[img="http://retroarchievement.org/badge/1234]``)
+In relation to badges, post in the Game's forum page one of the following:
+- leaving an old copy of the badge in the game thread (example: `[img="http://retroarchievement.org/badge/1234]`)
 - annotating the old badge ID (number displayed on the badge image's URL) 
 
 Here is a perfect example of [how to properly back up changed badges](http://retroachievements.org/viewtopic.php?t=612&o=17).
