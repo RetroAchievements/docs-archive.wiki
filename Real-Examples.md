@@ -55,19 +55,7 @@ In this example the developer wants to make sure the player went through all lev
 
 **Addresses**
 
-- `0x06e9`: level ID
-
-The values are:
-
-0. level 1
-1. level 2
-2. level 3
-3. level 4
-4. bonus
-5. level 5
-6. level 6
-7. level 7
-8. finished the game
+- `0x06e9`: level ID. From 0 to 8 and 8 means "finished the game".
 
 ![greatjob-zoomingsecretary](https://user-images.githubusercontent.com/8508804/33465179-6fe458ac-d62d-11e7-8e9a-7be17c73a7a8.png)
 
