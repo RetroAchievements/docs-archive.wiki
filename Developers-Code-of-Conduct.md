@@ -13,6 +13,8 @@
 
 While a user has decided they would like to become a developer they are free to follow the process of [creating achievements](Getting-Started-as-an-Achievement-Developer). They will be expected to present their efforts to an admin who will, using their judgement and personal standards of quality to approve the set and approve the user in becoming a developer.
 
+Please, be always open and receptive for criticism. As a new developer there's a lot to learn, and the experienced developers can give you valuable feedback and advices on how to improve your sets. Keep in mind that all sets are a community effor and taking into consideration the feedback from admins, other developers and the community is essential for the best quality work.
+
 
 ## Developing Achievements
 
