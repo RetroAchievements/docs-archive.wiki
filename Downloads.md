@@ -11,7 +11,7 @@ These don't contain Overlay themes, you can download default and custom ones usi
 - [RAHandy](bit.ly/RAHandy_) - Atari Lynx  
 
 ## Overlay themes  
-Preview gallery: bit.ly/RAOPreviews  
+(Preview gallery)[bit.ly/RAOPreviews]
 
 ### Single  
 - [Default](bit.ly/RAODefault) by [Scott](http://retroachievements.org/User/Scott)  
