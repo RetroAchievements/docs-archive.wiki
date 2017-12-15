@@ -5,15 +5,15 @@ These don't contain Overlay themes, you can download default and custom ones usi
 - [bit.ly/RASnes9x](bit.ly/RASnes9x) - Super Nintendo Entertainment System  
 - [RAFCEUx](bit.ly/RAFCEUx) - Nintendo Entertainment System  
 - [RAVBA](bit.ly/RAVBA_) - Nintendo Gameboy/Gameboy Color/Gameboy Advance  
-- [RAOotake](bit.ly/RAOotake) PCEngine/TurboGrafx  
-- [RAMeka](bit.ly/RAMeka_) Sega Master System  
-- [RAP64](bit.ly/RAP64_) Nintendo 64  
-- [RAHandy](bit.ly/RAHandy_) Atari Lynx  
+- [RAOotake](bit.ly/RAOotake) - PCEngine/TurboGrafx  
+- [RAMeka](bit.ly/RAMeka_) - Sega Master System  
+- [RAP64](bit.ly/RAP64_) - Nintendo 64  
+- [RAHandy](bit.ly/RAHandy_) - Atari Lynx  
 
 ## Overlay themes  
 Preview gallery: bit.ly/RAOPreviews  
 
-### Single 
+### Single  
 - [Default](bit.ly/RAODefault) by [Scott](http://retroachievements.org/User/Scott)  
 - [Crash Bandicoot](bit.ly/RAOCrash ) by [Dexterspet](http://retroachievements.org/User/Dexterspet)  
 - [Mega Man Classic](bit.ly/RAOMegamanC) by [Salsa](http://retroachievements.org/User/Salsa)  
@@ -30,13 +30,11 @@ Preview gallery: bit.ly/RAOPreviews
 
 ## Tools 
 
-- [Lunar IPS](bit.ly/RALunarIPS) ROM patcher for hacks and other ROM patches
-- [Alcohol Portable](bit.ly/RAPortableA ) Virtual Drive Software (For PCEngine)
-- [7-Zip](bit.ly/RA7zip) For unpacking downloads
+- [Lunar IPS](bit.ly/RALunarIPS) - ROM patcher for hacks and other ROM patches
+- [Alcohol Portable](bit.ly/RAPortableA ) - Virtual Drive Software (For PCEngine)
+- [7-Zip](bit.ly/RA7zip) - For unpacking downloads from this page
 
 ## Online Tools
 
-Online tools 
-
-- [CRC32 checksum](bit.ly/RACRC32) For checking that you have the correct ROM
-- [MD5 checksum](bit.ly/RAMD5) For checking that you have the correct ROM
+- [CRC32 checksum](bit.ly/RACRC32) - For checking that you have the correct ROM
+- [MD5 checksum](bit.ly/RAMD5) - For checking that you have the correct ROM
