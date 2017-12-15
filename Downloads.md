@@ -2,7 +2,7 @@
 These don't contain Overlay themes, you can download default and custom ones using link's below. These links are kept current.
 
 - [RAGens](bit.ly/RAGens__) - Sega Genesis/Mega Drive  
-- [bit.ly/RASnes9x](bit.ly/RASnes9x) - Super Nintendo Entertainment System  
+- [RASnes9x](bit.ly/RASnes9x) - Super Nintendo Entertainment System  
 - [RAFCEUx](bit.ly/RAFCEUx) - Nintendo Entertainment System  
 - [RAVBA](bit.ly/RAVBA_) - Nintendo Gameboy/Gameboy Color/Gameboy Advance  
 - [RAOotake](bit.ly/RAOotake) - PCEngine/TurboGrafx  
