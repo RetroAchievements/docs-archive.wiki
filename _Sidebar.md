@@ -8,6 +8,7 @@
 
 - [Users Code of Conduct](Users-Code-of-Conduct)
 - [FAQ](FAQ)
+- [Downloads](Downloads)
 
 
 ## Developer docs
