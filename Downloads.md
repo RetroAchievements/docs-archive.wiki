@@ -38,3 +38,4 @@ These don't contain Overlay themes, you can download default and custom ones usi
 
 - [CRC32 checksum](http://bit.ly/RACRC32) - For checking that you have the correct ROM
 - [MD5 checksum](http://bit.ly/RAMD5) - For checking that you have the correct ROM
+- [Marc Robledo's online RomPatcher](http://www.marcrobledo.com/RomPatcher.js/) - online ROM patcher for hacks and other ROM patches
