@@ -1,24 +1,20 @@
 Started October 6, 2017
 
-## Site Update
-**6 October 2017** 
+## Site Update - 6 October 2017  
 1. Rich Presence has been fixed: 
 Now online shows all online players. Developers are able to create, edit and save rich presence. Number of currently online is no long visible by online players. Active players shows a time stamp of last updated.
 
 
-## Site Update: 
-**30 October 2017**
+## Site Update: - 30 October 2017
 1. Password Reset is fixed and working.
 Now if you forget your password you can have a password reset link emailed to you. 
 - http://retroachievements.org/resetPassword.php
 
 
-## Site Update
-**7 November 2017** 
+## Site Update - 7 November 2017 
 Time stamps on user, game pages and in many places now show the year. 
 
-## Emulators Update [version 0.066]
-**7 November 2017** 
+## Emulators Update [version 0.066] - 7 November 2017 
 **For RANes, RAGens, RAVBA, and RASnes9x** 
 ### General Changes 
 - More anti-cheat measures were included. 
@@ -30,8 +26,7 @@ Time stamps on user, game pages and in many places now show the year.
 - Issue with uploading broken badges is fixed. 
 
 
-## Emulators Update [version 0.067]
-**1 December 2017**
+## Emulators Update [version 0.067] - 1 December 2017
 **For RANes, RAGens, RAVBA, and RASnes9x**
 
 ### Developer Changes 
@@ -58,8 +53,7 @@ __Rich Presence:__
 1. No longer displays "Unknown". It just leaves a blank non-space. Devs this means you don't need to sweat as much about about those knowing every value state of an address in RPS. 
 2. If someone is playing a set without achievement or a Rich Presence script it the Rich Presence will say "Playing [game name]".
 
-## Emulators Update [version 0.068]
-**16 December 2017** 
+## Emulators Update [version 0.068] - 16 December 2017 
 **For RANes, RAGens, RAVBA, and RASnes9x**   
 ### General Changes 
 1. Game Titles with special characters such as ~ or [ no long appear at the start of the entry database but at the end. 
