@@ -1,40 +1,40 @@
 Started October 6, 2017
 
-## 6 October 17 
+## 6 October 2017 
 
-**Site Update:**  
+**Site Update**  
 1. Rich Presence has been fixed: 
 - Now online shows all online players. Developers are able to create, edit and save rich presence. Number of currently online is no long visible by online players. Active players shows a time stamp of last updated.
 
-## 30 October 2017: 
+## 30 October 2017
 
 **Site Update:** 
 1. Password Reset is fixed and working: 
 - Now if you forget your password you can have a password reset link emailed to you. 
 http://retroachievements.org/resetPassword.php
 
-## 7 November 2017: 
+## 7 November 2017 
 
-**Site Update:**  
+**Site Update**  
 Time stamps on user, game pages and in many places now show the year. 
 
 
-**Emulators Update: (version 0.066)** - For RANes, RAGens, RAVBA, and RASnes9x 
+**Emulators Update (version 0.066)** - For RANes, RAGens, RAVBA, and RASnes9x 
 ### General Changes 
 - More anti-cheat measures were included. 
 - Soft IPS patching is removed in the listed emulators. Caused some incompatibilities. 
 - Issue with leaderboards popping twice is resolved. 
 
-### Developer Changes: 
+### Developer Changes 
 - Achievement Editor window is slightly extended. 
 - Scroll bar retains position when editing longer achievements. 
 - Issue with uploading broken badges is fixed. 
 
 
-## 1 December 2017: 
+## 1 December 2017 
 
-**Emulators Update: (version 0.067)** - For RANes, RAGens, RAVBA, and RASnes9x 
-### Developer Changes: 
+**Emulators Update (version 0.067)** - For RANes, RAGens, RAVBA, and RASnes9x 
+### Developer Changes 
  __Memory Inspector:__ 
 1. You can now scroll with your mouse-wheel in the memory viewport. 
 2. The memory viewer cursor no longer defaults to line 5, instead you are allowed to move it within a current viewport freely. 
@@ -60,8 +60,8 @@ Time stamps on user, game pages and in many places now show the year.
 
 ## 16 December 2017 
 
-**Emulators Update: (version 0.068)** - For RANes, RAGens, RAVBA, and RASnes9x 
-### General Changes: 
+**Emulators Update (version 0.068)** - For RANes, RAGens, RAVBA, and RASnes9x 
+### General Changes 
 1. Game Titles with special characters such as ~ or [ no long appear at the start of the entry database but at the end. 
  __Rich Presence:__ 
 1. Parse Rich Presence has been changed into Rich Presence monitor. This will actively display rich presence 
@@ -70,19 +70,19 @@ Time stamps on user, game pages and in many places now show the year.
  __Linking:__ 
 1. Only Developers and Admin are allowed to link ROMs to game entries. This is to prevent unsupported ROM versions which will cause achievement errors and to prevent some forms of cheating. 
 
-### Developer Changes: 
+### Developer Changes 
 __Achievement Sets Window:__ 
 1. Button layout reworked and compressed 
 2. Activate All has been added to Local Achievements 
 3. Buttons removed: Vote Up, Vote Down, Goto Web page, Close 
-> __Renames__ 
+> __Renames:__ 
 1. Fetch Latest ⇒ Refresh from Server 
 2. Reset Achieved Status, Activate ⇒ Activate Selected 
 3. Save Local ⇒ Save All Local 
 4. Achievement Processing Active? ⇒ Processing Active 
 5. Achievements found ⇒ Num Achievements Found 
 6. In local Commit Selected ⇒ Promote to Unofficial 
-> __Bugs Fixes__ 
+> __Bugs Fixes:__ 
 1. Changing the points value of an achievement even after it's been updated the points value in the Achievements window does not update. 
 2. Activating an achievement and then making changes to it changes it's active status display from Yes to No even though it is still active. 
 3. After committing a change and then fetching latest or reloading the rom the changes made are no longer visible. 
