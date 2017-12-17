@@ -150,6 +150,6 @@ It does not necessarily have to be level/Room ID. There are other ways to approa
 ## A delta for a specific value changing to another specific value
 Such as 2f to ff
 
-Mem 0x123 = Value 0xff (10)
-Delta 0x123 = Value 0x2f (10)
+Mem 0x123 = Value 0xff (10)  
+Delta 0x123 = Value 0x2f (10)  
 PauseIf Mem 0x123 = Delta 0x123
