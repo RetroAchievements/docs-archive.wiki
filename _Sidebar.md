@@ -9,6 +9,7 @@
 - [Users Code of Conduct](Users-Code-of-Conduct)
 - [FAQ](FAQ)
 - [Downloads](Downloads)
+- [Site Change Log](Site-Change-Log)
 
 
 ## Developer docs
