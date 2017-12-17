@@ -6,12 +6,14 @@
 #### General Changes 
 1. Game Titles with special characters such as `~` or `[` no long appear at the start of the entry database but at the end.
  
-**Rich Presence:** 
+**Rich Presence:**
+
 1. Parse Rich Presence has been changed into Rich Presence monitor. This will actively display rich presence 
 2. The Rich Presence Monitor also supports much more unicode 
 3. Rich presence is displayed every 2 minutes instead of every 10. 
 
 **Linking:** 
+
 1. Only Developers and Admin are allowed to link ROMs to game entries. This is to prevent unsupported ROM versions which will cause achievement errors and to prevent some forms of cheating. 
 
 #### Developer Changes 
@@ -42,7 +44,8 @@
 
 #### Developer Changes 
 
-**Memory Inspector:** 
+**Memory Inspector:**
+
 1. You can now scroll with your mouse-wheel in the memory viewport. 
 2. The memory viewer cursor no longer defaults to line 5, instead you are allowed to move it within a current viewport freely. 
 When you move past the top or bottom the view will scroll up or down and keep the cursor position on the top most or bottom most line. 
@@ -56,12 +59,14 @@ When you move past the top or bottom the view will scroll up or down and keep th
 10. Memory Search Range has been added allowing for Custom Range System RAM and Game RAM. 
 11. Searching for hex values in Given Value is allowed with the prefix 0x. 
 
-**Achievement Editor:** 
+**Achievement Editor:**
+
 1. "Clone selected" achievement has been replaced with "Copy" and "Paste" buttons. 
 You are now able to copy and paste multiple selected requirements within an achievement, to an alt group or to another achievement! 
 2. "Delete Selected" will now delete ALL selected achievements instead of just one at a time.(edited) 
 
-**Rich Presence:** 
+**Rich Presence:**
+
 1. No longer displays "Unknown". It just leaves a blank non-space. Devs this means you don't need to sweat as much about about those knowing every value state of an address in RPS. 
 2. If someone is playing a set without achievement or a Rich Presence script it the Rich Presence will say "Playing [game name]".
 
@@ -89,8 +94,7 @@ Time stamps on user, game pages and in many places now show the year.
 
 ### Site Update
 1. Password Reset is fixed and working.
-Now if you forget your password you can have a password reset link emailed to you. 
-- http://retroachievements.org/resetPassword.php
+Now if you forget your password you can have a password reset link emailed to you: [http://retroachievements.org/resetPassword.php](http://retroachievements.org/resetPassword.php)
 
 
 ## 6-October-2017
