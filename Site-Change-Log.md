@@ -27,10 +27,10 @@ Time stamps on user, game pages and in many places now show the year.
 
 
 ## Emulators Update [version 0.067] - 1 December 2017
-**For RANes, RAGens, RAVBA, and RASnes9x**
+*For RANes, RAGens, RAVBA, and RASnes9x*
 
 ### Developer Changes 
-__Memory Inspector:__ 
+**Memory Inspector:** 
 1. You can now scroll with your mouse-wheel in the memory viewport. 
 2. The memory viewer cursor no longer defaults to line 5, instead you are allowed to move it within a current viewport freely. 
 When you move past the top or bottom the view will scroll up or down and keep the cursor position on the top most or bottom most line. 
@@ -44,39 +44,41 @@ When you move past the top or bottom the view will scroll up or down and keep th
 10. Memory Search Range has been added allowing for Custom Range System RAM and Game RAM. 
 11. Searching for hex values in Given Value is allowed with the prefix 0x. 
 
-__Achievement Editor:__ 
+**Achievement Editor:** 
 1. "Clone selected" achievement has been replaced with "Copy" and "Paste" buttons. 
 You are now able to copy and paste multiple selected requirements within an achievement, to an alt group or to another achievement! 
 2. "Delete Selected" will now delete ALL selected achievements instead of just one at a time.(edited) 
 
-__Rich Presence:__ 
+**Rich Presence:** 
 1. No longer displays "Unknown". It just leaves a blank non-space. Devs this means you don't need to sweat as much about about those knowing every value state of an address in RPS. 
 2. If someone is playing a set without achievement or a Rich Presence script it the Rich Presence will say "Playing [game name]".
 
 ## Emulators Update [version 0.068] - 16 December 2017 
-**For RANes, RAGens, RAVBA, and RASnes9x**   
+*For RANes, RAGens, RAVBA, and RASnes9x*   
 ### General Changes 
-1. Game Titles with special characters such as ~ or [ no long appear at the start of the entry database but at the end. 
-__Rich Presence:__ 
+1. Game Titles with special characters such as ~ or [ no long appear at the start of the entry database but at the end.
+ 
+**Rich Presence:** 
 1. Parse Rich Presence has been changed into Rich Presence monitor. This will actively display rich presence 
 2. The Rich Presence Monitor also supports much more unicode 
 3. Rich presence is displayed every 2 minutes instead of every 10. 
-__Linking:__ 
+
+**Linking:** 
 1. Only Developers and Admin are allowed to link ROMs to game entries. This is to prevent unsupported ROM versions which will cause achievement errors and to prevent some forms of cheating. 
 
 ### Developer Changes 
-__Achievement Sets Window:__ 
+**Achievement Sets Window:** 
 1. Button layout reworked and compressed 
 2. Activate All has been added to Local Achievements 
 3. Buttons removed: Vote Up, Vote Down, Goto Web page, Close 
-> __Renames:__ 
+> Renames: 
 1. Fetch Latest ⇒ Refresh from Server 
 2. Reset Achieved Status, Activate ⇒ Activate Selected 
 3. Save Local ⇒ Save All Local 
 4. Achievement Processing Active? ⇒ Processing Active 
 5. Achievements found ⇒ Num Achievements Found 
 6. In local Commit Selected ⇒ Promote to Unofficial 
-> __Bugs Fixes:__ 
+> Bugs Fixes: 
 1. Changing the points value of an achievement even after it's been updated the points value in the Achievements window does not update. 
 2. Activating an achievement and then making changes to it changes it's active status display from Yes to No even though it is still active. 
 3. After committing a change and then fetching latest or reloading the rom the changes made are no longer visible. 
