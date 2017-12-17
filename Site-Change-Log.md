@@ -15,7 +15,7 @@ Now if you forget your password you can have a password reset link emailed to yo
 Time stamps on user, game pages and in many places now show the year. 
 
 ## Emulators Update [version 0.066] - 7 November 2017 
-**For RANes, RAGens, RAVBA, and RASnes9x** 
+*For RANes, RAGens, RAVBA, and RASnes9x* 
 ### General Changes 
 - More anti-cheat measures were included. 
 - Soft IPS patching is removed in the listed emulators. Caused some incompatibilities. 
