@@ -1,7 +1,9 @@
-## 16-Dec-2017: Emulators Update [v0.068]
+## 16-December-2017
+
+### Emulators Update [v0.068]
 *For RANes, RAGens, RAVBA, and RASnes9x*   
 
-### General Changes 
+#### General Changes 
 1. Game Titles with special characters such as `~` or `[` no long appear at the start of the entry database but at the end.
  
 **Rich Presence:** 
@@ -12,14 +14,14 @@
 **Linking:** 
 1. Only Developers and Admin are allowed to link ROMs to game entries. This is to prevent unsupported ROM versions which will cause achievement errors and to prevent some forms of cheating. 
 
-### Developer Changes 
+#### Developer Changes 
 
-#### Achievement Sets Window:
+##### Achievement Sets Window:
 1. Button layout reworked and compressed 
 2. Activate All has been added to Local Achievements 
 3. Buttons removed: Vote Up, Vote Down, Goto Web page, Close 
 
-##### Renames: 
+###### Renames: 
 1. Fetch Latest ⇒ Refresh from Server 
 2. Reset Achieved Status, Activate ⇒ Activate Selected 
 3. Save Local ⇒ Save All Local 
@@ -27,16 +29,18 @@
 5. Achievements found ⇒ Num Achievements Found 
 6. In local Commit Selected ⇒ Promote to Unofficial 
 
-##### Bugs Fixes: 
+###### Bugs Fixes: 
 1. Changing the points value of an achievement even after it's been updated the points value in the Achievements window does not update. 
 2. Activating an achievement and then making changes to it changes it's active status display from Yes to No even though it is still active. 
 3. After committing a change and then fetching latest or reloading the rom the changes made are no longer visible. 
 4. Other "under the hood" bug fixes.
 
-## 1-Dec-2017: Emulators Update [v0.067]
+## 1-December-2017
+
+### Emulators Update [v0.067]
 *For RANes, RAGens, RAVBA, and RASnes9x*
 
-### Developer Changes 
+#### Developer Changes 
 
 **Memory Inspector:** 
 1. You can now scroll with your mouse-wheel in the memory viewport. 
@@ -62,7 +66,7 @@ You are now able to copy and paste multiple selected requirements within an achi
 2. If someone is playing a set without achievement or a Rich Presence script it the Rich Presence will say "Playing [game name]".
 
 
-## 7-Nov-2017
+## 7-November-2017
 
 ### Site Update
 Time stamps on user, game pages and in many places now show the year. 
@@ -70,24 +74,28 @@ Time stamps on user, game pages and in many places now show the year.
 ### Emulators Update [v0.066] 
 *For RANes, RAGens, RAVBA, and RASnes9x* 
 
-### General Changes 
+#### General Changes 
 - More anti-cheat measures were included. 
 - Soft IPS patching is removed in the listed emulators. Caused some incompatibilities. 
 - Issue with leaderboards popping twice is resolved. 
 
-### Developer Changes 
+#### Developer Changes 
 - Achievement Editor window is slightly extended. 
 - Scroll bar retains position when editing longer achievements. 
 - Issue with uploading broken badges is fixed. 
 
 
-## 30-Oct-2017: Site Update
+## 30-October-2017
+
+### Site Update
 1. Password Reset is fixed and working.
 Now if you forget your password you can have a password reset link emailed to you. 
 - http://retroachievements.org/resetPassword.php
 
 
-## 6-Oct-2017: Site Update
+## 6-October-2017
+
+### Site Update
 
 **Started the log**
 
