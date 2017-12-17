@@ -67,18 +67,21 @@ You are now able to copy and paste multiple selected requirements within an achi
 1. Only Developers and Admin are allowed to link ROMs to game entries. This is to prevent unsupported ROM versions which will cause achievement errors and to prevent some forms of cheating. 
 
 ### Developer Changes 
-**Achievement Sets Window:** 
+
+#### Achievement Sets Window:
 1. Button layout reworked and compressed 
 2. Activate All has been added to Local Achievements 
 3. Buttons removed: Vote Up, Vote Down, Goto Web page, Close 
-> Renames: 
+
+##### Renames: 
 1. Fetch Latest ⇒ Refresh from Server 
 2. Reset Achieved Status, Activate ⇒ Activate Selected 
 3. Save Local ⇒ Save All Local 
 4. Achievement Processing Active? ⇒ Processing Active 
 5. Achievements found ⇒ Num Achievements Found 
 6. In local Commit Selected ⇒ Promote to Unofficial 
-> Bugs Fixes: 
+
+##### Bugs Fixes: 
 1. Changing the points value of an achievement even after it's been updated the points value in the Achievements window does not update. 
 2. Activating an achievement and then making changes to it changes it's active status display from Yes to No even though it is still active. 
 3. After committing a change and then fetching latest or reloading the rom the changes made are no longer visible. 
