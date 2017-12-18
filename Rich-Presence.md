@@ -131,7 +131,7 @@ To specify what size of address you are are checking there are various character
 
 A 16bit address is default and has no character designation. At 0x10 the address is two bytes and 16 bits.   
 An 8bit address's character is h (or H). At 0xh10 the address is one byte and 8 bits. `xxxx xxxx`  
-A upper4 address's character is u (or U). At 0xu10 the address is one nibble and 4 bits. `xxxx 0000`  
+An upper4 address's character is u (or U). At 0xu10 the address is one nibble and 4 bits. `xxxx 0000`  
 A lower4 address's character is l (or L). At 0xl10 the address is one nibble and 4 bits. `0000 xxxx`  
 A bit0 address's character is m (or M). At 0xm10 the address is one bit, the lowest bit: `0000 000x`  
 A bit1 address's character is n (or N). At 0xn10 the address is one bit, the second bit: `0000 00x0`  
@@ -156,7 +156,7 @@ A 32bit address's character is x (or X). At 0xx10 the address is four bytes and 
 - Lookups must be case specific with their corresponding @ in the display and not contain spaces after the lookup is defined.
 
 ## Tips and Tricks
--
+- Marta add some tips
 
 ### Value Properties
 When using lookup and format objects `@object()` it's possible to combine and perform calculations. This can be used to correctly display a score, in game time, etc. or make more advanced lookups.
@@ -169,13 +169,15 @@ This means use the Lookup or Format `Score`, and give it the sum of:
 - 0x29 times 1000, ADD  
 - 0x26 times 100000  
 
-`_` adds the addresses together.  
-Or you can add a static value `0x28_v10`. This adds 10 to your total, as in whatever the value of `0x28` + 10 will be displayed. You can also subtract `0x28_v-10.`  
-If you'd like to subtract an address you need to multiply the address by -1. `0x29*-1`. `0x29` is now negative.  
-If you'd like to perform division you'll need to multiply by a decimal.  `0x26*.5`. `0x26` will output 1/2 of the value at `0x26`.  
-And you can string everything together: `0x28*10_0x29*-1_0x26*.625_v-10`.
+- `_` adds the addresses together.  
+- Or you can add a static value `0x28_v10`. This adds 10 to your total, as in whatever the value of `0x28` + 10 will be displayed. You can also subtract `0x28_v-10.`  
+- If you'd like to subtract an address you need to multiply the address by -1. `0x29*-1`. `0x29` is now negative.  
+- If you'd like to perform division you'll need to multiply by a decimal.  `0x26*.5`. `0x26` will output 1/2 of the value at `0x26`.  
+- And you can string everything together: `0x28*10_0x29*-1_0x26*.625_v-10`.
+- You can also add addresses together to give you lookups based on the sums of various addresses. This is used in the example in @Star. It's looking up sum the 6 lowest bits of the address 0xh79f. The way this address works is that so long as there is a value there Mario is invincible star mario and it counts down from hex value 0x23 (35 decimal) to 0. 23 in binary is 0010 0011 meaning the max sum of these bits could 5 during 0001 1111 when the count down reaches hex value 0x1f (31 decimal).
 
 ## Unicode Standards
 ▌▌=Paused  
 🔁=Loop number  
 🚶=Lives. Other symbols that represent the game clearly are also suitable.
+💞=Continues  
