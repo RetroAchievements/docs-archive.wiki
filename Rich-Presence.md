@@ -2,7 +2,7 @@
 
 Rich Presence **(RP)** is brief overview of what active players are currently doing in their game. To have RP in a game you need a Rich Presence Script **(RPS)** which is created by Developers. The Script check the player's game memory and as programmed reports the values of certain addresses with definitions assigned by the Developer such as which stage the player is on, how many lives they have, if the game is paused, what game mode they are playing, what the player has accomplished, etc. This information is reported back to the website. **Every game published needs at least a basic RPS.**
 
-![Example of RP in action](https://i.imgur.com/tSX82Rn.png)
+![Example of RP in action](https://i.imgur.com/E5097sz.png)  
 Example of RP in action
 
 To see the RP live in a game click on the RetroAchievements menu in your emulator and then click on Rich Presence Monitor. A small window will show you your active RP. (Good for debugging)
@@ -164,18 +164,18 @@ When using lookup and format objects `@object()` it's possible to combine and pe
 **Example**
 `@Score(0x28*10_0x29*1000_0x26*100000) points` 
 
-This means use the Lookup or Format `Score`, and give it the sum of: 
-- 0x28 times 10, ADD 
-- 0x29 times 1000, ADD 
-- 0x26 times 100000 
+This means use the Lookup or Format `Score`, and give it the sum of:  
+- 0x28 times 10, ADD  
+- 0x29 times 1000, ADD  
+- 0x26 times 100000  
 
-`_` adds the addresses together.
-Or you can add a static value `0x28_v10`. This adds 10 to your total, as in whatever the value of 0x28 + 10 will be displayed. You can also subtract `0x28_v-10.`
-If you'd like to subtract an address you need to multiply the address by -1. `0x29*-1`. `0x29 is now negative.
-If you'd like to perform division you'll need to multiply by a decimal.  `0x26*.5`. `0x26` will output 1/2 of the value at `0x26`.
+`_` adds the addresses together.  
+Or you can add a static value `0x28_v10`. This adds 10 to your total, as in whatever the value of 0x28 + 10 will be displayed. You can also subtract `0x28_v-10.`  
+If you'd like to subtract an address you need to multiply the address by -1. `0x29*-1`. `0x29 is now negative.  
+If you'd like to perform division you'll need to multiply by a decimal.  `0x26*.5`. `0x26` will output 1/2 of the value at `0x26`.  
 And you can string everything together: `0x28*10_0x29*-1_0x26*.625_v-10`.
 
 ## Unicode Standards
-▌▌=Paused
-🔁=Loop number
+▌▌=Paused  
+🔁=Loop number  
 🚶=Lives. Other symbols that represent the game clearly are also suitable.
