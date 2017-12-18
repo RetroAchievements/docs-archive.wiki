@@ -1,49 +1,77 @@
 ## Introduction
 
-Rich Presence is very brief overview of what the player is currently doing in their game, a short summary containing the level, mode and other information about where the player is and what have they accomplished. 
+Rich Presence **(RP)** is brief overview of what active players are currently doing in their game. To have RP in a game you need a Rich Presence Script **(RPS)** which is created by Developers. The Script check the player's game memory and as programmed reports the values of certain addresses with definitions assigned by the Developer such as which stage the player is on, how many lives they have, if the game is paused, what game mode they are playing, what the player has accomplished, etc. This information is reported back to the website. **Every game published needs at least a basic RPS.**
 
-Every time a game is launched, it fetches the achievements in a 'patch' file for the ROM which details all the achievements and memory addresses (and leaderboards) that can be watched for. It will also request a **Rich Presence script** for the currently loaded ROM. The emulator will report back to the website every 120 seconds. Similarly, every 120 seconds or so, the 'active players' box on the frontpage will refresh, detailing the last known activity of all online players. If there isn't a rich presence script given, the text will be 'earning achievements' if playing a game with achievements, 'playing [game]' if playing a game without achievements, or 'developing achievements' if the memory dialog is open and visible. 
+![Example of RP in action](https://i.imgur.com/tSX82Rn.png)
+Example of RP in action
 
-The Rich Presence scripts for each game can be found under the development section on each game's page: 
+To see the RP live in a game click on the RetroAchievements menu in your emulator and then click on Rich Presence Monitor. A small window will show you your active RP. (Good for debugging)
 
-![Dev click](https://i.imgur.com/hkkpvhr.png)
+![Rich Presence Monitor](https://i.imgur.com/XkCZoLG.png)
 
-![RP shown](https://i.imgur.com/pkLpIjU.png)
+The best way to understand Rich Presence is to look at various examples in game, look at the addresses used and look at how the text is displayed in the Rich Presence Monitor and on site.
+
+### How Does it work?
+
+Every time a game is launched, it fetches the achievements in a 'patch' file for the ROM which details all the achievements and memory addresses (and leaderboards) that can be watched for. It will also request a Rich Presence Script for the currently loaded ROM. The emulator will report back to the website every 120 seconds. Similarly, every 120 seconds or so, the 'active players' box on the frontpage will refresh, detailing the last known activity of all active players. If there isn't a rich presence script given, the text will be 'earning achievements' if playing a game with achievements, 'playing [game]' if playing a game without achievements, or 'developing achievements' if the memory dialog is open and visible. 
+
+The RPS for each game can be found under the development section on each game's page: 
+
+![Dev click](https://i.imgur.com/sqxOjyL.png)
+
+![RP shown](https://i.imgur.com/e7qoaNx.png)
  
-## Example
+## Example (Super Mario Bros.)
 
 ```
-Lookup:LevelName
-0x0000=Green Hill Zone Act 1
-0x0001=Green Hill Zone Act 2
-0x0002=Green Hill Zone Act 3
-0x0100=Labyrinth Zone Act 1
-0x0101=Labyrinth Zone Act 2
-0x0102=Labyrinth Zone Act 3
-0x0200=Marble Zone Act 1
-0x0201=Marble Zone Act 2
-0x0202=Marble Zone Act 3
-0x0300=Star Light Zone Act 1
-0x0301=Star Light Zone Act 2
-0x0302=Star Light Zone Act 3
-0x0400=Spring Yard Zone Act 1
-0x0401=Spring Yard Zone Act 2
-0x0402=Spring Yard Zone Act 3
-0x0500=Scrap Brain Zone Act 1
-0x0501=Scrap Brain Zone Act 2
-0x0103=Scrap Brain Zone Act 3
-0x0502=Final Zone
-
-Format:Score
+Format:Digit
 FormatType=VALUE
 
-Format:Lives
-FormatType=VALUE
+Lookup:Mode
+0=[Demo] 
+2=[World Complete] 
+
+Lookup:Paused
+0x81=▌▌ 
+0x80=▌▌ 
+1=▌▌ 
+
+Lookup:Star
+5=🌟 
+4=🌟 
+3=🌟 
+2=🌟 
+1=🌟 
+
+Lookup:Powerup
+0=Small
+1=Super
+2=Fire
+
+Lookup:Swimming
+1= swimming
+
+Lookup:Status
+0= [Loading]
+1= taking a vine warp
+2= entering a warp pipe
+3= entering a warp pipe
+4= 🚩
+5= [Stage Complete]
+6= [Game Over]
+7= [Entering Area]
+9= growing
+0xA= shrinking
+0xB= 💀
+0xC= powering up
+
+Lookup:Quest
+0x0=1st
+0x1=2nd
 
 Display:
-@LevelName(0xfe10), @Score(0xfe28*10_0xfe29*1000_0xfe26*100000) points, @Lives(0xhfe13) lives
+@Mode(0xh770)@Paused(0xh776)@Star(0xM79f_0xN79f_0xo79f_0xP79f_0xQ79f_0xR79f)@Powerup(0xh0756) Mario in @Digit(0xh75f_v1)-@Digit(0xh75c_v1)@Swimming(0xh704)@Status(0xhe), 🚶:@Digit(0xh75a_v1), @Quest(0xh7fc) Quest
 ```
-
 It breaks down into a series of Lookup objects, Format objects and one Display object. 
 
 ## Lookups 
@@ -55,7 +83,6 @@ Value1=Text When This Value
 Value2=Text When Another Value
 ...
 ``` 
-
 We give the Lookup a value, consisting of a series of memory addresses and modifiers. More about this later. 
 
 ## Format 
@@ -76,24 +103,79 @@ Begin with `Format:`, then the name of the format type. On the next line, give `
 
 ## Display
 
-Finally, display will be a string that gets shown in the 'Active Players' box on the front page. It refers to the previously defined Lookup and Format objects using a single '@'. It then specifies a name for the lookup or format (case sensitive!), and immediately after, in brackets, a series of memory values specifying what to send to that lookup or format object. I.e. 
+Display will be a string that gets shown in the 'Active Players' box on the front page. It refers to the previously defined Lookup and Format objects using a single '@'. It then specifies a name for the lookup or format (case sensitive!), and immediately after, in brackets, a series of memory values specifying what to send to that lookup or format object.
 
-`@LevelName(0xfe10)` 
+`@Powerup(0xh756)` 
 
-This means use the Lookup or Format that's called `LevelName`, and give it whatever value is in 0xfe10. 
+This means use the Lookup or Format that's called `Powerup`, and give it whatever value is in 0xh756. 
 
-`@Score(0xfe28*10_0xfe29*1000_0xfe26*100000) points` 
+### Example Lookup Breakdown
+`@Mode(0xh770)` - Lookup for the address that shows if the game is in demo mode or a world has been completed.
+`@Paused(0xh776)` - Lookup for the address that shows if the game is paused (3 values are used, two of them are for pausing and unpausing)
+`@Star(0xM79f_0xN79f_0xo79f_0xP79f_0xQ79f_0xR79f)` - Lookup for the address of if Mario has Star invincibility. More on this later.
+`@Powerup(0xh756)` - Lookup for the address that show if Mairo is Small, big or has fire power.
+`Mario in` - Static text to string lookup and format objects together
+`@Digit(0xh75f_v1)` - `Digit` is a format object defined as a value. The address 0xh75f is the World minus 1 (because it it 0 based, as in it starts counting at 0). `_v1` Means + value 1. `_v+1` is also correct.
+`-` - More static text to split World and Level. as in the hypen in World 1-1.
+`@Digit(0xh75c_v1)` - Another use of the `Digit` format object. This time It's looking up the stage. World 1-X.
+@Swimming(0xh704) - Lookup for the address that shows if the player is swimming.
+@Status(0xhe) - Lookup for the address that shows Mario's status, such as going through pipes.
+`, 🚶:` - More static text. 🚶 is a symbol for lives
+`@Digit(0xh75a_v1)` - Third use of the `Digit` format object. This time it's checking the player lives address. 
+`, ` - Static text
+`@Quest(0xh7fc)` A lookup to see if the player is in normal or on the 2nd quest, hardmode.
+` Quest` - Static Text
 
-This means use the Lookup or Format `Score`, and give it the sum of: 
-- 0xfe28 times 10, ADD 
-- 0xfe29 times 1000, ADD 
-- 0xfe26 times 100000 
+### Address size
+To specify what size of address you are are checking there are various characters used. (capitalization is ignored)
 
-This is similar formatting to the leaderboards formatting.
+A 16bit address is default and has no character designation. At 0x10 the address is two bytes and 16 bits. 
+An 8bit address's character is h (or H). At 0xh10 the address is one byte and 8 bits. `xxxx xxxx`
+A upper4 address's character is u (or U). At 0xu10 the address is one nibble and 4 bits. `xxxx 0000`
+A lower4 address's character is l (or L). At 0xl10 the address is one nibble and 4 bits. `0000 xxxx`
+A bit0 address's character is m (or M). At 0xm10 the address is one bit, the lowest bit: `0000 000x`
+A bit1 address's character is n (or N). At 0xn10 the address is one bit, the second bit: `0000 00x0`
+A bit2 address's character is o (or O). At 0xn10 the address is one bit, the third bit: `0000 0x00`
+A bit3 address's character is p (or P). At 0xp10 the address is one bit, the fourth bit: `0000 x000`
+A bit4 address's character is q (or Q). At 0xq10 the address is one bit, the fifth bit: `000x 0000`
+A bit5 address's character is r (or R). At 0xr10 the address is one bit, the sixth bit: `00x0 0000`
+A bit6 address's character is s (or S). At 0xs10 the address is one bit, the seventh bit: `0x00 0000`
+A bit7 address's character is t (or T). At 0xt10 the address is one bit, the top bit: `0x00 0000`
+A 32bit address's character is x (or X). At 0xx10 the address is four bytes and 32 bits.
 
 ## Limits
-
 - 2500 character limit for script
 - 100 character limit for what is displayed
 - Unicode characters are allowed
-- Using & in text will cut off the script before the &
+- Using `&` in text will cut off the script after the `&`
+- Using the character `+` Will not display
+
+## Syntax Details
+- The RPS ignores trailing 0s in hex address lookups and values 0x00001 == 0x1, 0xh0000245 == 0xh245, 0x0a == 0xa
+- Lookup values are Decimal by default and hex if you place the prefix of 0x. This mean 1 == 0x1, 2 == 0x2, 9 == 0x9, 10 == 0xa, 100 == 0x64, etc.
+- Lookups must be case specific with their corresponding @ in the display and not contain spaces after the lookup is defined.
+
+## Tips and Tricks
+-
+
+### Value Properties
+When using lookup and format objects `@object()` it's possible to combine and perform calculations. This can be used to correctly display a score, in game time, etc. or make more advanced lookups.
+
+**Example**
+`@Score(0x28*10_0x29*1000_0x26*100000) points` 
+
+This means use the Lookup or Format `Score`, and give it the sum of: 
+- 0x28 times 10, ADD 
+- 0x29 times 1000, ADD 
+- 0x26 times 100000 
+
+`_` adds the addresses together.
+Or you can add a static value `0x28_v10`. This adds 10 to your total, as in whatever the value of 0x28 + 10 will be displayed. You can also subtract `0x28_v-10.`
+If you'd like to subtract an address you need to multiply the address by -1. `0x29*-1`. `0x29 is now negative.
+If you'd like to perform division you'll need to multiply by a decimal.  `0x26*.5`. `0x26` will output 1/2 of the value at `0x26`.
+And you can string everything together: `0x28*10_0x29*-1_0x26*.625_v-10`.
+
+## Unicode Standards
+▌▌=Paused
+🔁=Loop number
+🚶=Lives. Other symbols that represent the game clearly are also suitable.
