@@ -194,8 +194,14 @@ This means use the Lookup or Format `Score`, and give it the sum of:
 - And you can string everything together: `0x28*10_0x29*-1_0x26*.625_v-10`.
 - You can also add addresses together to give you lookups based on the sums of various addresses. This is used in the example in @Star. It's looking up sum the 6 lowest bits of the address 0xh79f. The way this address works is that so long as there is a value there Mario is invincible star mario and it counts down from hex value 0x23 (35 decimal) to 0. 23 in binary is 0010 0011 meaning the max sum of these bits could 5 during 0001 1111 when the count down reaches hex value 0x1f (31 decimal).
 
-## Unicode Standards
+## Unicode Standard Symbols
 ▌▌=Paused  
 🔁=Loop number  
-🚶=Lives. Other symbols that represent the game clearly are also suitable.  
+🚶=Lives. Other symbols that represent the game clearly are also suitable. 🐰=in a Bugs bunny Game, 🐵=in a Donkey Kong Country game, ✈=In a jet plane game,  
 💞=Continues  
+💯=Points  
+⏰=In Game Time/Game Clock  
+🔑=Keys  
+💣=Bombs
+☰=Menu  
+ ❤️ or ❤=In a game with hearts (e.g. Zelda)   
