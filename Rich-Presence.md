@@ -205,3 +205,4 @@ This means use the Lookup or Format `Score`, and give it the sum of:
 💣=Bombs
 ☰=Menu  
  ❤️ or ❤=In a game with hearts (e.g. Zelda)   
+💰= Money
