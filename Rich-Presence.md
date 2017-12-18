@@ -110,21 +110,21 @@ Display will be a string that gets shown in the 'Active Players' box on the fron
 This means use the Lookup or Format that's called `Powerup`, and give it whatever value is in 0xh756. 
 
 ### Example Lookup Breakdown
-`@Mode(0xh770)` - Lookup for the address that shows if the game is in demo mode or a world has been completed.
-`@Paused(0xh776)` - Lookup for the address that shows if the game is paused (3 values are used, two of them are for pausing and unpausing)
-`@Star(0xM79f_0xN79f_0xo79f_0xP79f_0xQ79f_0xR79f)` - Lookup for the address of if Mario has Star invincibility. More on this later.
-`@Powerup(0xh756)` - Lookup for the address that show if Mairo is Small, big or has fire power.
-`Mario in` - Static text to string lookup and format objects together
-`@Digit(0xh75f_v1)` - `Digit` is a format object defined as a value. The address 0xh75f is the World minus 1 (because it it 0 based, as in it starts counting at 0). `_v1` Means + value 1. `_v+1` is also correct.
-`-` - More static text to split World and Level. as in the hypen in World 1-1.
-`@Digit(0xh75c_v1)` - Another use of the `Digit` format object. This time It's looking up the stage. World 1-X.
-@Swimming(0xh704) - Lookup for the address that shows if the player is swimming.
-@Status(0xhe) - Lookup for the address that shows Mario's status, such as going through pipes.
-`, 🚶:` - More static text. 🚶 is a symbol for lives
-`@Digit(0xh75a_v1)` - Third use of the `Digit` format object. This time it's checking the player lives address. 
-`, ` - Static text
-`@Quest(0xh7fc)` A lookup to see if the player is in normal or on the 2nd quest, hardmode.
-` Quest` - Static Text
+`@Mode(0xh770)` - Lookup for the address that shows if the game is in demo mode or a world has been completed.  
+`@Paused(0xh776)` - Lookup for the address that shows if the game is paused (3 values are used, two of them are for pausing and unpausing).  
+`@Star(0xM79f_0xN79f_0xo79f_0xP79f_0xQ79f_0xR79f)` - Lookup for the address of if Mario has Star invincibility. More on this later.  
+`@Powerup(0xh756)` - Lookup for the address that show if Mairo is Small, big or has fire power.  
+`Mario in` - Static text to string lookup and format objects together.  
+`@Digit(0xh75f_v1)` - `Digit` is a format object defined as a value. The address 0xh75f is the World minus 1 (because it it 0 based, as in it starts counting at 0). `_v1` Means + value 1. `_v+1` is also correct.  
+`-` - More static text to split World and Level. as in the hypen in World 1-1.  
+`@Digit(0xh75c_v1)` - Another use of the `Digit` format object. This time It's looking up the stage. World 1-X.  
+@Swimming(0xh704) - Lookup for the address that shows if the player is swimming.  
+@Status(0xhe) - Lookup for the address that shows Mario's status, such as going through pipes.  
+`, 🚶:` - More static text. 🚶 is a symbol for lives.  
+`@Digit(0xh75a_v1)` - Third use of the `Digit` format object. This time it's checking the player lives address.  
+`, ` - Static text.  
+`@Quest(0xh7fc)` A lookup to see if the player is in normal or on the 2nd quest, hardmode.  
+` Quest` - Static Text.  
 
 ### Address size
 To specify what size of address you are are checking there are various characters used. (capitalization is ignored)
