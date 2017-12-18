@@ -129,30 +129,30 @@ This means use the Lookup or Format that's called `Powerup`, and give it whateve
 ### Address size
 To specify what size of address you are are checking there are various characters used. (capitalization is ignored)
 
-A 16bit address is default and has no character designation. At 0x10 the address is two bytes and 16 bits. 
-An 8bit address's character is h (or H). At 0xh10 the address is one byte and 8 bits. `xxxx xxxx`
-A upper4 address's character is u (or U). At 0xu10 the address is one nibble and 4 bits. `xxxx 0000`
-A lower4 address's character is l (or L). At 0xl10 the address is one nibble and 4 bits. `0000 xxxx`
-A bit0 address's character is m (or M). At 0xm10 the address is one bit, the lowest bit: `0000 000x`
-A bit1 address's character is n (or N). At 0xn10 the address is one bit, the second bit: `0000 00x0`
-A bit2 address's character is o (or O). At 0xn10 the address is one bit, the third bit: `0000 0x00`
-A bit3 address's character is p (or P). At 0xp10 the address is one bit, the fourth bit: `0000 x000`
-A bit4 address's character is q (or Q). At 0xq10 the address is one bit, the fifth bit: `000x 0000`
-A bit5 address's character is r (or R). At 0xr10 the address is one bit, the sixth bit: `00x0 0000`
-A bit6 address's character is s (or S). At 0xs10 the address is one bit, the seventh bit: `0x00 0000`
-A bit7 address's character is t (or T). At 0xt10 the address is one bit, the top bit: `0x00 0000`
+A 16bit address is default and has no character designation. At 0x10 the address is two bytes and 16 bits.   
+An 8bit address's character is h (or H). At 0xh10 the address is one byte and 8 bits. `xxxx xxxx`  
+A upper4 address's character is u (or U). At 0xu10 the address is one nibble and 4 bits. `xxxx 0000`  
+A lower4 address's character is l (or L). At 0xl10 the address is one nibble and 4 bits. `0000 xxxx`  
+A bit0 address's character is m (or M). At 0xm10 the address is one bit, the lowest bit: `0000 000x`  
+A bit1 address's character is n (or N). At 0xn10 the address is one bit, the second bit: `0000 00x0`  
+A bit2 address's character is o (or O). At 0xn10 the address is one bit, the third bit: `0000 0x00`  
+A bit3 address's character is p (or P). At 0xp10 the address is one bit, the fourth bit: `0000 x000`  
+A bit4 address's character is q (or Q). At 0xq10 the address is one bit, the fifth bit: `000x 0000`  
+A bit5 address's character is r (or R). At 0xr10 the address is one bit, the sixth bit: `00x0 0000`  
+A bit6 address's character is s (or S). At 0xs10 the address is one bit, the seventh bit: `0x00 0000`  
+A bit7 address's character is t (or T). At 0xt10 the address is one bit, the top bit: `0x00 0000`  
 A 32bit address's character is x (or X). At 0xx10 the address is four bytes and 32 bits.
 
 ## Limits
-- 2500 character limit for script
-- 100 character limit for what is displayed
-- Unicode characters are allowed
-- Using `&` in text will cut off the script after the `&`
-- Using the character `+` Will not display
+- 2500 character limit for script  
+- 100 character limit for what is displayed  
+- Unicode characters are allowed  
+- Using `&` in text will cut off the script after the `&`  
+- Using the character `+` Will not display  
 
 ## Syntax Details
 - The RPS ignores trailing 0s in hex address lookups and values 0x00001 == 0x1, 0xh0000245 == 0xh245, 0x0a == 0xa
-- Lookup values are Decimal by default and hex if you place the prefix of 0x. This mean 1 == 0x1, 2 == 0x2, 9 == 0x9, 10 == 0xa, 100 == 0x64, etc.
+- Lookup values are Decimal by default and hex if you place the prefix of 0x. This mean 1 == 0x1, 2 == 0x2, 9 == 0x9, 10 == 0xa, 100 == 0x64, etc.  
 - Lookups must be case specific with their corresponding @ in the display and not contain spaces after the lookup is defined.
 
 ## Tips and Tricks
@@ -170,8 +170,8 @@ This means use the Lookup or Format `Score`, and give it the sum of:
 - 0x26 times 100000  
 
 `_` adds the addresses together.  
-Or you can add a static value `0x28_v10`. This adds 10 to your total, as in whatever the value of 0x28 + 10 will be displayed. You can also subtract `0x28_v-10.`  
-If you'd like to subtract an address you need to multiply the address by -1. `0x29*-1`. `0x29 is now negative.  
+Or you can add a static value `0x28_v10`. This adds 10 to your total, as in whatever the value of `0x28` + 10 will be displayed. You can also subtract `0x28_v-10.`  
+If you'd like to subtract an address you need to multiply the address by -1. `0x29*-1`. `0x29` is now negative.  
 If you'd like to perform division you'll need to multiply by a decimal.  `0x26*.5`. `0x26` will output 1/2 of the value at `0x26`.  
 And you can string everything together: `0x28*10_0x29*-1_0x26*.625_v-10`.
 
