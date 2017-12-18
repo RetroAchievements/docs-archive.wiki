@@ -143,6 +143,18 @@ A bit6 address's character is s (or S). At 0xs10 the address is one bit, the sev
 A bit7 address's character is t (or T). At 0xt10 the address is one bit, the top bit: `0x00 0000`  
 A 32bit address's character is x (or X). At 0xx10 the address is four bytes and 32 bits.
 
+![at a glance](https://i.imgur.com/vPDk2CT.png)  
+At a glance
+
+## Binary Coded Decimal (BCD)
+BCD is when the values are store in an address from as 0-9 (one digit) or 0-99 (two digits). Keep in most often values are stored in hexidecimal, but sometime games will store them in this way and here's the best way to handle these addresses in your display.
+
+For value objects you can use the BCD prefix, as in `b0x1`.
+A BCD address is assumed to be 8bit, h is unnecessary but also won't cause problems. Other character prefixes work? (untested).
+When you use the b prefix and the address is stored as a BCD your out put for an address that is 10 will be 10 instead of 16 (which is 10 in hex).
+
+This is most commonly used for score and time, but often other types of display values.
+
 ## Limits
 - 2500 character limit for script  
 - 100 character limit for what is displayed  
