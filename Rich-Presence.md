@@ -174,6 +174,7 @@ This is most commonly used for score and time, but often other types of display 
 - Unicode characters don't always "take up less space" they often take up to four system characters.
 - If you do not define your lookups they will be left blank (no space). This is only true for NES, SNES, Gen, RAVBA. N64, Meka and Lynx will leave the word "Unknown" each time you don't define a lookup.
 - You only need one value format object. You can reference it with multiple addresses. (is this always true?)
+- Putting spaces in your lookups sometimes before or after can allow you to hide certain lookups when they are not needed, like how `@Pause`, `@Star`, `@Swimming`, and @Mode do. 
 
 ### Value Properties
 When using lookup and format objects `@object()` it's possible to combine and perform calculations. This can be used to correctly display a score, in game time, etc. or make more advanced lookups.
