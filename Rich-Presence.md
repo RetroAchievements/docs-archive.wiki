@@ -165,10 +165,15 @@ This is most commonly used for score and time, but often other types of display 
 ## Syntax Details
 - The RPS ignores trailing 0s in hex address lookups and values 0x00001 == 0x1, 0xh0000245 == 0xh245, 0x0a == 0xa
 - Lookup values are Decimal by default and hex if you place the prefix of 0x. This mean 1 == 0x1, 2 == 0x2, 9 == 0x9, 10 == 0xa, 100 == 0x64, etc.  
-- Lookups must be case specific with their corresponding @ in the display and not contain spaces after the lookup is defined.
+
 
 ## Tips and Tricks
-- Marta add some tips
+- Lookups must be case specific with their corresponding @ in the display and not contain spaces after the lookup is defined.
+- Lookup names can be as short as a single character if you need to squeeze in a few extra characters.
+- Turning all your values from hex into decimal will take up less characters.
+- Unicode characters don't always "take up less space" they often take up to four system characters.
+- If you do not define your lookups they will be left blank (no space). This is only true for NES, SNES, Gen, RAVBA. N64, Meka and Lynx will leave the word "Unknown" each time you don't define a lookup.
+- You only need one value format object. You can reference it with multiple addresses. (is this always true?)
 
 ### Value Properties
 When using lookup and format objects `@object()` it's possible to combine and perform calculations. This can be used to correctly display a score, in game time, etc. or make more advanced lookups.
@@ -191,5 +196,5 @@ This means use the Lookup or Format `Score`, and give it the sum of:
 ## Unicode Standards
 ▌▌=Paused  
 🔁=Loop number  
-🚶=Lives. Other symbols that represent the game clearly are also suitable.
+🚶=Lives. Other symbols that represent the game clearly are also suitable.  
 💞=Continues  
