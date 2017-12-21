@@ -11,7 +11,7 @@ A `Delta` value is the previous frame's value.
 
 Examples of how it can be used:
 - Detect if the level has been increased: `level > delta level`. It means "current level  is greater than the previous frame's level".
-- Detect damage: `health < delta health`. It means "current health is smaller than the previous frame's health"
+- Detect damage: `health < delta health`. It means "current health is smaller than the previous frame's health". Or you can just make the previous frame's value a requirement. `health delta = 1` means "the previous frame's value for health must be 1 when the achievement pops up."
 
 You can see how it works in the [Real Examples page](Real-Examples).
 
@@ -71,8 +71,6 @@ Will add the current hit count to the next condition. The total hit value will b
 
 In this example, conditions #1 and #2 will have their values (`5` and `3` respectively) added until they reach condition #3. At that point, the value contained in the `Memory` field will be `5 + 3 + 20`, and it's new value will be `28`. Condition #3 will now be *true* and read as:
 `28 > 20`
-
-- `Delta` is the previous frame's value. You can do `ResetIf health < delta health` and that would mean `ResetIf health is smaller than the previous frame's health` (AKA the player lost health). Or you can just make the previous frame's value a requirement. `health delta = 1` means "the previous frame's value for health must be 1 when the achievement pops up."
 
 ## Groups
 
