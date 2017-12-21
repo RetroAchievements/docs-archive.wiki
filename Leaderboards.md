@@ -29,6 +29,25 @@ If a **Cancel** (**CAN**) condition is true, then it will cancel all progress to
 
 Finally, the **Value** (**VAL**) is a special case, and will be taken from memory using the formula stated in the memory box.
 
+## Address Format
+
+The memory addresses for STA/CAN/SUB/VAL have the following format:
+
+location/size | prefix (the letters can be in lower case) | example
+:------------:|:-----------------------------------------:|:---------:
+bit0          | `0xM`  | `0xM01234`
+bit1          | `0xN`  | `0xN01234`
+bit2          | `0xO`  | `0xO01234`
+bit3          | `0xP`  | `0xP01234`
+bit4          | `0xQ`  | `0xQ01234`
+bit5          | `0xR`  | `0xR01234`
+bit6          | `0xS`  | `0xS01234`
+bit7          | `0xT`  | `0xT01234`
+Lower4        | `0xL`  | `0xL01234`
+Upper4        | `0xU`  | `0xU01234`
+8bit          | `0xH`  | `0xH01234`
+16bit         | `0x`   | `0x01234`
+32bit         | `0xX`  | `0xX01234`
 
 ## Example
 
