@@ -31,6 +31,8 @@ http://www.d.umn.edu/~bold0070/projects/game_genie_codes/javascript_game_genie_e
 
 - http://www.marcrobledo.com/RomPatcher.js/ - An online ROM patcher utility.
 
+- https://gregstoll.dyndns.org/~gregstoll/floattohex/ - Floating point to decimal converter
+
 - http://jsonviewer.stack.hu/ - Excellent for viewing raw achievements
 
 Turns this:  
