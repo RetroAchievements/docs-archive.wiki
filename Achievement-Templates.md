@@ -148,7 +148,7 @@ Even if the player loads a savestate and goes to the required level they will no
 It does not necessarily have to be level/Room ID. There are other ways to approach this problem, for example a unique Mem/Val that only occurs on collection. Etc.
 
 
-## A delta for a specific value changing to another specific value
+## A delta for a specific value changing to another specific value ten times
 Such as 2f to ff
 
 Mem 0x123 = Value 0xff (10)  
