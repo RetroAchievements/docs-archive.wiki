@@ -78,7 +78,7 @@ ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
  2 |          | 0xLEVEL  | =   | Value | N+1     |
  3 |          | 0xLEVEL  | >   | Delta | 0xLEVEL |
  4 | ResetIf  | 0xLEVEL  | =   | Value | TITLE   |
- 5 |          | 0xSCREEN | =   | Value |LVL_INTRO| (1)
+ 5 |          | 0xSCREEN | =   | Value |LVL_N_INTRO| (1)
  6 | ResetIf  | 0xLIFE   | <   | Delta | 0xLIFE  |
 
 **Conditions**
