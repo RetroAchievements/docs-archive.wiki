@@ -150,9 +150,9 @@ Even if the player loads a savestate and goes to the required level they will no
 It does not necessarily have to be level/Room ID. There are other ways to approach this problem, for example a unique Mem/Val that only occurs on collection. Etc.
 
 
-## A delta for a specific value changing to another specific value ten times
+## Check for a specific value changing to another specific value ten times
 
-In this example we want to detect a value changing from `2f` to `ff` ten times
+In this example we want to detect a value changing from `2f` to `ff` ten times:
 
 ID | Special? | Type | Memory   | Cmp | Type  | Mem/Val      | Hits
 ---|----------|------|----------|-----|-------|--------------|-----
