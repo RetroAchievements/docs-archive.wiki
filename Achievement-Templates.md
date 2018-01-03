@@ -78,13 +78,15 @@ ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
  2 |          | 0xLEVEL  | =   | Value | N+1     |
  3 |          | 0xLEVEL  | >   | Delta | 0xLEVEL |
  4 | ResetIf  | 0xLEVEL  | =   | Value | TITLE   |
- 5 | ResetIf  | 0xLIFE   | <   | Delta | 0xLIFE  |
+ 5 |          | 0xSCREEN | =   | Value | 0xLVL_INTRO | (1)
+ 6 | ResetIf  | 0xLIFE   | <   | Delta | 0xLIFE  |
 
 **Conditions**
 
 Conditions 1-4 are the same as [Finish Level N](#finish-level-n) template.
 
-5. reset hit count if life decreased
+5. a checkpoint to represent the point from where the player is suposed to start the chalenge of not losing a life. If the game has a level intro screen, it can be a good checkpoint.
+6. reset hit count if life decreased.
 
 
 
@@ -149,11 +151,15 @@ It does not necessarily have to be level/Room ID. There are other ways to approa
 
 
 ## A delta for a specific value changing to another specific value ten times
-Such as 2f to ff
 
-Mem 0x123 = Value 0xff (10)  
-Delta 0x123 = Value 0x2f (10)  
-PauseIf Mem 0x123 = Delta 0x123
+In this example we want to detect a value changing from `2f` to `ff` ten times
+
+ID | Special? | Type | Memory   | Cmp | Type  | Mem/Val      | Hits
+---|----------|------|----------|-----|-------|--------------|-----
+ 1 |          | Mem  | 0xADDRESS| =   | Value | 0xff         | (10)
+ 2 |          | Delta| 0xADDRESS| =   | Value | 0x2f         | (10)
+ 3 | PauseIf  | Mem  | 0xADDRESS| =   | Delta | 0xADDRESS    |
+
 
 ## Concept For Not allowing worn mask in Majora's Mask in 3 certain zones and collecting and depositing all eggs
 
