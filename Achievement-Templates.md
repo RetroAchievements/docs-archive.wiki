@@ -60,12 +60,14 @@ ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
  3 |          | 0xLEVEL  | >   | Delta | 0xLEVEL |
  4 | ResetIf  | 0xLEVEL  | =   | Value | TITLE   |
  5 |          | 0xTIME   | >=  | Value | T       |
+ 6 | ResetIf  | 0xTIME   | <   | Value | T       |
 
 **Conditions**
 
 Conditions 1-4 are the same as [Finish Level N](#finish-level-n) template.
 
-5. time is greater than `T`
+5. time is greater than `T`.
+6. reset the hit counter if the timer reaches a value lesser than `T`.
 
 **Keep in mind that besides knowing how the time behaves in game you also need to research how it behaves in memory.**
 
