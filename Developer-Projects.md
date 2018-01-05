@@ -1,49 +1,25 @@
-This page will be out of date quickly and is intended to be a snapshot. Current as of 3 December 2017
+## Entries that have been re-linked or checked by Developers
+
+**[Dev Checked and Relinked MD5s list](https://docs.google.com/spreadsheets/d/1urXanGTrRjTltt8MXUygaf8w719O3PoZMXXf_Al8oVc/edit?usp=sharing)**
+
+Recently game linking has been restricted to developers only. (Something many of us have been requesting for some time.) This creates new solutions, problems and responsibilities for all of us developers.
+
+What needs to happen over time is that every entry is checked that is only has supported ROMs linked to it. Many entries have unsupported ROMs and Trainers linked to them which cause bugs and allow for cheating.
+
+This Shared document linked is how we will keep track of the entries that have been reviewed by a developer, unlinked and then relinked with the correctly entries, when necessary.
+
 
 ## Battery Save/Code Protection
 The goal is implement protections so that no one can unlock groups of achievements from a save file or by using passwords.
 A list of games that need save protection:  
 **[Open gSheet master list](https://docs.google.com/spreadsheets/d/1mPRtmQAPuvvxWY0FO9BmP8Hy65Tv3l5_Cok1egD1zQM/edit?usp=sharing)**
 
-**Current Documented list of games that need protection:**  
-A Link to the Past  
-Super Mario 74  
-Castlevania Cotm?  
-Castlevania AoS  
-Pokemon Red/Blue/Yellow  
-Pokemon (General)  
-Mario Kart Super Circuit?  
-yoshis island  
-donkey kong country 2  
-Pokemon Pinball 1+R/S  
-F-Zero GP Legend/Climax  
-Zelda:LTTP - Four Swords (GBA)  
-Urban Champion (might have been hacked instead, needs testing  
-Final Fantasy V (J2E)  
-Harvest Moon  
-Diddy Kong Racing  
-Pokemon Silver  
-Metroid  
-Super Mario RPG  
-Final Fantasy III  
-Zelda 2: The Adventure of Link  
-Dragon Ball Z: Legacy of Goku  
-Wonder Boy in Monster World  
-Final Fantasy Mystic Quest  
-Picross NP Vol. 1  
-Picross NP Vol. 2  
-Mario no Super Picross  
-Mario Party Advance  
-Metroid Fusion  
-Golden Sun: The Lost Age  
-Kirby and the Amazing Mirror  
-
-Compiled by the Dev community  
-
 
 ## Outstanding Ticket Project
 The goal is to properly resolve all tickets in time and then keep outstanding ticket at a low count.  
 **[Ticket Project forum topic](http://retroachievements.org/viewtopic.php?t=5195&c=28352)**
+
+Below is a snapshot. Current as of 3 December 2017
 
 **From this topic:**  
 **15 Top Games with most outstanding (open) tickets:**  
