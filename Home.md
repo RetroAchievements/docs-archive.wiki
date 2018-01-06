@@ -9,15 +9,11 @@ Newcomers, please start with the [FAQ](FAQ).
 
 We encourage all community members to join our [Discord chat server](https://discord.gg/TdfC3r7), we use this for most communication.
 
-To access the wiki of this documentation project so you are able to make additions and changes this click on this image in the top right of the screen or here:
-
-[![Link to wiki](https://i.imgur.com/nJ3q6k6.png)](https://github.com/RetroAchievements/docs/wiki/)
+You can help to improve these docs editing/creating the pages at [RetroAchievements wiki](https://github.com/RetroAchievements/docs/wiki).
 
 ## Developer docs
 
 A brief description of each Achievement developer page you'll see here.
-
-You can help to improve these docs editing/creating the pages at [RetroAchievements wiki](https://github.com/RetroAchievements/docs/wiki).
 
 1. [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer): it's for the very first contact with cheevos development tools (Memory Inspector and other Achievements dialogs). **IF YOU ARE A COMPLETE NEWBIE, START HERE!**
 
