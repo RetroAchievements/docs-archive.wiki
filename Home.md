@@ -9,6 +9,10 @@ Newcomers, please start with the [FAQ](FAQ).
 
 We encourage all community members to join our [Discord chat server](https://discord.gg/TdfC3r7), we use this for most communication.
 
+To make additions and changes to documentation project click on this image in the top right of the screen or here:
+
+[![Link to wiki](https://i.imgur.com/nJ3q6k6.png)](https://github.com/RetroAchievements/docs/wiki/)
+
 ## Developer docs
 
 A brief description of each Achievement developer page you'll see here.
