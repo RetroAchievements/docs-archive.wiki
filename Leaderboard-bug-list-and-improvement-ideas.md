@@ -1,6 +1,6 @@
 ## Bugs
 
-- Leaderboards only show the top 5 during the popup submit results, not your position (if you're not in the top 5). Show the player rank.
+- Leaderboards only show the top 5 during the popup submit results, not your position (if you're not in the top 5). Show the player rank seems to be the right thing to do.
 - Cancel only takes action on the first condition, everything else is ignored.
 - Fix leaderboard order bug, the order specified by the dev is ignored instead displaying order of creation.
 - Submission dates are not updating when an improved score is submitted. (The rank is updating)
