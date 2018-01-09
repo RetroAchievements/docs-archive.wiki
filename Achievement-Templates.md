@@ -24,10 +24,10 @@ ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
 
 **Conditions**
 
-1. On level `N` at least one time
-2. Currently at level `N+1`
-3. The level has been increased
-4. Reset the hit counter when back to title screen
+- 1: On level `N` at least one time
+- 2: Currently at level `N+1`
+- 3: The level has been increased
+- 4: Reset the hit counter when back to title screen
 
 The value **0xTITLE** means "at game's title screen". You need to `ResetIf` going to the title screen to avoid the awarding at a wrong time.
 
@@ -59,13 +59,13 @@ ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
  2 |          | 0xLEVEL  | =   | Value | N+1     |
  3 |          | 0xLEVEL  | >   | Delta | 0xLEVEL |
  4 | ResetIf  | 0xLEVEL  | =   | Value | TITLE   |
- 5 | ResetIf  | 0xTIME   | <   | Value | T       |
+ 5 |          | 0xTIME   | >=  | Value | T       |
 
 **Conditions**
 
 Conditions 1-4 are the same as [Finish Level N](#finish-level-n) template.
 
-5. reset the hit counter if the timer reaches a value lesser than `T`.
+- 5: timer is greater than `T`.
 
 **Keep in mind that besides knowing how the time behaves in game you also need to research how it behaves in memory.**
 
@@ -85,8 +85,8 @@ ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
 
 Conditions 1-4 are the same as [Finish Level N](#finish-level-n) template.
 
-5. a checkpoint to represent the point from where the player is suposed to start the chalenge of not losing a life. If the game has a level intro screen, it can be a good checkpoint.
-6. reset hit count if life decreased.
+- 5: a checkpoint to represent the point from where the player is suposed to start the chalenge of not losing a life. If the game has a level intro screen, it can be a good checkpoint.
+- 6: reset hit count if life decreased.
 
 
 
@@ -104,7 +104,7 @@ ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
 
 Conditions 1-4 are the same as [Finish Level N](#finish-level-n) template.
 
-5. the player have the item
+- 5: the player have the item
 
 
 
@@ -122,10 +122,10 @@ ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
 
 Conditions 1-4 are the same as [Finish Level N](#finish-level-n) template.
 
-5. reset hit count if the weapon was used
+- 5: reset hit count if the weapon was used
 
 
-## Battery Save Protected Collect Item
+## Collect an Item in a specific Level
 
 Here's a way to check if an item is collected in the level/room ID it is supposed to be collected. It avoids awarding an "get item X" by loading a savestate where player already has the item.
 
@@ -138,9 +138,9 @@ ID | Special? | Memory   | Cmp | Type  | Mem/Val      | Hits
 
 **Conditions**
 
-1. Do not have the item while on the collect level, the hit is a checkpoint so 1&2 can both be true at once.
-2. Have the item
-3. Reset hit counter if in a level different than the one where the item must be obtained
+- 1: Do not have the item while on the collect level, the hit is a checkpoint so 1&2 can both be true at once.
+- 2: Have the item
+- 3: Reset hit counter if in a level different than the one where the item must be obtained
 
 
 Conditions 1 and 3 together mean "arrived the level/Room ID without the item".
