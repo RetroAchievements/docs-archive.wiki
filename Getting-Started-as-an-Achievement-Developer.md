@@ -59,7 +59,7 @@ Each time you perform 3 then 4, the number of possibilities or 'candidates' will
 
 When you've found an address you're happy with, you can write a short note for what it is and hit **Save Note**, this will store it on database, and will be automatically restored next time you load up the memory viewer for this game, wherever you are! Note that after clicking 'Save Note', the note will be automatically stored on the database, and shared so all developers will share access to these memory notes. They will all be downloaded afresh when you load a ROM. If you try to overwrite a note, it will check with you first before submitting.
 
-You can find more useful [Memory Digging Tips here](../Tips-and-Tricks#memory-digging-tips).
+You can find more useful [Memory Digging Tips here](Tips-and-Tricks#memory-digging-tips).
 
 ## Achievement Sets
 
@@ -100,7 +100,7 @@ Next we will change these values to the following:
 
 With that set, we don't have any more conditions to add, so we return to the **Achievements Dialog**. To be safe, we should save our progress by hitting **Save Local**! This saves everything to file locally to ensure that we won't lose any progress.
 
-- **Note**: usually achievements have more than one requirement to avoid it triggering in a wrong time (i.e. playing demo mode). In this example we are using only one requirement just to simplify the explanation. See more [Achievement Creation Tips here](../Tips-and-Tricks#achivement-creation-tips).
+- **Note**: usually achievements have more than one requirement to avoid it triggering in a wrong time (i.e. playing demo mode). In this example we are using only one requirement just to simplify the explanation. See more [Achievement Creation Tips here](Tips-and-Tricks#achivement-creation-tips).
 
 ## Testing the Achievement
 
