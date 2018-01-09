@@ -71,11 +71,23 @@ If you are a Linux user, you can use this tool to check if your ROM is OK for Re
 Hardcore mode is an additional feature to separate out the good gamers from the great gamers: Hardcore mode disables **all** savestate ability in the emulator: you would not be able to save and reload at any time. You would have to complete the game and get the achievements first time, just like it were on the original console. In reward for this, you will earn both the standard and the hardcore achievement, in effect earning double points! A regular game worth 400 points, is now worth 800 if you complete it fully on hardcore! For example: if you complete the game fully for 400 points, you then have the opportunity to earn another 400 on hardcore.
 
 
-## This achievement didn't trigger!
+## This achievement didn't trigger! (or triggered at a wrong time)
 
-We have a new feature built-in to the emulators now that will allow you to report broken achievements that occur at the wrong time, or not at all. Veteran developer Jackolantern explains how to use it in this video:
+There's a feature built-in to the emulators that allows you to report broken achievements that occur at the wrong time, or not at all. Go to the RetroAchievements -> Report Broken Achievements.
 
-[https://www.youtube.com/watch?v=TTHbm700Y-Y](https://www.youtube.com/watch?v=TTHbm700Y-Y)
+See this example:
+
+![how to report](https://media.giphy.com/media/xUA7aZDdbSvB0hctpe/giphy.gif).
+
+There's also a detailed video explaining how to use it: [https://www.youtube.com/watch?v=TTHbm700Y-Y](https://www.youtube.com/watch?v=TTHbm700Y-Y)
+
+Add details of the state of your game, when it triggered/didn't trigger, what game mode, where you were when it happened/didn't happen, if you had reset the game recently, anything else you think may be relevant to the achievement. This is necessary for our system so the devs know where there is a problem.
+
+If you have an evidence of completion you can also contact an admin and the achievement can be manually awarded to you. Make proof and post in the `#help-me` in [Discord](https://discord.gg/TdfC3r7) the tag @admin. Or send a PM (personal message) to an admin level user.
+
+**Qualified proof:** Screenshots that show that one is playing in hardcore and have completed the achievment. **Video of such (even better)**. Examples of achievements you've earned that supersede this achievment, e.g. You got the achievment for 10k points but the one for 5k points didn't trigger.
+
+Here's a [perfect example of ideal proof provided by gr1nya](https://youtu.be/uqD-GTkZbLo).
 
 
 ## I want to make achievements!
@@ -98,20 +110,3 @@ Anything that modifies the normal console gameplay experience **with the allowed
 
 Right Here:
 [http://retroachievements.org/resetPassword.php](http://retroachievements.org/resetPassword.php)
-
-## What do I do when I completed the achievement but didn't get the popup or points?
-In simple, make a ticket and show evidence of completion, contact an admin and it can be manually awarded to you.
-
-**Explained:**
-1. Please make reports for the achievment(s) not working. In the emulator, go to the RetroAchievements -> Report Broken Achievements. See this example:
-
-![how to report](https://media.giphy.com/media/xUA7aZDdbSvB0hctpe/giphy.gif).  
-This is necessary for our system so that the devs know where there is a problem.
-
-2. In the ticket report add as many details of the state of your game when it triggered/didn't trigger, what game mode, where you were when it happened/didn't happen, if you had reset the game recently, anything else you think may be relevant to the achievement, to help the dev who will work on this.
-
-3. Make proof and post in the `#help-me` in [Discord](https://discord.gg/TdfC3r7) the tag @admin. Or send a PM (personal message) to an admin level user.
-
-**Qualified proof:** Screenshots that show that one is playing in hardcore and have completed the achievment. **Video of such (even better)**. Examples of achievements you've earned that supersede this achievment, e.g. You got the achievment for 10k points but the one for 5k points didn't trigger.
-
-Here's a [perfect example of ideal proof provided by gr1nya](https://youtu.be/uqD-GTkZbLo).
