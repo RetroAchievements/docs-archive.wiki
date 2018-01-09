@@ -14,9 +14,10 @@ include:
 Examples of unacceptable behavior by participants include:
 
 * Post links to download sites where others could download illegal ROMs.
-* Cheating: Anything that modifies the normal console gameplay
-  experience with the allowed exception of fast forward. Accounts that are proven to
-  be cheating must fully reset its progress or will be banned.
+* Cheating: All cheats are disallowed unless it's specified in the achievement's
+  description or comments in the achievement's page. Even ingame cheats, those that
+  already exists on the original console, are considered cheating if not specified.
+  Accounts that are proven to be cheating will be setted to ["Untracked"](Site-Change-Log#22-december-2017).
 * Attempting to intentionally disrupt the stability of the community: Inciting witch-hunts,  
   bandwagoning, or "site drama", where such arguments and disagreements should be handled
   in private.
