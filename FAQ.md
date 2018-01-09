@@ -104,7 +104,9 @@ White points are secondary based on how hard an achievement is. Explained [here 
 
 ## What's considered cheating (for hardcore)? What if I find evidence of a cheater?
 
-Anything that modifies the normal console gameplay experience **with the allowed exception of fast forward**. We live by an honor code most of all. If you find an evidence of a cheater, send the evidence to an active admin member.
+All cheats are disallowed unless it's specified in the achievement's description or comments in the achievement's page. Even ingame cheats, those that already exists on the original console, are considered cheating if not specified.
+
+We live by an honor code most of all. If you find an evidence of a cheater, send the evidence to an active admin member.
 
 ## How do I reset my password?
 
