@@ -29,11 +29,11 @@ Links should follow this syntax
 ```
 If it is a link to another wiki page it should be a relative path:
 ```
-[First Installation](First-Installation)
+[Tips and Tricks](Tips-and-Tricks)
 ```
 NOT
 ```
-[First Installation](https://github.com/retropie/retropie-setup/wiki/First-Installation)
+[Tips and Tricks](https://github.com/RetroAchievements/docs/wiki/Tips-and-Tricks)
 ```
 
 
