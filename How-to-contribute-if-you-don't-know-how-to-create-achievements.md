@@ -1,0 +1,34 @@
+Even if you don't know how to create achievements there are many ways to contribute with the RetroAchievements community. Here are some examples.
+
+## Suggest cool achievements/challenges
+
+If you know a game very well, you probably can have some cool ideas of challenges for the game. Post your ideas on the forum topic related to the game
+
+
+## Report broken achievements
+
+If an achievement triggered at a wrong time or didn't trigger at all, please report it.
+
+Another important situation that needs to be reported is a cheevo triggering by using some kind of cheat in the game (e.g. stage select code), or by loading a saved game.
+
+To report a broken cheevo go to RetroAchievements -> Report Broken Achievements, this feature is only available on official emulators (not on RetroArch).
+
+See this example:
+
+![how to report](https://media.giphy.com/media/xUA7aZDdbSvB0hctpe/giphy.gif).
+
+Add details of the state of your game, when it triggered/didn't trigger, what game mode, where you were when it happened/didn't happen, if you had reset the game recently, anything else you think may be relevant to the achievement. This is necessary for our system so the devs know where there is a problem.
+
+## Make badges for the achievements
+
+If you like to play with graphics you can create some art for the achievements badges or icons for the games. Using the screenshot feature from the emulator itself can help with this, and then you can edit to make something cool.
+
+You can see more info about it on the [Badge and Icon Creation page](Badge-and-Icon-Creation).
+
+## Participate in community events.
+
+[ADD TEXT]
+
+## Feedback is always welcome
+
+Give feedback in the forums about what you like or dislike about the achievements sets. Be specific and leave details.

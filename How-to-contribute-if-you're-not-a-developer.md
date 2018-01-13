@@ -1,5 +1,0 @@
-- Suggest cool achievements for the games you know very well.
-- Make some badges for the achievements if you like to play with graphics.
-- Participate in community events.
-- Give feedback in the forums about what you like or dislike about sets with. Be specific and leave details.
-- Report achievements when you find bugs. Report achievements that triggered early or from loading a save.
