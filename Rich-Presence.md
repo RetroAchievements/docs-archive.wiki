@@ -2,8 +2,10 @@
 
 Rich Presence **(RP)** is brief overview of what active players are currently doing in their game. To have RP in a game you need a Rich Presence Script **(RPS)** which is created by Developers. The Script check the player's game memory and as programmed reports the values of certain addresses with definitions assigned by the Developer such as which stage the player is on, how many lives they have, if the game is paused, what game mode they are playing, what the player has accomplished, etc. This information is reported back to the website. **Every game published needs at least a basic RPS.**
 
+**Example of RP in action:**
+
 ![Example of RP in action](https://i.imgur.com/E5097sz.png)  
-Example of RP in action
+
 
 To see the RP live in a game click on the RetroAchievements menu in your emulator and then click on Rich Presence Monitor. A small window will show you your active RP. (Good for debugging)
 
@@ -110,43 +112,62 @@ Display will be a string that gets shown in the 'Active Players' box on the fron
 This means use the Lookup or Format that's called `Powerup`, and give it whatever value is in 0xh756. 
 
 ### Example Lookup Breakdown
-`@Mode(0xh770)` - Lookup for the address that shows if the game is in demo mode or a world has been completed.  
-`@Paused(0xh776)` - Lookup for the address that shows if the game is paused (3 values are used, two of them are for pausing and unpausing).  
-`@Star(0xM79f_0xN79f_0xo79f_0xP79f_0xQ79f_0xR79f)` - Lookup for the address of if Mario has Star invincibility. More on this later.  
-`@Powerup(0xh756)` - Lookup for the address that show if Mairo is Small, big or has fire power.  
-`Mario in` - Static text to string lookup and format objects together.  
-`@Digit(0xh75f_v1)` - `Digit` is a format object defined as a value. The address 0xh75f is the World minus 1 (because it it 0 based, as in it starts counting at 0). `_v1` Means + value 1. `_v+1` is also correct.  
-`-` - More static text to split World and Level. as in the hypen in World 1-1.  
-`@Digit(0xh75c_v1)` - Another use of the `Digit` format object. This time It's looking up the stage. World 1-X.  
-@Swimming(0xh704) - Lookup for the address that shows if the player is swimming.  
-@Status(0xhe) - Lookup for the address that shows Mario's status, such as going through pipes.  
-`, 🚶:` - More static text. 🚶 is a symbol for lives.  
-`@Digit(0xh75a_v1)` - Third use of the `Digit` format object. This time it's checking the player lives address.  
-`, ` - Static text.  
-`@Quest(0xh7fc)` A lookup to see if the player is in normal or on the 2nd quest, hardmode.  
-` Quest` - Static Text.  
+
+- `@Mode(0xh770)` - Lookup for the address that shows if the game is in demo mode or a world has been completed.  
+- `@Paused(0xh776)` - Lookup for the address that shows if the game is paused (3 values are used, two of them are for pausing and unpausing).  
+- `@Star(0xM79f_0xN79f_0xo79f_0xP79f_0xQ79f_0xR79f)` - Lookup for the address of if Mario has Star invincibility. More on this later.  
+- `@Powerup(0xh756)` - Lookup for the address that show if Mairo is Small, big or has fire power.  
+- `Mario in` - Static text to string lookup and format objects together.  
+- `@Digit(0xh75f_v1)` - `Digit` is a format object defined as a value. The address 0xh75f is the World minus 1 (because it it 0 based, as in it starts counting at 0). `_v1` Means + value 1. `_v+1` is also correct.  
+- `-` - More static text to split World and Level. as in the hypen in World 1-1.  
+- `@Digit(0xh75c_v1)` - Another use of the `Digit` format object. This time It's looking up the stage. World 1-X.  
+- `@Swimming(0xh704)` - Lookup for the address that shows if the player is swimming.  
+- `@Status(0xhe)` - Lookup for the address that shows Mario's status, such as going through pipes.  
+- `, 🚶:` - More static text. 🚶 is a symbol for lives.  
+- `@Digit(0xh75a_v1)` - Third use of the `Digit` format object. This time it's checking the player lives address.  
+- `, ` - Static text.  
+- `@Quest(0xh7fc)` A lookup to see if the player is in normal or on the 2nd quest, hardmode.  
+- ` Quest` - Static Text.  
 
 ### Address size
+
 To specify what size of address you are are checking there are various characters used. (capitalization is ignored)
 
-A 16bit address is default and has no character designation. At 0x10 the address is two bytes and 16 bits.   
-An 8bit address's character is h (or H). At 0xh10 the address is one byte and 8 bits. `xxxx xxxx`  
-An upper4 address's character is u (or U). At 0xu10 the address is one nibble and 4 bits. `xxxx 0000`  
-A lower4 address's character is l (or L). At 0xl10 the address is one nibble and 4 bits. `0000 xxxx`  
-A bit0 address's character is m (or M). At 0xm10 the address is one bit, the lowest bit: `0000 000x`  
-A bit1 address's character is n (or N). At 0xn10 the address is one bit, the second bit: `0000 00x0`  
-A bit2 address's character is o (or O). At 0xn10 the address is one bit, the third bit: `0000 0x00`  
-A bit3 address's character is p (or P). At 0xp10 the address is one bit, the fourth bit: `0000 x000`  
-A bit4 address's character is q (or Q). At 0xq10 the address is one bit, the fifth bit: `000x 0000`  
-A bit5 address's character is r (or R). At 0xr10 the address is one bit, the sixth bit: `00x0 0000`  
-A bit6 address's character is s (or S). At 0xs10 the address is one bit, the seventh bit: `0x00 0000`  
-A bit7 address's character is t (or T). At 0xt10 the address is one bit, the top bit: `0x00 0000`  
-A 32bit address's character is x (or X). At 0xx10 the address is four bytes and 32 bits.
+- A 16bit address is default and has no character designation. At 0x10 the address is two bytes - 16 bits.
+- An 8bit address's character is `h` (or `H`). At 0xh10 the address is one byte - 8 bits. `xxxx xxxx`  
+- An upper4 address's character is `u` (or `U`). At 0xu10 the address is one nibble - 4 bits. `xxxx 0000`  
+- A lower4 address's character is `l` (or `L`). At 0xl10 the address is one nibble - 4 bits. `0000 xxxx`  
+- A bit0 address's character is `m` (or `M`). At 0xm10 the address is one bit, the lowest bit: `0000 000x`  
+- A bit1 address's character is `n` (or `N`). At 0xn10 the address is one bit, the second bit: `0000 00x0`  
+- A bit2 address's character is `o` (or `O`). At 0xn10 the address is one bit, the third bit: `0000 0x00`  
+- A bit3 address's character is `p` (or `P`). At 0xp10 the address is one bit, the fourth bit: `0000 x000`  
+- A bit4 address's character is `q` (or `Q`). At 0xq10 the address is one bit, the fifth bit: `000x 0000`  
+- A bit5 address's character is `r` (or `R`). At 0xr10 the address is one bit, the sixth bit: `00x0 0000`  
+- A bit6 address's character is `s` (or `S`). At 0xs10 the address is one bit, the seventh bit: `0x00 0000`  
+- A bit7 address's character is `t` (or `T`). At 0xt10 the address is one bit, the top bit: `x000 0000`  
+- A 32bit address's character is `x` (or `X`). At 0xx10 the address is four bytes and 32 bits.
 
-![at a glance](https://i.imgur.com/vPDk2CT.png)  
-At a glance
+Summarizing on a table:
+
+location/size | prefix (the letters can be in lower case) | example
+:------------:|:-----------------------------------------:|:---------:
+bit0          | `0xM`  | `0xM01234`
+bit1          | `0xN`  | `0xN01234`
+bit2          | `0xO`  | `0xO01234`
+bit3          | `0xP`  | `0xP01234`
+bit4          | `0xQ`  | `0xQ01234`
+bit5          | `0xR`  | `0xR01234`
+bit6          | `0xS`  | `0xS01234`
+bit7          | `0xT`  | `0xT01234`
+Lower4        | `0xL`  | `0xL01234`
+Upper4        | `0xU`  | `0xU01234`
+8bit          | `0xH`  | `0xH01234`
+16bit         | `0x`   | `0x01234`
+32bit         | `0xX`  | `0xX01234`
+
 
 ## Binary Coded Decimal (BCD)
+
 BCD is when the values are store in an address from as 0-9 (one digit) or 0-99 (two digits). Keep in most often values are stored in hexidecimal, but sometime games will store them in this way and here's the best way to handle these addresses in your display.
 
 For value objects you can use the BCD prefix, as in `b0x1`.
@@ -156,18 +177,22 @@ When you use the b prefix and the address is stored as a BCD your out put for an
 This is most commonly used for score and time, but often other types of display values.
 
 ## Limits
+
 - 2500 character limit for script  
 - 100 character limit for what is displayed  
 - Unicode characters are allowed  
 - Using `&` in text will cut off the script after the `&`  
 - Using the character `+` Will not display  
 
+
 ## Syntax Details
-- The RPS ignores trailing 0s in hex address lookups and values 0x00001 == 0x1, 0xh0000245 == 0xh245, 0x0a == 0xa
-- Lookup values are Decimal by default and hex if you place the prefix of 0x. This mean 1 == 0x1, 2 == 0x2, 9 == 0x9, 10 == 0xa, 100 == 0x64, etc.  
+
+- The RPS ignores trailing 0s in hex address lookups and values `0x00001` == `0x1`, `0xh0000245` == `0xh245`, `0x0a` == `0xa`.
+- Lookup values are Decimal by default and hex if you place the prefix of `0x`. This mean `1` == `0x1`, `2` == `0x2`, `9` == `0x9`, `10` == `0xa`, `100` == `0x64`, etc.  
 
 
 ## Tips and Tricks
+
 - Lookups must be case specific with their corresponding @ in the display and not contain spaces after the lookup is defined.
 - Lookup names can be as short as a single character if you need to squeeze in a few extra characters.
 - Turning all your values from hex into decimal will take up less characters.
@@ -177,6 +202,7 @@ This is most commonly used for score and time, but often other types of display 
 - Putting spaces in your lookups sometimes before or after can allow you to hide certain lookups when they are not needed, like how `@Pause`, `@Star`, `@Swimming`, and @Mode do. 
 
 ### Value Properties
+
 When using lookup and format objects `@object()` it's possible to combine and perform calculations. This can be used to correctly display a score, in game time, etc. or make more advanced lookups.
 
 **Example**
@@ -195,6 +221,7 @@ This means use the Lookup or Format `Score`, and give it the sum of:
 - You can also add addresses together to give you lookups based on the sums of various addresses. This is used in the example in @Star. It's looking up sum the 6 lowest bits of the address 0xh79f. The way this address works is that so long as there is a value there Mario is invincible star mario and it counts down from hex value 0x23 (35 decimal) to 0. 23 in binary is 0010 0011 meaning the max sum of these bits could 5 during 0001 1111 when the count down reaches hex value 0x1f (31 decimal).
 
 ## Unicode Standard Symbols
+
 ▌▌=Paused  
 🔁=Loop number  
 🚶=Lives. Other symbols that represent the game clearly are also suitable. 🐰=in a Bugs bunny Game, 🐵=in a Donkey Kong Country game, ✈=In a jet plane game,  
