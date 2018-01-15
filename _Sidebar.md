@@ -8,6 +8,7 @@
 
 - [Users Code of Conduct](Users-Code-of-Conduct)
 - [FAQ](FAQ)
+- [How to contribute if you are not a developer](How-to-contribute-if-you-are-not-a-developer)
 - [Downloads](Downloads)
 - [Site Change Log](Site-Change-Log)
 
