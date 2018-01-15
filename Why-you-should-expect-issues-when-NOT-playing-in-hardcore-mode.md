@@ -7,7 +7,7 @@ From time to time some users report that an achievement isn't triggering, and wh
 One thing you all have to keep in mind is:
 
 ***
-**When playing with hardcore mode disabled expect to have issues of cheevos not triggering when they are expected to trigger.**
+**If you use the load state feature expect to have issues of cheevos not triggering when they are expected to trigger.**
 ***
 
 Here we'll try to explain for those who don't know the details of achievements development why this kind of issue happen.
