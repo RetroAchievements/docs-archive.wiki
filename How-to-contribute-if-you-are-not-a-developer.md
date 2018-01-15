@@ -1,9 +1,5 @@
 Even if you don't know how to create achievements there are many ways to contribute with the RetroAchievements community. Here are some examples.
 
-## Suggest cool achievements/challenges
-
-If you know a game very well, you probably can have some cool ideas of challenges for the game. Post your ideas on the forum topic related to the game
-
 
 ## Report broken achievements
 
@@ -19,16 +15,24 @@ See this example:
 
 Add details of the state of your game, when it triggered/didn't trigger, what game mode, where you were when it happened/didn't happen, if you had reset the game recently, anything else you think may be relevant to the achievement. This is necessary for our system so the devs know where there is a problem.
 
+
+## Suggest cool achievements/challenges
+
+If you know a game very well, you probably can have some cool ideas of challenges for the game. Post your ideas on the forum topic related to the game
+
+
+## Feedback is always welcome
+
+Give feedback in the forums about what you like or dislike about the achievements sets. Be specific and leave details.
+
+
 ## Make badges for the achievements
 
 If you like to play with graphics you can create some art for the achievements badges or icons for the games. Using the screenshot feature from the emulator itself can help with this, and then you can edit to make something cool.
 
 You can see more info about it on the [Badge and Icon Creation page](Badge-and-Icon-Creation).
 
-## Participate in community events.
 
-[ADD TEXT]
+## Participate in community events
 
-## Feedback is always welcome
-
-Give feedback in the forums about what you like or dislike about the achievements sets. Be specific and leave details.
+Such as Achievement of the Week or other events that happens on [our discord server](https://discord.gg/TdfC3r7).
