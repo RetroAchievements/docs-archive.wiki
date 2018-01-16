@@ -22,7 +22,7 @@ ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
  3 |          | 0xLEVEL  | >   | Delta | 0xLEVEL |
  4 | ResetIf  | 0xLEVEL  | =   | Value | TITLE   |
 
-**Conditions**
+**Requirements**
 
 - 1: On level `N` at least one time
 - 2: Currently at level `N+1`
@@ -61,16 +61,16 @@ ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
  4 | ResetIf  | 0xLEVEL  | =   | Value | TITLE   |
  5 |          | 0xTIME   | >=  | Value | T       |
 
-**Conditions**
+**Requirements**
 
-Conditions 1-4 are the same as [Finish Level N](#finish-level-n) template.
+Requirements 1-4 are the same as [Finish Level N](#finish-level-n) template.
 
 - 5: timer is greater than `T`.
 
 **Keep in mind that besides knowing how the time behaves in game you also need to research how it behaves in memory.**
 
 
-## Finish Level N without Dying
+## Finish Level N without Dying (or getting hit, using a weapon, etc.)
 
 ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
 ---|----------|----------|-----|-------|---------|-----
@@ -81,12 +81,14 @@ ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
  5 |          | 0xSCREEN | =   | Value |LVL_N_INTRO| (1)
  6 | ResetIf  | 0xLIFE   | <   | Delta | 0xLIFE  |
 
-**Conditions**
+**Requirements**
 
-Conditions 1-4 are the same as [Finish Level N](#finish-level-n) template.
+Requirements 1-4 are the same as [Finish Level N](#finish-level-n) template.
 
 - 5: a checkpoint to represent the point from where the player is suposed to start the chalenge of not losing a life. If the game has a level intro screen, it can be a good checkpoint.
 - 6: reset hit count if life decreased.
+
+The requirement 6 can also be used to reset hit count if a weapon was used, damage taken, or anything else that you want the player to NOT do.
 
 
 
@@ -100,29 +102,11 @@ ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
  4 | ResetIf  | 0xLEVEL  | =   | Value | TITLE   |
  5 |          | 0xITEM   | =   | Value | TRUE    |
 
-**Conditions**
+**Requirements**
 
-Conditions 1-4 are the same as [Finish Level N](#finish-level-n) template.
+Requirements 1-4 are the same as [Finish Level N](#finish-level-n) template.
 
 - 5: the player have the item
-
-
-
-## Finish Level N without using Weapon
-
-ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
----|----------|----------|-----|-------|---------|-----
- 1 |          | 0xLEVEL  | =   | Value | N       | (1)
- 2 |          | 0xLEVEL  | =   | Value | N+1     |
- 3 |          | 0xLEVEL  | >   | Delta | 0xLEVEL |
- 4 | ResetIf  | 0xLEVEL  | =   | Value | TITLE   |
- 5 | ResetIf  | 0xWEAPON | =   | Value | TRUE    |
-
-**Conditions**
-
-Conditions 1-4 are the same as [Finish Level N](#finish-level-n) template.
-
-- 5: reset hit count if the weapon was used
 
 
 ## Collect an Item in a specific Level
@@ -136,14 +120,14 @@ ID | Special? | Memory   | Cmp | Type  | Mem/Val      | Hits
  3 | ResetIf  | 0xLEVEL  | !=  | Value | collect level|
 
 
-**Conditions**
+**Requirements**
 
-- 1: Do not have the item while on the collect level, the hit is a checkpoint so 1&2 can both be true at once.
+- 1: Do not have the item when entered the collect level, the hit is a checkpoint so 1&2 can both be true at once.
 - 2: Have the item
 - 3: Reset hit counter if in a level different than the one where the item must be obtained
 
 
-Conditions 1 and 3 together mean "arrived the level/Room ID without the item".
+Requirements 1 and 3 together mean "arrived the level/Room ID without the item".
 
 Even if the player loads a savestate and goes to the required level they will not be able to add hits to condition 1, thus they can't get it except in normal gameplay.  
 
@@ -152,12 +136,12 @@ It does not necessarily have to be level/Room ID. There are other ways to approa
 
 ## Check for a specific value changing to another specific value ten times
 
-In this example we want to detect a value changing from `2f` to `ff` ten times:
+In this example we want to detect a value changing from `V1` to `V2` ten times:
 
 ID | Special? | Type | Memory   | Cmp | Type  | Mem/Val      | Hits
 ---|----------|------|----------|-----|-------|--------------|-----
- 1 |          | Mem  | 0xADDRESS| =   | Value | 0xff         | (10)
- 2 |          | Delta| 0xADDRESS| =   | Value | 0x2f         | (10)
+ 1 |          | Mem  | 0xADDRESS| =   | Value | 0xV1         | (10)
+ 2 |          | Delta| 0xADDRESS| =   | Value | 0xV2         | (10)
  3 | PauseIf  | Mem  | 0xADDRESS| =   | Delta | 0xADDRESS    |
 
 
