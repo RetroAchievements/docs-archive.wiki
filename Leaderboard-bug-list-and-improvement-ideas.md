@@ -13,7 +13,6 @@
 - Always cancel on reset.
 - Add clone leaderboard button.
 - Usurp leaderboard: Change it so when a player matches a score the most recent entry goes on top.
-- Add the ability to adjust result lists, allowing to perform calculation on group of existing records.
 
 ### Math and Syntax
 
