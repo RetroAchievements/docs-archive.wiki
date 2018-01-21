@@ -129,7 +129,8 @@ Either:
 1. Your game doesn't have achievements yet
 2. You have the incorrect ROM. The rom must exactly match our supported ROMs list.
 
-For #2 Either you'll need to find the correct ROM, check the forum page for the game and if there is no checksum listed post a request for it.
+For #2 Either you'll need to find the correct ROM, check the forum page for the game and if there is no checksum listed post a request for it.  
+
 If you'd like to get support for your ROM, post the checksum of your existing rom in the forum and also the exact name you have for it.
 
 ![checksum](https://i.imgur.com/cAKqUHE.png)
