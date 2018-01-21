@@ -122,14 +122,25 @@ Right Here:
 
 ## Why is my game not loading up achievement?
 
-Did you get the message:
-**Could not add new title; Cannot submit new game title, not allowed! Please apply in forums for 'developer' access.**
+Maybe you loaded up your game but you see popup: 
+![no achievements 1](https://i.imgur.com/51ixliY.png)
 
-Either:
-1. Your game doesn't have achievements yet
-2. You have the incorrect ROM. The rom must exactly match our supported ROMs list.
+You check the overlay (typically ESC) and see:
+![no achievements 2](https://i.imgur.com/QaIJrWx.png)
 
-For #2 Either you'll need to find the correct ROM, check the forum page for the game and if there is no checksum listed post a request for it.  
+OR
+
+Maybe you got these messages:
+![new title](https://i.imgur.com/ij9Ch7e.png)
+![cannot add title](https://i.imgur.com/F5Cfott.png)
+
+Either your game doesn't have achievements yet or more likely you have the incorrect ROM.
+
+Just to be sure, search for the game name and check matching results.
+![search](https://i.imgur.com/022JHXX.png)
+It's also good to ask on the front page chat or in [Discord](https://discord.gg/TdfC3r7) if you are unsure.
+
+If your game has achievements but you ROM isn't in our system either you'll need to find the correct ROM or get support for your ROM. Check the forum page for the game and if there is no checksum listed post a request for it.  
 
 If you'd like to get support for your ROM, post the checksum of your existing rom in the forum and also the exact name you have for it.
 
