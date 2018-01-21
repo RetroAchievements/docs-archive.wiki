@@ -135,4 +135,4 @@ If you'd like to get support for your ROM, post the checksum of your existing ro
 
 ![checksum](https://i.imgur.com/cAKqUHE.png)
  
-for more details about checksumming read [here](http://retroachievements.org/viewtopic.php?t=5422&c=27355):
+for more details about checksumming read [here](http://retroachievements.org/viewtopic.php?t=5422&c=27355).
