@@ -123,7 +123,7 @@ Right Here:
 ## Why is my game not loading up achievement?
 
 Did you get the message:
-Could not add new title; Cannot submit new game title, not allowed! Please apply in forums for 'developer' access.
+**Could not add new title; Cannot submit new game title, not allowed! Please apply in forums for 'developer' access.**
 
 Either:
 1. Your game doesn't have achievements yet
