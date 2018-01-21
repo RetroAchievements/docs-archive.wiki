@@ -104,11 +104,34 @@ White points are secondary based on how hard an achievement is. Explained [here 
 
 ## What's considered cheating (for hardcore)? What if I find evidence of a cheater?
 
-All cheats are disallowed unless it's specified in the achievement's description or comments in the achievement's page. Even ingame cheats, those that already exists on the original console, are considered cheating if not specified.
+Exploiting of achievement sets and deliberate alteration or modification of game, emulator, memory, speed (fast-forward allowed) or set. Loading battery saves to get achievements out of place without earning them during normal gameplay.
 
-We live by an honor code most of all. If you find an evidence of a cheater, send the evidence to an active admin member.
+All in-game cheats are disallowed unless it's specified in the achievement's description or comments in the achievement's page.
 
-## How do I reset my password?
+We live by an honor code most of all. If you find an evidence of a cheater, send the evidence to [RAdmin](http://retroachievements.org/User/RAdmin) or email to [RAmodmail@gmail.com](RAmodmail@gmail.com).
+
+## What if I got an achievement I didn't earn?
+Same with not getting it when you should in most cases you'll want to create a ticket report (see above), leaving an explanation of what went wrong. You'll also want to remove these achievements from your account so you can get the satisfaction of truly earning them.
+
+![Reset Achievement](https://i.imgur.com/zI3VD8w.gif)
+
+## How do I reset my password? (If I don't remember my password)
 
 Right Here:
 [http://retroachievements.org/resetPassword.php](http://retroachievements.org/resetPassword.php)
+
+## Why is my game not loading up achievement?
+
+Did you get the message:
+Could not add new title; Cannot submit new game title, not allowed! Please apply in forums for 'developer' access.
+
+Either:
+1. Your game doesn't have achievements yet
+2. You have the incorrect ROM. The rom must exactly match our supported ROMs list.
+
+For #2 Either you'll need to find the correct ROM, check the forum page for the game and if there is no checksum listed post a request for it.
+If you'd like to get support for your ROM, post the checksum of your existing rom in the forum and also the exact name you have for it.
+
+![checksum](https://i.imgur.com/cAKqUHE.png)
+ 
+for more details about checksumming read [here](http://retroachievements.org/viewtopic.php?t=5422&c=27355):
