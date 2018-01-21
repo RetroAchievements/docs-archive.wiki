@@ -12,7 +12,7 @@
 - [Issues when NOT playing in hardcore mode](Issues-when-NOT-playing-in-hardcore-mode)
 - [Downloads](Downloads)
 - [Site Change Log](Site-Change-Log)
-
+- [Why is my game not loading achievement?](https://github.com/RetroAchievements/docs/wiki/Why-is-my-game-not-loading-achievements%3F)
 
 ## Developer docs
 
