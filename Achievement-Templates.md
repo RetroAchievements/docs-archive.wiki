@@ -169,3 +169,35 @@ PauseIf != Zone ID3
 ALT 4
 All eggs turned in 0 hits
 ```
+
+## Conditional Resets
+Conditional resets can be used for many things.
+
+Lets say you want to have a reset if a player enters a certain X and Y zone of a level:
+
+**CORE**  
+
+- The core isn't important in this example. This would be whatever condition(s) you need for your achievement to be true. It can also include normal reset behavior.
+
+**ALT1**
+
+ID | Special? | Type | Memory     | Cmp | Type  | Mem/Val      | Hits
+---|----------|------|------------|-----|-------|--------------|-----
+ 1 | ResetIf  | Mem  | 0xLEVEL    | =   | Value | LEVELID      |
+ 2 | PauseIf  | Mem  | 0xX-COORDS | >   | Value | RESET-X-ZONE |
+ 3 | PauseIf  | Mem  | 0xX-COORDS | <   | Value | RESET-X-ZONE |
+ 4 | PauseIf  | Mem  | 0xY-COORDS | >   | Value | RESET-Y-ZONE |
+ 5 | PauseIf  | Mem  | 0xY-COORDS | <   | Value | RESET-Y-ZONE |
+
+- The reset will only happen if all of the Pauseif conditions are not true.
+- The pause is local to the alt but the reset resets the entire achievement.
+
+**ALT2**
+
+ID | Special? | Type | Memory | Cmp | Type  | Mem/Val | Hits
+---|----------|------|--------|-----|-------|---------|-----
+ 1 |          | VAL  |      1 | =   | Value |       1 |
+
+- Any true condition. (to satisfy alt behavior having an always true alt is needed)
+***
+- You can use multiple conditional resets, each one in their own alt group to have far greater control of reset behavior.
