@@ -1,7 +1,7 @@
 ## Why is my game not loading up achievement?
 
 Maybe you loaded up your game but you see a popup:  
-![no achievements 1](https://i.imgur.com/51ixliY.png)  
+![no achievements 1](https://i.imgur.com/i8LL73y.png)  
 Then you check the overlay (typically ESC) and see:  
 ![no achievements 2](https://i.imgur.com/QaIJrWx.png)
 
