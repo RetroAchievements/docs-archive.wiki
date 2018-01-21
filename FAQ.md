@@ -122,21 +122,21 @@ Right Here:
 
 ## Why is my game not loading up achievement?
 
-Maybe you loaded up your game but you see popup: 
+Maybe you loaded up your game but you see popup:  
 ![no achievements 1](https://i.imgur.com/51ixliY.png)
 
-You check the overlay (typically ESC) and see:
+You check the overlay (typically ESC) and see:  
 ![no achievements 2](https://i.imgur.com/QaIJrWx.png)
 
 OR
 
-Maybe you got these messages:
+Maybe you got these messages:  
 ![new title](https://i.imgur.com/ij9Ch7e.png)
 ![cannot add title](https://i.imgur.com/F5Cfott.png)
 
 Either your game doesn't have achievements yet or more likely you have the incorrect ROM.
 
-Just to be sure, search for the game name and check matching results.
+Just to be sure, search for the game name and check matching results.  
 ![search](https://i.imgur.com/022JHXX.png)
 It's also good to ask on the front page chat or in [Discord](https://discord.gg/TdfC3r7) if you are unsure.
 
