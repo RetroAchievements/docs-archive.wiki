@@ -8,7 +8,7 @@ Then you check the overlay (typically ESC) and see:
 OR
 
 Maybe you got these messages:  
-![new title](https://i.imgur.com/ij9Ch7e.png)
+![new title](https://i.imgur.com/zJOmlXC.png)
 ![cannot add title](https://i.imgur.com/F5Cfott.png)
 
 Either your game doesn't have achievements yet or more likely you have the incorrect ROM.
