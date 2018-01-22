@@ -17,7 +17,7 @@ It's also good to ask on the front page chat or in [Discord](https://discord.gg/
 
 There are very many unique and similar ROMs for every game, for reasons we won't get into right now.
 
-If your game has achievements but you ROM isn't in our system either you'll need to find the correct ROM or get support for your ROM. Check the top post of the forum page (Example: [Super Mario Bros.](http://retroachievements.org/viewtopic.php?t=282&c=2233)). Forum pages for games are found at the bottom of the achievement list on game pages:  
+If your game has achievements but your ROM isn't in our system either you'll need to find the correct ROM or get support for your ROM. Check the top post of the forum page (Example: [Super Mario Bros.](http://retroachievements.org/viewtopic.php?t=282&c=2233)). Forum pages for games are found at the bottom of the achievement list on game pages:  
 ![forum](https://i.imgur.com/5yQTEv3.png)
 
 Also check some of the last posts in the game forum page and the game page wall comments for clues on which ROM you'll need. The correct ROM name and checksum might not be listed yet and you'll need to ask for it. (We're working on it getting them all visibly listed.) If you can't find it, request it in the game's for page or ask for help in [Discord](https://discord.gg/TdfC3r7) or on the site chat on the front page.
