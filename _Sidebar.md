@@ -8,10 +8,10 @@
 
 - [Users Code of Conduct](Users-Code-of-Conduct)
 - [FAQ](FAQ)
-- [How to contribute if you are not a developer](How-to-contribute-if-you-are-not-a-developer)
-- [Issues when NOT playing in hardcore mode](Issues-when-NOT-playing-in-hardcore-mode)
 - [Downloads](Downloads)
 - [Site Change Log](Site-Change-Log)
+- [How to contribute if you are not a developer](How-to-contribute-if-you-are-not-a-developer)
+- [Issues when NOT playing in hardcore mode](Issues-when-NOT-playing-in-hardcore-mode)
 - [Why is my game not loading achievements?](https://github.com/RetroAchievements/docs/wiki/Why-is-my-game-not-loading-achievements%3F)
 
 ## Developer docs
