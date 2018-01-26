@@ -39,9 +39,9 @@ Currently you can earn achievements via RetroArch on the following platforms:
 
 You can [get RetroArch here](http://www.retroarch.com/index.php?page=platforms).
 
-Once you installed and did the initial configuration, follow this guide to setup Achievements: [https://buildbot.libretro.com/.docs/guides/retroachievements/](https://buildbot.libretro.com/.docs/guides/retroachievements/)
+Once you installed and did the initial configuration, follow this guide to setup Achievements: [https://docs.libretro.com/guides/retroachievements/](https://docs.libretro.com/guides/retroachievements/)
 
-**Keep in mind that not every RetroArch core is compatible with RetroAchievements. [Check this list to see wich one to choose](https://buildbot.libretro.com/.docs/guides/retroachievements/#cores-compatibility).**
+**Keep in mind that not every RetroArch core is compatible with RetroAchievements. [Check this list to see wich one to choose](https://docs.libretro.com/guides/retroachievements/#cores-compatibility).**
 
 
 ## My welcome email has gone missing!
