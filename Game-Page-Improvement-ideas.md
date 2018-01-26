@@ -15,3 +15,4 @@
 4. Gameplay video embed ``Possibly allow this video to be turned off from game page.``
 5. Average time to master?
 6. Recent players
+7. Allow widgets to be customized, show information more dynamically on page, be removed, moved.
