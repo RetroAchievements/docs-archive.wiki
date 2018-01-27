@@ -1,11 +1,12 @@
 ## New data points for each entry
-1. Status of set ``e.g. beta, work in progress, stable, unstable, incomplete``
-2. Shows RA checksum, CRC32 and supported rom names
-3. Set Developer(s)
-4. Publish/Revision Date
-5. Players numbers
-6. Clickable Genre tags. ``e.g. Platformer, easy, difficult, long, rpg, jrpg, buggy, etc.``
-7. Special? ``e.g. awards won, game of the month/week, leaderboard of the month``
+1. Provide to regular users (not only devs) access to the link to opened tickets for a game.
+2. Status of set ``e.g. beta, work in progress, stable, unstable, incomplete``
+3. Shows RA checksum, CRC32 and supported rom names
+4. Set Developer(s)
+5. Publish/Revision Date
+6. Players numbers
+7. Clickable Genre tags. ``e.g. Platformer, easy, difficult, long, rpg, jrpg, buggy, etc.``
+8. Special? ``e.g. awards won, game of the month/week, leaderboard of the month``
 
 ## Other changes
 1. Follow game button ``receive updates on changes``
