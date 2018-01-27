@@ -1,6 +1,13 @@
-This is a guide on how to think about and design good achievements. Not the technical side but the conceptual.
+## External Guides
+- [Best practices achievement creation guide](http://blog.csdn.net/baozi3026/article/details/4272700) written by Jeff Sullivan, Developer Account Manager of XNA Developer Connection (XDC) regarding XBox 360 Achievements.
+- [Make them Work for it](https://gamedevelopment.tutsplus.com/articles/make-them-work-for-it-designing-achievements-for-your-games--gamedev-3371) an achievement design guide written by by Darran Jamieson on 1 Jan 2013.
 
-This content is a summary of what was [originally written by cirellio on a forum topic](http://retroachievements.org/viewtopic.php?t=1235).
+
+***
+
+Below is a guide on how to think about and design good achievements. Not the technical side but the conceptual.
+
+This content is a summary of what was [originally written by RA user cirellio on a forum topic](http://retroachievements.org/viewtopic.php?t=1235).
 
 ## Progression Based Achievements
 
