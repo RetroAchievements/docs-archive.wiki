@@ -194,37 +194,45 @@ Sometimes, game makers add fun easter eggs. They went the extra mile to entertai
 
 ## Challenges
 
-But one thing that you have to remember about retro gamers - and the games they play - is that most of us have played these games a million times before. This is the same old song and dance for most of us, and we often need motivation to do it again. Some of us can clear Contra without losing a single life. Well, now is our chance to prove it! 
+One thing that you have to remember about retro gamers - and the games they play - is that most of us have played these games a million times before. This is the same old song and dance for most of us, and we often need motivation to do it again. Some of us can clear Contra without losing a single life. Well, now is our chance to prove it! 
 
-I mean, think about it: Before this website, about the only way to prove you can do a flawless run of Contra was to invite a friend over, sit him down, and show him, or figure out recording software and make a YouTube video. But even then, a lot of those videos are doctored to look like flawless playthroughs. This site, however, has Hardcore mode, which goes very far to help ensure no one is cheating. 
+I mean, think about it: Before this website, about the only way to prove you can do a flawless run of Contra was to invite a friend over, sit him down, and show him, or figure out recording software and make a YouTube video. But even then, a lot of those videos are doctored to look like flawless playthroughs. This site, however, has Hardcore mode, which help to indicate no one is cheating. 
 
-You may have Progression Achievements and Sidequest/Optional Achievements, but if you want to create an achievement list that's truly great, you need at least a few Challenge Achievements. Try to think back to all the games you've played here at this website. What are some of the most memorable achievements? I can almost guarantee you that they were Challenge Achievements. There are exceptions to the rule, of course, but the typical player isn't going to fondly recall 'Unlocked the Blacksmith skill', 'Cleared Stage 2-6', or 'Reached Level 30'. They are more likely to fondly remember achievements that made their play-throughs a unique experience, such as...
+You may have Progression Achievements and Sidequest/Optional Achievements, but if you want to create an achievement list that's truly great, you need at least a few Challenge Achievements. Try to think back to all the games you've played here at this website. What are some of the most memorable achievements? I can almost guarantee you that they were Challenge Achievements. There are exceptions to the rule, of course, but the typical player isn't going to fondly recall, 'Cleared Stage 2-6', or 'Reached Level 30'. They are more likely to fondly remember achievements that made their play-throughs a unique experience, such as...
 
-[ADD LINKS TO RESPECTIVE CHEEVOS!]: #
+- get through the entire game without ever picking up a powerup or coin
+- defeat a boss without getting hit
+- finish a stage without losing a life
 
-Oxygenated Hedgehog (10) 
-Coin Allergy (25) 
-Right Then... (2) 
-
-That, my friends, is what makes this website so special, and what makes achievements something more than just beating a game. 
+That is what makes this website so special, and what makes achievements something more than just beating a game. 
 
 Even the most vocal critics who hate the idea of Achievements may say, "Well, except for THIS one. This one was okay." And I guarantee you that ONE example they're talking about is a Challenge Achievement, something that challenged the player beyond the game itself. 
 
-A good achievement developer will keep their eyes peeled, their wits about them, and their senses sharp when developing a game, looking for good, unusual challenges. They may notice something in the game that's a difficult feat. Perhaps they'll challenge you to beat stage 2-3 in under 1 minute. Perhaps they want you to clear a stage with only 1 second remaining. Perhaps they want you to get through the entire game without ever picking up a powerup or coin. Perhaps they want you to defeat a boss without ever getting hit. 
+A good achievement developer will keep their eyes peeled, their wits about them, and their senses sharp when developing a game, looking for good, unusual challenges. They may notice something in the game that's a difficult feat.
 
-Examples of Speedrun Challenges: 
+
+### Speedrun Challenges
+
+Timers introduce an added pressure players may have never felt before while playing their favorite games. Few things get the heart pumping more than an imposing ticking clock. Add a timer element, and a game that was previously so easy they could beat it blindfolded could suddenly be transformed into the ultimate gaming challenge of their lives. 
+
+**Examples of Speedrun Challenges:**
 - Completing a game in under one hour. 
 - Clearing a specific stage in under three minutes. 
+- Undercut the timer by a certain number of seconds. 
+- Kill 30 vampire bats during the escape sequence. 
+- Collect 99 bonus coins before the bonus screen fades away. 
+- Go from point A to point B before day changes to night. 
 - Leaderboard - Complete the game with the fastest time possible. 
 - Leaderboard - Complete a given stage with the fastest time possible. 
 
-**Cirellio's notes**: Timers introduce an added pressure players may have never felt before while playing their favorite games. Few things get the heart pumping more than an imposing ticking clock. Add a timer element, and a game that was previously so easy they could beat it blindfolded could suddenly be transformed into the ultimate gaming challenge of their lives. 
+A dev may want to head out to YouTube or Twitch and see how fast people are finishing a game (And please ignore TAS - "Tool Assisted Speedruns"). Some pro speed-runners are so fast, the typical player here won't stand a chance at the times being posted, but you should be able to find a happy medium. And if you can't figure out a good time to challenge the players here, that's what Leaderboards are for - Turn it into a competition! In fact, some of your favorite celebrity speed-runners may come to this very site and submit a time or two. 
 
-A dev may want to head out to YouTube or Twitch and see how fast people are finishing a game (And please ignore TAS - "Tool assisted speedruns"). Some pro speed-runners are so fast, the typical player here won't stand a chance at the times being posted, but you should be able to find a happy medium. And if you can't figure out a good time to challenge the players here, that's what Leaderboards are for - Turn it into a competition! In fact, some of your favorite celebrity speed-runners may come to this very site and submit a time or two. 
+You'll know when you're facing a pressure achievement when your palms are sweating and you find yourself nervously glancing at the timer. Like I said before, nothing screams, "Wake up!" louder than a timer, especially when developers start weaving this kind of achievement with OTHER kinds of achievements (and even leaderboards) during a timed portion of a game. Timer Challenges have an insane amount of synergy with other types of achievements. 
 
-Another fantastic use of watching speed-runs is that you may learn new tricks about the game you're developing, and you may want to challenge players to discover some of these tricks. AGAIN, good judgment rules the day. Don''t include things that the typical player could never discover. And be sure to drop a hint or two into the challenge achievements you make so the player isn't totally in the dark. Which brings us to... 
 
-Examples of Limitation Challenges: 
+### Limitation Challenges
+
+**Examples of Limitation Challenges:**
 - Clear a battle or even an entire game with all characters of a specific job class. (One famous example of this is clearing the original Final Fantasy with a group of White Mages.) 
 - Beat a final boss with no equipment on. 
 - Clear a stage without ever jumping. 
@@ -240,42 +248,25 @@ Examples of Limitation Challenges:
 - Stumble your way through a maze while drunk/confused. 
 - Clear the game with a status ailment. 
 
-**Cirellio's notes**: Community websites built around certain games are a fantastic resource for these kinds of achievements They'll have a good idea about what's possible and impossible, and have likely written up FAQs discussing alternative and challenging ways to play the entire game. 
+Community websites built around certain games are a fantastic resource for these kinds of achievements They'll have a good idea about what's possible and impossible, and have likely written up FAQs discussing alternative and challenging ways to play the entire game. 
 
-Often times, though, there will be no community. No FAQs. No Message Board. And maybe even no useful videos. In these cases, you'll need to be an idea person to come up with new and interesting ways to challenge the player, and I'll admit these kinds of achievements take a lot of practice, time, and experience to create. 
-
-Sometimes I'll come up with a great new way to challenge the player, but then discover due to the limitations in the game's memory (or other limitations), I won't be able to create it. Or maybe I'll even discover it's not as challenging as I thought! So even those of us with coding experience have to crumple and throw our ideas out every now and then. Practice, practice, practice. Make some basic sets, and before you know it, you'll be making memorable, engaging achievements. Even if a few of the Challenge Achievements you've made are buggy and need fixed, the end result is always worth it. 
+Often times, though, there will be no community. No FAQs. No Message Board. And maybe even no useful videos. In these cases, you'll need to be an idea person to come up with new and interesting ways to challenge the player. Be aware that these kinds of achievements take a lot of practice, time, and experience to create. 
 
 The takeaway here is to BE CREATIVE! And remember to keep it FUN! 
 
-A fair warning: One thing we tend to shy away from is glitches. Glitchery. Glitchcraft. I will say this though... I think there are exceptions to the rule. Use your best judgment and remember to take feedback well! Because ~90% of the time, when you make an achievement that is based around a glitch, people will call to have it demoted. Perhaps it's better to take the high road and just protect your achievements against game-breaking glitches. 
 
-A few more type of Challenge Achievements comes to mind... 
+### Score Challenges
 
-Examples of Score Challenges: 
+**Examples of Score Challenges:**
 - Completing a game or level with the lowest possible score. 
 - Complete a minigame with a perfect score (not just topping the CPU leaderboard). 
 - Leaderboard - Complete the game with the highest score/most money/best kill count/etc. possible. 
 - Leaderboard - Complete a given stage with the highest score/most money/best kill count/etc. possible. 
 
-**Cirellio's notes**: Not much to say here. This is something hardcore players love to sink their teeth into, and a call to challenge everyone else to step up their game. 
-
-Then there's Timer/Pressure Challenges, those situations where the game itself brings up a clock that ticks down to destruction. Metroid is a popular series that does this. Also Metal Gear. A Timer Challenge achievement would add additional pressure to the player, asking them to achieve something while the clock is ticking. 
-
-Examples of Timer/Pressure Challenges: 
-- Undercut the timer by a certain number of seconds. 
-- Kill 30 vampire bats during the escape sequence. 
-- Collect 99 bonus coins before the bonus screen fades away. 
-- Go from point A to point B before day changes to night. 
-
-**Cirellio's notes**: You'll know when you're facing a pressure achievement when your palms are sweating and you find yourself nervously glancing at the timer. Like I said before, nothing screams, "Wake up!" louder than a timer, especially when developers start weaving this kind of achievement with OTHER kinds of achievements (and even leaderboards) during a timed portion of a game. Timer Challenges have an insane amount of synergy with other types of achievements. 
-
-Just one more achievement type to talk about: Unique Achievements are your best opportunity to be creative and innovate.
-
 
 ### CHALLENGE Pros and Cons 
 
-Challenge Achievements are your chance as devs to challenge the player beyond what the original game developers intended; It's our chance to show players how to play their favorite games in different, unique, and even mind-bending ways. While these achievements can breathe life into an otherwise dull achievement set, you generally only want a small handful of these to be in your final list. 
+Challenge Achievements are your chance to show players how to play their favorite games in different, unique, and even mind-bending ways. While these achievements can breathe life into an otherwise dull achievement set, you generally only want a small handful of these to be in your final list. 
 
 #### Pros: 
 
@@ -289,11 +280,9 @@ Challenge Achievements are your chance as devs to challenge the player beyond wh
 
 - These types of achievements require a fair amount of creativity to dream up, though there are many ways to research unusual ways to play games by watching things like speed runs. 
 
-- May require research. 
+- May require a deep research. 
 
-- These can be notoriously difficult to code. In most cases quite a bit more difficult than Challenge achievements, and they require you to make a lot of code notes, make tons of game mechanic observations, and often times they require bug testing before they even work. In fact, you may not even be ready to tackle achievements like this until you've had a few games under your belt with a set of baseline achievements. Fortunately, Challenge Achievements can always be added later. 
-
-- You may come up with one of these and even go as far as coding it out, then discover it doesn't work due to game limitations, tool limitations, or maybe it just wasn't as challenging a goal as you'd hoped, and that could mean your hard work ends up being scrapped. But, as they say, you have to crack a few eggs to make an omelet. 
+- These can be notoriously difficult to code. They require you to make a lot of code notes, make tons of game mechanic observations, and often times they require bug testing before they even work. In fact, you may not even be ready to tackle achievements like this until you've had a few games under your belt with a set of baseline achievements. Fortunately, Challenge Achievements can always be added later. 
 
 
 
