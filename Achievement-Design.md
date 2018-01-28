@@ -1,5 +1,5 @@
 ## External Guides
-- [Best practices achievement creation guide](http://blog.csdn.net/baozi3026/article/details/4272700) written by Jeff Sullivan, Developer Account Manager of XNA Developer Connection (XDC) regarding XBox 360 Achievements.
+- [Best practices achievement creation guide](http://www.voidcn.com/article/p-gmokauqn-bgh.html) written by Jeff Sullivan, Developer Account Manager of XNA Developer Connection (XDC) regarding XBox 360 Achievements.
 - [Make them Work for it](https://gamedevelopment.tutsplus.com/articles/make-them-work-for-it-designing-achievements-for-your-games--gamedev-3371) an achievement design guide written by by Darran Jamieson on 1 Jan 2013.
 
 
