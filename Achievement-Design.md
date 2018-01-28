@@ -257,7 +257,7 @@ The takeaway here is to BE CREATIVE! And remember to keep it FUN!
 - Leaderboard - Complete a given stage with the highest score/most money/best kill count/etc. possible. 
 
 
-### CHALLENGE Pros and Cons 
+### Challenge Pros and Cons 
 
 Challenge Achievements are your chance to show players how to play their favorite games in different, unique, and even mind-bending ways. While these achievements can breathe life into an otherwise dull achievement set, you generally only want a small handful of these to be in your final list. 
 
@@ -277,56 +277,6 @@ Challenge Achievements are your chance to show players how to play their favorit
 
 - These can be notoriously difficult to code. They require you to make a lot of code notes, make tons of game mechanic observations, and often times they require bug testing before they even work. In fact, you may not even be ready to tackle achievements like this until you've had a few games under your belt with a set of baseline achievements. Fortunately, Challenge Achievements can always be added later. 
 
-
-
-## UNIQUE ACHIEVEMENTS 
-
-This is going to be a shorter section, simply because it's such a broad topic I could talk about it forever. But I'd much rather just offer you a snapshot of what these achievements typically look like and let your creativity guide you from there. 
-
-If you thought you were being creative before with Challenge Achievements, Unique Achievements scream creativity from high on the mountaintops. They fall in that fuzzy area of achievement making that cannot be easily categorized. 
-
-We're talking about achievements that break the fourth wall with the player, achievements that are just there for comedic timing, mystery achievements, quiz-based achievements, booby-prize achievements that pop only when the player is cheating, and silly achievements that have little-to-no bearing on gameplay but are creative in their own right. 
-
-That's not to say they're always humorous in nature, but they often are. 
-
-You'll end up with a higher percentage of Unique Achievements if the game you are working on has very little gameplay or challenge to it, and no storyline (Mario Paint, Color a Dinosaur). That's not to say there isn't room for Uniques in other games. For instance... 
-
-Examples of Unique Achievements: 
-- You may notice that you can equip a knight class with a book for a weapon, and come up with the achievement title "Knight and Wordy" (A play on the Weird Al song, "White and Nerdy"). 
-- You may ask the player to name the main character after a famous explorer. 
-- You may pop up an achievement called, "Konami Man Disapproves!" if a player enters the Konami code successfully in Contra. 
-- You may even pop an achievement if the player screws up the code, but almost gets it. "Nice Try!" 
-- You may pop an achievement in Mario Paint if a player has drawn a line so long, the SNES runs out of memory and starts deleting the tail end of your line. "Out of Ink!" 
-- Jumping through a Wily door in Mega Man. "Know how to make an entrance". 
-- "Do a Barrel Roll". 
-- Shaking the whip around for a bit in Super Castlevania IV. "Whip it Good" 
-
-**Cirellio's Notes**: Creativity, folks! There's so much untapped potential here, it's ridiculous. Nothing injects more personality or sense of humor into lists than a fair peppering of Unique Achievements. Of course, you don't want to overdo it--Too much pepper spoils the pot. 
-
-**Another Fair Warning**: Try not to be too obscure with your references if you can help it. Inside jokes with your friends or references to indie films may help your own appreciation of the set, but it won't help other people so much as leave them confused. Also pop culture references that work today will certainly date your achievements 10+ years from now, so be careful and think twice when you go to make that set of 'Lady Gaga' achievements. I also recommend being mindful of people who do not live in the same country as you. 
-
-
-### UNIQUE Pros and Cons 
-
-Unique Achievements represent your best opportunity to do something unexpected or even quirky with your achievement lists. Typically the percentage of these kinds of achievements per game should be very low. 
-
-#### Pros: 
-
-- This is your best opportunity to do things in achievement making that have never been done before. Most achievement innovation comes from this category. 
-
-- These can be just as memorable as Challenge Achievements. 
-
-#### Cons: 
-
-- They require the most amount of creativity to create of all achievement types. It can be difficult to come up with these kinds of achievements. 
-
-- Sometimes what the dev comes up with might be too radical a departure from the list. 
-
-- Too many of these can get annoying to the player. You'd typically want a very low percentage of these kinds of achievements, if any at all. 
-
-- The player may not have the same sense of humor as you. 
-
-- If done in bad taste, these can ruin the moment of a scene, or even the whole game experience for the player. 
 
 ## External Resources
 
