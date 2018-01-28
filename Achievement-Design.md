@@ -1,10 +1,3 @@
-## External Guides
-- [Best practices achievement creation guide](http://www.voidcn.com/article/p-gmokauqn-bgh.html) written by Jeff Sullivan, Developer Account Manager of XNA Developer Connection (XDC) regarding XBox 360 Achievements.
-- [Make them Work for it](https://gamedevelopment.tutsplus.com/articles/make-them-work-for-it-designing-achievements-for-your-games--gamedev-3371) an achievement design guide written by by Darran Jamieson on 1 Jan 2013.
-
-
-***
-
 Below is a guide on how to think about and design good achievements. Not the technical side but the conceptual.
 
 This content is a summary of what was [originally written by RA user cirellio on a forum topic](http://retroachievements.org/viewtopic.php?t=1235).
@@ -334,3 +327,9 @@ Unique Achievements represent your best opportunity to do something unexpected o
 - The player may not have the same sense of humor as you. 
 
 - If done in bad taste, these can ruin the moment of a scene, or even the whole game experience for the player. 
+
+## External Resources
+
+- [Best practices achievement creation guide](http://www.voidcn.com/article/p-gmokauqn-bgh.html) written by Jeff Sullivan, Developer Account Manager of XNA Developer Connection (XDC) regarding XBox 360 Achievements.
+- [Make them Work for it](https://gamedevelopment.tutsplus.com/articles/make-them-work-for-it-designing-achievements-for-your-games--gamedev-3371) an achievement design guide written by by Darran Jamieson on 1 Jan 2013.
+- [The Achievement Machine: Understanding Xbox 360 Achievements in Gaming Practices](http://gamestudies.org/1101/articles/jakobsson) - by Mikael Jakobsson
