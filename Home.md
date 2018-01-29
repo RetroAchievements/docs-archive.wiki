@@ -23,7 +23,7 @@ A brief description of each Achievement developer page you'll see here.
 
 4. [Tips and Tricks](Tips-and-Tricks): general tips and tricks about memory digging and achievement creation.
 
-5. [Console Specific Tips](Console-Specific-Tips)
+5. [Console Specific Tips](Console-Specific-Tips): knowing the peculiarities of your favorite console can help you when digging the memory.
 
 6. [Achievement Templates](Achievement-Templates): some generic templates to get inspiration.
 
