@@ -23,13 +23,13 @@ A brief description of each Achievement developer page you'll see here.
 
 4. [Tips and Tricks](Tips-and-Tricks): general tips and tricks about memory digging and achievement creation.
 
-5. [Console Specific Tips](Console-Specific-Tips): knowing the peculiarities of your favorite console can help you when digging the memory.
+5. [Console Specific Tips](Console-Specific-Tips): knowing the peculiarities of your favorite console can help you with memory digging.
 
 6. [Achievement Templates](Achievement-Templates): some generic templates to get inspiration.
 
 7. [Difficulty Scale and Balance](Difficulty-Scale-and-Balance): guidelines/suggestions on how to balance the difficulty of your achievement set.
 
-8. [Badge Creation](Badge-Creation)
+8. [Badge and Icon Creation](Badge-and-Icon-Creation)
 
 9. [Leaderboards](Leaderboards)
 
