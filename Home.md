@@ -29,10 +29,10 @@ A brief description of each Achievement developer page you'll see here.
 
 7. [Difficulty Scale and Balance](Difficulty-Scale-and-Balance): guidelines/suggestions on how to balance the difficulty of your achievement set.
 
-8. [Badge and Icon Creation](Badge-and-Icon-Creation)
+8. [Badge and Icon Creation](Badge-and-Icon-Creation): some guidelines and tips about badge/icon creation.
 
-9. [Leaderboards](Leaderboards)
+9. [Leaderboards](Leaderboards): instructions on how to create Leaderboards for a game.
 
-10. [Rich Presence](Rich-Presence)
+10. [Rich Presence](Rich-Presence): how to write Rich Presence Scripts.
 
 11. [Set Development Roadmap](Set-Development-Roadmap): suggestions of steps to take in order to create a really neat achievement set.
