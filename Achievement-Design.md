@@ -1,4 +1,4 @@
-Below is a guide on how to think about and design good achievements. Not the technical side but the conceptual.
+This is a guide on how to think about and design good achievements. Not the technical side but the conceptual.
 
 This content is a summary of what was [originally written by RA user cirellio on a forum topic](http://retroachievements.org/viewtopic.php?t=1235).
 
