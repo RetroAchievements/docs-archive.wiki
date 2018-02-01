@@ -12,7 +12,7 @@
 - [Site Change Log](Site-Change-Log)
 - [How to contribute if you are not a developer](How-to-contribute-if-you-are-not-a-developer)
 - [Issues when NOT playing in hardcore mode](Issues-when-NOT-playing-in-hardcore-mode)
-- [Why is my game not loading achievements?](Why-is-my-game-not-loading-achievements%3F)
+- [My game is not loading achievements](My-game-is-not-loading-achievements)
 
 ## Developer docs
 
