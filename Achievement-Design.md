@@ -55,7 +55,7 @@ Achievements in this hybrid category are often more satisfying because they are 
 
 Progression Achievements are guaranteed to the player on a normal play-through. So why even have them? 
 
-#### Pros: 
+#### Pros
 
 - A player deserves points for playing through a game! They do! Remember, a lot of folks are playing through these games for the very first time, and most games are quite hard to beat. Why shouldn't we reward players for a good ol' normal play-through? 
 
@@ -71,7 +71,7 @@ Progression Achievements are guaranteed to the player on a normal play-through. 
 
 - These kinds of achievements are the easiest to code and are generally error-free. 
 
-#### Cons: 
+#### Cons
 
 - Too many Progression Achievements can over-saturate a game with 'freebies', and that's a Very Bad Thing. 
 
@@ -124,7 +124,7 @@ Chrono Trigger, Chrono Cross, and Star Ocean: The Second Story are famous for th
 
 Sidequest/Optional Achievements make fantastic supplements to Progression Achievements. 
 
-#### Pros: 
+#### Pros
 
 - This is the bread-and-butter of achievement making. Chances are, a good deal of your achievements will come from this category. All games have optional things to do. Collect all the coins in a stage! Gain 9 lives! Creating achievements for this stuff is easy, and it rewards the player for their dedication. 
 
@@ -139,7 +139,7 @@ Sidequest/Optional Achievements make fantastic supplements to Progression Achiev
 - These kinds of achievements are usually easy to code, second only to progression-style achievements. 
 
 
-#### Cons: 
+#### Cons
 
 - Some players don't care to explore beyond what a typical play-through has to offer, so a high percentage of these types of achievements in a game can leave a player under-rewarded. (Granted, this type of gamer is a bit of a rare bird on a website centered around achievements.) 
 
@@ -261,7 +261,7 @@ The takeaway here is to BE CREATIVE! And remember to keep it FUN!
 
 Challenge Achievements are your chance to show players how to play their favorite games in different, unique, and even mind-bending ways. While these achievements can breathe life into an otherwise dull achievement set, you generally only want a small handful of these to be in your final list. 
 
-#### Pros: 
+#### Pros
 
 - Hardcore players love sinking their teeth into these kinds of achievements. 
 
@@ -269,7 +269,7 @@ Challenge Achievements are your chance to show players how to play their favorit
 
 - This is your chance to be very creative and come up with new challenges for players they never expected. This can be a pleasant surprise and really make your lists memorable. 
 
-#### Cons: 
+#### Cons
 
 - These types of achievements require a fair amount of creativity to dream up, though there are many ways to research unusual ways to play games by watching things like speed runs. 
 
