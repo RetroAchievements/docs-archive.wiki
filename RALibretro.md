@@ -35,3 +35,6 @@
 
 - feedback to the user when save/load state, pausing, etc.
 - N64 support
+- automated way to download all needed cores
+- feedback to the user saying what core is active
+- load zipped ROMs
