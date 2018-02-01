@@ -18,7 +18,9 @@ Add details of the state of your game, when it triggered/didn't trigger, what ga
 
 ## Suggest cool achievements/challenges
 
-If you know a game very well, you probably can have some cool ideas of challenges for the game. Post your ideas on the forum topic related to the game
+If you know a game very well, you probably can have some cool ideas of challenges for the game. Post your ideas on the forum topic related to the game.
+
+We have [a guide on how to think about and design good achievements](Achievement-Design), not the technical side but the conceptual. Then even non-developers can get some inspiration from that info.
 
 
 ## Feedback is always welcome
