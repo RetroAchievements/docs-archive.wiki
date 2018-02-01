@@ -20,7 +20,7 @@
 - R3: `h`
 
 
-## Current Shortcuts
+## Keyboard Shortcuts
 
 - save state: `F5`
 - load state: `F8`
