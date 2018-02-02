@@ -39,4 +39,4 @@ A brief description of each Achievement developer page you'll see here.
 
 12. [Achievement Design](Achievement-Design): a guide on how to think about and design good achievements, not the technical side but the conceptual.
 
-13. [Bonus Set Guide](Bonus-Sets): a contribution by LupineDream on creating special challenge sets for Retro Achievements, and how to release them.
+13. [Bonus Set Guide](Bonus-Sets): an advanced topic on creating special challenge sets and how to release them.
