@@ -36,3 +36,5 @@ A brief description of each Achievement developer page you'll see here.
 10. [Rich Presence](Rich-Presence): how to write Rich Presence Scripts.
 
 11. [Set Development Roadmap](Set-Development-Roadmap): suggestions of steps to take in order to create a really neat achievement set.
+
+12. [Achievement Design](Achievement-Design): a guide on how to think about and design good achievements, not the technical side but the conceptual.
