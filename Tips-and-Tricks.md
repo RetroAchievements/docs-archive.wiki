@@ -50,6 +50,10 @@
 
 - **We love Art**:  Pretty badges are rewarding badges!  Max size 128x128 - non-interlaced PNG format recommended, avoid using a transparency layer as it will come out in the end with a flat white box.  You could make each badge have little rounded borders like an actual badge or some extra spiky corners for emphasis or a king's crown for difficult ones.  Its your design.  It should visually represent the achievement itself, or hint at the location in the game for secrets.  Matching to the game's art style works well, too.  Google Image searches for "Sprite Sheets" is another useful tip to include some game art.  If you're a good graphics artist, updating badges is your time to shine!
 
+[THIS ONE SHOULD BE IN OTHER DOC!]: #
+
+- Alt groups (left side of editor) are used for "or" conditions. The core group is always there and must always be true with at least one alt group being completely true to get the achievement. The entire group is your "or" condition. See the forum thread for an image explanation of this.
+
 ## Secret Tips (Techniques that prove themselves useful)
 
 - **Easy Data Entry secret**: Uncheck "Show Decimal Values" in the Achievement Editor so you can enter the hex values you see in the Memory Viewer.  Its better than using a programmers calculator!
@@ -63,9 +67,3 @@
 - **What a Bonus Set Should Be**:  Did you think of some real challenges to punish the undertaking gladiator?  Retro Achievements is encouraging and welcoming of **Bonus Sets**, sets designed to test a master's skill and provide a new challenge.  You should always follow this rule when deciding on Bonus Set Achievements.  If its generally voiced an Achievement is **too difficult** for the casual player, its a prime candidate for your Bonus Set.  Keep in mind you should limit the difficulty on such a set so that a human can still get them.  Most Expert gamers are still not speed-run quality material.
 
 - **Bonus Set Mod Tips**: In the special case of **Retro Achievements Title Screen modifications** for Bonus Set aesthetic appeals, the rule-of-thumb here is that your original memory addresses from your code notes should still be showing you the same values (meaning nothing has been changed other than a few bitmap graphics or some text on the game's Title Screen).  You should of course be patching the non-bonus set approved ROM with the matching region and MD5Sum.  Difficulty Hacks are just that, hacks, and fit under an entirely new game entry (not a Bonus Set).  You are not permitted to modify the game's level layouts, mechanics, or code - without of course re-releasing it as a ROM hack first.
-
-[THIS ONE SHOULD BE IN OTHER DOC!]: #
-
-- Alt groups (left side of editor) are used for "or" conditions. The core group is always there and must always be true with at least one alt group being completely true to get the achievement. The entire group is your "or" condition. See the forum thread for an image explanation of this.
-
-
