@@ -1,4 +1,3 @@
-# Bonus Sets
 _Advanced Developer Topic_
 
 ## What is a Bonus Set?
