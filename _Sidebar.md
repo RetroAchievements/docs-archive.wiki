@@ -31,5 +31,6 @@
 - [Rich Presence](Rich-Presence)
 - [Set Development Roadmap](Set-Development-Roadmap)
 - [Achievement Design](Achievement-Design)
+- [Bonus Set Guide](Bonus-Sets)
 
 ## [About](About)
