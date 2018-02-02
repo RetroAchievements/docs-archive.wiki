@@ -15,8 +15,13 @@ Sets designed to test a master's skill and provide a new challenge.  You should 
 
 Currently, creating a Bonus Set is not easy.  You must apply a non-destructive hack to a copy of the original ROM file and release the IPS patch which includes the differences for people to be able to enjoy it.  Patching a ROM file with an IPS patcher is relatively easy.  A player enjoying ROM hacks for additional challenges is well-versed in the procedure.  Creating a safe non-destructive IPS patch, however, is your challenge should you choose to accept it.
 
+***
+
 ### Notice
 This method will change as Bonus Set becomes an integrated feature of Retro Achievements and the Retro Achievements emulators.  You can however contribute artful IPS patches and sets for the addition of this automatic feature in the meantime.
+
+***
+
 
 **Step 1** - Obtain the original game
 The first step in designing your Bonus Set is picking up the original game ROM.  We cannot provide a download venue for this.  Do you have your ROM dumper handy?
