@@ -2,9 +2,21 @@
 
 Retro Achievements opens the doorway to include fun hack sets for players to enjoy.  The issue arising in such a broad category open to world of creativity being "What is allowed, and what is not allowed to become a set at Retro Achievements?"
 
+***
+
 ## Table of Contents
 What type of hack are you considering designing a set for?
-TBA
+
+*Click a link to receive your answer*
+- [Game Trainer Patch](Approved-ROM-hacks-linked-to-entries#game-trainer-patches)
+- [Difficulty or Story Hack](Approved-ROM-hacks-linked-to-entries#difficulty-and-story-hacks)
+- [Beta Release, Prototype, Bug-fix, Re-balance, or "testing" Hack/Patch](Approved-ROM-hacks-linked-to-entries#beta-release-prototype-bug-fix-re-balancing-and-testing-hacks)
+- [Translation Patch](Approved-ROM-hacks-linked-to-entries#translation-patches)
+- [Cosmetic/Sprite Hack](Approved-ROM-hacks-linked-to-entries#cosmetic--sprite-hacks)
+- [Bonus Set Cosmetic Patch](Approved-ROM-hacks-linked-to-entries#bonus-set-patches)
+
+**Have more questions or are unsure?**
+- [Get Assistance](Approved-ROM-hacks-linked-to-entries#consultation)
 
 ***
 
