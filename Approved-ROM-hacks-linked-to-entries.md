@@ -13,7 +13,7 @@ Hacks that include "game trainers" or integrated cheat features are (for obvious
 
 **Possibly allowed**
 
-If a ROM hack has sufficient enough differences from the licensed game insomuch that the game can be considered an entirely different game than a unique set is **usually acceptable**.  Consult an admin for specific approval.
+If a ROM hack has sufficient enough differences from the licensed game insomuch that the game can be considered an entirely different game than a unique set is **usually acceptable**.  Consult [an admin](http://retroachievements.org/user/RAdmin) for specific approval.
 
 Example: [Metroid - Rogue Dawn](http://retroachievements.org/Game/9597)
 
@@ -42,7 +42,7 @@ Sometimes translation patches may critically differ from the developer MD5 in me
 
 - Cosmetic / Sprite hacks that do nothing to change the original game other than its graphics are **not allowed** to become their own set.  They may be a little fun experience but they are still the same game.
 
-- Remember that:  If a rom hack has sufficient enough differences from the licensed game insomuch that the game can be considered an entirely different game than its original existing set, it is **usually acceptable**.  Consult an admin for specific approval.  A simple sprite hack is **not enough** to earn a game its own set.
+- Remember that:  If a rom hack has sufficient enough differences from the licensed game insomuch that the game can be considered an entirely different game than its original existing set, it is **usually acceptable**.  Consult [an admin](http://retroachievements.org/user/RAdmin) for specific approval.  A simple sprite hack is **not enough** to earn a game its own set.
 
 Example: [Roll-chan Evolution, Episode I - Roll-chan Gaiden](http://retroachievements.org/Game/8723)
 
