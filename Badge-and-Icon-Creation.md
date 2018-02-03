@@ -21,6 +21,8 @@ It's not entirely important how the file is formatted before uploading, but as l
 
 When uploaded, your Icon images are reduced to a maximum 96x96 32-bit colour PNG. If you upload an Icon that is smaller than 96x96 the image uploaded will retain it's original size. 
 
+The same is true for badges, except badges maximum size is 64x64. (Profile images maximum is 128x128.)
+
 Places and sizes Icons are displayed: 
 - On leaderboards: 96x96 
 - Game Pages: 64x64 
@@ -33,7 +35,7 @@ Same thing as with badges, the actual image is not being resized only the displa
 
 - Uploaded images for badges should be square, as an equal number of x & y, otherwise the resulting image will be distorted and ugly.
 
-- Max size is 128x128 - non-interlaced PNG format recommended, avoid using a transparency layer as it will come out in the end with a flat white box.
+- Non-interlaced PNG format recommended, avoid using a transparency layer as it will come out in the end with a flat white box.
 
 - It's recommended to make Badges at 64x64 for sharpest clarity. Icons should be made in a way that the subject is clear even when sized at 32x32.
 
