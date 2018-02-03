@@ -29,15 +29,22 @@ Places and sizes Icons are displayed:
 
 Same thing as with badges, the actual image is not being resized only the display size, if you use android or increase your browser zoom you will see the images more clearly. 
 
-## Guidelines
+## Guidelines and Tips
 
 - Uploaded images for badges should be square, as an equal number of x & y, otherwise the resulting image will be distorted and ugly.
+
+- Max size is 128x128 - non-interlaced PNG format recommended, avoid using a transparency layer as it will come out in the end with a flat white box.
 
 - It's recommended to make Badges at 64x64 for sharpest clarity. Icons should be made in a way that the subject is clear even when sized at 32x32.
 
 - Badges should refer in some way to what the achievement is about, i.e. a picture of the boss, level or collectible that the achievement requires the player to get to. 
 
 - In the cases of low-resolution games' achievements, it can be hard to get a badge looking good without it looking _blocky_ or _blurry_, in these cases the _blocky_ look is often preferable, so that the images have a _retro_ feel to them.
+
+- You can make each badge have little rounded borders like an actual badge or some extra spiky corners for emphasis or a king's crown for difficult ones.  Its your design.  It should visually represent the achievement itself, or hint at the location in the game for secrets.
+
+- Matching to the game's art style works well. Google Image searches for "Sprite Sheets" is another useful tip to include some game art.
+
 
 ## Changes and Demotions
 
