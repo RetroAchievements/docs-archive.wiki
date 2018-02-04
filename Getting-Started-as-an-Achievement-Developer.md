@@ -108,9 +108,22 @@ We can now 'activate' this achievement locally by hitting **Activate** on the ri
 
 ![testing_achievements](https://user-images.githubusercontent.com/8508804/32601362-83dcb788-c529-11e7-8df9-b79038408909.png)
 
-If we press ESCAPE in-game, you will see the achievement show up as a demonstration of what it would look like in the in-game overlay!
+If we press `Esc` n-game, you will see the achievement show up as a demonstration of what it would look like in the in-game overlay!
 
 ![testing_achievements2](https://user-images.githubusercontent.com/8508804/32601363-83fced8c-c529-11e7-885f-97d64b0384e5.png)
+
+## Avoiding Bugs
+
+The cheevo we created in this tutorial is very simple, it has only one condition: "collected rings >= 15". But the address to record the number of collected rings is also used when the game runs in "demo mode" (AI playing the game after your wait a while on the title screen). So, if Sonic collect 15 rings on demo mode this achievement will trigger, which is unwanted.
+
+So here are some tips you always have to keep in mind when creating your achievements:
+
+- **~~Never use~~ Avoid using only one condition as much as you can**. Otherwise the achievement will most likely pop at the wrong time. This is the **most common error by a developer**
+
+- **`PauseIf` Demo Mode**:  If the game has a demo mode, make sure to find the address for it and add `mode != demo` or something similar in your achievements. More info about `PauseIf` on the [Achievement Logic Features page](Achievement-Logic-Features#pauseif).
+
+- **`PauseIf` cheat codes**: If the game has a cheat code to increase lives, select stages, etc. Make sure to find the addresses for it and add some kind of protection in your achievements. OK, maybe it's not a very basic topic, but you have to keep it in mind when creating a real achievement set.
+
 
 ## OK, the Achievement works. Now What?
 
