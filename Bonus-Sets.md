@@ -15,7 +15,7 @@ Sets designed to test a Mastery's skill and provide a new challenge and bonus fu
 
 ## How do I create a Bonus Set?
 
-You should of course [pitch the idea first](Approved-ROM-hacks-linked-to-entries#consultation) .  It is your duty and a rule to do so.
+You should of course [pitch the idea first](#consultation) .  It is your duty and a rule to do so.
 
 Currently, creating a Bonus Set is not easy.  You must apply a non-destructive hack to a copy of the original ROM file and release the IPS patch which includes the differences for people to be able to enjoy it.  Patching a ROM file with an IPS patcher is relatively easy.  A player enjoying ROM hacks for additional challenges is well-versed in the procedure.  Creating a safe non-destructive IPS patch, however, is your challenge should you choose to accept it.
 
@@ -50,9 +50,9 @@ Please see the [Bonus Set Cosmetic Patch](Approved-ROM-hacks-linked-to-entries#b
 
 It is **integral** that you ask for approval before linking anything to RetroAchievements.  It is your duty to do so as part of the **RetroAchievements Developer Code of Conduct**.
 
-### **Step 5** - Load it in an RA Emulator after approval, link the MD5 to the new Bonus Set
+### **Step 5** - Link the MD5 to the new Bonus Set
 
-Follow the instructions for linking your new Bonus Set ROM to a new Achievement set on the website.  If your game produces an MD5 which collides with another game, you will have to make further edits to generate an MD5 which RetroAchievements loads as a new game.
+Load it in an RA Emulator after approval, and follow the instructions for linking your new Bonus Set ROM to a new Achievement set on the website.  If your game produces an MD5 which collides with another game, you will have to make further edits to generate an MD5 which RetroAchievements loads as a new game.
 
 ### **Step 6** - Edit the new set's details page
 
