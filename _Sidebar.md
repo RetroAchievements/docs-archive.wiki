@@ -32,6 +32,6 @@
 - [Set Development Roadmap](Set-Development-Roadmap)
 - [Achievement Design](Achievement-Design)
 - [Bonus Set Guide](Bonus-Sets)
-- [ROM Hack Linking Guidelines](Approved-ROM-hacks-linked-to-entries)
+- [Achievements for ROM hacks](Achievements-for-ROM-hacks)
 
 ## [About](About)
