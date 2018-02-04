@@ -15,7 +15,7 @@ Sets designed to test a Mastery's skill and provide a new challenge and bonus fu
 
 ## How do I create a Bonus Set?
 
-You should of course [pitch the idea first](#consultation) .  It is your duty and a rule to do so.
+You should of course [pitch the idea first](Achievements-for-ROM-hacks#consultation) .  It is your duty and a rule to do so.
 
 Currently, creating a Bonus Set is not easy.  You must apply a non-destructive hack to a copy of the original ROM file and release the IPS patch which includes the differences for people to be able to enjoy it.  Patching a ROM file with an IPS patcher is relatively easy.  A player enjoying ROM hacks for additional challenges is well-versed in the procedure.  Creating a safe non-destructive IPS patch, however, is your challenge should you choose to accept it.
 
@@ -44,7 +44,7 @@ Here are some narrowed searches which may help:
 
 ### **Step 4** - Editing by following the rules!
 
-Please see the [Bonus Set Cosmetic Patch](Approved-ROM-hacks-linked-to-entries#bonus-set-patches) section of the ROM Linking Guidelines for more information.
+Please see the [Bonus Set Cosmetic Patch](Achievements-for-ROM-hacks#bonus-set-patches) section of the ROM Linking Guidelines for more information.
 
 **THIS STEP INVOLVES ASKING FOR APPROVAL BEFORE PROGRESSING FURTHER**
 
