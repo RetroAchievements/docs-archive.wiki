@@ -41,4 +41,4 @@ A brief description of each Achievement developer page you'll see here.
 
 13. [Bonus Set Guide](Bonus-Sets): an advanced topic on creating special challenge sets and how to release them.
 
-14. [ROM Hack Linking Guidelines](Approved-ROM-hacks-linked-to-entries):  a detailed guide for developers on the proper inclusion (and approval) of ROM Hacks.
+14. [Achievements for ROM Hacks](Achievements-for-ROM-hacks):  a detailed guide for developers on the proper inclusion (and approval) of ROM Hacks.
