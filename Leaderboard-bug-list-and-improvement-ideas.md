@@ -31,3 +31,17 @@
 - Add an option to be able to choose location in overlay.
 - Add an option to display popup text that's not for any leaderboard. Allow for control of how long the popup will stay?
 - Able to change overlay color.
+
+
+Idea for on screen notification and an expansion on the idea: "Add an option to display popup text that's not for any leaderboard. Allow for control of how long the popup will stay"
+
+The point is to help the player track their progress on certain types of achievements.
+
+Using something similar to the leaderboard, when selected by the developer, allow hits to be displayed on screen. It could perhaps show hits, or the sum of hits from multiple conditions. 
+
+Also, maybe with a similar text info as rich presence, where on screen it would display 4/9 Goomba's stomped. or 20/100 seconds survived or 9 items collected, etc.
+
+Beyond that, achievements with this type OSD info built in, they could either be turned on and off individually from the overlay. )Where they would always be off if the achievement was complete.) OR
+have a manual start and stop similar to leaderboards.
+
+This could be used to display failed attempts. For example a ResetIf could be marked as a failstate, when the reset happens OSD would show Escaping the cave without being seen: failed.
