@@ -118,7 +118,7 @@ The cheevo we created in this tutorial is very simple, it has only one condition
 
 So here are some tips you always have to keep in mind when creating your achievements:
 
-- **~~Never use~~ Avoid using only one condition as much as you can**. Otherwise the achievement will most likely pop at the wrong time. This is the **most common error by a developer**
+- ~~Never use~~ **Avoid using only one condition as much as you can**. Otherwise the achievement will most likely pop at the wrong time. This is the **most common error by a developer**
 
 - **`PauseIf` Demo Mode**:  If the game has a demo mode, make sure to find the address for it and add `mode != demo` or something similar in your achievements. More info about `PauseIf` on the [Achievement Logic Features page](Achievement-Logic-Features#pauseif).
 
