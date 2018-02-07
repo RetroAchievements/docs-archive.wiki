@@ -61,7 +61,7 @@ Either:
 1. It doesn't have achievements,
 2. You have the incorrect rom.
 
-For more details read here: [http://retroachievements.org/viewtopic.php?t=5422&c=27355](http://retroachievements.org/viewtopic.php?t=5422&c=27355)
+For more details read this page: [My game is not loading achievements](My-game-is-not-loading-achievements).
 
 If you are a Linux user, you can use this tool to check if your ROM is OK for RetroAchievements: [https://github.com/meleu/hascheevos](https://github.com/meleu/hascheevos)
 
