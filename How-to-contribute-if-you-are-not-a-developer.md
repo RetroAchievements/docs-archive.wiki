@@ -28,7 +28,7 @@ We have [a guide on how to think about and design good achievements](Achievement
 Give feedback in the forums about what you like or dislike about the achievements sets. Be specific and leave details.
 
 
-## Make badges for the achievements
+## Make badges for achievements
 
 If you like to play with graphics you can create some art for the achievements badges or icons for the games. Using the screenshot feature from the emulator itself can help with this, and then you can edit to make something cool.
 
