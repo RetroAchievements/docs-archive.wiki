@@ -121,6 +121,9 @@ Resetting unearned achievements
 Right Here:
 [http://retroachievements.org/resetPassword.php](http://retroachievements.org/resetPassword.php)
 
+On Site, front page, while not logged in:
+![reset password](https://i.imgur.com/3AxGYWe.png)
+
 ## Why is my game not loading achievements?
 
 See: [Why is my game not loading achievments](https://github.com/RetroAchievements/docs/wiki/Why-is-my-game-not-loading-achievements%3F)
