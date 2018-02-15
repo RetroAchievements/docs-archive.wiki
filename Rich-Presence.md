@@ -165,6 +165,32 @@ Upper4        | `0xU`  | `0xU01234`
 16bit         | `0x`   | `0x01234`
 32bit         | `0xX`  | `0xX01234`
 
+### Conditional Display Strings
+
+_WARNING_: This is currently pre-release functionality and only works with the pre-release version of RA_Integration.dll. Do not publish any scripts using this functionality before version 0.069 of the toolkit is released or the conditional logic will be displayed in the Active Players display.
+
+```
+Display:
+?0x 000085=0?Title Screen
+?0xT00007c=1?Custom Map in @Landscape(0xH00016c)
+Playing Battle @Battle(0x 00007c*0.2) in @Landscape(0xH00016c)
+```
+
+The existing `Display:` marker is still used to indicate the start of the display block. If the next line starts with a question mark, it is considered to be a conditional display string. The portion of the line between the two question marks is the conditional clause. If the conditional clause evaluates true, then the remaining portion of the line is used as the display string. If it does not evaluate true, then processing proceeds to the next line. If it starts with a question mark, the same process repeats. If it does not start with a question mark, the entire line is used as the default display string.
+
+Looking at this example, if the 16-bit value at $0085 is 0, the display string is `Title Screen`. If not, the next line is examined. If the 7th bit of $007C is 1, the display string is `Custom Map in @Landscape(0xH00016c)`. If not, the final line does not have a conditional clause and is used.
+
+Display strings associated with a conditional clause support all of the same syntax as the default display string. In this example, you can see the `@Landscape` lookup is used in both the conditional display string and the default display string. The lookup itself only has to be defined once.
+
+The conditional phrase supports all of the previously mentioned address accessors as well as AND (_) and OR (S) logic. Note that OR clauses still require a 'core' group, [just like achievements](https://github.com/RetroAchievements/docs/wiki/Achievement-Logic-Features#groups).
+
+* `?0xH1234=32_0xH2345=0?and example`
+
+    if the 8-bit value at $1234 is 32 _and_ the 8-bit value at $2345 is 0, display `and example`
+
+* `?0xH1234=32_0xH2345=1S0xH2345=2?or example`
+
+    if the 8-bit value at $1234 is 32 _and_ the 8-bit value at $2345 is 1 _or_ 2, display `or example`
 
 ## Binary Coded Decimal (BCD)
 
