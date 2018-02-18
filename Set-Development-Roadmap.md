@@ -37,7 +37,7 @@ The following is a detailed road-map of most things you would want to consider w
 - **Bugs 1**: Test achievements for bugs, possibly make/use movies.
 - **Game page**: Update. Game icon, images, info, resources, similar games.
 - **Leaderboards** (optional): Code
-- **Rich presence** (optional): Code
+- **Rich presence**: Code
 - **Badges**: Create
         
 ## Release
