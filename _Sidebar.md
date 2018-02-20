@@ -7,6 +7,7 @@
 ## User docs
 
 - [Users Code of Conduct](Users-Code-of-Conduct)
+  - [Portuguese version](Código-de-Conduta-do-Usuário)
 - [FAQ](FAQ)
 - [Downloads](Downloads)
 - [Site Change Log](Site-Change-Log)
