@@ -13,21 +13,21 @@ Ejemplos de comportamientos que contribuyen a crear un entorno positivo incluyen
 Ejemplos de comportamientos inaceptables de parte de los participantes incluyen: 
 
 * Postear enlaces de descarga a sitios donde otros pueden descargar ROMs ilegales. 
-* Hacer trampas: No está permitido usar trucos a menos que sea especificado en la descripción del Logro, o en el comentario de la pagina del Logro. Incluyendo trucos en el juego, que existen en su consola originaria, están considerados como trampa si no han sido especificados. Las cuentas a las que se les evidencie hayan usado trampas, se les dará el estatus de ["Untracked"](https://github.com/RetroAchievements/docs/wiki/Site-Change-Log#22-december-2017). 
-* Intentar irrumpir intencionalmente la estabilidad de la comunidad: Incitando cazerias-de-bruja, influenciar conductas, o generar drama, donde ese tipo de argumentos y desacuerdosdeberíann ser llevados a cabo en privado. 
+* Hacer trampas: No está permitido usar trucos a menos que sea especificado en la descripción del Logro, o en el comentario de la pagina del Logro. Incluyendo trucos en el juego, que existen en su consola originaria, están considerados como trampa si no han sido especificados. Las cuentas a las que se les evidencie hayan usado trampas, se les dará el estatus de ["Untracked"](Site-Change-Log#22-december-2017). 
+* Intentar irrumpir intencionalmente la estabilidad de la comunidad: Incitando cazerias-de-bruja, influenciar conductas, o generar drama, donde ese tipo de argumentos y desacuerdos deberíann ser llevados a cabo en privado. 
 * Troleo excesivo, insultos/comentarios derrogantes, y ataques personales o políticos. 
 * El uso de imágenes con contenido sexual, y atenciones o insinuaciones sexuales molestas. 
 * Acoso publico o privado. 
 * Publicar información privada de otro, tales como dirección física o electrónica, sin su explicito permiso. 
 
-## Responsabilidades de los Admins
+## Responsabilidades de los Administradores
 
-Los Adminstienen el derecho y la responsabilidad de remover, editar, o denegar comentarios, Logros, Medallas, posteos en el foro, y otras contribuciones que no están alineadas a este Código de Conducta, o el banear temporal o permanentemente a cualquier participante por otros comportamientos que ellos consideren inapropiados, amenazantes, ofensivos, o dañinos. Cuándo el comportamiento inapropiado no es muy claro, los Admins discutirán entre ellos que acción deberá der tomada. 
+Los Admins tienen el derecho y la responsabilidad de remover, editar, o denegar comentarios, Logros, Medallas, posteos en el foro, y otras contribuciones que no están alineadas a este Código de Conducta, o el banear temporal o permanentemente a cualquier participante por otros comportamientos que ellos consideren inapropiados, amenazantes, ofensivos, o dañinos. Cuándo el comportamiento inapropiado no es muy claro, los Admins discutirán entre ellos que acción deberá der tomada. 
 
 Los Admins que no sigan o impongan el Código de Conducta en buena fe pueden enfrentar repercusiones temporales o permanentes como lo sera determinado por otros miembros lideres del proyecto. 
 
 ## Reportando 
 
-Instancias de abuso, acoso, trampa o de otro modo comportamientos inaceptables deberán ser reportados contactando al equipo de Admins de RetroAchievements en el [Servidor de Discord](https://discord.gg/TdfC3r7) enviando un mensaje directo a uno de los Admins activos (Usuarios con nombres en rojo). También puedes contactar a todos los Admins activos enviando un Mensaje Privado al [Usuario RAdmin en el sitio oficial](http://retroachievements.org/user/RAdmin). 
+Instancias de abuso, acoso, trampa o de otro modo comportamientos inaceptables deberán ser reportados contactando al equipo de Admins de RetroAchievements en el [Servidor de Discord](https://discord.gg/TdfC3r7) enviando un mensaje directo a uno de los Admins activos (usuarios con nombres en rojo). También puedes contactar a todos los Admins activos enviando un Mensaje Privado al [usuario RAdmin en el sitio oficial](http://retroachievements.org/user/RAdmin). 
 
 Las quejas serán evaluadas, investigadas y respondidas cuando la circunstancia lo amerite.
