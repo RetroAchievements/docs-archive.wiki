@@ -6,7 +6,8 @@
 
 ## User docs
 
-- [Users Code of Conduct](Users-Code-of-Conduct)
+- Users Code of Conduct
+  - [English version](Users-Code-of-Conduct)
   - [Portuguese version](Codigo-de-Conduta-do-Usuario)
   - [Spanish version](Codigo-de-Conducta-de-los-usuarios)
 - [FAQ](FAQ)
