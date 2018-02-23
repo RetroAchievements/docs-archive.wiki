@@ -1,148 +1,196 @@
-**Welcome to the world of Achievement Creation!**
+__*Esta é apenas uma tradução para auxiliar pessoas no Brasil (ou qualquer país de linguá portuguesa) a entender melhor o artigo do retro achievement para começar a aprender e desenvolver os troféus. 
+Boa leitura!*__
 
-## Basic Concepts
+__Este é olink original:__ https://retroachievements.github.io/docs/Getting-Started-as-an-Achievement-Developer/
 
-Technically **an achievement is a group of conditions that must be met in a particular frame of the video game**.
+***
 
-When you launch a game on an emulator with the RetroAchievements feature, the emulator is always checking if those conditions are met in the current frame. When all conditions for a particular achievement are met, it is awarded and the emulator stops checking the conditions for that achievement.
-
-The process of creating an achievement basically involves 3 steps:
-
-1. Finding a place in the game's RAM where the information you want is stored (examples: level, life bar, time, coins, holding a weapon, get an item, etc.).
-
-2. Create conditions that must be met in order to award an Achievement.
-
-3. Test if your achievement is working as expected.
-
-Most likely you'll go back to step 2 and 3 many times to refine the logic of your Achievement.
-
-In this doc we'll see how to accomplish the steps above.
-
-After you're sure your achievement is triggering at the conditions you want, you can submit it to the server. We'll see more about it later.
+# Começando como um desenvolvedor de conquistas #
 
 
-## First Steps
+****Bem-vindo ao mundo da Criação de conquistas!****
 
-Before start ensure you have an RA emulator from the [RetroAchievements Download Page](http://retroachievements.org/download.php) first and [create an account](http://retroachievements.org/createaccount.php) so you can log in using the emulator.
+## Conceitos básicos ##
 
-In this guide we'll be using RAGens to demonstrate, and the game [Sonic the Hedgehog](http://retroachievements.org/Game/1). We are using RAGens but the same applies for the other emulators.
+Tecnicamente, uma conquista é um grupo de condições que devem ser cumpridas em um determinado quadro do videogame.
 
-To begin, run the RAGens executable, and login when prompted. Next, use File -> Open and select whatever ROM you would like to find achievements for.
+Quando você inicia um jogo em um emulador com o recurso RetroAchievements, o emulador sempre verifica se essas condições são atendidas no quadro atual. Quando todas as condições para uma conquista particular são atendidas, ela é premiada e o emulador deixa de verificar as condições para essa conquista.
 
-## Memory Inspector
+O processo de criação de uma conquista envolve basicamente 3 etapas:
 
-You should now have your main window running Sonic. There are 3 other dialogs we'll be using, which can be found under **RetroAchievements** in the menu. We'll be dealing with the **Memory Inspector** first:
+
+**1)** Encontrar um lugar na RAM do jogo onde a informação que você deseja é armazenada (exemplos: nível, barra de vida, tempo, moedas, segurando uma arma, obter um item, etc.).
+
+**2)** Crie condições que devem ser cumpridas para premiar uma conquista.
+
+**3)** Teste se a sua realização está funcionando como esperado.
+
+Provavelmente você voltará para os passos 2 e 3 muitas vezes para refinar a lógica de sua realização.
+
+Neste documento, veremos como realizar as etapas acima.
+
+
+Depois de ter certeza de que sua conquista está se desencadeando nas condições desejadas, você pode enviá-lo para o servidor. Veremos mais sobre isso mais tarde.
+
+
+***
+
+## Primeiros passos ##
+
+Antes de começar, certifique-se de ter um emulador RA da página do [RetroAchievements Download Page ](http://retroachievements.org/download.php) primeiro e crie uma conta para que você possa fazer login usando o emulador.
+
+Neste guia, estaremos usando RAGens para demonstrar, e o jogo  [Sonic the Hedgehog](http://retroachievements.org/Game/1). Estamos usando RAGens, mas o mesmo se aplica aos outros emuladores.
+
+Para começar, execute o executável RAGens e faça o login quando solicitado. Em seguida, use Arquivo -> Abrir e selecione qualquer ROM que você deseja encontrar conquistas.
+
+
+***
+
+
+## Inspetor de Memória ##
+
+Agora você deve ter sua janela principal executando o Sonic. Existem 3 outros diálogos que usaremos, que podem ser encontrados em RetroAchievements no menu. Em primeiro lugar, tratamos primeiro o inspetor de memória:
 
 ![memory_inspector](https://user-images.githubusercontent.com/8508804/33128665-55ae87e2-cf74-11e7-8085-17b3dd528b64.png)
 
-The Memory Inspector can be used to find addresses in RAM for us to use. Essentially you are on a treasure hunt for memory locations - this dialog will help you examine and filter the game's RAM while the game is running. If you want a step-by-step video explanation on finding memory addresses, [this video](https://www.youtube.com/watch?v=8nYb_5cgQHY) can be very useful.
+O Inspector de Memória pode ser usado para encontrar endereços na RAM para que possamos usar. Essencialmente, você está em uma caçada ao tesouro para locais de memória - este diálogo irá ajudá-lo a examinar e filtrar a RAM do jogo enquanto o jogo está sendo executado. Se você quer uma explicação passo a passo de vídeo para encontrar endereços de memória, esse vídeo pode ser muito útil.
 
-To start or restart a test, click **New 8-bit Test** near the top middle.
+Para iniciar ou reiniciar um teste, clique em ****New 8-bit Test****  perto do meio superior.
 
-To keep things simple, we'll start by looking for the memory address which holds the number of rings we have collected. Our steps will be the following:
+Para manter as coisas simples, começaremos procurando pelo endereço de memória que contenha o número de anéis que coletamos. Nossas etapas serão as seguintes:
 
-1. Load the ROM and start a new game.
 
-2. Reset the memory dialog: click **New 8-bit Test**.
+****1)**** Carregue a ROM e comece um novo jogo.
 
-3. Return to the game and change the number of rings in memory. For example, collect a ring.
+****2)**** Redefinir a caixa de diálogo de memória: clique em ****New 8-bit Test****.
 
-4. In the memory dialog, we now want to filter for values that are 'greater than previous values' (symbol `>`). We select this, then hit **Filter**.
+****3)**** Retorne ao jogo e altere o número de anéis na memória. Por exemplo, colete um anel.
 
-Each time you perform 3 then 4, the number of possibilities or 'candidates' will get smaller. We will continue doing this until the number of candidates reaches a very small number (as few as possible), it might take 4-5 attempts. Next we can click in the results window, and monitor the memory address in the memory viewer at the bottom. Continue using the game and you should see the values in memory change as you collect rings. If you don't, or if something doesn't look right, try another value. With the first Sonic the Hedgehog, the memory address for the number of rings should be `0xfe20`.
+Na caixa de diálogo de memória, agora queremos filtrar por valores que sejam "maiores do que valores anteriores" (símbolo>). Selecionamos isso, então, clique em ****Filter****.
 
-- **Note**: Using save states (F5 to save state, F8 to load state, F6-F7 to toggle which state to use), you can switch back and forth between different states allowing you to alter what is in RAM, and use this to filter out bad candidates. You can search for values that remain the same (I.e. If you know the value didn't change, use `=`), or values that are different (use 'not equal', symbol `!=`).
+Cada vez que você executa 3 e 4, o número de possibilidades ou 'candidatos' diminuirá. Continuaremos a fazê-lo até que o número de candidatos alcance um número muito pequeno (o menor possível), pode demorar 4-5 tentativas. Em seguida, podemos clicar na janela de resultados e monitorar o endereço de memória no visor de memória na parte inferior. Continue usando o jogo e você deve ver os valores em mudança de memória à medida que você coleciona anéis. Se você não, ou se algo não parece direito, tente outro valor. Com o primeiro Sonic the Hedgehog, o endereço da memória para o número de anéis deve ser 0xfe20.
 
-- **Note**: There's unfortunately no guarantee from game to game on how the developers have stored their data (4-bit, 8-bit, 16-bit, binary-coded decimals, negative/inverted, i.e. using 0xff/0xffff to represent 'set', or plain randomly), but eventually you should come across some good address. Note if you are struggling to find good values, post [RetroAchievements.org Development Help forum](http://retroachievements.org/viewforum.php?f=15), or [RetroAchievements Discord server](https://discord.gg/TdfC3r7). There are plenty of people who will be very happy to help!!
 
-- **Tip**: if you'd like to experiment with memory, try entering new values directly into the RAM viewer. This can have devastating effects on the game, or it might do exactly what you expect, (or nothing at all!) It can be useful though, to see if you can enter a value and get the result you expect. Use with caution!
+- ****Nota****: Usando estados de salvamento (F5 para salvar o estado, F8 para carregar o estado, F6-F7 para alternar o estado a ser usado), você pode alternar entre estados diferentes, permitindo alterar o que está na RAM e usar isso para filtrar fora candidatos ruins. Você pode procurar por valores que permanecem os mesmos (ou seja, se você sabe que o valor não mudou, use =) ou valores diferentes (use 'not equal', symbol! =).
 
-When you've found an address you're happy with, you can write a short note for what it is and hit **Save Note**, this will store it on database, and will be automatically restored next time you load up the memory viewer for this game, wherever you are! Note that after clicking 'Save Note', the note will be automatically stored on the database, and shared so all developers will share access to these memory notes. They will all be downloaded afresh when you load a ROM. If you try to overwrite a note, it will check with you first before submitting.
+- ****Nota****: Infelizmente nenhuma garantia de jogo para jogo sobre como os desenvolvedores armazenaram seus dados (decimais de codigo binário de 4 bits, 8 bits, 16 bits, negativos / invertidos, ou seja, usando 0xff / 0xffff para representar 'set' , ou simples, aleatoriamente), mas, eventualmente, você deve encontrar um bom endereço. Observe se você está lutando para encontrar bons valores, postar o fórum de Ajuda de desenvolvimento [RetroAchievements.org Development Help forum ](http://retroachievements.org/viewforum.php?f=15)ou o servidor [ RetroAchievements Discord server](https://discordapp.com/invite/TdfC3r7). Há muitas pessoas que ficarão muito felizes em ajudar!
 
-You can find more useful [Memory Digging Tips here](Tips-and-Tricks#memory-digging-tips).
+- ****Dica****: se você quiser experimentar a memória, tente inserir novos valores diretamente no visualizador de RAM. Isso pode ter efeitos devastadores no jogo, ou pode fazer exatamente o que você espera, (ou nada!) Pode ser útil, para ver se você pode inserir um valor e obter o resultado esperado. Use com cuidado!
 
-## Achievement Sets
+Quando você encontrou um endereço com o qual você está feliz, você pode escrever uma nota curta para o que é e clicar em Salvar nota, isso irá armazená-lo no banco de dados e será restaurado automaticamente na próxima vez que você carregar o visor de memória para isso jogo onde quer que esteja! Note que depois de clicar em "Salvar nota", a nota será armazenada automaticamente no banco de dados, e compartilhada para que todos os desenvolvedores compartilhem o acesso a essas notas de memória. Todos serão baixados de novo quando você carregar uma ROM. Se você tentar substituir uma nota, verificará com você primeiro antes de enviar.
 
-OK so the memory location for the number of rings is stored at `0xfe20` - note to a non-programmer, we're dealing in [hexadecimal numeral system](https://simple.wikipedia.org/wiki/Hexadecimal_numeral_system) which can be daunting, but don't worry, essentially its just numbers and letters instead of only numbers, and not forgetting `0x` at the start to show that it's a memory location in hex. We've found an address we're interested in and stored it using **Save Note**. We now want to create a new achievement.
+Você pode encontrar Dicas de Escavação de[ Memory Digging Tips here](https://retroachievements.github.io/docs/Tips-and-Tricks/#memory-digging-tips).
 
-Go to the **RetroAchievements** in the menu, choose **Achievement Sets** and you'll see this dialog:
+
+***
+
+
+## Conjuntos de realização ##
+
+OK para que a localização da memória para o número de anéis seja armazenada em 0xfe20 - nota para um não programador, estamos lidando em um [hexadecimal numeral system](https://simple.wikipedia.org/wiki/Hexadecimal_numeral_system) que pode ser assustador, mas não se preocupe, essencialmente são apenas números e letras em vez de apenas números, e não esquecendo 0x no início para mostrar que é uma localização de memória em hexadecimal. Encontramos um endereço em que nos interessamos e armazenamos usando ****Save Note****. Agora queremos criar uma nova conquista.
+
+Vá para o ****RetroAchievements**** no menu, escolha Conjuntos de realização (****Achievement Sets****) e você verá esta caixa de diálogo:
+
 
 ![achievement_sets](https://user-images.githubusercontent.com/8508804/33129271-7d562cbc-cf76-11e7-8346-c19400975d40.png)
 
-Here we group all the achievements we know about into three sets:
-1. Core Achievements (the main, public Achievement set),
-2. Unofficial/User Achievements (public, but will not award you points: for peer review),
-3. Local Achievements (personal to your PC).
+Aqui agrupamos todas as conquistas que conhecemos em três conjuntos: 1. Realizações básicas (o principal, conjunto de realização público), 2. Realizações não oficiais / de usuários (público, mas não irá premiar pontos: para revisão por pares), 3. Local Conquistas (pessoais para o seu PC).
 
-In the Achievements dialog, click **Local Achievements** (top left), then **Add New Achievement** (bottom left). This will add a blank entry to the list in the center. Double click on it: if it's not already open, this should select it and open the **Achievement Editor** dialog.
+Na caixa de diálogo Conquistas, clique em ****Local Achievements**** (canto superior esquerdo), depois em ****Add New Achievement**** (inferior esquerda). Isso irá adicionar uma entrada em branco à lista no centro. Clique duas vezes nele: se ainda não está aberto, isso deve selecioná-lo e abrir a caixa de diálogo Editor de realização (****Achievement Editor****).
 
-## Achievement Editor
 
-This is how it looks:
+***
+
+
+## Editor de realização ##
+
+Isto é o que parece:
 
 ![achievement_editor](https://user-images.githubusercontent.com/8508804/33130013-0eb07d96-cf79-11e7-8f73-6d737dfe5e16.png)
 
-This is the final dialog where we bring all the data together. Most of the top fields are self explanatory, I.e. Title, Description, Points. The main one is the 'Requirements' part.
+Este é o diálogo final onde reunimos todos os dados juntos. A maioria dos principais campos são auto-explicativos, ou seja, Título, Descrição, Pontos. O principal é a parte 'Requisitos'.
 
-Let's say we want to add an achievement for collecting a certain number of rings. Let's say 15 rings for simplicity. After filling out the fields at the top and selecting a suitable icon (in this example we used the gold trophy badge (00136), but you can upload a new one), we need to fill out Requirements. We have one requirement, **that the number of rings is at least 15**. Next click is **Add New Requirement**.
+Digamos que queremos adicionar uma conquista para colecionar um certo número de anéis. Digamos 15 anéis por simplicidade. Depois de preencher os campos na parte superior e selecionar um ícone adequado (neste exemplo, usamos o distintivo de troféu de ouro (00136), mas você pode carregar um novo), precisamos preencher os Requisitos. Temos um requisito, ****que o número de anéis é pelo menos 15****. O próximo clique é ****Add New Requirement****.
 
-Clicking this button will add several default values to the Requirements list. These defaults just ensure that something relatively sensible is added to the list. For now, ignoring the field 'Special?'. When we clicked create, the default memory value will be whatever value you last left in the memory dialog.
+Ao clicar neste botão, serão adicionados vários valores padrão à lista Requisitos. Esses padrões apenas garantem que algo relativamente sensível seja adicionado à lista. Por enquanto, ignorando o campo 'Especial?'. Quando clicamos em criar, o valor de memória padrão será o valor que você deixou pela última vez na caixa de diálogo de memória.
 
-Next we will change these values to the following:
+Em seguida, alteraremos esses valores para o seguinte:
 
-* **Size**: `16-bit`
-* **Memory**: `0xfe20`
-* **Cmp**: `>=` - this is the comparison to make. We could have any comparison here, but it's sensible to have "greater than or equal to". This is important because if we get 10 rings then a super ring box to have 20, we would miss out having *exactly* 15 rings.
-* **Type**: `Value` - we're comparing this memory value to a fixed value: 15
-* **Size**: `Empty` - this is only relevant when comparing memory to memory
-* **Mem/Val**: `15` - the number of rings required: the value we are comparing the memory to
-* **Hit Count**: `0` - ignore this for now, its useful for when something needs to happen a certain number of times
+- ****Tamanho****: `16 bits`.
 
-With that set, we don't have any more conditions to add, so we return to the **Achievements Dialog**. To be safe, we should save our progress by hitting **Save Local**! This saves everything to file locally to ensure that we won't lose any progress.
+- ****Memória****: `0xfe20`.
 
-- **Note**: usually achievements have more than one requirement to avoid it triggering in a wrong time (i.e. playing demo mode). In this example we are using only one requirement just to simplify the explanation. See more [Achievement Creation Tips here](Tips-and-Tricks#achivement-creation-tips).
+- ****Cmp:> =**** `- esta é a comparação a fazer. Podemos ter alguma comparação aqui, mas é sensato ter "maior ou igual". Isso é importante porque, se conseguimos 10 anéis, então uma caixa de super anel para ter 20, perderíamos exatamente 15 anéis.`
 
-## Testing the Achievement
+- ****Tipo****: Valor `- estamos comparando esse valor de memória com um valor fixo: 15.`
 
-We can now 'activate' this achievement locally by hitting **Activate** on the right-hand side. This will start monitoring these memory locations and will award the achievement once all the conditions are true. Now we can go ahead and test to see if this achievement works!
+- ****Tamanho****: `vazio, isso só é relevante ao comparar a memória com a memória.`
+
+- ****Mem / Val****: `15 - o número de anéis necessários: o valor que estamos comparando a memória para a`
+
+- ****Contagem de anotações****: `0 - ignore isso por enquanto, é útil para quando algo precisa acontecer um certo número de vezes.`
+
+Com esse conjunto, não temos mais condições para adicionar, então retornamos ao diálogo de realizações (****Achievements Dialog****). Para estar seguro, devemos salvar nosso progresso ao clicar em Salvar Local! (****Save Local****) Isso economiza tudo para arquivar localmente para garantir que não perderemos nenhum progresso.
+
+- ****Nota****: geralmente as realizações têm mais de um requisito para evitar que ele acione em um momento errado (ou seja, jogando o modo de demonstração). Neste exemplo, estamos usando apenas um requisito apenas para simplificar a explicação. Veja mais dicas de [Achievement Creation Tips here](https://retroachievements.github.io/docs/Tips-and-Tricks/#achivement-creation-tips).
+
+
+***
+
+
+## Testando a realização ##
+
+Agora podemos "ativar" essa conquista localmente ao clicar ****Activate**** no lado direito. Isso começará a monitorar esses locais de memória e atribuirá a conquista uma vez que todas as condições são verdadeiras. Agora, podemos prosseguir e testar para ver se essa conquista funciona!
 
 ![testing_achievements](https://user-images.githubusercontent.com/8508804/32601362-83dcb788-c529-11e7-8df9-b79038408909.png)
 
-If we press `Esc` n-game, you will see the achievement show up as a demonstration of what it would look like in the in-game overlay!
+Se pressionarmos no jogo Esc, você verá a conquista aparecer como uma demonstração do que seria semelhante à sobreposição no jogo!
 
 ![testing_achievements2](https://user-images.githubusercontent.com/8508804/32601363-83fced8c-c529-11e7-885f-97d64b0384e5.png)
 
-## Avoiding Bugs
 
-The cheevo we created in this tutorial is very simple, it has only one condition: "collected rings >= 15". But the address to record the number of collected rings is also used when the game runs in "demo mode" (AI playing the game after your wait a while on the title screen). So, if Sonic collect 15 rings on demo mode this achievement will trigger, which is unwanted.
-
-So here are some tips you always have to keep in mind when creating your achievements:
-
-- **Never use / Avoid using only one condition as much as you can**. Otherwise the achievement will most likely pop at the wrong time. This is the **most common error by a developer**
-
-- **`PauseIf` Demo Mode**:  If the game has a demo mode, make sure to find the address for it and add `mode != demo` or something similar in your achievements. More info about `PauseIf` on the [Achievement Logic Features page](Achievement-Logic-Features#pauseif).
-
-- **`PauseIf` cheat codes**: If the game has a cheat code to increase lives, select stages, etc. Make sure to find the addresses for it and add some kind of protection in your achievements. OK, maybe it's not a very basic topic, but you have to keep it in mind when creating a real achievement set.
+***
 
 
-## OK, the Achievement works. Now What?
+## Evitando erros ##
 
-Once we have tested that the achievement works locally, there is a two-step commit process:
+O cheevo (****achievement****) que criamos neste tutorial é muito simples, tem apenas uma condição: "anéis coletados" = 15 ". Mas o endereço para gravar o número de anéis coletados também é usado quando o jogo é executado em "modo de demonstração" (AI jogando o jogo depois de esperar um pouco na tela de título). Então, se Sonic coletar 15 anéis no modo de demonstração, essa conquista irá desencadear, o que é indesejável.
 
-1. First in the Achievements Dialog, we select our achievement and press **Commit Selected**, and agree to the dialog. This will push our achievement to the server and store it under **Unofficial User-submitted Achievements**.
+Então, aqui estão algumas dicas que você sempre deve ter em mente ao criar suas realizações:
 
-2. For the achievement to be enjoyed by many, it must be pushed into the **Core Achievement set**. For your few first achievements, it must be reviewed by a staff member before it can be pushed to Core. Once you have uploaded a set of achievements to Unofficial, you need to contact an admin who will, using their judgement and personal standards of quality to approve the set and give you a **Developer status** on the site. In which case you can push any achievement to Core yourself.
+- ****Nunca use / Evite usar apenas uma condição, tanto quanto você puder****. Caso contrário, a realização provavelmente irá aparecer na hora errada. Este é o erro mais comum por um desenvolvedor
 
-Naturally, it's best only to submit achievements that are unique and interesting into the Core Achievements group. If there are duplicates in the Core group, the most recently added duplicates will be manually moderated and deleted. If you don't want your achievement in the Core group, or you think it might not be appropriate for the Core group (i.e. if it's incomplete, or if sometimes it appears to trigger when it's not supposed to, like when the game is showing a demo), leave it in the Unofficial/User Submitted section.
+- ****PauseIf Modo Demo****: Se o jogo tiver um modo de demonstração, certifique-se de encontrar o endereço para ele e adicionar o modo! = Demo ou algo semelhante em suas realizações. Mais informações sobre PauseIf na página Características da lógica de realização.
 
-## Next Steps
+- ****PauseIf códigos de fraude (cheat)****: se o jogo tiver um código de fraude para aumentar vidas, selecionar etapas, etc. Certifique-se de encontrar os endereços para isso e adicionar algum tipo de proteção em suas realizações. OK, talvez não seja um tópico muito básico, mas você deve ter em mente ao criar um conjunto de conquistas real.
 
-Now that you know how to use the Memory Inspector, and the Achievement Editor. It's time to learn new techniques and practice:
 
-- In order to refine your achievement logic, you can see what features you have in the [Achievement Logic Features](Achievement-Logic-Features) page.
+***
 
-- You can learn by looking at existing Achievements that other devs made with an extra explanation in the [Real Examples](Real-Examples) page.
 
-- You can also see some generic examples in the [Achievement Templates](Achievement-Templates) page.
+## OK, o achievement funciona. E agora? ##
 
-Have fun!
+Depois de testarmos que a conquista funciona localmente, há um processo de confirmação em duas etapas:
+
+****1)**** Primeiro, na caixa de diálogo Realizações, selecionamos nossa conquista e pressione ****Commit Selected**** e concordamos com a caixa de diálogo. Isso irá empurrar nossa conquista para o servidor e armazená-lo em ****Unofficial User-submitted Achievements****
+
+****2)**** Para que a conquista seja apreciada por muitos, ela deve ser empurrada para o conjunto Core Achievement (****Core Achievement set****). Para as suas poucas primeiras conquistas, ele deve ser revisado por um membro da equipe antes que possa ser empurrado para o Core. Depois de ter carregado um conjunto de conquistas para o Unofficial, você precisa entrar em contato com um administrador que, usando seu julgamento e padrões pessoais de qualidade, aprovará o conjunto e lhe dará um status de desenvolvedor no site (****Developer status****). Nesse caso, você pode empurrar qualquer conquista para o Core você mesmo.
+
+Naturalmente, é melhor enviar apenas realizações únicas e interessantes no grupo de conquistas principais. Se houver duplicatas no grupo Core, as duplicatas adicionadas mais recentemente serão manualmente moderadas e excluídas. Se você não quer sua conquista no grupo Core, ou você acha que pode não ser apropriado para o grupo Core (ou seja, se está incompleto, ou se às vezes ele parece se desencadear quando não é suposto, como quando o jogo está mostrando um demo), deixe-o na seção Não oficial / Usuário Enviado.
+
+
+***
+
+
+## Próximos passos ##
+
+Agora que você sabe como usar o Inspector de Memória e o Editor de Realizações. É hora de aprender novas técnicas e práticas:
+
+- Para refinar a lógica de sua realização, você pode ver quais recursos você possui na página [Achievement Logic Features](https://retroachievements.github.io/docs/Achievement-Logic-Features/).
+
+- Você pode aprender observando as realizações existentes que outros desenvolvedores fizeram com uma explicação extra na página [ Real Examples](https://retroachievements.github.io/docs/Real-Examples/).
+
+- Você também pode ver alguns exemplos genéricos na página [ Achievement Templates](https://retroachievements.github.io/docs/Achievement-Templates/).
+
+Diverta-se! Obrigado pela leitura!
+
