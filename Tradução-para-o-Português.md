@@ -1,7 +1,7 @@
 Esta é a ordem que eu (meleu) acredito que os docs para desenvolvedores devem ser traduzidos:
 
 - [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer) - Já traduzido, só falta um pente fino.
-- [Achievement Logic Features](Achievement-Logic-Features)
+- [Achievement Logic Features](Achievement-Logic-Features---pt_BR)
 - [Tips and Tricks](Tips-and-Tricks)
 - [Real Examples](Real-Examples)
   - [Using Hit Counts and ResetIf](Using-Hit-Counts-and-ResetIf)
