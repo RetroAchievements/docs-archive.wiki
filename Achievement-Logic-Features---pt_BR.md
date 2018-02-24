@@ -1,4 +1,4 @@
-## Recursos de lógica para achievements
+## Recursos de lógica para Conquistas
 
 Link para o texto em inglês: https://github.com/RetroAchievements/docs/wiki/Achievement-Logic-Features
 
