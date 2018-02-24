@@ -22,7 +22,7 @@ Exemplos de como ele pode ser usado:
 
 Você pode ver como ele funciona na [Real Examples page](Real-Examples).
 
-## Hit Counts (Contagem de Golpes)
+## Hit Counts
 
 No Achievement Editor, o campo na extrema direita é o Hit Count (hits).
 
@@ -34,7 +34,7 @@ Se você definir uma contagem de hits como 1, significa que a condição deve se
 
 Você pode ver como isso funciona no [Real Examples page](Real-Examples).
 
-## Special Flags (Flags Especiais)
+## Special Flags
 
 No Achievement Editor, há um campo intitulado como **Special?**
 
@@ -56,7 +56,7 @@ Isso irá redefinir a contagem de hits para as condições em que você definiu 
 
 Você pode ver como isso funciona no [Real Examples page](Real-Examples).
 
-### N64 Special Flags (N64 Flags Especiais)
+### N64 Special Flags
 
 Ao desenvolver para o N64, existem "arithmetic flag operations" adicionais que podem ser usadas. Esses flags são atualmente exclusivos do N64. Por favor, note que qualquer condição com sinalizadores aritméticos (arithmetic flag) sempre é considerada verdadeira, independentemente dos valores de comparação.
 
@@ -76,11 +76,11 @@ Adicionará a contagem de hits atual à próxima condição. O valor de sucesso 
 
 Neste exemplo, as condições # 1 e # 2 terão seus valores (`5` e `3` respectivamente) adicionados até atingir a condição #3. Nesse ponto, o valor contido no `Memory` será `5 + 3 + 20`, e um novo valor será `28`. A condição # 3 agora será *verdadeira* e será lida como: `28 > 20`
 
-## Groups (Grupos)
+## Groups
 
-Os achievements podem ter grupos adicionados a eles que podem atuar como requisitos alternativos para desbloquear uma conquista (achievement). Estes são chamados *Alt Groups*.
+Os achievements podem ter grupos adicionados a eles que podem atuar como requisitos alternativos para desbloquear uma conquista. Estes são chamados *Alt Groups*.
 
-Uma coisa extremamente importante a observar: para um achievement ser desbloqueado, deve ter **Core group AND at least one Alt group be true (O grupo principal e, pelo menos um grupo Alt devem ser verdadeiros).** Se não houver nenhum grupo Alt presente, apenas as condições do grupo núcleo (Core group's) precisam ser verdadeiras.
+Uma coisa extremamente importante a observar: para um achievement ser desbloqueado, deve ter **grupo Core E ao menos um grupo Alt devem ser verdadeiros**. Se não houver nenhum grupo Alt presente, apenas as condições do grupo Core precisam ser verdadeiras.
 
 **Dica:** Como o grupo Core sempre precisa estar ativo, normalmente você colocaria condições lá que são comuns entre todos os requisitos alternativos. No entanto, um truque que você pode usar basicamente para ignorar a necessidade de um grupo Core é dar-lhe uma condição que é sempre verdade, como:
 
