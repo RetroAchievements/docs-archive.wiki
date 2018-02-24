@@ -1,86 +1,89 @@
-There are several tools and options available to a developer. Knowing how to properly utilize them will improve the quality of your sets. These tools/options can be used in the Achievement Editor:
+## Recursos de lógica para logros (achievements)
+
+Link para o texto em inglês: https://github.com/RetroAchievements/docs/wiki/Achievement-Logic-Features
+
+
+***
+
+Existem várias ferramentas e opções disponíveis para um desenvolvedor. Saber como corretamente utilizá-los irá melhorar a qualidade de seus sets. Essas ferramentas/opções pode ser usadas no Achievement Editor:
 
 ![achievement_editor](https://user-images.githubusercontent.com/8508804/33130013-0eb07d96-cf79-11e7-8f73-6d737dfe5e16.png)
 
-For more help regarding these, our [Discord server](https://discord.gg/TdfC3r7) is always open for assistance.
+Para mais ajuda em relação a estes, nosso [Discord Server](https://discordapp.com/invite/TdfC3r7) está sempre aberto para assistência.
 
+## Delta Values (Valores Delta)
 
-## Delta Values
+Um valor `Delta` é o valor do frame anterior.
 
-A `Delta` value is the previous frame's value.
+Exemplos de como ele pode ser usado:
 
-Examples of how it can be used:
+- Detectar se o nível foi aumentado: `level > delta level`. Significa "o nível atual é maior do que o nível do frame anterior".
+- Detectar danos: `health < delta health`. Significa "saúde atual é menor do que a saúde do quadro anterior". Ou você pode apenas fazer do frame anterior um requisito de valor. `health delta = 1` significa "valor do frame anterior para a saúde deve ser 1, quando o achievement aparece."
 
-- Detect if the level has been increased: `level > delta level`. It means "current level  is greater than the previous frame's level".
-- Detect damage: `health < delta health`. It means "current health is smaller than the previous frame's health". Or you can just make the previous frame's value a requirement. `health delta = 1` means "the previous frame's value for health must be 1 when the achievement pops up."
+Você pode ver como ele funciona na [Real Examples page](Real-Examples).
 
-You can see how it works in the [Real Examples page](Real-Examples).
+## Hit Counts (Contagem de Golpes)
 
-## Hit Counts
+No Achievement Editor, o campo na extrema direita é o Hit Count (hits).
 
-In the Achievement Editor, it's the field on the far right side is Hit Count.
+Zero é o padrão. Isso significa que esta condição deve ser feita quando a conquista (achievement) aparecer.
 
-Zero is default, none. It means the condition must be true when the achievement pops.
+Se você definir uma contagem de hits como 1, significa que a condição deve ser feita para pelo menos 1 frame, uma vez que a contagem de hits seja feita, não precisa ser feita novamente em qualquer outro momento.
 
-If you set a manual hit count, like 1, it means the condition must be true for at least 1 frame, and once that hit count is met, it doesn't need to be met again at any other time.
+**ATENÇÃO**: se uma condição tiver uma contagem de hits e atingir o número necessário, esta condição não é mais testada. É verdade , **A MENOS** que você tenha um `Reset If`, o qual discutiremos abaixo.
 
-**PLEASE NOTE**: if a condition has a hit count, and reaches the number required, this condition is no longer tested. It is true and remains true, **UNLESS** you have a `Reset If`, which we will discuss below.
+Você pode ver como isso funciona no [Real Examples page](Real-Examples).
 
-You can see how it works in the [Real Examples page](Real-Examples).
+## Special Flags (Flags Especiais)
 
-## Special Flags
+No Achievement Editor, há um campo intitulado como **Special?**
 
-In the Achievement Editor, it's the field titled as **Special?**
-
-These flags conditions only work if you set a manual hit count for a condition.
-
+Essas condições de flags só funcionam se você definir uma contagem de hits (manualmente) para uma condição.
 
 ### `PauseIf`
 
-This will pause activity for all conditions in the same group.
+Isso pausará a atividade para todas as condições no mesmo grupo.
 
-**Note**: Keep in mind this will **not** pause conditions in other groups.
+**Nota**: Tenha em mente que isso **não irá** pausar as condições em outros grupos.
 
-The `PauseIf` is used to pause hit count going up during a specific situation (like pausing the game). It's used when you want to keep previously earned hit count, but don't want to reset it when someone simply pauses the game, for example.
-
+O `PauseIf` é usado para pausar a contagem de hits crescente durante uma situação específica (como pausar o jogo). É usado quando você deseja manter a contagem de hits previamente conquistada, mas não deseja reiniciá-la quando alguém simplesmente faz uma pausa no jogo, por exemplo.
 
 ### `ResetIf`
 
-This will reset the hit count for conditions you set a manual hit count for. It's much more common to use than `PauseIf`
+Isso irá redefinir a contagem de hits para as condições em que você definiu uma contagem de hits manual. É muito mais comum de usar do que o `PauseIf`.
 
-**Note**: Unlike *PauseIf*, this will reset conditions in **all groups**
+**Nota**: Ao contrário do *PauseIf*, isso irá redefinir as condições em **todos os grupos**.
 
-You can see how it works in the [Real Examples page](Real-Examples).
+Você pode ver como isso funciona no [Real Examples page](Real-Examples).
 
-### N64 Special Flags
+### N64 Special Flags (N64 Flags Especiais)
 
-When developing for **N64**, there are additional *"arithmetic flag operations"* that can be used. These flags are currently exclusive to N64. Please note, any condition with arithmetic flags are always considered **true**, regardless of their comparison values.
+Ao desenvolver para o N64, existem "arithmetic flag operations" adicionais que podem ser usadas. Esses flags são atualmente exclusivos do N64. Por favor, note que qualquer condição com sinalizadores aritméticos (arithmetic flag) sempre é considerada verdadeira, independentemente dos valores de comparação.
 
 #### `Add Source`
 
-Will add the value of the source in the field labeled `Memory` to the next achievement condition. The total value will be used in the next achievement condition.
+Adicionará o valor da fonte ao campo denominado "Memory" para a próxima condição do achievement. O valor total será usado na próxima condição de conquista (achievement).
 
 #### `Sub Source`
 
-Works similarly to *Add Source*, but will instead subtract the source value.
+Funciona de forma semelhante ao *Add Source*, mas subtrai o valor de origem.
 
 #### `Add Hits`
 
-Will add the current hit count to the next condition. The total hit value will be used in the next achievement condition.
+Adicionará a contagem de hits atual à próxima condição. O valor de sucesso total será usado na próxima condição do achievement.
 
 ![Add Source Example](https://i.imgur.com/7rMkSNt.png)
 
-In this example, conditions #1 and #2 will have their values (`5` and `3` respectively) added until they reach condition #3. At that point, the value contained in the `Memory` field will be `5 + 3 + 20`, and it's new value will be `28`. Condition #3 will now be *true* and read as:
-`28 > 20`
+Neste exemplo, as condições # 1 e # 2 terão seus valores (`5` e `3` respectivamente) adicionados até atingir a condição #3. Nesse ponto, o valor contido no `Memory` será `5 + 3 + 20`, e um novo valor será `28`. A condição # 3 agora será *verdadeira* e será lida como: `28 > 20`
 
-## Groups
+## Groups (Grupos)
 
-Achievements can have groups added to them that can act as alternative requirements to unlock an achievement. These are called *Alt Groups*.
+Os achievements podem ter grupos adicionados a eles que podem atuar como requisitos alternativos para desbloquear uma conquista (achievement). Estes são chamados *Alt Groups*.
 
-One extremely important thing to note: For an achievement to unlock it must have it's **Core group AND at least one Alt group be true.** If there are no Alt groups present, then only the Core group's conditions need to be true.
+Uma coisa extremamente importante a observar: para um achievement ser desbloqueado, deve ter **Core group AND at least one Alt group be true (O grupo principal e, pelo menos um grupo Alt devem ser verdadeiros).** Se não houver nenhum grupo Alt presente, apenas as condições do grupo núcleo (Core group's) precisam ser verdadeiras.
 
-**Tip:** Because the Core group always need to be active, typically you would put conditions there that is common among all the alternative requirements. However, one trick you can use to basically ignore needing a Core group is to give it a condition that is always true such as: 
+**Dica:** Como o grupo Core sempre precisa estar ativo, normalmente você colocaria condições lá que são comuns entre todos os requisitos alternativos. No entanto, um truque que você pode usar basicamente para ignorar a necessidade de um grupo Core é dar-lhe uma condição que é sempre verdade, como:
 
 `Mem 0x0001 = Mem 0x0001`
 
-Since the Core group is now always true, and you can now focus on differentiating the Alt groups.
+Como o grupo Core agora é sempre verdadeiro, agora você pode se concentrar em diferenciar os grupos Alt.
