@@ -2,9 +2,6 @@ Esta é a ordem que eu (meleu) acredito que os docs para desenvolvedores devem s
 
 - [Getting Started as an Achievement Developer - pt_BR](Getting-Started-as-an-Achievement-Developer---pt_BR) - Já traduzido, só falta um pente fino.
 - [Achievement Logic Features - pt_BR](Achievement-Logic-Features---pt_BR)
-
---- 
-
 - [Tips and Tricks - pt_BR](Tips-and-Tricks---pt_BR)
 - [Real Examples - pt_BR](Real-Examples---pt_BR)
   - [Using Hit Counts and ResetIf - pt_BR](Using-Hit-Counts-and-ResetIf---pt_BR)
