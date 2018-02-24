@@ -70,8 +70,11 @@ Go to the **RetroAchievements** in the menu, choose **Achievement Sets** and you
 ![achievement_sets](https://user-images.githubusercontent.com/8508804/33129271-7d562cbc-cf76-11e7-8346-c19400975d40.png)
 
 Here we group all the achievements we know about into three sets:
+
 1. Core Achievements (the main, public Achievement set),
+
 2. Unofficial/User Achievements (public, but will not award you points: for peer review),
+
 3. Local Achievements (personal to your PC).
 
 In the Achievements dialog, click **Local Achievements** (top left), then **Add New Achievement** (bottom left). This will add a blank entry to the list in the center. Double click on it: if it's not already open, this should select it and open the **Achievement Editor** dialog.
