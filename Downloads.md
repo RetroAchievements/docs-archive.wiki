@@ -9,7 +9,7 @@ These don't contain Overlay themes, you can download default and custom ones usi
 - [RAMeka](http://bit.ly/RAMeka_) - Sega Master System  
 - [RAP64](http://bit.ly/RAP64_) - Nintendo 64  
 - [RAHandy](http://bit.ly/RAHandy_) - Atari Lynx
-- [RALibretro](http://bit.ly/RALibRetro) - (**Work in Progress**) a libretro front-end for cheevos development.
+- [RALibretro](http://bit.ly/RALibRetro) - (**Work in Progress**) a libretro front-end that support many systems. More info on [RALibretro page](RALibretro).
 
 ## Overlay themes  
 [Preview gallery](http://bit.ly/RAOPreviews)
