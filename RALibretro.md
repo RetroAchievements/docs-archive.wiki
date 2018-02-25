@@ -11,6 +11,29 @@ Currently the development is going on this repo: https://github.com/leiradel/RAS
 3. Now go to `File` > `Load Game` and choose your ROM. **Note**: RALibretro currently doesn't accept zipped files!
 4. Now you can create your cheevos or just earn some!
 
+
+## Supported Systems
+
+Here is a list of the systems supported currently:
+
+- SNES
+- NES
+- Mega Drive
+- Master System
+- Gameboy
+- Gameboy Color
+- Gameboy Advance
+- PC Engine
+- Atari Lynx
+- **Neo Geo Pocket**
+- **Atari 2600**
+
+**Nintendo 64 is currently unsupported.**
+
+
+
+
+
 ## Installation Instructions
 
 Just download RALibretro from the [Downloads page](Downloads) and unzip it.
