@@ -4,6 +4,8 @@
 
 Currently the development is going on this repo: https://github.com/leiradel/RASuite
 
+Here's a list of the known issues (feel free to report new issues if you find one): https://github.com/leiradel/RASuite/issues
+
 ## Basic Usage
 
 1. Launch RALibretro.exe
@@ -73,7 +75,8 @@ Atari 2600     |   |   | o |   |L difficulty b|R difficulty b|L difficulty a|R d
 
 ## Missing Features
 
+- feedback to the user saying what core is active
 - feedback to the user when save/load state, pausing, etc.
 - N64 support
-- feedback to the user saying what core is active
 - load zipped ROMs
+- customize keyboard shortcuts
