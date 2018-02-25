@@ -12,7 +12,7 @@ Just download RALibretro from the [Downloads page](Downloads) and unzip it.
 ## Keyboard Input
 
 Keyboard       | a | s | z | x | d | c | f  | v  | g  | h  | Enter | Tab
----------------|---|---|---|---|---|---|----|----|----|----|-------|----
+---------------|:-:|:-:|:-:|:-:|:-:|:-:|:--:|:--:|:--:|:--:|:-----:|:---:
 RetroPad       | Y | X | B | A | L | R | L2 | R2 | L3 | R3 | Start | Select
 SNES           | Y | X | B | A | L | R |    |    |    |    | Start | Select
 NES            |   |   | B | A |   |   |    |    |    |    | Start | Select
@@ -20,10 +20,10 @@ Mega Drive     | A | Y | B | C | X | Z |    |    |    |    | Start |
 Master System  |   |   | B | A |   |   |    |    |    |    | Start |
 GB/GBC         |   |   | B | A |   |   |    |    |    |    | Start | Select
 GBA            |   |   | B | A | L | R |    |    |    |    | Start | Select
-PC Engine      |   |   |   |   |   |   |    |    |    |    |       |
-Atari Lynx     |   |   |   |   |   |   |    |    |    |    |       |
-Neo Geo Pocket |   |   |   |   |   |   |    |    |    |    |       |
-Atari 2600     |   |   | o |   |   |   |    |    |    |    | Start | Select
+PC Engine      |   |   | II| I |   |   |    |    |    |    | Run   | Select
+Atari Lynx     |   |   | B | A |Option 1 |Option 2 | | | | | Start |
+Neo Geo Pocket |   |   | B | A |   |   |    |    |    |    | Start |
+Atari 2600     |   |   | o |   |L difficulty b|R difficulty b|L difficulty a|R difficulty a| | |Start | Select
 
 
 ## Keyboard Shortcuts
