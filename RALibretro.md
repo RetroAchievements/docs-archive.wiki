@@ -25,13 +25,10 @@ Here is a list of the systems supported currently:
 - Gameboy Advance
 - PC Engine
 - Atari Lynx
-- **Neo Geo Pocket**
-- **Atari 2600**
+- **Neo Geo Pocket** - new
+- **Atari 2600** - new
 
 **Nintendo 64 is currently unsupported.**
-
-
-
 
 
 ## Installation Instructions
