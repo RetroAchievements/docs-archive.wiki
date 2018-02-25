@@ -33,7 +33,7 @@ Atari 2600     |   |   | o |   |L difficulty b|R difficulty b|L difficulty a|R d
 - **fast forward**: `=`
 - **fast forward toggle**: `-` (minus signal)
 
-**Save/Load state keys**
+### Save/Load state keys
 
 - **Save state current slot**: `Backspace`
 - **Load state current slot**: `F11`
