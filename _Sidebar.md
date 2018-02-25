@@ -36,5 +36,6 @@
 - [Achievement Design](Achievement-Design)
 - [Bonus Set Guide](Bonus-Sets)
 - [Achievements for ROM hacks](Achievements-for-ROM-hacks)
+- [RALibretro](RALibretro)
 
 ## [About](About)
