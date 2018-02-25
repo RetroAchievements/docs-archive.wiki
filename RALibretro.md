@@ -1,41 +1,52 @@
-## Installation Instructions
+## WARNING
 
-**WORK IN PROGRESS!**
+**RALibretro is a Work-in-Progress!!!**
 
 Currently the development is going on this repo: https://github.com/leiradel/RASuite
 
+## Installation Instructions
+
+Just download RALibretro from the [Downloads page](Downloads) and unzip it.
+
+
 ## Keyboard Input
 
-- d-pad: arrow keys
-- Start: `<Enter>`
-- Select: `<Tab>`
-- Y: `a`
-- X: `s`
-- B: `z`
-- A: `x`
-- L: `d`
-- R: `c`
-- L2: `f`
-- R2: `v`
-- L3: `g`
-- R3: `h`
+Keyboard       | a | s | z | x | d | c | f  | v  | g  | h  | Enter | Tab
+---------------|---|---|---|---|---|---|----|----|----|----|-------|----
+RetroPad       | Y | X | B | A | L | R | L2 | R2 | L3 | R3 | Start | Select
+SNES           | Y | X | B | A | L | R |    |    |    |    | Start | Select
+NES            |   |   | B | A |   |   |    |    |    |    | Start | Select
+Mega Drive     | A | Y | B | C | X | Z |    |    |    |    | Start |
+Master System  |   |   | B | A |   |   |    |    |    |    | Start |
+GB/GBC         |   |   | B | A |   |   |    |    |    |    | Start | Select
+GBA            |   |   | B | A | L | R |    |    |    |    | Start | Select
+PC Engine      |   |   |   |   |   |   |    |    |    |    |       |
+Atari Lynx     |   |   |   |   |   |   |    |    |    |    |       |
+Neo Geo Pocket |   |   |   |   |   |   |    |    |    |    |       |
+Atari 2600     |   |   | o |   |   |   |    |    |    |    | Start | Select
 
 
 ## Keyboard Shortcuts
 
-- save state: `F5`
-- load state: `F8`
-- change state slot: number keys (`1`, `2`, ..., `9`, `0`)
-- pause emulation: `p`
-- advance one frame at a time: `;` (automatically pauses emulation)
-- fast forward: `=`
-- fast forward toggle: `-` (minus signal)
+- **pause emulation**: `p`
+- **advance one frame at a time**: `;` (automatically pauses emulation)
+- **fast forward**: `=`
+- **fast forward toggle**: `-` (minus signal)
+
+**Save/Load state keys**
+
+- **Save state current slot**: `Backspace`
+- **Load state current slot**: `F11`
+- **Load state from slot 1, 2, .., 9, 0**: `F1`, `F2`, ..., `F9`, `F10`
+- **Save state to slot  1, 2, .., 9, 10**: `shift`+`F1`, `shift`+`F2`, ..., `shift`+`F9`, `shift`+`F10`
+- **Previous slot**: `shift`+`-`
+- **Next slot**: `shift`+`+`
+- **Switch slot**: `0`, `1`, `2`,..., `9`
 
 
 ## Missing Features
 
 - feedback to the user when save/load state, pausing, etc.
 - N64 support
-- automated way to download all needed cores
 - feedback to the user saying what core is active
 - load zipped ROMs
