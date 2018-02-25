@@ -6,6 +6,12 @@ Currently the development is going on this repo: https://github.com/leiradel/RAS
 
 Here's a list of the known issues (feel free to report new issues if you find one): https://github.com/leiradel/RASuite/issues
 
+
+## Installation Instructions
+
+Just download RALibretro from the [Downloads page](Downloads) and unzip it.
+
+
 ## Basic Usage
 
 1. Launch RALibretro.exe
@@ -31,11 +37,6 @@ Here is a list of the systems supported currently:
 - **Atari 2600** - new
 
 **Nintendo 64 is currently unsupported.**
-
-
-## Installation Instructions
-
-Just download RALibretro from the [Downloads page](Downloads) and unzip it.
 
 
 ## Keyboard Input
