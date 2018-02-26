@@ -2,9 +2,9 @@
 
 **RALibretro is a Work-in-Progress!!!**
 
-Currently the development is going on this repo: https://github.com/leiradel/RASuite
+Currently the development is going on this repo: [https://github.com/leiradel/RASuite](https://github.com/leiradel/RASuite)
 
-Here's a list of the known issues (feel free to report new issues if you find one): https://github.com/leiradel/RASuite/issues
+Here's a list of the known issues (feel free to report new issues if you find one): [https://github.com/leiradel/RASuite/issues](https://github.com/leiradel/RASuite/issues)
 
 
 ## Installation Instructions
@@ -81,3 +81,4 @@ Atari 2600     |   |   | o |   |L difficulty b|R difficulty b|L difficulty a|R d
 - N64 support
 - load zipped ROMs
 - customize keyboard shortcuts
+- more issues listed here: [https://github.com/leiradel/RASuite/issues](https://github.com/leiradel/RASuite/issues)
