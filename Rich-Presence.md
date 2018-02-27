@@ -167,8 +167,6 @@ Upper4        | `0xU`  | `0xU01234`
 
 ### Conditional Display Strings
 
-_WARNING_: This is currently pre-release functionality and only works with the pre-release version of RA_Integration.dll. Do not publish any scripts using this functionality before version 0.069 of the toolkit is released or the conditional logic will be displayed in the Active Players display.
-
 ```
 Display:
 ?0x 000085=0?Title Screen
