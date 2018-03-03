@@ -1,48 +1,55 @@
+**link para texto em inglês:** https://github.com/RetroAchievements/docs/wiki/Tips-and-Tricks
+***
+
+
 ## Naming Convention Tips
+(nomes e sugestões)
 
-- **No Symbols**: Do not use accented/special characters like the "é" in Pokemon, as they currently break a few things (like feed). They are also not visible in search without the special character.
+- **Sem símbolos**: Não use caracteres acentuados / especiais como o "é" no Pokémon, pois eles atualmente quebram algumas coisas (como alimentação). Eles também não estão visíveis na pesquisa sem o caracter especial.
 
-- **No Emojis**: Do not use UTF-8 Universal Emoji codes in your achievement names or set names as the display of these codes is entirely platform dependent (i. e.: Mac OSX, Windows, Linux, iOS, Android, and browser).
+- **Sem Emojis**: Não utilize os códigos Universal Emoji da UTF-8 em seus nomes de achievements ou configure nomes, pois a exibição desses códigos é totalmente dependente da plataforma (i. E .: Mac OSX, Windows, Linux, iOS, Android e navegador).
 
-- **Mind your English**: avoid grammar mistakes. As RetroAchievements is an international community, using English for Code Notes is a good practice, as another developer can use your notes in the future. If English is not your first language, running your achievement titles, names, and code notes through a spell checker will help. It is an extra step for those having difficulty with the English language, but the amount of care and attention to it reflects back of your positive qualities as a developer.
+- **Lembre-se do seu Inglês**: evite erros de gramática. Como o RetroAchievements é uma comunidade internacional, usar o English for Code Notes é uma boa prática, pois outro desenvolvedor pode usar suas anotações no futuro. Se o inglês não for o seu primeiro idioma, a execução de seus títulos, nomes e notas de código através de um corretor ortográfico ajudará. É um passo extra para aqueles que têm dificuldade com a língua inglesa, mas a quantidade de cuidados e atenção reflete suas qualidades positivas como desenvolvedor.
 
 ## ROM Selection Tips
+(Dicas de seleção de ROM)
 
-- **Region Selection**: Choose ``NTSC USA`` release ROMs if available, because 60 FPS is a smoother gaming experience.  ``PAL European`` releases run at 50 FPS, and are to be avoided in most cases.  ``NTSC Japan`` releases also run at 60 FPS , but is only the best choice if the game was a Japan-exclusive release.  Needing to resort to a ``PAL European`` release game should be a last resort case (Europe-only exclusive), and is typically a very select few *unique* games from the entire console's library.
+- **Seleção de região**: Escolha as ROM de lançamento do `` NTSC USA`` se disponíveis, porque 60 FPS é uma experiência de jogo mais suave. Os lançamentos `` PAL European`` são executados em 50 FPS, e devem ser evitados na maioria dos casos. Os lançamentos do "NTSC Japan`" também são executados em 60 FPS, mas é apenas a melhor opção se o jogo fosse uma versão exclusiva do Japão. Caso precise recorrer a um jogo de lançamento, `` PAL European`` deve ser um caso de último recurso (apenas exclusivo para a Europa) e normalmente é um número muito seleto de jogos * únicos * da biblioteca do console inteiro.
 
-- **No Mods**: Do not use a ROM with a modded/custom launch screen like Mode7 and RisingSun have because it messes up RAM.
+- **Sem Mods**: Não use uma ROM com uma tela de inicialização modificada / personalizada, como Mode7 e RisingSun, porque ela suja (messes) a RAM.
 
-- **No Trainers**: Do not use a ROM that includes an integrated cheat feature.  These are most often refereed to as after-market ``ROM trainers``, are not official, and not in any way supported by Retro Achievements.
+- **Sem treinadores**: Não use uma ROM que inclua um recurso cheat integrado. Estes são mais frequentemente referidos como "formadores de ROM" pós-mercado, não são oficiais e, de qualquer forma, não são suportados pelo Retro Achievements.
 
 ## Memory Digging Tips
+(Dicas de escavação de memória)
 
-- You can input values in the memory viewer to see if it affects the game.
+- Você pode inserir valores no visor de memória (memory viewer) para ver se ele afeta o jogo.
 
-- If you find an address, also search the same region surrounding it and you could find many more useful addresses.
+- Se você encontrar um endereço (address), procure também a mesma região que o rodeia e você pode encontrar muitos outros endereços úteis.
 
-- Even if something is visibly decreasing in-game, like health, the value isn't necessarily decreasing. It's possible for it to be increasing, so since it's uncommon for you to know for sure, you should just filter `!=` and `==`.
+- Mesmo que algo esteja visivelmente decrescente no jogo, como a saúde, o valor não está necessariamente diminuindo. É possível que ele esteja aumentando, então, como é incomum para você saber com certeza, você deve apenas filtrar `! =` E `==`.
 
-- If you absolutely cannot reduce the results of a filter, you can try guessing some values or at least how the value is acting (`>` or `<`). For example, no health is usually `0`, Stage 1 is usually value `0`, Stage 2 is usually value `1` depending on the type of game. Another example, maybe each segment of health has 4 pie slices - Should you be searching when "4" goes to "3" when you lose a slice?
+- Se você absolutamente não consegue reduzir os resultados de um filtro, você pode tentar adivinhar alguns valores ou pelo menos como o valor está atuando (`>` ou `<`). Por exemplo, nenhuma saúde geralmente é `0`, o estágio 1 geralmente é o valor `0`, o estágio 2 geralmente é o valor `1`, dependendo do tipo de jogo. Outro exemplo, talvez cada segmento de saúde tenha 4 fatias de torta - Você deve procurar quando "4" vai para "3" quando você perde uma fatia...
 
-### Tips by Skill Level
+### Dicas por nível de habilidade
 
-#### Level 1 - Easy
+#### Level 1 - Fácil
 
-Start with 8-bit view in the Memory Viewer. Looking at larger chunks of memory will complicate things, but it will make a seasoned developer's job easier. If you're just starting out and unaware of terms like **endianess** and **bit ordering** (or when the eyes are tired), its best to make your observations in 8-bit view. Its just easier!
+Comece com a visualização de 8 bits no Visualizador de Memória. Olhar para grandes partes de memória irá complicar as coisas, mas isso facilitará o trabalho de um desenvolvedor experiente. Se você está apenas começando e desconhece termos como ** endianess ** e ** bit ordering ** (ou quando o cansaço bate), é melhor fazer suas observações na visão de 8 bits. É mais fácil!
 
-#### Level 2 - Intermediate
+#### Level 2 - Médio
 
-Big Data (16 or 32 bit view): Just remember that when adding a 16-bit address that the address to the right comes first.
+Big data (vista de 16 ou 32 bits): lembre-se de que ao adicionar um endereço de 16 bits o endereço à direita vem primeiro.
 
-Example: `AB CD WX YZ` in 8-bit will becomes `CDAB YZWX` in 16-bit.
+Exemplo: `AB CD WX YZ` em 8 bits torna-se` CDAB YZWX` em 16 bits.
 
-This is called "big endian byte ordering". You can safely ignore the geek-speak by just remembering things are stored **backwards** in 16 bit view and above.
+Isso é chamado de "grande pedido de bytes endian". Você pode ignorar com segurança o geek-speak apenas lembrando que as coisas estão armazenadas **backwards** na vista de 16 bits e acima.
 
-Remember that if you are seeing memory in bigger chunks, when you highlight a value, that value now represents a 16 or 32-bit "chunk" of memory, and not the 8-bit memory address you may be looking for.  You'll need to drop back down to 8-bit view and highlight the interesting piece if you find something 8-bit that looks interesting.
+Lembre-se de que se você estiver vendo memória em pedaços maiores, quando você destaca um valor, esse valor agora representa um "pedaço" de memória de 16 ou 32 bits e não o endereço de memória de 8 bits que você está procurando. Você precisará soltar para baixo para a visão de 8 bits e destacar a peça interessante se você encontrar algo de 8 bits que parece interessante.
 
-#### Level 3 - Advanced
+#### Level 3 - Avançado
 
-Adding support for libretro Little Endian Cores:  N64-specific, most times, when adding support for a libretro LE core to your set, concepts from intermediate apply, with the byte ordering changed slightly. What is seen human readable in 16-bit changes drastically in an LE core's insides.
+Adicionando suporte para o libretro Little Endian Cores: N64-specific, na maioria das vezes, ao adicionar suporte para um núcleo libretro LE ao seu conjunto, os conceitos de intermediário se aplicam, com o pedido de bytes alterado ligeiramente. O que é visto legível em mudanças de 16 bits drasticamente no interior do LE core.
 
 Example:  AB CD WX YZ first takes A's bits, flips them around like looking at them in a mirror, B's bits, flips them around, C's bits... etc, all the way to Z, and then becomes WXYZ ABCD with the bytes from your last step.
 
