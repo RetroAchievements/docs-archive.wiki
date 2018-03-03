@@ -35,6 +35,7 @@ Here is a list of the systems supported currently:
 - Atari Lynx
 - **Neo Geo Pocket** - new
 - **Atari 2600** - new
+- **Virtual Boy** - new
 
 **Nintendo 64 is currently unsupported.**
 
@@ -62,6 +63,8 @@ Atari 2600     |   |   | o |   |L difficulty b|R difficulty b|L difficulty a|R d
 - **advance one frame at a time**: `;` (automatically pauses emulation)
 - **fast forward**: `=`
 - **fast forward toggle**: `-` (minus signal)
+- **Screenshot**: `PrintScreen`
+
 
 ### Save/Load state keys
 
@@ -76,7 +79,6 @@ Atari 2600     |   |   | o |   |L difficulty b|R difficulty b|L difficulty a|R d
 
 ## Missing Features
 
-- feedback to the user saying what core is active
 - feedback to the user when save/load state, pausing, etc.
 - N64 support
 - load zipped ROMs
