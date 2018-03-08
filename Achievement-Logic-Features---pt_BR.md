@@ -1,10 +1,6 @@
-# Achievement Logic Features 
+## Recursos de lógica para achievements
 
-***
-
-# Características da lógica para achievements
-
-Link para o texto em inglês:https://github.com/RetroAchievements/docs/wiki/Achievement-Logic-Features
+Link para o texto em inglês: [Achievement Logic Features](Achievement-Logic-Features)
 
 
 Existem várias ferramentas e opções disponíveis para um desenvolvedor. Saber como utilizá-los adequadamente melhorará a qualidade de seus conjuntos (sets). Essas ferramentas / opções podem ser usadas no Achievement Editor:
