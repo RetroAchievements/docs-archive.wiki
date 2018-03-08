@@ -10,23 +10,23 @@ __Link para o texto em inglês:__ [Getting Started as an Achievement Developer](
 
 Tecnicamente, **uma conquista (no contexto de RetroAchievements) é um grupo de condições que devem ser cumpridas em um determinado quadro do jogo.**
 
-Quando você inicia um jogo em um emulador com o recurso RetroAchievements, o emulador sempre verifica se essas condições são atendidas no quadro atual. Quando todas as condições para uma conquista particular são atendidas, ela é premiada e o emulador deixa de verificar as condições para essa conquista.
+Quando você inicia um jogo em um emulador com o recurso RetroAchievements, o emulador sempre verifica se essas condições são atendidas no quadro atual. Quando todas as condições para uma conquista particular são atendidas, esta conquista é ativada e o emulador deixa de verificar as condições para essa conquista.
 
 O processo de criação de uma conquista envolve basicamente 3 etapas:
 
 
 1. Encontrar um lugar na RAM do jogo onde a informação que você deseja é armazenada (exemplos: nível, barra de vida, tempo, moedas, segurando uma arma, obter um item, etc.).
 
-2. Crie condições que devem ser cumpridas para premiar uma conquista.
+2. Criar condições que devem ser cumpridas para ativar uma conquista.
 
-3. Teste se a sua conquista está funcionando como esperado.
+3. Testar se a sua conquista está funcionando como esperado.
 
 Provavelmente você voltará para os passos 2 e 3 muitas vezes para refinar a lógica de sua conquista.
 
 Neste documento, veremos como realizar as etapas acima.
 
 
-Depois de ter certeza de que sua conquista está se desencadeando nas condições desejadas, você pode enviá-lo para o servidor. Veremos mais sobre isso mais tarde.
+Depois de ter certeza de que sua conquista está funcionando nas condições desejadas, você pode enviá-la para o servidor. Veremos mais sobre isso adiante.
 
 
 ## Primeiros passos
@@ -35,7 +35,7 @@ Antes de começar, certifique-se de ter um emulador RA da página do [RetroAchie
 
 Neste guia, estaremos usando RAGens para demonstrar, e o jogo  [Sonic the Hedgehog](http://retroachievements.org/Game/1). Estamos usando RAGens, mas o mesmo se aplica aos outros emuladores.
 
-Para começar, execute o executável RAGens e faça o login quando solicitado. Em seguida, use Arquivo -> Abrir e selecione qualquer ROM que você deseja encontrar conquistas.
+Para começar, execute o RAGens e faça o login quando solicitado. Em seguida, use File -> Open e selecione qualquer ROM que você deseja encontrar conquistas.
 
 
 ## Memory Inspector
