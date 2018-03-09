@@ -11,8 +11,13 @@ Icons are stored on the site in the following manner and place: `i.retroachievem
 
 When uploaded, your file is converted into the following:
 
-- 64x64 32-bit colour PNG  
-- 64x64 greyscale and blurred PNG 
+- 64x64 32-bit colour PNG. Example:
+
+    ![00136](https://user-images.githubusercontent.com/8508804/37221161-b9b0bb02-23a7-11e8-81b2-3d09fa7456af.png)
+
+- 64x64 greyscale and blurred PNG. Example:
+
+    ![00136_lock](https://user-images.githubusercontent.com/8508804/37221162-b9d7a802-23a7-11e8-9b69-3e91594c1ba4.png)
 
 It's not entirely important how the file is formatted before uploading, but as long as it's square, the file will upload and be converted pretty easily. Naturally it is important not to break any copyright law, or upload anything vulgar, offensive or pornographic, with the possible consequences of being cautioned, potentially reported and potentially removed from RetroAchievements.
 
