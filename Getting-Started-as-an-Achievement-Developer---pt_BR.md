@@ -8,9 +8,9 @@ __Link para o texto em inglês:__ [Getting Started as an Achievement Developer](
 
 ## Conceitos básicos
 
-Tecnicamente, **uma conquista (no contexto de RetroAchievements) é um grupo de condições que devem ser cumpridas em um determinado quadro do jogo.**
+Tecnicamente, **uma conquista (no contexto de RetroAchievements) é um grupo de condições que devem ser cumpridas em um determinado *frame* do jogo.**
 
-Quando você inicia um jogo em um emulador com o recurso RetroAchievements, o emulador sempre verifica se essas condições são atendidas no quadro atual. Quando todas as condições para uma conquista particular são atendidas, esta conquista é ativada e o emulador deixa de verificar as condições para essa conquista.
+Quando você inicia um jogo em um emulador com o recurso RetroAchievements, o emulador sempre verifica se essas condições são atendidas no *frame* atual. Quando todas as condições para uma conquista particular são atendidas, esta conquista é ativada e o emulador deixa de verificar as condições para essa conquista.
 
 O processo de criação de uma conquista envolve basicamente 3 etapas:
 
@@ -95,7 +95,7 @@ Na caixa de diálogo Conquistas, clique em **Local Achievements** (canto superio
 
 ## Achievement Editor
 
-O Achievement Editor se parece coom isso:
+O Achievement Editor se parece com isso:
 
 ![achievement_editor](https://user-images.githubusercontent.com/8508804/33130013-0eb07d96-cf79-11e7-8f73-6d737dfe5e16.png)
 
