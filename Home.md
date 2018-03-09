@@ -13,7 +13,15 @@ You can help to improve these docs editing/creating the pages at [RetroAchieveme
 
 ## Developer docs
 
-A brief description of each Achievement developer page you'll see here.
+**You wanna learn how to develop achievements?** These are the pages that every newbie should read and understand first:
+
+1. [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
+2. [Achievement Logic Features](Achievement-Logic-Features)
+3. [Real Examples](Real-Examples)
+4. [Achievement Templates](Achievement-Templates)
+
+
+Now a brief description of each developer page you'll see here on the Developer section.
 
 1. [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer): it's for the very first contact with cheevos development tools (Memory Inspector and other Achievements dialogs). **IF YOU ARE A COMPLETE NEWBIE, START HERE!**
 
