@@ -5,18 +5,18 @@ Link para o texto em inglês: [Achievement Logic Features](Achievement-Logic-Fea
 
 Existem várias ferramentas e opções disponíveis para o desenvolvedor, saber como utilizá-las adequadamente melhorará a qualidade de seus sets. Essas ferramentas/opções podem ser usadas no Achievement Editor:
 
-![](https://user-images.githubusercontent.com/8508804/33130013-0eb07d96-cf79-11e7-8f73-6d737dfe5e16.png)
+![achievement_editor](https://user-images.githubusercontent.com/8508804/33130013-0eb07d96-cf79-11e7-8f73-6d737dfe5e16.png)
 
 Para ajuda adicional, recorra ao nosso servidor [Discord](https://discordapp.com/invite/TdfC3r7).
 
 ## Delta Values
 
-Um valor `Delta` é o valor do quadro (*frame*) anterior.
+Um valor `Delta` é o valor do *frame* anterior.
 
 Exemplos de como ele pode ser usado:
 
-* Detectar se o nível foi aumentado: `level > delta level`. Significa que "o nível atual é maior que o nível do quadro anterior".
-* Detectar danos: `health < delta health`. Significa que "a saúde atual é menor do que a saúde do quadro anterior". Ou você pode apenas tornar o valor do quadro anterior um requisito. `delta health = 1` significa que "o valor do quadro anterior para a saúde deve ser 1".
+* Detectar se o nível foi aumentado: `level > delta level`. Significa que "o nível atual é maior que o nível do frame anterior".
+* Detectar danos: `health < delta health`. Significa que "a saúde atual é menor do que a saúde do frame anterior". Ou você pode apenas tornar o valor do frame anterior um requisito. `delta health = 1` significa que "o valor do frame anterior para a saúde deve ser 1".
 Você pode ver como isso funciona no [Real Examples](Real-Examples)
 
 ## Hit Counts
@@ -25,7 +25,7 @@ No Achievement Editor, o campo do lado direito é Hit Count.
 
 Zero é o valor padrão. Isso significa que a condição deve ser verdadeira quando a conquista aparecer.
 
-Se você definir manualmente uma contagem (hit), por exemplo 1, significa que a condição deve ser verdadeira por pelo menos 1 quadro e, uma vez que a contagem de *hits* seja atendida, ela não precisa ser atendida novamente em outro momento.
+Se você definir manualmente uma contagem (hit), por exemplo 1, significa que a condição deve ser verdadeira por pelo menos 1 frame e, uma vez que a contagem de *hits* seja atendida, ela não precisa ser atendida novamente em outro momento.
 
 **ATENÇÃO**: se uma condição tiver uma contagem de hits e atingir o número necessário, esta condição não é mais testada. Ela é verdadeira e permanece verdadeira, **A MENOS** que você tenha um `Reset If`, o qual discutiremos abaixo.
 
