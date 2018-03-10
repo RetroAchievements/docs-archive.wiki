@@ -35,7 +35,9 @@ You should now have your main window running Sonic. There are 3 other dialogs we
 
 ![memory_inspector](https://user-images.githubusercontent.com/8508804/33128665-55ae87e2-cf74-11e7-8085-17b3dd528b64.png)
 
-The Memory Inspector can be used to find addresses in RAM for us to use. Essentially you are on a treasure hunt for memory locations - this dialog will help you examine and filter the game's RAM while the game is running. If you want a step-by-step video explanation on finding memory addresses, [this video](https://www.youtube.com/watch?v=8nYb_5cgQHY) can be very useful.
+The Memory Inspector can be used to find addresses in RAM for us to use. Essentially you are on a treasure hunt for memory locations - this dialog will help you examine and filter the game's RAM while the game is running.
+
+**NOTE: If you want a step-by-step video explanation on finding memory addresses, [this video](https://www.youtube.com/watch?v=8nYb_5cgQHY) can be very useful**.
 
 To start or restart a test, click **New 8-bit Test** near the top middle.
 
