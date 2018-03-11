@@ -36,6 +36,7 @@ Here is a list of the systems supported currently:
 - **Neo Geo Pocket** - new
 - **Atari 2600** - new
 - **Virtual Boy** - new
+- **Neo Geo** (Arcade) - new. **NOTE**: you need to put the  `neogeo.zip` BIOS file on the same directory as the ROMs.
 
 **Nintendo 64 is currently unsupported.**
 
@@ -55,7 +56,7 @@ PC Engine      |   |   | II| I |   |   |    |    |    |    | Run   | Select
 Atari Lynx     |   |   | B | A |Option 1 |Option 2 | | | | | Start |
 Neo Geo Pocket |   |   | B | A |   |   |    |    |    |    | Start |
 Atari 2600     |   |   | o |   |L difficulty b|R difficulty b|L difficulty a|R difficulty a| | |Start | Select
-
+Neo Geo        | C | D | A | B |   |   |    |    |    |    | Start | Coin
 
 ## Keyboard Shortcuts
 
