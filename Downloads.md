@@ -1,4 +1,5 @@
 ## Emulator packages  
+
 These don't contain Overlay themes, you can download default and custom ones using link's below. These links are kept current.
 
 - [RAGens](http://bit.ly/RAGens__) - Sega Genesis/Mega Drive  
@@ -10,11 +11,15 @@ These don't contain Overlay themes, you can download default and custom ones usi
 - [RAP64](http://bit.ly/RAP64_) - Nintendo 64  
 - [RAHandy](http://bit.ly/RAHandy_) - Atari Lynx
 - [RALibretro](http://bit.ly/RALibRetro) - (**Work in Progress**) a libretro front-end that support many systems. More info on [RALibretro page](RALibretro).
+- [RetroArch](http://retroarch.com/?page=platforms) - **NOTE:** it's used only for playing, not for cheevos development.
 
 ## Overlay themes  
+
 [Preview gallery](http://bit.ly/RAOPreviews)
 
+
 ### Single  
+
 - [Default](http://bit.ly/RAODefault) by [Scott](http://retroachievements.org/User/Scott)  
 - [Crash Bandicoot](http://bit.ly/RAOCrash ) by [Dexterspet](http://retroachievements.org/User/Dexterspet)  
 - [Mega Man Classic](http://bit.ly/RAOMegamanC) by [Salsa](http://retroachievements.org/User/Salsa)  
@@ -26,14 +31,18 @@ These don't contain Overlay themes, you can download default and custom ones usi
 - [Arnold Schwarzenegger](http://bit.ly/RAOArnold) by [Salsa](http://retroachievements.org/User/Salsa)  
 - [Reginaldo Rossi](http://bit.ly/RAORRossi) by [Salsa](http://retroachievements.org/User/Salsa)  
 
+
 ### Multiple (customizable)  
+
 - [The Legend of Zelda franchise](http://bit.ly/RAOZeldaM) by [kdecks](http://retroachievements.org/User/kdecks)
+
 
 ## Tools 
 
 - [Lunar IPS](http://bit.ly/RALunarIPS) - ROM patcher for hacks and other ROM patches
 - [Alcohol Portable](http://bit.ly/RAPortableA ) - Virtual Drive Software (For PCEngine)
 - [7-Zip](http://bit.ly/RA7zip) - For unpacking downloads from this page
+
 
 ## Online Tools
 
