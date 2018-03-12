@@ -14,7 +14,7 @@ You can help to improve these docs editing/creating the pages at [RetroAchieveme
 ## Developer docs
 
 ---
-**You wanna learn how to develop achievements?** These are the pages that every newbie should read and understand first:
+**These are the pages that every newbie developer should read and understand first**:
 
 1. [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
 2. [Achievement Logic Features](Achievement-Logic-Features)
