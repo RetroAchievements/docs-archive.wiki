@@ -1,4 +1,3 @@
-
 ***
 [![ra_logo_large](https://retroachievements.github.io/assets/images/retroachievements-logo-large.png)](http://retroachievements.org)
 ***
@@ -11,15 +10,17 @@ We encourage all community members to join our [Discord chat server](https://dis
 
 You can help to improve these docs editing/creating the pages at [RetroAchievements wiki](https://github.com/RetroAchievements/docs/wiki).
 
+
 ## Developer docs
 
+---
 **You wanna learn how to develop achievements?** These are the pages that every newbie should read and understand first:
 
 1. [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
 2. [Achievement Logic Features](Achievement-Logic-Features)
 3. [Real Examples](Real-Examples)
 4. [Achievement Templates](Achievement-Templates)
-
+---
 
 Now a brief description of each developer page you'll see here on the Developer section.
 
