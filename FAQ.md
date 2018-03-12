@@ -73,7 +73,7 @@ Hardcore mode is an additional feature to separate out the good gamers from the 
 
 ## This achievement didn't trigger! (or triggered at a wrong time)
 
-There's a feature built-in to the emulators that allows you to report broken achievements that occur at the wrong time, or not at all. Go to the RetroAchievements -> Report Broken Achievements.
+There's a feature built-in to the **official emulators only** (not on RetroArch) that allows you to report broken achievements that occur at the wrong time, or not at all. Go to the RetroAchievements -> Report Broken Achievements.
 
 See this example:
 
@@ -110,7 +110,9 @@ All in-game cheats are disallowed unless it's specified in the achievement's des
 
 We live by an honor code most of all. If you find an evidence of a cheater, send the evidence to [RAdmin](http://retroachievements.org/User/RAdmin) or email to [RAmodmail@gmail.com](RAmodmail@gmail.com).
 
+
 ## What if I got an achievement I didn't earn?
+
 Same with not getting it when you should in most cases you'll want to create a ticket report (see above), leaving an explanation of what went wrong. You'll also want to remove these achievements from your account so you can get the satisfaction of truly earning them.
 
 ![Reset Achievement](https://i.imgur.com/zI3VD8w.gif)  
