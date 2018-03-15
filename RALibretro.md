@@ -78,10 +78,15 @@ Neo Geo        | C | D | A | B |   |   |    |    |    |    | Start | Coin
 - **Switch slot**: `0`, `1`, `2`,..., `9`
 
 
+## Sound issues
+
+Some users were having problems with sound, as [reported here](https://github.com/leiradel/RASuite/issues/29). The problem was solved after updating the drivers.
+
+
 ## Missing Features
 
 - feedback to the user when save/load state, pausing, etc.
 - N64 support
 - load zipped ROMs
-- customize keyboard shortcuts
+- input configuration
 - more issues listed here: [https://github.com/leiradel/RASuite/issues](https://github.com/leiradel/RASuite/issues)
