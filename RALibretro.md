@@ -4,7 +4,7 @@
 
 Currently the development is going on this repo: [https://github.com/leiradel/RASuite](https://github.com/leiradel/RASuite)
 
-Here's a list of the known issues (feel free to report new issues if you find one): [https://github.com/leiradel/RASuite/issues](https://github.com/leiradel/RASuite/issues)
+Here's a list of known issues (feel free to report new issues if you find one): [https://github.com/leiradel/RASuite/issues](https://github.com/leiradel/RASuite/issues)
 
 
 ## Installation Instructions
