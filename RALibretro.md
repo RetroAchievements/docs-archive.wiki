@@ -60,7 +60,7 @@ Neo Geo        | C | D | A | B |   |   |    |    |    |    | Start | Coin
 
 ## Keyboard Shortcuts
 
-- **pause emulation**: `p`
+- **pause emulation**: `p` or `Esc`
 - **advance one frame at a time**: `;` (automatically pauses emulation)
 - **fast forward**: `=`
 - **fast forward toggle**: `-` (minus signal)
