@@ -1,4 +1,4 @@
-One of the best learning resource is looking at some real examples. In this section we wil look deep into some achievements and break down the logic behind them.
+Um dos melhores recursos de aprendizagem está em analisar alguns exemplos reais. Nesta seção, analisaremos profundamente alguns achievements e quebraremos a lógica por trás deles.
 
   - [Using Hit Counts and ResetIf](Using-Hit-Counts-and-ResetIf)
   - [Using Delta Values and ResetIf](Using-Delta-Values-and-ResetIf)
