@@ -1,21 +1,23 @@
-Let's take [Streets of Rage 2 (Mega Drive)](http://retroachievements.org/Game/3)
-as a case study, and [Steel Grip - Defeat 10 enemies without dropping your weapon](http://retroachievements.org/Achievement/55) achievement. This relies on four conditions:
+vamos pegar [Streets of Rage 2 (Mega Drive)](http://retroachievements.org/Game/3)
+e selecionar o [Steel Grip - Defeat 10 enemies without dropping your weapon](http://retroachievements.org/Achievement/55) achievement. Isso depende de quatro condições:
 
 **Addresses**
+(direções)
 
-- `0xef33`: holding weapon 
-- `0xef37`: weapon type
-- `0xef4e`: number of KOs (player 1)
+- `0xef33`: arma em mão
+- `0xef37`: tipo de arma 
+- `0xef4e`: número de KOs (player 1)
 
 ![steelgrip-example](https://user-images.githubusercontent.com/8508804/33313210-32f5451e-d411-11e7-8042-2b9007a5cffb.png)
 
 
 **Conditions**
+(condições)
 
-1. the player is holding a weapon. We require this to be true, once. This is actually not necessary, but it's useful to show the progression. We are saying that require the player to hold a weapon, at least once.
+1. o jogador está segurando uma arma. Isso deve ser verdadeiro, ao menos uma vez. Isso na verdade não é necessário, mas é útil mostrar a progressão. Estamos dizendo que exigem que o jogador mantenha uma arma, pelo menos uma vez.
 
-2. number of KOs that the player has made. It's 16-bit (meaning the value can be more than 255), and by using the delta and 'greater than' symbols, we are saying that we require the number of KOs to be bigger than the previous value, and we need this to happen 10 unique times. Every time the current value is bigger than the previous value, the hit count will go up by one. The next frame, the 'delta' value will have increased to be the same as the current value, this ensures that after every kill, the KO counter will go up by one, and the hit count will go up by one. **LIMITATION**: if the number of KOs goes up by two in the same frame, the hit count will only go up by one. It's a slight flaw that does happen a little more often than expected... it's not so accurate but it's a fairly close estimate to your number of kills.
+2. número de KOs que o jogador fez. É 16 bits (o que significa que o valor pode ser superior a 255), e usando os símbolos delta e 'greater than', estamos dizendo que exigimos que o número de KOs seja maior do que o valor anterior, e precisamos disso para aconteça 10 vezes somente. Toda vez que o valor atual é maior do que o valor anterior, a contagem de hits aumentará em um. No próximo quadro, o valor 'delta' aumentará para ser o mesmo que o valor atual, isso garante que depois de cada morte, o contador KO irá subir de um, e a contagem de batidas aumentará em um.  **LIMITAÇÃO**: se o número de KOs aumentar em duas no mesmo quadro, a contagem de batidas só aumentará em um. É uma pequena falha que acontece um pouco mais frequentemente do que o esperado ... não é tão preciso, mas é uma estimativa bastante próxima do seu número de mortes
 
-3. reset all our progress, if the **weapon type** is different to the last known weapon type.
+3. Resete todo o seu progresso, se o **tipo de arma** for diferente do último tipo de arma conhecida.
 
-4. reset **all** our progress, if the player is no longer carrying a weapon.
+4. reset **todo** seu progresso, se o jogador já não estiver carregando uma arma.
