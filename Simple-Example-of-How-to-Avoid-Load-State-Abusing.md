@@ -1,22 +1,23 @@
 
 
-In this example the game is [Zooming Secretary (NES)](http://retroachievements.org/Game/4650), and the Achievement is [Great Job! - Now you can take a rest](http://retroachievements.org/Achievement/55102), for beating the game.
+Neste exemplo, o jogo é [Zooming Secretary (NES)](http://retroachievements.org/Game/4650), e o Achievement é [Great Job! - Now you can take a rest](http://retroachievements.org/Achievement/55102), por terminar o jogo.
 
-In this we want to make sure the player went through all levels to beat the game in order to earn the achievement. If the player uses a save state to go directly to the last stage and finish it, the achievement won't pop up.
-
+Nesse sentido, queremos garantir que o jogador tenha passado por todos os níveis para vencer o jogo para ganhar o achievement. Se o jogador usa um estado de salvamento para ir diretamente ao último estágio e finalizá-lo, o achievement não aparecerá.
 
 **Addresses**
+(direções)
 
-- `0x06e9`: level ID. From 0 to 8 and 8 means "finished the game".
+- `0x06e9`: level ID. Do 0 ao 8. O 8 significa "fim de jogo".
 
 ![greatjob-zoomingsecretary](https://user-images.githubusercontent.com/8508804/33465179-6fe458ac-d62d-11e7-8e9a-7be17c73a7a8.png)
 
 **Conditions**
+(condições)
 
-1. In the "game finished level".
-2. The level was increased 8 times.
-3. Reset the counter if the level decreases.
+1. No "game finished level".
+2. O level aumentou 8 vezes.
+3. Reset o contador se o level diminuir.
 
-As this game has 8 levels, the value in the level ID address must be increased 8 times to beat the game. This way a player can't just start the game, load a state to go directly to the last level and then beat the game. He/she needs to go through all levels.
+Como este jogo tem 8 leveis, o valor no endereço de identificação (ID address) de nível deve ser aumentado 8 vezes para vencer o jogo. Desta forma, um jogador não pode simplesmente iniciar o jogo, carregar (load game) para ir diretamente ao último nível e depois vencer o jogo. Ele / ela precisa percorrer todos os níveis.
 
-The `ResetIf` is here just to avoid the case where the player keep loading states going back and forth between levels making the hit counter to be 8. If he/she loads a state going to a lower level, the hit counter goes to zero.
+O `ResetIf` está aqui apenas para evitar o caso em que o jogador continua carregando (load) indo para frente e para trás entre os níveis fazendo o contador de hits ser 8. Se ele / ela carrega um estado (load) indo para um nível mais baixo, o contador de visitas vai para zero.
