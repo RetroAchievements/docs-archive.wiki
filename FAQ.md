@@ -9,7 +9,7 @@ Here's an example of RAGens, playing Streets of Rage 2. You will see two leaderb
 
 ## Which emulator do I need to use?
 
-The official RetroAchievements.org emulators are all Windows-based. For other Operational Systems you can use RetroArch. More information below:
+The official RetroAchievements.org emulators are all Windows-based. For other operating systems you can use RetroArch. More information below:
 
 ### Official RetroAchievements.org emulators
 
@@ -25,7 +25,7 @@ Some of the emulators should already be setup assigning a controller button to v
 
 ### RetroArch emulators
 
-For non-Windows Operational Systems you need to use [RetroArch](http://retroarch.com/).
+For non-Windows operating systems you need to use [RetroArch](http://retroarch.com/).
 
 Currently you can earn achievements via RetroArch on the following platforms:
 
