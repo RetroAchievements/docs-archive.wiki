@@ -33,8 +33,9 @@ Currently you can earn achievements via RetroArch on the following platforms:
 - Linux
 - Mac
 - Android (yes! you can earn cheevos on-the-go with your Android phone!)
-- PS Vita (needs to be hacked with [HENkaku](http://henkaku.xyz/))
-- Wii U (needs to be hacked)
+- PlayStation Vita (needs to be hacked with [HENkaku](http://henkaku.xyz/))
+- PlayStation 3
+- Wii U
 - Raspberry Pi (recommended systems: [RetroPie](http://retropie.org.uk/), [lakka](http://lakka.tv/) and [RecalBox](https://www.recalbox.com/)
 
 You can [get RetroArch here](http://www.retroarch.com/index.php?page=platforms).
@@ -42,6 +43,12 @@ You can [get RetroArch here](http://www.retroarch.com/index.php?page=platforms).
 Once you installed and did the initial configuration, follow this guide to setup Achievements: [https://docs.libretro.com/guides/retroachievements/](https://docs.libretro.com/guides/retroachievements/)
 
 **Keep in mind that not every RetroArch core is compatible with RetroAchievements. [Check this list to see wich one to choose](https://docs.libretro.com/guides/retroachievements/#cores-compatibility).**
+
+
+#### When I earn a cheevo while playing on RetroArch I don't see the badge. How can I enable it?
+
+RetroArch doesn't support this feature. When you earn a cheevo you only see a text with the achievement title and then
+the description. There is a topic about this [on the RetroArch's issue tracker](https://github.com/libretro/RetroArch/issues/3946), but it doesn't seem to be a priority for any active developer. Are you a C coder and wanna give it a try? Any contribution is very welcome!
 
 
 ## My welcome email has gone missing!
