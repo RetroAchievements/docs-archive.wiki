@@ -45,9 +45,9 @@ Once you installed and did the initial configuration, follow this guide to setup
 **Keep in mind that not every RetroArch core is compatible with RetroAchievements. [Check this list to see wich one to choose](https://docs.libretro.com/guides/retroachievements/#cores-compatibility).**
 
 
-#### When I earn a cheevo while playing on RetroArch I don't see the badge. How can I enable it?
+#### How can I see the badge when I earn a cheevo on RetroArch?
 
-RetroArch doesn't support this feature. When you earn a cheevo you only see a text with the achievement title and then
+**RetroArch doesn't support this feature**. When you earn a cheevo you only see a text with the achievement title and then
 the description. There is a topic about this [on the RetroArch's issue tracker](https://github.com/libretro/RetroArch/issues/3946), but it doesn't seem to be a priority for any active developer. Are you a C coder and wanna give it a try? Any contribution is very welcome!
 
 
