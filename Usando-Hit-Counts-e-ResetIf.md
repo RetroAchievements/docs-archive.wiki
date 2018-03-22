@@ -11,8 +11,7 @@ Vamos ver como o achievement [Super Hang-On (Mega Drive)](http://retroachievemen
 
 Nesse achievement, desejamos que haja um fato ou condição que seja verdadeira 600 vezes consecutivamente. A razao para isso é que o Genesis/Mega Drive está travado no processamento de 60 frames de lógica por segundo (NTSC pelo menos?). E o fato que estamos procurando é que "a velocidade é mais de 300". Além disso, queremos que o jogador mantenha a velocidade acima de 300 sem pausar o jogo.
 
-**Conditions**
-(condições)
+**Condições**
 
 1. A velocidade do jogador está acima de 300 para 600 frames (ou 10 segundos se passaram).
 
