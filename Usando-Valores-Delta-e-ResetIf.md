@@ -1,5 +1,5 @@
-vamos pegar [Streets of Rage 2 (Mega Drive)](http://retroachievements.org/Game/3)
-e selecionar o [Steel Grip - Defeat 10 enemies without dropping your weapon](http://retroachievements.org/Achievement/55) achievement. Isso depende de quatro condições:
+Vamos pegar [Streets of Rage 2 (Mega Drive)](http://retroachievements.org/Game/3)
+como um caso de estudo, e [Steel Grip - Defeat 10 enemies without dropping your weapon](http://retroachievements.org/Achievement/55) achievement. Isso depende de quatro condições:
 
 **Addresses**
 (direções)
