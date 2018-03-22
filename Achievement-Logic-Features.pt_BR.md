@@ -17,7 +17,7 @@ Exemplos de como ele pode ser usado:
 
 * Detectar se o nível foi aumentado: `level > delta level`. Significa que "o nível atual é maior que o nível do frame anterior".
 * Detectar danos: `health < delta health`. Significa que "a saúde atual é menor do que a saúde do frame anterior". Ou você pode apenas tornar o valor do frame anterior um requisito. `delta health = 1` significa que "o valor do frame anterior para a saúde deve ser 1".
-Você pode ver como isso funciona no [Real Examples](Real-Examples)
+Você pode ver como isso funciona no [Exemplos Reais](Real-Examples)
 
 ## Hit Counts
 
@@ -29,7 +29,7 @@ Se você definir manualmente uma contagem (hit), por exemplo 1, significa que a 
 
 **ATENÇÃO**: se uma condição tiver uma contagem de hits e atingir o número necessário, esta condição não é mais testada. Ela é verdadeira e permanece verdadeira, **A MENOS** que você tenha um `Reset If`, o qual discutiremos abaixo.
 
-Você pode ver como isso funciona no [Real Examples](Real-Examples)
+Você pode ver como isso funciona no [Exemplos Reais](Real-Examples)
 
 ## Special Flags
 
