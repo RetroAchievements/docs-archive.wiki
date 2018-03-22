@@ -7,9 +7,9 @@ Existem várias ferramentas e opções disponíveis para o desenvolvedor, saber 
 
 ![achievement_editor](https://user-images.githubusercontent.com/8508804/33130013-0eb07d96-cf79-11e7-8f73-6d737dfe5e16.png)
 
-Para ajuda adicional, recorra ao nosso servidor [Discord](https://discordapp.com/invite/TdfC3r7).
+Para ajuda sobre esses, o nosso servidor do [Discord](https://discordapp.com/invite/TdfC3r7) estará sempre aberto para ajudar.
 
-## Delta Values
+## Valores Delta
 
 Um valor `Delta` é o valor do *frame* anterior.
 
