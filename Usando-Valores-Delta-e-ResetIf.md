@@ -10,8 +10,7 @@ como um caso de estudo, e o achievement [Steel Grip - Defeat 10 enemies without 
 ![steelgrip-example](https://user-images.githubusercontent.com/8508804/33313210-32f5451e-d411-11e7-8042-2b9007a5cffb.png)
 
 
-**Conditions**
-(condições)
+**Condições**
 
 1. o jogador está segurando uma arma. Isso deve ser verdadeiro, ao menos uma vez. Isso na verdade não é necessário, mas é útil mostrar a progressão. Estamos dizendo que exigem que o jogador mantenha uma arma, pelo menos uma vez.
 
