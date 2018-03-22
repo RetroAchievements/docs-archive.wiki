@@ -10,8 +10,7 @@ Neste, queremos garantir que o jogador tenha passado por todos os níveis para v
 
 ![greatjob-zoomingsecretary](https://user-images.githubusercontent.com/8508804/33465179-6fe458ac-d62d-11e7-8e9a-7be17c73a7a8.png)
 
-**Conditions**
-(condições)
+**Condições**
 
 1. No "game finished level".
 2. O level aumentou 8 vezes.
