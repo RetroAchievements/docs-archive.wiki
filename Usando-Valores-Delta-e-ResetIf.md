@@ -16,6 +16,6 @@ como um caso de estudo, e o achievement [Steel Grip - Defeat 10 enemies without 
 
 2. número de KOs que o jogador fez. É 16 bits (o que significa que o valor pode ser superior a 255), e usando os símbolos delta e 'maior que', estamos dizendo que exigimos que o número de KOs seja maior do que o valor anterior, e precisamos disso para aconteça 10 unicas vezes. Toda vez que o valor atual é maior do que o valor anterior, a contagem de hits aumentará em um. No próximo quadro, o valor 'delta' aumentará para ser o mesmo que o valor atual, isso garante que depois de cada morte, o contador KO irá subir de um, e a contagem de batidas aumentará em um.  **LIMITAÇÃO**: se o número de KOs aumentar em dois no mesmo quadro, a contagem de batidas aumentará apenas em um.. É uma pequena falha que acontece um pouco mais frequentemente do que o esperado ... não é tão preciso, mas é uma estimativa bastante próxima do seu número de mortes
 
-3. Resete todo o seu progresso, se o **tipo de arma** for diferente do último tipo de arma conhecida.
+3. resete todo o seu progresso, se o **tipo de arma** for diferente do último tipo de arma conhecida.
 
-4. reset **todo** seu progresso, se o jogador já não estiver carregando uma arma.
+4. resete **todo** seu progresso, se o jogador já não estiver carregando uma arma.
