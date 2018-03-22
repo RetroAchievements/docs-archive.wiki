@@ -44,7 +44,9 @@ Agora você deve ter sua janela principal executando o Sonic. Existem 3 outros d
 
 ![memory_inspector](https://user-images.githubusercontent.com/8508804/33128665-55ae87e2-cf74-11e7-8085-17b3dd528b64.png)
 
-O Memory Inspector pode ser usado para encontrar endereços na RAM para que possamos usar. Essencialmente, você está em uma caçada ao tesouro para locais de memória - este diálogo irá ajudá-lo a examinar e filtrar a RAM do jogo enquanto o jogo está sendo executado. Se você quer uma explicação passo a passo de vídeo para encontrar endereços de memória, esse vídeo pode ser muito útil.
+O Memory Inspector pode ser usado para encontrar endereços na RAM para que possamos usar. Essencialmente, você está em uma caçada ao tesouro para locais de memória - este diálogo irá ajudá-lo a examinar e filtrar a RAM do jogo enquanto o jogo está sendo executado.
+
+**NOTA: Se você quer uma explicação passo a passo de vídeo para encontrar endereços de memória, [este video](https://www.youtube.com/watch?v=8nYb_5cgQHY) esse vídeo pode ser muito útil**. `Vídeo em inglês`
 
 Para iniciar ou reiniciar um teste, clique em **New 8-bit Test**  perto do meio na parte superior.
 
@@ -139,7 +141,7 @@ Se pressionarmos no jogo Esc, você verá a conquista aparecer como uma demonstr
 
 ## Evitando bugs
 
-O cheevo (**achievement**) que criamos neste tutorial é muito simples, tem apenas uma condição: "anéis coletados" = 15 ". Mas o endereço para gravar o número de anéis coletados também é usado quando o jogo é executado em "modo de demonstração" (AI jogando o jogo depois de esperar um pouco na tela de título). Então, se Sonic coletar 15 anéis no modo de demonstração, essa conquista irá desencadear, o que é indesejável.
+O cheevo (**achievement**) que criamos neste tutorial é muito simples, tem apenas uma condição: "anéis coletados" >= 15 ". Mas o endereço para gravar o número de anéis coletados também é usado quando o jogo é executado em "modo de demonstração" (AI jogando o jogo depois de esperar um pouco na tela de título). Então, se Sonic coletar 15 anéis no modo de demonstração, essa conquista irá desencadear, o que é indesejável.
 
 Então, aqui estão algumas dicas que você sempre deve ter em mente ao criar suas conquistas:
 
@@ -158,7 +160,7 @@ Depois de testarmos que a conquista funciona localmente, há um processo de conf
 
 2. Para que a conquista seja apreciada por muitos, ela deve ser empurrada para o conjunto Core Achievement (**Core Achievement set**). Para as suas poucas primeiras conquistas, ele deve ser revisado por um membro da equipe antes que possa ser empurrado para o Core. Depois de ter carregado um conjunto de conquistas para o Unofficial, você precisa entrar em contato com um administrador que, usando seu julgamento e padrões pessoais de qualidade, aprovará o conjunto e lhe dará um status de desenvolvedor no site (**Developer status**). Nesse caso, você pode empurrar qualquer conquista para o Core você mesmo.
 
-Naturalmente, é melhor enviar apenas conquistas únicas e interessantes no grupo de conquistas principais. Se houver duplicatas no grupo Core, as duplicatas adicionadas mais recentemente serão manualmente moderadas e excluídas. Se você não quer sua conquista no grupo Core, ou você acha que pode não ser apropriado para o grupo Core (ou seja, se está incompleto, ou se às vezes ele parece se desencadear quando não é suposto, como quando o jogo está mostrando um demo), deixe-o na seção Não oficial / Usuário Enviado.
+Naturalmente, é melhor enviar apenas conquistas únicas e interessantes no grupo de conquistas principais. Se houver duplicatas no grupo Core, as duplicatas adicionadas mais recentemente serão manualmente moderadas e excluídas. Se você não quer sua conquista no grupo Core, ou você acha que pode não ser apropriado para o grupo Core (ou seja, se está incompleto, ou se às vezes ele parece se desencadear quando não é suposto, como quando o jogo está mostrando um demo), deixe-o na seção Não oficial / Seção submetida pelo usuário.
 
 
 ## Próximos passos
