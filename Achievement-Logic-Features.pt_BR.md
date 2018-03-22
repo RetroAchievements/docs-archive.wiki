@@ -71,13 +71,13 @@ Adicionará a contagem de hits atual à próxima condição. O valor de sucesso 
 
 ![](https://camo.githubusercontent.com/61485b9cecac30508fd3f3a788dbee448667ff1a/68747470733a2f2f692e696d6775722e636f6d2f37724d6b534e742e706e67)
 
-Neste exemplo, as condições # 1 e # 2 terão seus valores (`5` e `3`, respectivamente) adicionados até atingir a condição # 3. Nesse ponto, o valor contido no campo `Memory` será `5 + 3 + 20`, e o valor novo será `28`. A condição # 3 será verdadeira e será lida como: `28> 20`
+Neste exemplo, as condições # 1 e # 2 terão seus valores (`5` e `3`, respectivamente) adicionados até atingirem a condição # 3. Nesse ponto, o valor contido no campo `Memory` será `5 + 3 + 20`, e o valor novo será `28`. A condição # 3 será verdadeira e será lida como: `28> 20`
 
 ## Groups
 
 Os achievements podem ter grupos adicionados a eles que podem atuar como requisitos alternativos para desbloquear um achievement. Estes são chamados de  **Alt Groups**.
 
-Uma coisa extremamente importante a notar: para uma conquista desbloquear, deve ter o **Core group E pelo menos um Alt group ser verdadeiro**. Se não houver nenhum grupo Alt presente, apenas as condições do Core group's devem ser verdadeiras.
+Uma coisa extremamente importante a notar: para uma conquista desbloquear, deve ter o **Core group E pelo menos um Alt group ser verdadeiro**. Se não houver nenhum grupo Alt presente, apenas as condições do Core group's precisam ser verdadeiras.
 
 **Dica**: devido ao grupo Core sempre precisar ser verdadeiro, normalmente você colocaria lá condições que sejam à todos os requisitos alternativos. No entanto, um truque que você pode usar para basicamente para ignorar a necessidade de um grupo Core é dar-lhe uma condição que é sempre verdadeira, como:
 
