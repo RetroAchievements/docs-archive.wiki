@@ -1,5 +1,5 @@
 
-Vamos ver como o achievement [Super Hang-On (Mega Drive)](http://retroachievements.org/Game/16) [Speed Freak - Maintain at least 300kph for 10 seconds](http://retroachievements.org/Achievement/71) aparece em Achievement Editor dialog:
+Vamos ver como o achievement [Super Hang-On (Mega Drive)](http://retroachievements.org/Game/16) [Speed Freak - Maintain at least 300kph for 10 seconds](http://retroachievements.org/Achievement/71) aparece no Achievement Editor dialog:
 
 **Addresses**
 (endereços)
