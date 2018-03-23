@@ -16,6 +16,8 @@
 - [How to contribute if you are not a developer](How-to-contribute-if-you-are-not-a-developer)
 - [Issues when NOT playing in hardcore mode](Issues-when-NOT-playing-in-hardcore-mode)
 - [My game is not loading achievements](My-game-is-not-loading-achievements)
+- [RALibretro](RALibretro)
+
 
 ## Developer docs
 
@@ -36,6 +38,5 @@
 - [Achievement Design](Achievement-Design)
 - [Bonus Set Guide](Bonus-Sets)
 - [Achievements for ROM hacks](Achievements-for-ROM-hacks)
-- [RALibretro](RALibretro)
 
 ## [About](About)
