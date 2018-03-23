@@ -5,7 +5,7 @@ Mesmo se você não saiba como criar conquistas existem muitas formas de contrib
 
 Se uma conquista ativar em um tempo errado ou não ativar, por favor reporte.
 
-Outra importante situação que precisa ser reportada é uma conquista ativando por usar algum tipo de trapaça no jogo (ex. código de seleção de fase), ou por carregar um jogo salvado (arquivos de save)
+Outra importante situação que precisa ser reportada é uma conquista ativando por usar algum tipo de trapaça no jogo (ex. código de seleção de fase), ou por carregar um jogo salvo (arquivos de save)
 
 Para reportar uma conquista quebrada, vá em RetroAchievements -> Report Broken Achievements, esse recurso só está disponível em emuladores oficiais (não no RetroArch).
 
