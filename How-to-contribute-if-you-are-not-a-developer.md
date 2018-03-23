@@ -37,4 +37,4 @@ You can see more info about it on the [Badge and Icon Creation page](Badge-and-I
 
 ## Participate in community events
 
-Such as Achievement of the Week or other events that happens on [our discord server](https://discord.gg/TdfC3r7).
+Such as Achievement of the Week, Leaderboard of the Week or other events that happens on [our discord server](https://discord.gg/TdfC3r7).
