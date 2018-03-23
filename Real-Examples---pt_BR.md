@@ -1,5 +1,0 @@
-Um dos melhores recursos de aprendizagem está em analisar alguns exemplos reais. Nesta seção, analisaremos profundamente alguns achievements e quebraremos a lógica por trás deles.
-
-  - [Usando Hit Counts e ResetIf](Using-Hit-Counts-and-ResetIf)
-  - [Usando Delta Values e ResetIf](Using-Delta-Values-and-ResetIf)
-  - [Exemplo Simples de Como Evitar o abuso de Load State](Simple-Example-of-How-to-Avoid-Load-State-Abusing)
