@@ -1,4 +1,15 @@
-Esta é a ordem que eu (meleu) acredito que os docs para desenvolvedores devem ser traduzidos. Se o link para a página em português levar para uma página nova (sem conteúdo), significa que a tradução está pendente.
+Esta é a ordem que eu (meleu) acredito que os docs devem ser traduzidos.
+
+**OBSERVAÇÃO**: Se o link para a página em português levar para uma página nova (sem conteúdo), significa que a tradução está pendente.
+
+## Documentos para Usuários
+
+- Home: [inglês](Home) - [português](Home-pt_BR)
+- FAQ: [inglês](FAQ) - [português](FAQ-pt_BR)
+- How to contribute if you're not a developer: [inglês](How-to-contribute-if-you-are-not-a-developer) - [português](How-to-contribute-if-you-are-not-a-developer-pt_BR)
+
+
+## Documentos para Desenvolvedores de Conquistas
 
 - Getting Started as an Achievement Developer: [inglês](Getting-Started-as-an-Achievement-Developer) - [português](Getting-Started-as-an-Achievement-Developer-pt_BR)
 - Achievement Logic Features: [inglês](Achievement-Logic-Features) - [português](Achievement-Logic-Features-pt_BR)
