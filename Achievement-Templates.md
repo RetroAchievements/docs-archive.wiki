@@ -31,7 +31,7 @@ ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
 
 The value **0xTITLE** means "at game's title screen". You need to `ResetIf` going to the title screen to avoid the awarding at a wrong time.
 
-Here is an example of game flow that could make the achievement trigger at a wrong time if it wasn't for that ReseIf:
+Here is an example of game flow that could make the achievement trigger at a wrong time if it wasn't for that ResetIf:
 
 1. Start the game and reach level 2 (this make the hit counter goes to 1)
 2. Get a game over while on level 2
