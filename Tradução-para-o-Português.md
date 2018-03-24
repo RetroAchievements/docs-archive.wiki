@@ -6,7 +6,7 @@ Esta é a ordem que eu (meleu) acredito que os docs para desenvolvedores devem s
 - Real Examples: [inglês](Real-Examples) - [português](Real-Examples-pt_BR)
   - Using Hit Counts and ResetIf: [inglês](Using-Hit-Counts-and-ResetIf) - [português](Using-Hit-Counts-and-ResetIf-pt_BR)
   - Using Delta Values and ResetIf: [inglês](Using-Delta-Values-and-ResetIf) - [português](Using-Delta-Values-and-ResetIf-pt_BR)
-  - Simple Example of How to Avoid Load State Abusing: [inglês](Simple-Example-of-How-to-Avoid-Load-State-Abusing) - [português](Simple-Example-of-How-to-Avoid-Load-State-Abusing)
+  - Simple Example of How to Avoid Load State Abusing: [inglês](Simple-Example-of-How-to-Avoid-Load-State-Abusing) - [português](Simple-Example-of-How-to-Avoid-Load-State-Abusing-pt_BR)
 - Achievement Templates: [inglês](Achievement-Templates) - [português](Achievement-Templates-pt_BR)
 - Set Development Roadmap: [inglês](Set-Development-Roadmap) - [português](Set-Development-Roadmap-pt_BR)
 - Difficulty Scale and Balance: [inglês](Difficulty-Scale-and-Balance) - [português](Difficulty-Scale-and-Balance-pt_BR)
