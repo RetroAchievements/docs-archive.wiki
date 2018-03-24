@@ -1,6 +1,6 @@
 ## Markdown
 
-Markdown is a lightweight, and easy to learn, markup language with plain text formatting syntax. It is designed so it can be converted to many other formats (such as HTML). In order to contribute with this wiki you must know at least the basics of markdown. Here is a good one-page reference: [http://commonmark.org/help/](http://commonmark.org/help/)
+Markdown is a lightweight and easy to learn markup language with plain text formatting syntax. It is designed so it can be converted to many other formats (such as HTML). In order to contribute with this wiki you must know at least the basics of markdown. Here is a good one-page reference: [http://commonmark.org/help/](http://commonmark.org/help/)
 
 Moreover, this wiki needs to be written in a certain format in order to convert cleanly to the pretty static pages with [mkdocs](http://www.mkdocs.org/). The reason for this is mkdocs uses python markdown and github uses github flavoured markdown, so there are some minor issues of formatting that will need to be addressed.
 
