@@ -16,6 +16,7 @@ Examples of how it can be used:
 
 You can see how it works in the [Real Examples page](Real-Examples).
 
+
 ## Hit Counts
 
 In the Achievement Editor, it's the field on the far right side is Hit Count.
@@ -27,6 +28,7 @@ If you set a manual hit count, like 1, it means the condition must be true for a
 **PLEASE NOTE**: if a condition has a hit count, and reaches the number required, this condition is no longer tested. It is true and remains true, **UNLESS** you have a `Reset If`, which we will discuss below.
 
 You can see how it works in the [Real Examples page](Real-Examples).
+
 
 ## Special Flags
 
@@ -72,6 +74,7 @@ Will add the current hit count to the next condition. The total hit value will b
 
 In this example, conditions #1 and #2 will have their values (`5` and `3` respectively) added until they reach condition #3. At that point, the value contained in the `Memory` field will be `5 + 3 + 20`, and it's new value will be `28`. Condition #3 will now be *true* and read as:
 `28 > 20`
+
 
 ## Groups
 
