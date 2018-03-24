@@ -1,4 +1,4 @@
-Mesmo se você não saiba como criar conquistas existem muitas formas de contribuir com a comunidade RetroAchievements. Aqui está alguns exemplos.
+Mesmo que você não saiba como criar conquistas existem muitas formas de contribuir com a comunidade RetroAchievements. Aqui estão alguns exemplos.
 
 
 ## Reportar conquistas quebradas
