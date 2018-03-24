@@ -7,7 +7,7 @@ Moreover, this wiki needs to be written in a certain format in order to convert 
 
 ### Headings
 
-The headings (defined by `#`) should follow a natural progression of the hierarchy of the page contents. You cannot have two title headings otherwise they won't show up on the table of contents on the right side of the page
+The headings (defined by `#`) should follow a natural progression of the hierarchy of the page contents. You **CANNOT** have two title headings otherwise they won't show up on the table of contents on the right side of the page
 
 E.G.
 ```
