@@ -8,8 +8,8 @@
 
 - Users Code of Conduct
   - [English version](Users-Code-of-Conduct)
-  - [Portuguese version](Codigo-de-Conduta-do-Usuario)
-  - [Spanish version](Codigo-de-Conducta-de-los-usuarios)
+  - [Portuguese version](Users-Code-of-Conduct-pt_BR)
+  - [Spanish version](Users-Code-of-Conduct-es)
 - [FAQ](FAQ)
 - [Downloads](Downloads)
 - [Site Change Log](Site-Change-Log)
