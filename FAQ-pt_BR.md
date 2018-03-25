@@ -1,4 +1,4 @@
-# FAQ (Perguntas Mais Frequentes)
+# FAQ (Perguntas Frequentes)
 __Link para o texto em inglês:__ [FAQ](FAQ)
 
 ## O que é o RetroAchievements.org?
