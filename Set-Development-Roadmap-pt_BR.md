@@ -17,7 +17,7 @@ O texto seguinte é um roteiro detalhado da maioria das coisas que você deveria
 ## Design Conceitual
 
 - **Conquista 1**: Uma chuva de idéias, incluindo idéas de sets similares, manuais, etc.
-  - Notas de segredos, progressos, eventos-chaves, colecionáveis, placares
+  - Notas de segredos, progressos, eventos-chaves, colecionáveis, placares,
     benchmarks, Easter Eggs (segredos), chaves, itens, recompensas internas
 - **Pesquisa 2**: Checar/Testar se os projetos são possiveis.
 - **Memória 1**: Estimar endereços necessários para as conquistas.
