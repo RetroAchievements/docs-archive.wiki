@@ -92,7 +92,7 @@ Add details of the state of your game, when it triggered/didn't trigger, what ga
 
 If you have an evidence of completion you can also contact an admin and the achievement can be manually awarded to you. Make proof and post in the `#help-me` in [Discord](https://discord.gg/TdfC3r7) the tag @admin. Or send a PM (personal message) to an admin level user.
 
-**Qualified proof:** Screenshots that show that one is playing in hardcore and have completed the achievment. **Video of such (even better)**. Examples of achievements you've earned that supersede this achievment, e.g. You got the achievment for 10k points but the one for 5k points didn't trigger.
+**Qualified proof:** Screenshots that show that one is playing in hardcore and have completed the achievment. **Video of such (even better)**. Examples of achievements you've earned that supersede this achievement, e.g. You got the achievment for 10k points but the one for 5k points didn't trigger.
 
 Here's a [perfect example of ideal proof provided by gr1nya](https://youtu.be/uqD-GTkZbLo).
 
