@@ -27,7 +27,7 @@ Alguns dos emuladores já devem ser configurados atribuindo um botão do control
 
 Para sistemas operacionais "Não-Windows" você deve usar o [RetroArch](http://retroarch.com/).
 
-Atualmente voce pode ganhar conquistas via RetroArch nessas seguintes plataformas:
+Atualmente você pode ganhar conquistas via RetroArch nessas seguintes plataformas:
 
 - Windows
 - Linux
