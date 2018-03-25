@@ -27,3 +27,9 @@ Esta é a ordem que eu (meleu) acredito que os docs devem ser traduzidos.
 - Console Specific Tips: [inglês](Console-Specific-Tips) - [português](Console-Specific-Tips-pt_BR)
 - Achievement Design: [inglês](Achievement-Design) - [português](Achievement-Design-pt_BR)
 
+
+----
+Bem, não sei se o já está traduzido, mas acho que seria bom fazer a tradução desta parte que eu encontrei em um dos docs
+- Developers Code of Conduct: [inglês](Developers-Code-of-Conduct) - [português](Developers-Code-of-Conduct-pt_BR)
+
+
