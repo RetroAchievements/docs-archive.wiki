@@ -7,7 +7,7 @@ __Link para o texto em inglês:__ [Home](Home)
 
 Bem-vindo ao [Projeto de documentação do Retroachievements](https://retroachievements.github.io/docs/)!
 
-Recém chegados, por favor iniciem com o [FAQ](FAQ).
+Recém chegados, por favor iniciem com o [FAQ](FAQ-pt_BR).
 
 Nós encorajamos todos os membros da comunidade a se juntar ao nosso [Servidor do Discord](https://discord.gg/TdfC3r7), nós usamos isto para maior comunicação.
 
