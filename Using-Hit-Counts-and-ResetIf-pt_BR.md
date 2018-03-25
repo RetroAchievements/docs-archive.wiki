@@ -1,4 +1,4 @@
-# Editando usando o Contador de Hits e o ResetIf
+# Usando o Contador de Hits e o ResetIf
 
 Vamos ver como o achievement [Super Hang-On (Mega Drive)](http://retroachievements.org/Game/16) [Speed Freak - Maintain at least 300kph for 10 seconds](http://retroachievements.org/Achievement/71) aparece no Achievement Editor dialog:
 
