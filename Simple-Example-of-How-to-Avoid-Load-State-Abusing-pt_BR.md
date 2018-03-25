@@ -1,3 +1,4 @@
+# Exemplo Simples de Como Evitar o Abuso de Load State
 Neste exemplo, o jogo é [Zooming Secretary (NES)](http://retroachievements.org/Game/4650), e o Achievement é [Great Job! - Now you can take a rest](http://retroachievements.org/Achievement/55102), por terminar o jogo.
 
 Neste, queremos garantir que o jogador tenha passado por todos os níveis para vencer o jogo para ganhar o achievement. Se o jogador usar um save state para ir diretamente ao último estágio e finalizá-lo, o achievement não aparecerá.
