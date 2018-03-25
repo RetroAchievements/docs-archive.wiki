@@ -1,3 +1,5 @@
+# Dicas e Truques
+
 **link para texto em inglês:** https://github.com/RetroAchievements/docs/wiki/Tips-and-Tricks
 ***
 
