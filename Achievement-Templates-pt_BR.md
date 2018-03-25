@@ -1,4 +1,6 @@
 # Modelos de Conquistas
+__Link para o texto em inglês:__ [Achievement Templates](Achievement-Templates)
+
 ## **ATENÇÃO: TODO JOGO É DIFERENTE!**
 
 Aqui você irá ver exemplos de algumas conquistas tipícas. Você pode usar elas como inspiração para criar suas conquistas. Mas mantenha em mente o seguinte:
