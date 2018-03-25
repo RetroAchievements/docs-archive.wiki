@@ -43,6 +43,7 @@ Você pode [conseguir o RetroArch aqui](http://www.retroarch.com/index.php?page=
 Uma vez voce instalado e feito a configuração inicial, seguindo este guia para configurar as Conquistas: [https://docs.libretro.com/guides/retroachievements/](https://docs.libretro.com/guides/retroachievements/)
 
 **Mantenha em mente que nem todos os cores do RetroArch é compativel com o RetroAchievements. [Confira esta lista para ver qual escolher](https://docs.libretro.com/guides/retroachievements/#cores-compatibility).**
+
 `Nota do tradutor: Cores são arquivos que permitem que o RetroArch seja capaz de interpretar emuladores e posteriormente, ROMs`
 
 #### Como eu posso ver o ícone da conquista quando eu ganho uma conquista no RetroArch?
