@@ -19,7 +19,7 @@ O texto seguinte é um roteiro detalhado da maioria das coisas que você deveria
 - **Conquista 1**: Uma chuva de idéias, incluindo idéas de sets similares, manuais, etc.
   - Notas de segredos, progressos, eventos-chaves, colecionáveis, placares,
     benchmarks, Easter Eggs (segredos), chaves, itens, recompensas internas
-- **Pesquisa 2**: Checar/Testar se os projetos são possiveis.
+- **Pesquisa 2**: Checar / Testar se os projetos são possiveis.
 - **Memória 1**: Estimar endereços necessários para as conquistas.
         
 ## Caçar Memórias
@@ -30,16 +30,16 @@ O texto seguinte é um roteiro detalhado da maioria das coisas que você deveria
 
 - **Balança 1**: Balancear a dificuldade do set, remover ou redesenhar 
   aqueles que não se encaixam.
-- **Conquistas 2**: Construa a Lista, empurre-a inteira para o unofficial (não-oficial) (nao é requerido).
+- **Conquistas 2**: Construa a Lista, empurre-a inteira para o unofficial (não-oficial) (não é obrigatório).
 - **Memória 3**: Procure por soluções perdidas, dependendo da memória do jogo.
 - **Conqusitas 3**: Adicionar idéias conforme elas veem.
-- **Conquistas 4**: Retrabalhe ou remova ideas que são impossiveis.
+- **Conquistas 4**: Retrabalhe ou remova idéas que são impossiveis.
         
 ## Pré-lançamento - Passos Finais
 
 - **Titulos & Descrições**: Finalize
-- **Bugs 1**: Teste conquistas por bugs, Faça / Use possiveis Movies
-- **Página do Jogo**: Atualize o Ícone do Jogo, images, informação, recursos, jogos similares.
+- **Bugs 1**: Teste conquistas por bugs, Faça / Use possíveis Movies
+- **Página do Jogo**: Atualize o ícone do jogo, images, informação, recursos, jogos similares.
 - **Leaderboards** (opcional): Código
 - **Rich presence**: Código
 - **Badges (Ícones)**: Crie
