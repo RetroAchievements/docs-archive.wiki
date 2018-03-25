@@ -1,4 +1,6 @@
 # FAQ (Perguntas Mais Frequentes)
+__Link para o texto em inglês:__ [FAQ](FAQ)
+
 ## O que é o RetroAchievements.org?
 
 **RetroAchievements.org** é uma comunidade que colabora e compete para ganhar conquistas personalizadas em jogos clássicos através de emulação. Conquistas são feitas por e pela comunidade. Nós providenciamos vários emuladores customizados para você usar que irá detectar quando você completou várias conquistas. Uma vez logado, o emulador irá postar a conquistas que você completou de volta para o site, então você pode checar e comparar seu progresso com os seus amigos.
