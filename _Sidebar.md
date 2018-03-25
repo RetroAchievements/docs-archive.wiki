@@ -21,6 +21,7 @@
 
 ## Developer docs
 
+- [Intro](Developer-docs)
 - [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
 - [Achievement Logic Features](Achievement-Logic-Features)
 - [Real Examples](Real-Examples)
