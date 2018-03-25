@@ -1,3 +1,4 @@
+# Início
 ***
 [![ra_logo_large](https://retroachievements.github.io/assets/images/retroachievements-logo-large.png)](http://retroachievements.org)
 ***
@@ -8,6 +9,6 @@ Recém chegados, por favor iniciem com o [FAQ](FAQ).
 
 Nós encorajamos todos os membros da comunidade a se juntar ao nosso [Servidor do Discord](https://discord.gg/TdfC3r7), nós usamos isto para maior comunicação.
 
-Você pode aprender como criar suas proprias conquistas lendo nossos [Documentos para Desenvolvedores](Developer-docs-pt_BR).
+Você pode aprender como criar suas próprias conquistas lendo nossos [Documentos para Desenvolvedores](Developer-docs-pt_BR).
 
 Você pode ajudar a melhorar esses documentos editando/criando as páginas no [RetroAchievements wiki](https://github.com/RetroAchievements/docs/wiki).
