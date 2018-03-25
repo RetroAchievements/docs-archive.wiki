@@ -51,8 +51,8 @@ Uma vez voce instalado e feito a configuração inicial, seguindo este guia para
 
 #### Como eu posso ver o ícone da conquista quando eu ganho uma conquista no RetroArch?
 
-**O RetroArch não tem suporte para essa característica** Quando você ganha uma conquista, você apenas vê um texto com o título da conquista e então
-a descrição. Aqui está um tópico sobre isso [no rastrador de questões do RetroArch](https://github.com/libretro/RetroArch/issues/3946), mas não parece ser uma prioridade para qualquer desenvolvedor ativo. Você é um programador em C e quer tentar? Qualquer contribuição é muito bem vinda!
+**O RetroArch não tem suporte para esse recurso**. Quando você ganha uma conquista, você apenas vê um texto com o título da conquista e então
+a descrição. Aqui está um tópico sobre isso [no rastrador de questões do RetroArch](https://github.com/libretro/RetroArch/issues/3946), mas isso não parece ser uma prioridade para qualquer desenvolvedor ativo. Você é um programador em C e quer tentar? Qualquer contribuição é muito bem vinda!
 
 ## Meu email de boas-vindas sumiu!
 
@@ -60,6 +60,7 @@ Infelizmente algumas vezes o email de boas-vindas é conhecido por sumir. Se iss
 
 
 ## Onde eu posso encontrar ROMs
+
 Aqui não. Infelizmente é ilegal hospedar ou distribuir ROMs com copyright. Para extrair o arquivo de ROM do seus cartuchos, você pode usar uma ferramenta como o Retrode ou algo similar, então você pode usar o arquivo de ROM nos nossos emuladores. Outros sites hospedam arquivos ROM que você poderia usar com nossos emuladores, mas não aceitamos baixar ou jogar ROMs para jogos que você não possui.
 
 
@@ -101,7 +102,7 @@ Aqui está um [exemplo perfeito de prova fornecido pelo gr1nya](https://youtu.be
 
 ## Eu quero fazer conquistas!
 
-**Que bom ouvir!!** O melhor lugar para se iniciar é aqui [Começando como um desenvolvedor de conquistas](Getting-Started-as-an-Achievement-Developer). Uma vez que você se familiarizar com o Memory Inspector e outros diálogos relacionados a conquistas, você pode ir em outros [Documentos para Desenvolvedores](Developer-docs-pt_BR)
+**Que bom!!** O melhor lugar para se iniciar é aqui [Começando como um desenvolvedor de conquistas](Getting-Started-as-an-Achievement-Developer-pt_BR). Uma vez que você se familiarizar com o Memory Inspector e outros diálogos relacionados a conquistas, você pode ir em outros [Documentos para Desenvolvedores](Developer-docs-pt_BR)
 
 Por favor, não hesite em perguntar se você precisa de ajuda, não debata-se! A coisa mais importante é ter certeza que está aproveitando qualquer coisa que você esteja fazendo, Se você não está se divertindo, não faça. Mas se você estiver frustrado e quer persistir, apenas mande uma mensagem nos [foruns](http://retroachievements.org/forum.php?c=7) ou no [Servidor do Discord](https://discord.gg/TdfC3r7) e alguem irá lhe responder rapidamente.
 
@@ -115,7 +116,7 @@ Pontos brancos são secundários baseados em quão dificil uma conquista é. Exp
 
 A exploração de set de conquistas e a alteração ou modificação deliberada de jogos, emuladores, memória, velocidade (fast-forward é permitido) ou set. Carregar saves para obter conquistas sem ganhá-los durante o jogo normal.
 
-Todos as trapaças dos jogos são desativadas a menos que seja especificado na descrição da conquista ou comentários na página da conquista.
+Todas as trapaças dos jogos não são permitidas a menos que seja especificado na descrição da conquista ou comentários na página da conquista.
 
 Nos vivemos por um código de honra acima de tudo. Se você encontar evidências de um trapaceiro, envie a evidência para o [RAdmin](http://retroachievements.org/User/RAdmin) ou para o email [RAmodmail@gmail.com](RAmodmail@gmail.com).
 
