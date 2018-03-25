@@ -132,6 +132,6 @@ Aqui:
 No site, na pagina frontal, enquanto não estiver logado
 ![reset password](https://i.imgur.com/3AxGYWe.png)
 
-##Porque meu jogo não está carregando as conquistas?
+## Porque meu jogo não está carregando as conquistas?
 
-Veja: [Porque meu jogo nao está carregando as conquistas](https://github.com/RetroAchievements/docs/wiki/Why-is-my-game-not-loading-achievements%3F)
+Veja: [Porque meu jogo nao está carregando as conquistas](https://github.com/RetroAchievements/docs/wiki/Why-is-my-game-not-loading-achievements)
