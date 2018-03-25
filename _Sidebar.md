@@ -52,14 +52,14 @@
 - [Introdução](Home-pt_BR)
 
 
-### Documentos para Usuários
+### Docs para Usuários
 
   - [Código de Conduta do Usuário](Users-Code-of-Conduct-pt_BR)
   - [FAQ - Perguntas Frequentes](FAQ-pt_BR)
   - [Como contribuir se você não é um desenvolvedor](How-to-contribute-if-you-are-not-a-developer-pt_BR)
 
 
-### Developer docs
+### Docs para Desenvolvedores
 
   - [Introdução](Developer-docs-pt_BR)
   - [Primeiros Passos como um Desenvolvedor de Conquistas](Getting-Started-as-an-Achievement-Developer-pt_BR)
