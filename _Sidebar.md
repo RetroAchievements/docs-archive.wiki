@@ -21,7 +21,7 @@
 
 ## Developer docs
 
-- [Developer docs](Developer-docs)
+- [Intro](Developer-docs)
 - [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
 - [Achievement Logic Features](Achievement-Logic-Features)
 - Real Examples
@@ -55,20 +55,19 @@
 ### Documentos para Usuários
 
   - [Código de Conduta do Usuário](Users-Code-of-Conduct-pt_BR)
-  - [FAQ](FAQ-pt_BR)
+  - [FAQ - Perguntas Frequentes](FAQ-pt_BR)
   - [Como contribuir se você não é um desenvolvedor](How-to-contribute-if-you-are-not-a-developer-pt_BR)
 
 
 ### Developer docs
 
-  - [Documentos para Desenvolvedores](Developer-docs-pt_BR)
+  - [Introdução](Developer-docs-pt_BR)
   - [Primeiros Passos como um Desenvolvedor de Conquistas](Getting-Started-as-an-Achievement-Developer-pt_BR)
-  - [Achievement Logic Features](Achievement-Logic-Features-pt_BR)
+  - [Recursos de Lógica para Achievements](Achievement-Logic-Features-pt_BR)
   - Exemplos Reais
     - [Introdução](Real-Examples-pt_BR)
-    - [Using Hit Counts and ResetIf](Using-Hit-Counts-and-ResetIf-pt_BR)
-    - [Using Delta Values and ResetIf](Using-Delta-Values-and-ResetIf-pt_BR)
-    - [Simple Example of How to Avoid Load State Abusing](Simple-Example-of-How-to-Avoid-Load-State-Abusing-pt_BR)
-  - [Tips and Tricks](Tips-and-Tricks-pt_BR)
-  - [Achievement Templates](Achievement-Templates-pt_BR)
-
+    - [Usando Hit Counts e ResetIf](Using-Hit-Counts-and-ResetIf-pt_BR)
+    - [Usando Delta Values e ResetIf](Using-Delta-Values-and-ResetIf-pt_BR)
+    - [Simples Exemplo de como Evitar Abuso de Load State](Simple-Example-of-How-to-Avoid-Load-State-Abusing-pt_BR)
+  - [Dicas e Truques](Tips-and-Tricks-pt_BR)
+  - [Modelos de Achievement](Achievement-Templates-pt_BR)
