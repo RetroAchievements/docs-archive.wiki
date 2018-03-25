@@ -1,4 +1,6 @@
 # Exemplos Reais
+__Link para o texto em inglês:__ [Real Examples](Real-Examples)
+
 Um dos melhores recursos de aprendizagem está em analisar alguns exemplos reais. Nesta seção, analisaremos profundamente alguns achievements e quebraremos a lógica por trás deles.
 
   - [Usando Hit Counts e ResetIf](Using-Hit-Counts-and-ResetIf-pt_BR)
