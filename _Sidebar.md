@@ -21,6 +21,7 @@
 
 ## Developer docs
 
+- [Developer docs](Developer-docs)
 - [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
 - [Achievement Logic Features](Achievement-Logic-Features)
 - Real Examples
@@ -60,6 +61,7 @@
 
 ### Developer docs
 
+  - [Documentos para Desenvolvedores](Developer-docs-pt_BR)
   - [Primeiros Passos como um Desenvolvedor de Conquistas](Getting-Started-as-an-Achievement-Developer-pt_BR)
   - [Achievement Logic Features](Achievement-Logic-Features-pt_BR)
   - Exemplos Reais
