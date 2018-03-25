@@ -1,6 +1,6 @@
 # Dicas e Truques
 
-_Link para o texto em inglês:__ [Tips and Tricks](Tips-and-Tricks)
+__Link para o texto em inglês:__ [Tips and Tricks](Tips-and-Tricks)
 ***
 
 
