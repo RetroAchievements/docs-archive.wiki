@@ -1,4 +1,4 @@
-## Primeiros Passos como um Desenvolvedor de Conquistas
+# Primeiros Passos como um Desenvolvedor de Conquistas
 
 __Link para o texto em inglês:__ [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
 
