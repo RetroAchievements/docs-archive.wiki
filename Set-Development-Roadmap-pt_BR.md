@@ -55,4 +55,4 @@ O texto seguinte é um roteiro detalhado da maioria das coisas que você deveria
 ## Após Lancamento
 
 - **Bugs 2**: Corrigir aqueles que vierem.
-- **Balance 2**: Reequilibre a dificuldade do set baseado no feedback.
+- **Balança 2**: Reequilibre a dificuldade do set baseado no feedback.
