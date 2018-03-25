@@ -11,3 +11,7 @@ We encourage all community members to join our [Discord chat server](https://dis
 You can learn how to create achievements by reading our [Developer docs](Developer-docs).
 
 You can help to improve these docs editing/creating the pages at [RetroAchievements wiki](https://github.com/RetroAchievements/docs/wiki).
+
+## Translations
+
+- [Portuguese](Home-pt_BR)
