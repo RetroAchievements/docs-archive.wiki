@@ -1,4 +1,6 @@
 # Como contribuir se Você não for um Desenvolvedor
+__Link para o texto em inglês:__ [How to contribute if you're not a developer](How-to-contribute-if-you-are-not-a-developer)
+
 Mesmo que você não saiba como criar conquistas existem muitas formas de contribuir com a comunidade RetroAchievements. Aqui estão alguns exemplos.
 
 
