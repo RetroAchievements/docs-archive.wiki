@@ -1,3 +1,4 @@
+# Usando Valores Deltas e ResetIf 
 Vamos pegar [Streets of Rage 2 (Mega Drive)](http://retroachievements.org/Game/3)
 como um caso de estudo, e o achievement [Steel Grip - Defeat 10 enemies without dropping your weapon](http://retroachievements.org/Achievement/55). Isso depende de quatro condições:
 
