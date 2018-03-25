@@ -2,7 +2,7 @@
 
 **RetroAchievements.org** é uma comunidade que colabora e compete para ganhar conquistas personalizadas em jogos clássicos através de emulação. Conquistas são feitas por e pela comunidade. Nós providenciamos vários emuladores customizados para você usar que irá detectar quando você completou várias conquistas. Uma vez logado, o emulador irá postar a conquistas que você completou de volta para o site, então você pode checar e comparar seu progresso com os seus amigos.
 
-Aqui está um exemplo de RAGens, jogando Streets of Rage 2. Você irá ver 2 leaderboard de tentativas (canto inferior direito), uma conquista aparecendo e aparece finalmente no overlay (pressione ESC)
+Aqui está um exemplo de RAGens, jogando Streets of Rage 2. Você irá ver 2 leaderboard de tentativas (canto inferior direito), uma conquista aparecendo e aparece finalmente no overlay (pressione ESC).
 
 ![sor2-cheevos](https://user-images.githubusercontent.com/8508804/32685494-854ad72a-c679-11e7-9bef-6717a5bad046.gif)
 
@@ -44,7 +44,7 @@ Uma vez voce instalado e feito a configuração inicial, seguindo este guia para
 
 **Mantenha em mente que nem todos os cores do RetroArch é compativel com o RetroAchievements. [Confira esta lista para ver qual escolher](https://docs.libretro.com/guides/retroachievements/#cores-compatibility).**
 
-`Nota do tradutor: Cores são arquivos que permitem que o RetroArch seja capaz de interpretar emuladores e posteriormente, ROMs`
+`Nota do tradutor: Cores são arquivos que permitem que o RetroArch seja capaz de interpretar emuladores e posteriormente, ROMs.`
 
 #### Como eu posso ver o ícone da conquista quando eu ganho uma conquista no RetroArch?
 
@@ -57,7 +57,7 @@ Infelizmente algumas vezes o email de boas-vindas é conhecido por sumir. Se iss
 
 
 ## Onde eu posso encontrar ROMs
-Aqui não. Infelizmente é ilegal hospedar ou distribuir ROMs com copyright. Para extrair o arquivo de ROM do seus cartuchos, você pode usar uma ferramenta como o Retrode ou algo similar, então você pode usar o arquivo de ROM nos nossos emuladores. Outros sites hospedam arquivos ROM que você poderia usar com nossos emuladores, mas não aceitamos baixar ou jogar ROMs para jogos que você não possui
+Aqui não. Infelizmente é ilegal hospedar ou distribuir ROMs com copyright. Para extrair o arquivo de ROM do seus cartuchos, você pode usar uma ferramenta como o Retrode ou algo similar, então você pode usar o arquivo de ROM nos nossos emuladores. Outros sites hospedam arquivos ROM que você poderia usar com nossos emuladores, mas não aceitamos baixar ou jogar ROMs para jogos que você não possui.
 
 
 ## Porque o meu jogo não está carregando as conquistas?
@@ -89,7 +89,7 @@ Além disso, aqui está um video detalhado explicando como usar isto: [https://w
 
 Adicionando detalhes do seu estado do jogo quando ativou/não ativou, qual o modo de jogo, onde você estava quando aconteceu/não aconteceu, se você teve que resetar o jogo recentemente, tudo que você acha que pode ser relevante para a conquista. Isto é necessário para o nosso sistema, então os desenvolvedores sabem onde está o problema.
 
-Se você tiver evidências de conclusão, você pode tambem contatar um administrador e a conquista pode ser premiada manualmente para você. Faça provas e poste em `#help-me` no [Discord](https://discord.gg/TdfC3r7) com a tag @admin. ou envie um PM (Mensagem Pessoal) para um usuário com o nivel de administrador
+Se você tiver evidências de conclusão, você pode tambem contatar um administrador e a conquista pode ser premiada manualmente para você. Faça provas e poste em `#help-me` no [Discord](https://discord.gg/TdfC3r7) com a tag @admin. ou envie um PM (Mensagem Pessoal) para um usuário com o nivel de administrador.
 
 **Provas Qualificadas** Capturas de Tela que mostra que está jogando no hardcore e que completou a conquista. **Tal como vídeo (melhor ainda)**. Exemplos de conquistas que você ganhou que substituem esta conquista, ex. Você conseguiu a conquista por 10 mil pontos mas de 5 mil pontos não ativou.
 
