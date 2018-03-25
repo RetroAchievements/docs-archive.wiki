@@ -99,7 +99,7 @@ Here's a [perfect example of ideal proof provided by gr1nya](https://youtu.be/uq
 
 ## I want to make achievements!
 
-**Good to hear!** The best place to start is here: [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer). Once you're familiar with the Memory Inspector and the other Achievements related dialogs, you can go to other [Developer Docs](/#developer-docs).
+**Good to hear!** The best place to start is here: [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer). Once you're familiar with the Memory Inspector and the other Achievements related dialogs, you can go to other [Developer Docs](Developer-docs).
 
 Please don't hesitate to ask if you need help, don't struggle! The most important thing is to make sure you're enjoying whatever it is you're doing. If you're not having fun, don't do it. But if you get frustrated and want to persist, just drop a message on the [forums](http://retroachievements.org/forum.php?c=7) or in [Discord server](https://discord.gg/TdfC3r7) and someone will get back to you shortly.
 
