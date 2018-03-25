@@ -135,4 +135,4 @@ On Site, front page, while not logged in:
 
 ## Why is my game not loading achievements?
 
-See: [Why is my game not loading achievments](https://github.com/RetroAchievements/docs/wiki/Why-is-my-game-not-loading-achievements%3F)
+See: [Why is my game not loading achievements](https://github.com/RetroAchievements/docs/wiki/Why-is-my-game-not-loading-achievements%3F)
