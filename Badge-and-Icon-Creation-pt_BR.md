@@ -1,6 +1,6 @@
 # Emblemas e Criação de Ícones
 
-__Link para o texto em inglês:__ [Badge and Icon Creation(Badge-and-Icon-Creation)
+__Link para o texto em inglês:__ [Badge and Icon Creation](Badge-and-Icon-Creation)
 
 ## Introdução
 
