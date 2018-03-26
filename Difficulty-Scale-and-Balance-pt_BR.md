@@ -20,7 +20,7 @@ Mais detalhes sobre estes [no fundo](#Definições-de-Dificuldade)
 
 Em geral, deve haver um equilíbrio estável de dificuldade. Deve-se pensar na dificuldade geral do set ao construí-lo. Não se deve tornar os set excessivamente difíceis.
 
-Um bom equilíbrio nos 50 cheeves em um set médio teria aproximadamente: 4 Brindes, 6 super fáceis. 10 medios, 10 medianos, 14 dificeis, 6 Muito dificeis e 0 kaizo.
+Um bom equilíbrio nas 50 conquistas em um set médio teria aproximadamente: 4 Brindes, 6 super fáceis. 10 médios, 10 medianos, 14 difíceis, 6 Muito difíceis e 0 kaizo.
 
 Uma distribuição de dificuldade bem balanceada tem recompensas para todos os tipos de jogadores. Isso se dá a cada nível de habilidade algo para realizar até a platina.
 
