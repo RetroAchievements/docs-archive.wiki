@@ -16,7 +16,7 @@ Este documento tem algumas sugestões sobre dificuldade, balanceamento do set e 
 5. Muito Difícil
 6. Super Difícil
 
-Mais detalhes sobre estes [no fundo](#definições-de-dificuldade)
+Mais detalhes sobre estes [no fundo](#Definições de Dificuldade)
 
 Em geral, deve haver um equilíbrio estável de dificuldade. Deve-se pensar na dificuldade geral do set ao construí-lo. Não se deve tornar os set excessivamente difíceis.
 
