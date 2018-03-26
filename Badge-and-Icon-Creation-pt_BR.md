@@ -1,5 +1,7 @@
 # Emblemas e Criação de Ícones
 
+__Link para o texto em inglês:__ [Badge and Icon Creation(Badge-and-Icon-Creation)
+
 ## Introdução
 
 Emblemas e ícone são usados em todo o site e são uma boa maneira de representar a conquista no jogo.
@@ -20,7 +22,7 @@ Quando carregado, seu arquivo é convertido no seguinte:
 
 ![](https://user-images.githubusercontent.com/8508804/37221162-b9d7a802-23a7-11e8-9b69-3e91594c1ba4.png)
 
-Não é totalmente importante como o arquivo é formatado antes do upload, mas, desde que seja quadrado, o arquivo será carregado e convertido facilmente. Naturalmente, é importante não infringir nenhuma lei de direitos autorais ou fazer upload de algo vulgar, ofensivo ou pornográfico, com as possíveis conseqüências de ser advertido, potencialmente reportado e potencialmente removido da RetroAchievements.
+Não é totalmente importante como o arquivo é formatado antes do upload, mas, desde que seja quadrado, o arquivo será carregado e convertido facilmente. Naturalmente, é importante não infringir nenhuma lei de direitos autorais ou fazer upload de algo vulgar, ofensivo ou pornográfico, com as possíveis consequências de ser advertido, potencialmente reportado e potencialmente removido da RetroAchievements.
 
 ## Formato de ícone
 
@@ -33,7 +35,7 @@ Lugares e tamanhos Os ícones são exibidos:
 * Nas tabelas de classificação: 96 x 96
 * Páginas de Jogo: 64x64
 * Páginas de Usuário: 48x48
-* Reproduzindo Atualmente e Feed Global: 32x32
+* Jogando Atualmente e Feed Global: 32x32
 
 A mesma coisa que com os emblemas, a imagem real não está sendo redimensionada apenas o tamanho da tela, se você usar o Android ou aumentar o zoom do seu navegador, você verá as imagens com mais clareza.
 
@@ -55,7 +57,7 @@ A mesma coisa que com os emblemas, a imagem real não está sendo redimensionada
 
 ## Mudanças e Rebaixamentos
 
-Como o site não tem, na maioria dos casos, um rollback permanente / estilo git-rollback / estilo wiki para todas as ações tomadas em um conjunto, é recomendado que quando um desenvolvedor faz alterações de qualquer tipo em um conjunto dele no fórum para esse jogo.
+Como o site não tem, na maioria dos casos, um _rollback permanente / estilo git-rollback / estilo wiki_ para todas as ações tomadas em um conjunto, é recomendado que quando um desenvolvedor faz alterações de qualquer tipo em um conjunto dele no fórum para esse jogo.
 
 Em relação aos emblemas, publique na página do fórum do jogo uma das seguintes opções:
 
