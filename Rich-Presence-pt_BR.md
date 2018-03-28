@@ -1,6 +1,6 @@
 # Estado de Presença
 
-**link para texto em inglês:** [Rich Presence_english](https://github.com/RetroAchievements/docs/wiki/Rich-Presence)
+**link para texto em inglês:** [Rich Presence](https://github.com/RetroAchievements/docs/wiki/Rich-Presence)
 
 ## Introdução
 
@@ -18,7 +18,7 @@ A melhor maneira de entender o Estado de Presença é olhar para vários exemplo
 
 ## Como funciona?
 
-Toda vez que um jogo é iniciado, ele busca os achievements em um arquivo 'patch' para a ROM, que detalha todos ss achievements e endereços de memória (e leaderboards) que podem ser observados. Ele também solicitará um Rich Presence Script para a ROM atualmente carregada. O emulador informará o site a cada 120 segundos. Da mesma forma, a cada 120 segundos mais ou menos, a caixa de 'jogadores ativos' no frontpage será atualizada, detalhando a última atividade conhecida de todos os jogadores ativos. Se não houver um script do estado de presença, o texto estará "ganhando achievements" se estiver jogando um jogo com achievements, "jogando [jogo]" se estiver jogando sem achievements ou "desenvolvendo achievements" se a caixa de diálogo de memória estiver aberta e visível.
+Toda vez que um jogo é iniciado, ele busca os achievements em um arquivo 'patch' para a ROM, que detalha todos os achievements e endereços de memória (e leaderboards) que podem ser observados. Ele também solicitará um Rich Presence Script para a ROM atualmente carregada. O emulador informará o site a cada 120 segundos. Da mesma forma, a cada 120 segundos mais ou menos, a caixa de 'jogadores ativos' na frontpage será atualizada, detalhando a última atividade conhecida de todos os jogadores ativos. Se não houver um script do estado de presença, o texto estará "ganhando achievements" se estiver jogando um jogo com achievements, "jogando [jogo]" se estiver jogando sem achievements ou "desenvolvendo achievements" se a caixa de diálogo de memória estiver aberta e visível.
 
 O SEP ou RPS pelas siglas em inglês, para cada jogo pode ser encontrado na seção de desenvolvimento na página de cada jogo:
 
@@ -120,7 +120,7 @@ Isso significa usar o Lookup ou o Formato chamado `Powerup`, e dar a ele qualque
 
 * `@Mode (0xh770)` - pesquisa o endereço que mostra se o jogo está no modo de demonstração ou se um mundo foi concluído.
 * `@Paused (0xh776)` - pesquisa o endereço que mostra se o jogo está em pausa (são utilizados 3 valores, dois deles são para pausa e pausa).
-* `@Star (0xM79f_0xN79f_0xo79f_0xP79f_0xQ79f_0xR79f)` - Procure o endereço de se Mario tem invencibilidade Star. Mais sobre isso depois.
+* `@Star (0xM79f_0xN79f_0xo79f_0xP79f_0xQ79f_0xR79f)` - Procura o endereço de se Mario tem a estrela de invencibilidade. Mais sobre isso depois.
 * `@Powerup (0xh756)` - Procura pelo endereço que mostra se o Mairo é Pequeno, grande ou tem poder de fogo.
 * `Mario in` - Texto estático para pesquisar string e formatar objetos juntos.
 * `@Digit (0xh75f_v1)` - Dígito é um objeto de formato definido como um valor. O endereço 0xh75f é o mundo menos 1 (porque é baseado em 0, já que começa a contar em 0). _v1 significa + valor 1. _v + 1 também está correto.
@@ -254,7 +254,7 @@ Isso significa usar a pesquisa ou pontuação de formato e dar a soma de:
 
 💣=Bombas ☰=Menu
 
-❤️ or ❤=In a jogo com corações (e.g. Zelda)
+❤️ or ❤= Em um jogo com corações (ex. Zelda)
 
 💰=Dinheiro
 
