@@ -1,2 +1,2 @@
 **TO BE DONE**:
-Collect info from [this forum post](http://retroachievements.org/viewtopic.php?t=96). Don't forget to add the features added recently by GameDragon (he posted about it on #developer-news in 16/Jan/2018).
+Collect info from [this forum topic](http://retroachievements.org/viewtopic.php?t=96). Don't forget to add the features added recently by GameDragon (he posted about it on #developer-news in 16/Jan/2018).
