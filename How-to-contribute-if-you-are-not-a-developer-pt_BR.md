@@ -34,7 +34,7 @@ Dar Feedback (comentários) nos foruns sobre qual você gosta ou não gosta sobr
 
 Se você gosta de brincar com gráficos, você pode criar algumas artes para os ícones das conquistas ou os ícones para os jogos. Usando o recurso de screenshot (captura de tela) do emulador em si pode ajudar com isso, e entao você pode editar para fazer algo legal.
 
-Você pode ver mais informações sobre a [Página de Criação de Icones](Badge-and-Icon-Creation).
+Você pode ver mais informações sobre a [Página de Criação de Icones](Badge-and-Icon-Creation-pt_BR).
 
 
 ## Participe em eventos da comunidade
