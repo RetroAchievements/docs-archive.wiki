@@ -239,13 +239,23 @@ Isso significa usar a pesquisa ou pontuação de formato e dar a soma de:
 ### Símbolos Padrão Unicode
 
 ▌▌=em pausa
+
 🔁= número de loop
+
 🚶=vidas. Outros símbolos que representam o jogo claramente também são adequados. 🐰=in a Bugs bunny Game, 🐵=in a Donkey Kong Country game, ✈=In a jet plane game,
+
 💞=Continue
+
 💯=Pontos
+
 ⏰=Tempo de jogo/Relógio do game
+
 🔑=Chaves
+
 💣=Bombas ☰=Menu
+
 ❤️ or ❤=In a jogo com corações (e.g. Zelda)
+
 💰=Dinheiro
+
 ⚖=Dificuldade
