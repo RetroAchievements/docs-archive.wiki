@@ -16,7 +16,7 @@ Aqui está uma breve explicação de cada canpo de uma Leaderboard:
 - **Título**: O título de uma Leaderboard
 - **Descrição**: A descrição de uma Leaderboard
 - **Formato**: Isto pode ser `Pontuação`, `Tempo (Frames)`, `Tempo (Milissecondos)` or `Valor`. É usado para distinguir que tipo de leaderboard é (Nos vamos falar disso abaixo)
-- **"LowerIsBetter" ("Abaixoémelhor") caixa de marcação**: Quando marcado, isso quer dizer, um valor baixo é a melhor coisa. É geralmente usando em casos de leaderboards baseadas em tempo, enquanto uma pontuação maior geralmente é melhor.
+- ** "LowerIsBetter" ("Abaixoémelhor") caixa de marcação**: Quando marcado, isso quer dizer, um valor baixo é a melhor coisa. É geralmente usando em casos de leaderboards baseadas em tempo, enquanto uma pontuação maior geralmente é melhor.
 - **Start: Inicia as condições, aka **STA**
 - **Cancel**: Cancela as condições, aka **CAN**
 - **Submit**: envia as condiçoes, aka **SUB**
