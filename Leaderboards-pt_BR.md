@@ -1,7 +1,7 @@
 # Leaderboards
 __Link para o texto em inglês:__ [Leaderboards](Leaderboards)
 
-Atualmente Leaderboards podem ser editadas por desenvolvedores no site. É uma interface bastante robusta e um trabalho difícil para fazer com que uma leaderboard funcione corretamente. É realmente necessário algum cuidado e atenção para obter uma boa leaderboard, então, neste documento nos vamos tentar entender como isto funciona.
+Atualmente Leaderboards podem ser editadas por desenvolvedores no site. É uma interface bastante robusta e um trabalho difícil para fazer com que uma leaderboard funcione corretamente. É realmente necessário algum cuidado e atenção para obter uma boa leaderboard, então, neste documento nós vamos tentar entender como isto funciona.
 
 ## Visão Geral
 
@@ -9,26 +9,26 @@ Isto é como uma lista de Leaderboard de um jogo aparece no site
 
 ![leaderboard_list](https://user-images.githubusercontent.com/8508804/33172797-ad9b2f22-d038-11e7-97fe-09116181ddfa.png)
 
-No centro voce pode ver todas as Leaderboard feitas, e na coluna direita voce pode ver as **Code Notes (Notas de Código)**. As Code Notes estão aqui para ajudar com algumas condições que veremos abaixo.
+No centro você pode ver todas as Leaderboard feitas, e na coluna direita você pode ver as **Code Notes (Notas de Código)**. As Code Notes estão aqui para ajudar com algumas condições que veremos abaixo.
 
 Aqui está uma breve explicação de cada canpo de uma Leaderboard:
 
-- **Titulo**: O titulo de uma Leaderboard
+- **Título**: O título de uma Leaderboard
 - **Descrição**: A descrição de uma Leaderboard
-- **Formato**: Isto pode ser `Pontuação`, `Tempo (Frames)`, `Tempo (Milissecondos)` or `Valor`. É usado para distinguir que tipo de Leaderboard é (Nos vamos falar disso abaixo)
+- **Formato**: Isto pode ser `Pontuação`, `Tempo (Frames)`, `Tempo (Milissecondos)` or `Valor`. É usado para distinguir que tipo de leaderboard é (Nos vamos falar disso abaixo)
 - **"LowerIsBetter" ("Abaixoémelhor") caixa de marcação**: Quando marcado, isso quer dizer, um valor baixo é a melhor coisa. É geralmente usando em casos de leaderboards baseadas em tempo, enquanto uma pontuação maior geralmente é melhor.
-- **Start: inicia as condições, aka **STA**
-- **Cancel**: cancela as condições, aka **CAN**
+- **Start: Inicia as condições, aka **STA**
+- **Cancel**: Cancela as condições, aka **CAN**
 - **Submit**: envia as condiçoes, aka **SUB**
-- **Valor**: um intérprete de valores, aka **VAL**
+- **Valor**: Um intérprete de valores, aka **VAL**
 
-**Nota**: Uma leaderboard valida DEVE ter todas as quatro condições.
+**Nota**: Uma leaderboard válida DEVE ter todas as quatro condições.
 
-Esses 4 ultimos campos sao realmente importantes e *MUITOS* cuidados devem ser tomados na entrada de qualquer caracter dentro dessas linhas. É por isso que eles merecem uma explicação mais na frente:
+Esses 4 últimos campos são realmente importantes e *MUITOS* cuidados devem ser tomados na entrada de qualquer caracter dentro dessas linhas. É por isso que eles merecem uma explicação mais na frente:
 
 A condição **STA** ou **Start** é uma série de valores, como uma conquista, isso deve ser verdadeiro para começar a procurar uma Leaderboard. Uma vez que o **STA** for verdadeiro, o jogo irá ativar os outros tres
 
-Se a condição **Cancel** (**CAN**) for verdadeira, ela irá cancelar todo o progresso relativo a sujeição da Leaderboard. Se no entanto a condição **Submit** (**SUB**) for verdadeira, entao, o placar gerado na leaderboard irá ser enviado
+Se a condição **Cancel** (**CAN**) for verdadeira, ela irá cancelar todo o progresso relativo a sujeição da leaderboard. Se no entanto a condição **Submit** (**SUB**) for verdadeira, entao, o placar gerado na leaderboard irá ser enviado
 
 Finalmente, o **Valor** (**VAL**) é um caso especial, e irá ser pegado da memória usando a formula iniciada na caixa de memória (memory box)
 
@@ -52,13 +52,15 @@ Upper4        | `0xU`  | `0xU01234`
 16bit         | `0x`   | `0x01234`
 32bit         | `0xX`  | `0xX01234`
 
+``location: localização / size: tamanho / prefix: prefixo / the letters can be in lower case: as letras podem ser minusculas / example: exemplo``
+``Nota do tradutor: Não foi colocado na caixa acima pois iria alterar muito do texto original``
 ## Exemplo
 
-O melhor lugar para iniciar é olhando uma das leaderboards existentes [http://retroachievements.org/leaderboardList.php](http://retroachievements.org/leaderboardList.php) e desmontar para ver como funciona. Nos iremos usar o [Green Hill Act 1 (Sonic the Hedgehog) Leaderboard](http://retroachievements.org/leaderboardinfo.php?i=2) para este proposito. Vamos ver como fica:
+O melhor lugar para iniciar é olhando uma das leaderboards existentes [http://retroachievements.org/leaderboardList.php](http://retroachievements.org/leaderboardList.php) e desmontar para ver como funciona. Nós iremos usar o [Green Hill Act 1 (Sonic the Hedgehog) Leaderboard](http://retroachievements.org/leaderboardinfo.php?i=2) para este propósito. Vamos ver como fica:
 
 ![new_leaderboard2](https://user-images.githubusercontent.com/8508804/33169120-90ddd7b2-d02a-11e7-8667-a659c980e7e5.png)
 
-O campo **Titulo/Descrição** são um pouco obvio.
+O campo **Titulo/Descrição** são um pouco óbvio.
 
 O **Tipo** é "Tempo (Frame)". Em Sonic a cada 60 frames é 1 segundo, entao eles irao monitorar o tempo usando os frames.
 
