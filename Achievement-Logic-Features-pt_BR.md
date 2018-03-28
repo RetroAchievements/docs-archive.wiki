@@ -1,6 +1,6 @@
 # Recursos de lógica para achievements
 
-Link para o texto em inglês: [Achievement Logic Features](Achievement-Logic-Features-pt_BR)
+Link para o texto em inglês: [Achievement Logic Features](Achievement-Logic-Features)
 
 
 Existem várias ferramentas e opções disponíveis para o desenvolvedor, saber como utilizá-las adequadamente melhorará a qualidade de seus sets. Essas ferramentas/opções podem ser usadas no Achievement Editor:
