@@ -1,7 +1,7 @@
 # Leaderboards
 __Link para o texto em inglês:__ [Leaderboards](Leaderboards)
 
-Atualmente Leaderboards podem ser editadas por desenvolvedores no site. É uma interface bastante robusta e um trabalho difícil para fazer com que uma leaderboard funcione corretamente. É realmente necessário algum cuidado e atenção para obter uma boa leaderboard, então, neste documento nós vamos tentar entender como isto funciona.
+Atualmente Leaderboards podem ser editadas por desenvolvedores no site. É uma interface bastante confusa e um trabalho difícil para fazer com que uma leaderboard funcione corretamente. É realmente necessário cuidado e atenção para obter uma boa leaderboard, então, neste documento nós vamos tentar entender como isto funciona.
 
 ## Visão Geral
 
@@ -11,33 +11,34 @@ Isto é como uma lista de Leaderboard de um jogo aparece no site
 
 No centro você pode ver todas as Leaderboard feitas, e na coluna direita você pode ver as **Code Notes (Notas de Código)**. As Code Notes estão aqui para ajudar com algumas condições que veremos abaixo.
 
-Aqui está uma breve explicação de cada canpo de uma Leaderboard:
+Aqui está uma breve explicação de cada campo de uma Leaderboard:
 
-- **Título**: O título de uma Leaderboard
-- **Descrição**: A descrição de uma Leaderboard
-- **Formato**: Isto pode ser `Pontuação`, `Tempo (Frames)`, `Tempo (Milissecondos)` or `Valor`. É usado para distinguir que tipo de leaderboard é (Nos vamos falar disso abaixo)
-- **LowerIsBetter (Abaixoémelhor) caixa de marcação** : Quando marcado, isso quer dizer, um valor baixo é a melhor coisa. É geralmente usando em casos de leaderboards baseadas em tempo, enquanto uma pontuação maior geralmente é melhor.
-- **Start**: Inicia as condições, aka **STA**
-- **Cancel**: Cancela as condições, aka **CAN**
-- **Submit**: envia as condiçoes, aka **SUB**
-- **Valor**: Um intérprete de valores, aka **VAL**
+- **Title (Título)**: O título de uma Leaderboard
+- **Description (Descrição)**: A descrição de uma Leaderboard
+- **Format (Formato)**: Isto pode ser `Score`, `Time (Frames)`, `Time (Milliseconds)` ou `Value`. É usado para distinguir que tipo de leaderboard é (já vamos falar disso abaixo)
+- **"LowerIsBetter" checkbox (MenorÉMelhor)** : Quando marcado, isso quer dizer, um valor baixo é a melhor coisa. É geralmente usando em casos de leaderboards baseadas em tempo, enquanto uma pontuação maior geralmente é melhor.
+- **Start (Iniciar)**: Condições de início, aka **STA**
+- **Cancel (Cancelar)**: Condições de cancelamento, aka **CAN**
+- **Submit (Submeter)**: Condições para envio, aka **SUB**
+- **Value (Valor)**: Como interpretar os valores, aka **VAL**
 
-**Nota**: Uma leaderboard válida DEVE ter todas as quatro condições.
+**Nota**: Uma leaderboard válida **NECESSITA** ter todas as quatro condições.
 
 Esses 4 últimos campos são realmente importantes e *MUITOS* cuidados devem ser tomados na entrada de qualquer caracter dentro dessas linhas. É por isso que eles merecem uma explicação mais na frente:
 
-A condição **STA** ou **Start** é uma série de valores, como uma conquista, isso deve ser verdadeiro para começar a procurar uma Leaderboard. Uma vez que o **STA** for verdadeiro, o jogo irá ativar os outros tres
+A condição **STA** ou **Start** é uma série de condições, como uma conquista, que devem ser verdadeiras para começar a a Leaderboard. Uma vez que o **STA** for verdadeiro, o jogo irá começar a monitorar as condições CAN, SUB e VAL.
 
-Se a condição **Cancel** (**CAN**) for verdadeira, ela irá cancelar todo o progresso relativo a sujeição da leaderboard. Se no entanto a condição **Submit** (**SUB**) for verdadeira, então, o placar gerado na leaderboard irá ser enviado
+Se a condição **Cancel** (**CAN**) for verdadeira, ela irá cancelar todo o progresso relativo ao envio da leaderboard. Se no entanto a condição **Submit** (**SUB**) for verdadeira, então, o placar gerado na leaderboard será enviado
 
-Finalmente, o **Valor** (**VAL**) é um caso especial, e irá ser pegado da memória usando a fórmula iniciada na caixa de memória (memory box)
+Finalmente, o **Valor** (**VAL**) é um caso especial, e irá ser obtido da memória usando a fórmula iniciada na caixa de memória (memory box)
+
 
 ## Formato do Endereço
 
 O Endereço de memória para STA/CAN/SUB/VAL tem o segunte formato:
 
-location/size | prefix (the letters can be in lower case) | example
-:------------:|:-----------------------------------------:|:---------:
+localização/tamanho | prefixo (pode ser minúsculo) | exemplo
+:------------------:|:----------------------------:|:---------:
 bit0          | `0xM`  | `0xM01234`
 bit1          | `0xN`  | `0xN01234`
 bit2          | `0xO`  | `0xO01234`
@@ -52,9 +53,6 @@ Upper4        | `0xU`  | `0xU01234`
 16bit         | `0x`   | `0x01234`
 32bit         | `0xX`  | `0xX01234`
 
-``location: localização / size: tamanho / prefix: prefixo / the letters can be in lower case: as letras podem ser minusculas / example: exemplo``
-
-``Nota do tradutor: Não foi colocado na caixa acima pois iria alterar muito do texto original``
 
 ## Exemplo
 
@@ -62,13 +60,14 @@ O melhor lugar para iniciar é olhando uma das leaderboards existentes [http://r
 
 ![new_leaderboard2](https://user-images.githubusercontent.com/8508804/33169120-90ddd7b2-d02a-11e7-8667-a659c980e7e5.png)
 
-O campo **Titulo/Descrição** são um pouco óbvio.
+Os campos **Title** e **Description** são um pouco óbvios.
 
-O **Tipo** é "Tempo (Frame)". Em Sonic a cada 60 frames é 1 segundo, então eles irão monitorar o tempo usando os frames.
+O **Type** é "Time (Frame)". Em Sonic cada 60 frames equivale a 1 segundo, então vamos monitorar o tempo usando os frames.
 
-A caixa marcada **Lower Is Better** está marcada, entao aquele que fizer o tempo mais curto será o #1.
+A checkbox **Lower Is Better** está marcada, entao aquele que fizer o tempo mais curto será o #1.
 
 Agora nos vamos explicar as partes mais importantes.
+
 
 ### Condições de Início
 
@@ -84,15 +83,16 @@ Agora nos vamos explicar as partes mais importantes.
 
 Esto parece ser intimidador, porque nos não sabemos o que esse endereço diz. É por isso que o **Code Note** na coluna direita é de bastante ajuda! Você pode ser como esses endereços estão classificados na memória. Em nosso exemplo nos temos:
 
-- 0xfe10 é o nivel, e espera-se que seja 0 (o primeiro nivel).
-- 0xf601 é um endereço de memória de 8 bits, e nos usamos o prefixo '0xh' em vez de '0x' para significar isso. 0xf601 é o modo de tela. A segunda e a terceira parte desta Condição de Início está dizendo "o modo atual deve ser 'ingame' (0c), e o modo anterior NÃO deve ser 'ingame". Nota: O prefixo "d" no endereço representa delta, ou "o valor atual do frame". Em outras palavras, isto ativa se caso iniciarmos um nivel (o início do nível, quando queremos começar a testar seu tempo).
-- Finalmente nós além de esperar que 0xfff0 seja aquivalente a 0, porque 0xfff0 é o modo de demonstração e nós não queremos enviar pontuações para a leaderboard quando a demo estiver ativa!
+- `0xfe10` é o nivel, e espera-se que seja `0` (o primeiro nivel).
+- `0xf601` é um endereço de memória de 8 bits, e nos usamos o prefixo `0xh` em vez de `0x` para significar isso. `0xf601` é o modo de tela. A segunda e a terceira parte desta Condição de Início está dizendo "o modo atual deve ser *ingame* (`0c`), e o modo no frame anterior NÃO deve ser *ingame*". **Nota**: O prefixo "d" no endereço representa delta, ou "o valor do frame anterior". **Resumindo**: ative o leaderboard imediatamente após iniciar uma fase (a partir daí vamos começar a medir o tempo).
+- Finalmente nós além de esperar que `0xfff0` seja aquivalente a `0`, porque `0xfff0` é o modo de demonstração e nós não queremos enviar pontuações para a leaderboard quando a demo estiver ativa!
+
 
 ### Condições de Cancelamento
 
 **CAN**: `0xhfe13<d0xhfe13`
 
-- 0xfe13 é o numero de vidas.
+- `0xfe13` é o numero de vidas.
 
 A seção de cancelamento checa se o contador de VIDAS do jogador se tormar menor. Literalmente, isto diz "Cancela se o ATUAL valor em 0xfe13 é menor que o valor ANTERIOR em 0xfe13. Nós queremos que faça isso porque voce pode alcançar o checkpoint final e correr fora do tempo, resetando seu contador para 0:00. Nos não queremos permitir isso, porque isto não é a forma correta de completar o nivel. Então, se o jogardor morrer, nós resetamos o progresso do leaderboard dele.
 
@@ -100,7 +100,7 @@ A seção de cancelamento checa se o contador de VIDAS do jogador se tormar meno
 
 **SUB**: `0xf7cc!=0_d0xf7cc=0`
 
-- 0xf7cc isto é a bandeira de final de fase, não-interativo.
+- `0xf7cc` isto é a bandeira de final de fase, não-interativo.
 
 A seção de envio checa se o frame atual tem o marcador de 'endlevel' (fim de fase) for para verdadeiro (ou `!=0`, 'naozero'), e o frame anterior (delta) tem isto para ser falso (ou `=0`, 'zero'). Isto sugere que o jogador chegou ao fim do nivel, e provou ser um benchmark bastante robusto
 
@@ -122,9 +122,9 @@ e usa o `_` sublinhado como um 'plus'. O `*` asterisco significa 'múltiplo', en
 
 representa:
 
-8-bit 0xfe24 vezes 1, PLUS
-8-bit 0xfe25 vezes 60, PLUS
-8-bit 0xfe22 vezes 3600
+8-bit `0xfe24` vezes 1, MAIS
+8-bit `0xfe25` vezes 60, MAIS
+8-bit `0xfe22` vezes 3600
 
 A razão para isso é que os valores em cada um desses endereços significam frames, segundos e minutos respectivamentes. Quando nos adicionamos esses valores juntos, nós conseguimos um grande total em frames que vamos enviar para o "Banco de dados".
 
