@@ -167,10 +167,10 @@ Naturalmente, é melhor enviar apenas conquistas únicas e interessantes no grup
 
 Agora que você sabe como usar o Memory Inspector e o Editor de Conquistas. É hora de aprender novas técnicas e práticas:
 
-- Para refinar a lógica de sua conquista, você pode ver quais recursos você possui na página [Achievement Logic Features](Achievement-Logic-Features).
+- Para refinar a lógica de sua conquista, você pode ver quais recursos você possui na página [Achievement Logic Features](Achievement-Logic-Features-pt_BR).
 
-- Você pode aprender observando as conquistas existentes que outros desenvolvedores fizeram com uma explicação extra na página [Real Examples](Real-Examples).
+- Você pode aprender observando as conquistas existentes que outros desenvolvedores fizeram com uma explicação extra na página [Real Examples](Real-Examples-pt_BR).
 
-- Você também pode ver alguns exemplos genéricos na página [Achievement Templates](Achievement-Templates).
+- Você também pode ver alguns exemplos genéricos na página [Achievement Templates](Achievement-Templates-pt_BR).
 
 Diverta-se! Obrigado pela leitura!
