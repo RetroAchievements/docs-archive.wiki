@@ -28,9 +28,9 @@ Esses 4 últimos campos são realmente importantes e *MUITOS* cuidados devem ser
 
 A condição **STA** ou **Start** é uma série de valores, como uma conquista, isso deve ser verdadeiro para começar a procurar uma Leaderboard. Uma vez que o **STA** for verdadeiro, o jogo irá ativar os outros tres
 
-Se a condição **Cancel** (**CAN**) for verdadeira, ela irá cancelar todo o progresso relativo a sujeição da leaderboard. Se no entanto a condição **Submit** (**SUB**) for verdadeira, entao, o placar gerado na leaderboard irá ser enviado
+Se a condição **Cancel** (**CAN**) for verdadeira, ela irá cancelar todo o progresso relativo a sujeição da leaderboard. Se no entanto a condição **Submit** (**SUB**) for verdadeira, então, o placar gerado na leaderboard irá ser enviado
 
-Finalmente, o **Valor** (**VAL**) é um caso especial, e irá ser pegado da memória usando a formula iniciada na caixa de memória (memory box)
+Finalmente, o **Valor** (**VAL**) é um caso especial, e irá ser pegado da memória usando a fórmula iniciada na caixa de memória (memory box)
 
 ## Formato do Endereço
 
@@ -104,15 +104,15 @@ A seção de cancelamento checa se o contador de VIDAS do jogador se tormar meno
 
 A seção de envio checa se o frame atual tem o marcador de 'endlevel' (fim de fase) for para verdadeiro (ou `!=0`, 'naozero'), e o frame anterior (delta) tem isto para ser falso (ou `=0`, 'zero'). Isto sugere que o jogador chegou ao fim do nivel, e provou ser um benchmark bastante robusto
 
-**Dica**: isto pode ser util para observar estes valores na memória para ver como eles executam, e que tipo de valores eles terminam em diferentes circunstancias.
+**Dica**: isto pode ser útil para observar estes valores na memória para ver como eles executam, e que tipo de valores eles terminam em diferentes circunstâncias.
 
 ### Interpretador de Valores
 
 **VAL**: `0xhfe24*1_0xhfe25*60_0xhfe22*3600`
 
-Finalmente, valores. Uma vez que o jogador chegou ao inicio da condição, eles irão ser mostrados em uma caixa quue permanece na tela, aparecendo o progresso deles até agora. Se é uma leaderboard de tempo, será um relógio, e se for uma pontuação, será apenas o valor. Se eles cumprirem a condição de cancelamento, eles serão informados de que eles falharam, e o pop-up será removido. Se caso o jogador chegar com sucesso à condição de envio, o valor atual será pego e submetido como pontuação. o pop-up ingame irá informar o jogador o tao longe da leaderboard, e a posição deles na leaderboard.
+Finalmente, valores. Uma vez que o jogador chegou ao inicio da condição, eles irão ser mostrados em uma caixa quue permanece na tela, aparecendo o progresso deles até agora. Se é uma leaderboard de tempo, será um relógio, e se for uma pontuação, será apenas o valor. Se eles cumprirem a condição de cancelamento, eles serão informados de que eles falharam, e o pop-up será removido. Se caso o jogador chegar com sucesso à condição de envio, o valor atual será pego e submetido como pontuação. o pop-up ingame irá informar o jogador o tão longe da leaderboard, e a posição deles na leaderboard.
 
-A condição de valor é especial em poucas maneiras. Ele é avaliado constantemente e exibido na tela o tempo todo quando a leaderboard está ativa. Isto nao funciona como as outras condiçoes. isto espera endereços da seguinte maneira:
+A condição de valor é especial em poucas maneiras. Ele é avaliado constantemente e exibido na tela o tempo todo quando a leaderboard está ativa. Isto não funciona como as outras condições. Isto espera endereços da seguinte maneira:
 
 `endereço*modificador` (endereço tempo modificador)
 
@@ -137,4 +137,4 @@ Infelizmente há *MUITAS* maneiras de este processo dar errado, então, se voce 
 
 Se você quer praticar, é altamente recomendado criar sua própria leaderboard e tentar alguma coisa em um novo jogo, melhor que usar uma leaderboard existente
 
-Por favor, lembre-se que esses arquivos são puxados diretamente para o jogo de alguém se eles decidirem jogá-lo, e uma má formação de endereço de memória ou linha pode causar um crash no emulador, então por favor, teste seu codigo da leaderboard!
+Por favor, lembre-se que esses arquivos são puxados diretamente para o jogo de alguém se eles decidirem jogá-lo, e uma má formação de endereço de memória ou linha pode causar um crash no emulador, então por favor, teste seu código da leaderboard!
