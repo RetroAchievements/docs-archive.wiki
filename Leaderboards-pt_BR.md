@@ -86,7 +86,7 @@ Esto parece ser intimidador, porque nos não sabemos o que esse endereço diz. �
 
 - 0xfe10 é o nivel, e espera-se que seja 0 (o primeiro nivel).
 - 0xf601 é um endereço de memória de 8 bits, e nos usamos o prefixo '0xh' em vez de '0x' para significar isso. 0xf601 é o modo de tela. A segunda e terceira parte do inicio desta clausula diz "o modo atual deve ser 'ingame' (0c), e o modo anterior NÃO deve ser 'ingame". Nota: O prefixo "d" no endereço representa delta, ou "o valor atual do frame". Em outras palavras, isto ativa se caso iniciarmos um nivel (o início do nível, quando queremos começar a testar seu tempo).
-- Finalmente nos além de esperar que 0xfff0 seja aquivalente a 0, porque 0xfff0 é o modo de demonstração e nos não queremos enviar pontuações para a leaderboard quando a demo estiver ativa!
+- Finalmente nós além de esperar que 0xfff0 seja aquivalente a 0, porque 0xfff0 é o modo de demonstração e nós não queremos enviar pontuações para a leaderboard quando a demo estiver ativa!
 
 ### Condições de Cancelamento
 
