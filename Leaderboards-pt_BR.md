@@ -70,7 +70,7 @@ A caixa marcada **Lower Is Better** está marcada, entao aquele que fizer o temp
 
 Agora nos vamos explicar as partes mais importantes.
 
-### Iniciar Condições
+### Condições de Início
 
 **STA**: `0xfe10=h0000_0xhf601=h0c_d0xhf601!=h0c_0xfff0=0`
 
