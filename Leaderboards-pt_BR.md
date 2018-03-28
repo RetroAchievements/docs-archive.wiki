@@ -11,7 +11,6 @@ Isto é como uma lista de Leaderboard de um jogo aparece no site
 
 No centro voce pode ver todas as Leaderboard feitas, e na coluna direita voce pode ver as **Code Notes (Notas de Código)**. As Code Notes estão aqui para ajudar com algumas condições que veremos abaixo.
 
-Here's a brief explanation of each field of a single Leaderboard:
 Aqui está uma breve explicação de cada canpo de uma Leaderboard:
 
 - **Titulo**: O titulo de uma Leaderboard
