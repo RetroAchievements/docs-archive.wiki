@@ -254,7 +254,7 @@ Isso significa usar a pesquisa ou pontuação de formato e dar a soma de:
 
 💣=Bombas ☰=Menu
 
-❤️ or ❤= Em um jogo com corações (ex. Zelda)
+❤️ ou ❤= Em um jogo com corações (ex. Zelda)
 
 💰=Dinheiro
 
