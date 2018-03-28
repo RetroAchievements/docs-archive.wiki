@@ -53,7 +53,9 @@ Upper4        | `0xU`  | `0xU01234`
 32bit         | `0xX`  | `0xX01234`
 
 ``location: localização / size: tamanho / prefix: prefixo / the letters can be in lower case: as letras podem ser minusculas / example: exemplo``
+
 ``Nota do tradutor: Não foi colocado na caixa acima pois iria alterar muito do texto original``
+
 ## Exemplo
 
 O melhor lugar para iniciar é olhando uma das leaderboards existentes [http://retroachievements.org/leaderboardList.php](http://retroachievements.org/leaderboardList.php) e desmontar para ver como funciona. Nós iremos usar o [Green Hill Act 1 (Sonic the Hedgehog) Leaderboard](http://retroachievements.org/leaderboardinfo.php?i=2) para este propósito. Vamos ver como fica:
