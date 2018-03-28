@@ -64,7 +64,7 @@ O melhor lugar para iniciar é olhando uma das leaderboards existentes [http://r
 
 O campo **Titulo/Descrição** são um pouco óbvio.
 
-O **Tipo** é "Tempo (Frame)". Em Sonic a cada 60 frames é 1 segundo, entao eles irao monitorar o tempo usando os frames.
+O **Tipo** é "Tempo (Frame)". Em Sonic a cada 60 frames é 1 segundo, então eles irão monitorar o tempo usando os frames.
 
 A caixa marcada **Lower Is Better** está marcada, entao aquele que fizer o tempo mais curto será o #1.
 
@@ -82,11 +82,11 @@ Agora nos vamos explicar as partes mais importantes.
 - `_`: E,
 - `0xfff0=0` Se o endereço da RAM 0xfff0 é equivalente ao 0.
 
-Esto parece ser intimidador, porque nos nao sabemos o que esse endereço diz. É por isso que o **Code Note** na coluna direita  é de bastante ajuda! Voce pode ser como esses endereços estão classificados na memoria. Em nosso exemplo nos temos:
+Esto parece ser intimidador, porque nos não sabemos o que esse endereço diz. É por isso que o **Code Note** na coluna direita é de bastante ajuda! Você pode ser como esses endereços estão classificados na memória. Em nosso exemplo nos temos:
 
 - 0xfe10 é o nivel, e espera-se que seja 0 (o primeiro nivel).
-- 0xf601 é um endereço de memória de 8 bits, e nos usamos o prefixo '0xh' em vez de '0x' para significar isso. 0xf601 é o modo de tela. A segunda e terceira parte do inicio desta afirmação está dizendo "o atual modo deveria ser 'ingame' (0c) e o modo anterior NAO deve ser 'ingame'. Note que 'd' representa delta, ou "o valor do frame anterior". Em outras palavras, isto ativa se caso iniciarmos um nivel (o início do nível, quando queremos começar a testar seu tempo).
-- Finalmente nos alem de esperar que 0xfff0 seja aquivalente a 0, porque 0xfff0 é o modo de demonstração e nos não queremos enviar pontuações para a leaderboard quando a demo estiver ativa!
+- 0xf601 é um endereço de memória de 8 bits, e nos usamos o prefixo '0xh' em vez de '0x' para significar isso. 0xf601 é o modo de tela. A segunda e terceira parte do inicio desta afirmação está dizendo "o atual modo deveria ser 'ingame' (0c) e o modo anterior NÃO deve ser 'ingame'. Note que 'd' representa delta, ou "o valor do frame anterior". Em outras palavras, isto ativa se caso iniciarmos um nivel (o início do nível, quando queremos começar a testar seu tempo).
+- Finalmente nos além de esperar que 0xfff0 seja aquivalente a 0, porque 0xfff0 é o modo de demonstração e nos não queremos enviar pontuações para a leaderboard quando a demo estiver ativa!
 
 ### Condições de Cancelamento
 
@@ -94,9 +94,9 @@ Esto parece ser intimidador, porque nos nao sabemos o que esse endereço diz. É
 
 - 0xfe13 é o numero de vidas.
 
-A seção de cancelamento checa se o contador de VIDAS do jogar se tormar menor. Literalmente, isto diz "Cancela se o ATUAL valor em 0xfe13 é menor que o valor ANTERIOR em 0xfe13. Nos queremos que faça isso porque voce pode alcançar o checkpoint final e correr fora do tempo, resetando seu contador para 0:00. Nos nao queremos permitir isso, porque isto nao é a forma correta de completar o nivel. Entao, se o jogardor morrer, nos resetamos o progresso do leaderboard dele.
+A seção de cancelamento checa se o contador de VIDAS do jogador se tormar menor. Literalmente, isto diz "Cancela se o ATUAL valor em 0xfe13 é menor que o valor ANTERIOR em 0xfe13. Nós queremos que faça isso porque voce pode alcançar o checkpoint final e correr fora do tempo, resetando seu contador para 0:00. Nos não queremos permitir isso, porque isto não é a forma correta de completar o nivel. Então, se o jogardor morrer, nós resetamos o progresso do leaderboard dele.
 
-### Condiçoes de envio
+### Condições de envio
 
 **SUB**: `0xf7cc!=0_d0xf7cc=0`
 
@@ -110,13 +110,13 @@ A seção de envio checa se o frame atual tem o marcador de 'endlevel' (fim de f
 
 **VAL**: `0xhfe24*1_0xhfe25*60_0xhfe22*3600`
 
-Finalmente, valores. Uma vez que o jogador chegou ao inicio da condição, elel irão ser mostrados em uma caixa quue permanece na tela, aparecendo o progresso deles ate agora. Se é uma leaderboard de tempo, será um relógio, e se for uma pontuação, será apenas o valor. Se eles cumprirem a condição de cancelamento, eles serão informados de que eles falharam, e o pop-up será removido. Se caso o jogador chegar com sucesso à condição de envio, o valor atual será pego e submetido como pontuação. o pop-up ingame irá informar o jogador o tao longe da leaderboard, e a posição deles na leaderboard.
+Finalmente, valores. Uma vez que o jogador chegou ao inicio da condição, eles irão ser mostrados em uma caixa quue permanece na tela, aparecendo o progresso deles até agora. Se é uma leaderboard de tempo, será um relógio, e se for uma pontuação, será apenas o valor. Se eles cumprirem a condição de cancelamento, eles serão informados de que eles falharam, e o pop-up será removido. Se caso o jogador chegar com sucesso à condição de envio, o valor atual será pego e submetido como pontuação. o pop-up ingame irá informar o jogador o tao longe da leaderboard, e a posição deles na leaderboard.
 
 A condição de valor é especial em poucas maneiras. Ele é avaliado constantemente e exibido na tela o tempo todo quando a leaderboard está ativa. Isto nao funciona como as outras condiçoes. isto espera endereços da seguinte maneira:
 
 `endereço*modificador` (endereço tempo modificador)
 
-e usa o `_` sublinhado como um 'plus'. O `*` asterisco significa 'multiplo', entao no valor
+e usa o `_` sublinhado como um 'plus'. O `*` asterisco significa 'múltiplo', então no valor
 
 `0xhfe24*1_0xhfe25*60_0xhfe22*3600`
 
@@ -126,15 +126,15 @@ representa:
 8-bit 0xfe25 vezes 60, PLUS
 8-bit 0xfe22 vezes 3600
 
-A razão para isso é que os valores em cada um desses endereços significam frames, segundos e minutos respectivamentes. Quando nos adicionamos esses valores juntos, nos conseguimos um grande total em frames que vamos enviar para o "Banco de dados".
+A razão para isso é que os valores em cada um desses endereços significam frames, segundos e minutos respectivamentes. Quando nos adicionamos esses valores juntos, nós conseguimos um grande total em frames que vamos enviar para o "Banco de dados".
 
-Lembre que o campo 'Formato' pode ser **Pontuação**, **Tempo (Frames)**, **Tempo (Milisegundos)** ou **Valor**. **Tempo(Frames)** é o mais comum, e representa 'frames'. **Tempo (Milisegundos)** espera um valor que nos podemos converver diretamente para milisegundos. (Super Mario Kart usa isso). No entanto, para converter um valor em frame dentro de um formato "para ser lidos por humanos", nos devemos dividiu o valor por 60 para uma representação de segundos correta, e um valor em milisegundos deve ser dividido por 100 para conseguir o numero de segundos. Isso é usado no site e no aplicativo para exibir o valor apropriadamente, e é importante para distinguir, para que possamos ter certeza de obter o valor mais preciso do emulador, usando qualquer formato que eles usem para registrar o tempo.
+Lembre que o campo 'Formato' pode ser **Pontuação**, **Tempo (Frames)**, **Tempo (Milisegundos)** ou **Valor**. **Tempo(Frames)** é o mais comum, e representa 'frames'. **Tempo (Milisegundos)** espera um valor que nos podemos converter diretamente para milisegundos. (Super Mario Kart usa isso). No entanto, para converter um valor em frame dentro de um formato "para ser lidos por humanos", nos devemos dividiu o valor por 60 para uma representação de segundos correta, e um valor em milisegundos deve ser dividido por 100 para conseguir o numero de segundos. Isso é usado no site e no aplicativo para exibir o valor apropriadamente, e é importante para distinguir, para que possamos ter certeza de obter o valor mais preciso do emulador, usando qualquer formato que eles usem para registrar o tempo.
 
 
 ## Ajuda Adicional
 
-Infelizmente há *MUITAS* maneiras de este processo dar errado, entao, se voce tiver algum problema, sinta-se livre pra pedir ajuda em nosso [servidor do Discord](https://discord.gg/TdfC3r7).
+Infelizmente há *MUITAS* maneiras de este processo dar errado, então, se voce tiver algum problema, sinta-se livre pra pedir ajuda em nosso [servidor do Discord](https://discord.gg/TdfC3r7).
 
-Se voce quer praticar, é altamente recomendado criar sua propria leaderboard e tentar alguma coisa em um novo jogo, melhor que usar uma leaderboard existente
+Se você quer praticar, é altamente recomendado criar sua própria leaderboard e tentar alguma coisa em um novo jogo, melhor que usar uma leaderboard existente
 
-Por favor, lembre-se que esses arquivos são puxados diretamente para o jogo de alguém se eles decidirem jogá-lo, e uma má formação de endereço de memória ou linha pode causar um crash no emulador, entao por favor, teste seu codigo da leaderboard!
+Por favor, lembre-se que esses arquivos são puxados diretamente para o jogo de alguém se eles decidirem jogá-lo, e uma má formação de endereço de memória ou linha pode causar um crash no emulador, então por favor, teste seu codigo da leaderboard!
