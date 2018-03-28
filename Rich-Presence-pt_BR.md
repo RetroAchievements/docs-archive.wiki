@@ -199,3 +199,53 @@ Isso é mais comumente usado para pontuação e tempo, mas geralmente outros tip
 
 * O RPS ignora 0s finais em pesquisas de endereço hexadecimais e os valores `0x00001` == `0x1`, `0xh0000245` == `0xh245, 0x0a` == `0xa`.
 * Os valores de pesquisa são Decimal por padrão e hex se você colocar o prefixo de `0x`. Isso significa `1` == `0x1`, `2` == `0x2`, `9` == `0x9`, `10` == `0xa`, `100` == `0x64`, etc.
+
+## Dicas e truques
+
+* As pesquisas devem ser específicas de caso com seus @ correspondentes na exibição e não conter espaços após a pesquisa ser definida.
+* Os nomes de pesquisa podem ser tão curtos quanto um único caractere se você precisar incluir alguns caracteres extras.
+* Transformar todos os seus valores de hexadecimal em decimal ocupará menos caracteres.
+* Caracteres Unicode nem sempre "ocupam menos espaço", eles geralmente ocupam até quatro caracteres do sistema.
+* Se você não definir suas pesquisas, elas serão deixadas em branco (sem espaço). Apenas para NES, SNES, Gen, RAVBA. N64, Meka e Lynx deixarão a palavra "Desconhecido" toda vez que você não definir uma pesquisa.
+* Você só precisa de um objeto de formato de valor. Você pode referenciá-lo com vários endereços. (isso é sempre verdade?)
+* Colocar espaços em suas pesquisas algumas vezes antes ou depois pode permitir que você oculte determinadas pesquisas quando elas não forem necessárias, como fazer `@Pause`, `@Star`, `@Swimming` e `@Mode`.
+
+### Propriedades de valor
+
+Ao usar objetos de pesquisa e formatação `@object ()`, é possível combinar e executar cálculos. Isso pode ser usado para exibir corretamente uma pontuação, em tempo de jogo, etc. ou fazer pesquisas mais avançadas.
+
+Exemplo `@Score (0x28 * 10_0x29 * 1000_0x26 * 100000) points``
+
+Isso significa usar a pesquisa ou pontuação de formato e dar a soma de:
+
+* 0x28 vezes 10, ADD
+
+* 0x29 vezes 1000, ADD
+
+* 0x26 vezes 100000
+
+* `_` adiciona os endereços juntos.
+
+* Ou você pode adicionar um valor estático `0x28_v10`. Isso adiciona 10 ao seu total, como em qualquer que seja o valor de `0x28` + 10 será exibido. Você também pode subtrair `0x28_v-10`.
+
+* Se você quiser subtrair um endereço, multiplique o endereço por -1. `0x29 * -1`. `0x29` agora é negativo.
+
+* Se você gostaria de realizar a divisão, você precisará multiplicar por um decimal. `0x26 * .5`. `0x26` irá gerar 1/2 do valor em `0x26`.
+
+* E você pode amarrar tudo junto: `0x28 * 10_0x29 * -1_0x26 * .625_v-10`.
+
+* Você também pode adicionar endereços juntos para fornecer pesquisas com base nas somas de vários endereços. Isso é usado no exemplo em @Star. Está procurando a soma dos 6 bits mais baixos do endereço 0xh79f. A maneira como esse endereço funciona é que, desde que haja um valor lá, Mario é star Mario invencível e a contagem regressiva do valor hexadecimal 0x23 (35 decimal) para 0. 23 em binário é 0010 0011, significando que a soma máxima desses bits pode ser 5 durante 0001 1111 quando a contagem regressiva alcança o valor hexadecimal 0x1f (31 decimal).
+
+### Símbolos Padrão Unicode
+
+▌▌=em pausa
+🔁= número de loop
+🚶=vidas. Outros símbolos que representam o jogo claramente também são adequados. 🐰=in a Bugs bunny Game, 🐵=in a Donkey Kong Country game, ✈=In a jet plane game,
+💞=Continue
+💯=Pontos
+⏰=Tempo de jogo/Relógio do game
+🔑=Chaves
+💣=Bombas ☰=Menu
+❤️ or ❤=In a jogo com corações (e.g. Zelda)
+💰=Dinheiro
+⚖=Dificuldade
