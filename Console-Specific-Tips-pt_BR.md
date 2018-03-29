@@ -14,7 +14,7 @@ Ao escavar a memória desses antigos consoles, ajuda saber em primeiro lugar com
 
 ### Mapa de memória
 
-Determinados rangos de valores significam coisas diferentes no contexto do hardware do Game Boy, portanto, ter um mapa  pode ajudá-lo a eliminar endereços inúteis. Aqui está o resumo:
+Determinadas variedades de valores significam coisas diferentes no contexto do hardware do Game Boy, portanto, ter um mapa  pode ajudá-lo a eliminar endereços inúteis. Aqui está o resumo:
 
 * ❌ **0x0000 - 0x7FFF: Dados da ROM** (normalmente não há razão para usar. Se você for um desenvolvedor super dedicado, poderá usar o valor de 16 bits em 0x14E junto com os grupos alt para oferecer suporte a várias versões / regiões da ROM)
 * ❌ **0x8000 - 0x9FFF: Dados gráficos** (algumas coisas aqui podem estar correlacionadas com o que você está procurando, se você estiver tentando encontrar uma ID ou animação de mapa, mas sempre haverá uma maneira melhor de lidar com o que você está fazendo do que usando qualquer um deles)
@@ -24,7 +24,7 @@ Determinados rangos de valores significam coisas diferentes no contexto do hardw
 * ❌ **0xFE00 - 0xFE9F: Mais dados gráficos** (igual aos dados gráficos acima)
 * ❌ **0xFEA0 - 0xFFFF: Diversos** (não use)
 
-Para mais informações, consulte: [http://gameboy.mongenel.com/dmg/asmmemmap.html](http://gameboy.mongenel.com/dmg/asmmemmap.html)
+Para mais informações, consulte: [http://gameboy.mongenel.com/dmg/asmmemmap.html](http://gameboy.mongenel.com/dmg/asmmemmap.html) `texto em inglês`
 
 ### ECHO RAM
 
@@ -73,7 +73,7 @@ Define o valor de 8 bits em 0x74E77C para 6. Portanto, isso significa que o cara
 
 Verifica se o valor de 8 bits em 0x18BAB5 é igual a 0x20. Isso significa que 0x18BAB5 contém uma variável de pressionamento de botão e Bit5 (0x20) corresponde a L.
 
-[Anti-GSC](http://viper.shadowflareindustries.com/antigsc/index.php?codes&dev=gs&system=n64) e [GameHacking](https://gamehacking.org/system/n64) ambos são bons recursos para encontrar códigos GameShark.
+[Anti-GSC](http://viper.shadowflareindustries.com/antigsc/index.php?codes&dev=gs&system=n64) e [GameHacking](https://gamehacking.org/system/n64) ambos são bons recursos para encontrar códigos de GameShark.
 
 
 
