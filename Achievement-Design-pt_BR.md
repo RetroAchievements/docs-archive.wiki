@@ -1,7 +1,7 @@
 # Design de Conquistas
 __Link para o texto em inglês:__ [Achievement Design](Achievement-Design)
 
-Este é um guia de como pensar sobre e desenvolver boas conquistas. Não o lado tecnico, mas o lado conceitual.
+Este é um guia de como pensar sobre e desenvolver boas conquistas. Não o lado técnico, mas o lado conceitual.
 
 Este conteudo é um resumo do que foi [originalmente escrito pelo usuário cirellio em um forum](http://retroachievements.org/viewtopic.php?t=1235).  `texto em inglês`
 
@@ -40,19 +40,19 @@ Os momentos mais memoráveis na história dos jogos muitas vezes não estão rel
 - Lançar a vaca em Earthworm Jim.
 - Praticamente qualquer morte de personagem.
 
-A coisa que voce tem que ter cuidado extra é com os spoilers. Se voce pegar uma conquista baseada em progresso que tem um spoiler, contacte um desenvolvedor sobre isso. E os desenvolvedores, por favor, seja receptivo quando vier críticas construtivas! Além disso, o número e até a porcentagem deles irão variar de jogo para jogo--E depende muito de como o jogo é baseado na história.
+A coisa que você tem que ter cuidado extra é com os spoilers. Se você pegar uma conquista baseada em progresso que tem um spoiler, contacte um desenvolvedor sobre isso. E os desenvolvedores, por favor, seja receptivo quando vier críticas construtivas! Além disso, o número e até a porcentagem deles irão variar de jogo para jogo--E depende muito de como o jogo é baseado na história.
 
 
 ### Progresso/Coletagem
 
-Progresso/Coletagem é um híbrido comum. Nao apenas em voce coletar um item, mas também inicia uma cena memorável (e obrigatória).
+Progresso/Coletagem é um híbrido comum. Não apenas em você coletar um item, mas também inicia uma cena memorável (e obrigatória).
 
 **Exemplos**
 - Obter a Master Sword em Link to the Past, que sustenta a maldição em Lost Woods
 - Encontrar a espada na praia em Link's Awakening, na primeira cena em que a coruja sábia fala com você.
 - Pegar o seu Pokemon inicial, que acontece durante uma cena inicial, mas é um "ritual de passagem" para a maioria dos jogadores.
 
-Conquistas nesta categoria híbrida podem oferecer muito mais satisfação porquer eles sao Conquistas nesta categoria híbrida geralmente são mais satisfatórios pois eles desempenham um papel duplo. O jogador nao está apenas pegando um item, mas também assistindo uma cena memorável e farturando uma conquista, tudo de uma vez. Que enxurrada de endorfina!
+Conquistas nesta categoria híbrida podem oferecer muito mais satisfação porquer eles são Conquistas nesta categoria híbrida geralmente são mais satisfatórios pois eles desempenham um papel duplo. O jogador não está apenas pegando um item, mas também assistindo uma cena memorável e farturando uma conquista, tudo de uma vez. Que enxurrada de endorfina!
 
 ### Prós e Contras em Progresso
 
@@ -70,7 +70,7 @@ Conquistas em Progresso são garantidos ao jogador em uma jogada normal. Então,
 
 - Conquistas de progresso ajudam outras pessoas no site a avaliar a distância de um jogador em um jogo, parecido com o [Estado de Presença](https://github.com/RetroAchievements/docs/wiki/Rich-Presence-pt_BR). Nós podemos "soltar uma linha" para o jogador e dizer: "Boa sorte!" porque sabemos que a próxima parte é bem complicada. Encoraja a comunidade a interagir.
 
-- A ordem importa! Conquistas em Progresso podem nos dizer muito sobre o progresso apenas pela ordem que elas ocorram. Se você ativar aquela conquista de boss opcional e conseguiu um milhão de dolares, então você está fazendo todas as sidequests, isso é muito menos impressionante do que se você conseguir tirá-lo bem antes do meio do jogo. Em outras palavras, conquistas em progresso nos permite mostrar um pouco! Podemos mostrar ao mundo que podemos vencer o chefe final antes de chegarmos ao nível 10, ou que podemos finalizar o Expert Mode antes de ir primeiro no Facil e Normal. **Pode até revelar se usamos falhas ou truques para pular certas partes do jogo**. Então, como voce pode ver, conquistas em progresso tem grande SINERGIA com outros tipos de conquistas.
+- A ordem importa! Conquistas em Progresso podem nos dizer muito sobre o progresso apenas pela ordem que elas ocorram. Se você ativar aquela conquista de boss opcional e conseguiu um milhão de dolares, então você está fazendo todas as sidequests, isso é muito menos impressionante do que se você conseguir tirá-lo bem antes do meio do jogo. Em outras palavras, conquistas em progresso nos permite mostrar um pouco! Podemos mostrar ao mundo que podemos vencer o chefe final antes de chegarmos ao nível 10, ou que podemos finalizar o Expert Mode antes de ir primeiro no Facil e Normal. **Pode até revelar se usamos falhas ou truques para pular certas partes do jogo**. Então, como você pode ver, conquistas em progresso tem grande SINERGIA com outros tipos de conquistas.
 
 - Esses tipos de conquistas são as mais faceis de codificar e são geralmente livres de erros.
 
@@ -78,7 +78,7 @@ Conquistas em Progresso são garantidos ao jogador em uma jogada normal. Então,
 
 - Muitas Conquistas em Progresso podem saturar um jogo com 'brindes', e isto é uma Coisa Muito Ruim.
 
-- Se todo o seu jogo nao é nada alem do que esses tipos de conquistas, entao é apenas uma jogatina chata para os jogadores. Chegue a fase 2, Chegue a fase 3, Chegue a fase 4, Complete o Jogo. Estas as uma grande 'base' para você começar a adicionar conquistas de outras categorias, mas **não deixe que listas apenas com conquistas em progresso** se você pode ajudar com isso. Outra coisa além disso você apenas estará recompensando jogadores por fazer coisa que eles já fizeram um milhão de vezes antes.
+- Se todo o seu jogo não é nada alem do que esses tipos de conquistas, entao é apenas uma jogatina chata para os jogadores. Chegue a fase 2, Chegue a fase 3, Chegue a fase 4, Complete o Jogo. Estas as uma grande 'base' para você começar a adicionar conquistas de outras categorias, mas **não deixe que listas apenas com conquistas em progresso** se você pode ajudar com isso. Outra coisa além disso você apenas estará recompensando jogadores por fazer coisa que eles já fizeram um milhão de vezes antes.
 
 ## Sidequest/Conquistas Opcionais
 
@@ -126,7 +126,7 @@ Conquistas de Sidequests/Opcional fazem complementos fantásticos para Conquista
 
 #### Prós
 
-- Isto é uma mão-na-roda de fazer conquistas. As chances são, uma boa parte das conquistas que voce irá fazer serão desta categoria. Todos os jogos tem coisas opcionais para se fazer. Como coletar todas as moedas em uma fase! Ganhar 9 vidas! Criar conquistas com esse tipo de conteúdo é facil, e recompensar o jogar pela sua dedicação.
+- Isto é uma mão-na-roda de fazer conquistas. As chances são, uma boa parte das conquistas que você irá fazer serão desta categoria. Todos os jogos tem coisas opcionais para se fazer. Como coletar todas as moedas em uma fase! Ganhar 9 vidas! Criar conquistas com esse tipo de conteúdo é facil, e recompensar o jogar pela sua dedicação.
 
 - Criadores de jogos amam jogadores apreciativos. Eles adoram quando os jogadores se incomodam em procurar fundo em seus jogos, apreciam seu trabalho duro, caso contrário, não veríamos coisas 'divertidas' escondidas em jogos como Easter Eggs, cenas bonus, etc. Se um criador de jogos recompensa os jogadores por fazer isso, por nós não? Nos desenvolvedores devemos reconhecer que o jogador foi além.
 
