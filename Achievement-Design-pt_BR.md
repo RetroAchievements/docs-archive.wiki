@@ -146,4 +146,19 @@ Conquistas de Sidequests/Opcional fazem complementos fantásticos para Conquista
 
 - Quando você cria uma conquista de Sidequest/Opcional para, digamos, fugir de 999 batalhas (ou outras conquistas de maximizar o status), você corre o risco de que as pessoas neste site não sintam que essa conquista em particular ofereça um desafio e é apenas um grind (grind é quando se há repetição de uma parte para se ganhar experiência). Conquistas como essas podem muito bem acabar sendo envias para o "Não-oficial", a menos que sirvam a um segundo propósito como em Final Fantasy V quando correr de batalhas pode melhor uma arma chamada 'Chicken Knife'. Isto tem SINERGIA com o jogo, ao contrário de criar uma conquista baseada no aumento de nível que não tem utilidade.
 
-#Texto incompleto
+## Achievements baseados em coletas
+
+A maioria das conquistas baseadas em coleta são opcionais, a menos que os itens em si sejam MacGuffins, que, nesse caso, cairiam diretamente em Progressão / Coleção.
+
+**Exemplos:**
+
+* Encontrar os chapéus de Mickey escondidos no fundo para obter 1-ups em Genesis Aladdin.
+* Encontrar itens excepcionalmente bem escondidos
+* Bestiários.
+* Desbloquear um caractere opcional.
+* Maxing out Money / kills / stats.
+* Encontrar todas as maneiras diferentes de morrer em jogos como Prince of Persia ou Shadowgate.
+* Abrindo todos os baús do tesouro em um jogo / encontrando cada powerup.
+* Todos os itens / Coletando 99 ou 255 (etc.) de um item.
+* Capturando todos eles em Pokemon (qualquer coleção de monstros, na verdade.)
+
