@@ -174,11 +174,85 @@ Este tipo de conquistas geralmente vale apenas alguns pontos, mas eles ainda sã
 
 **Exemplos de diversão:**
 
-* Deixando o relógio bater 99:59 em Valkyrie Profile.
+* Deixando o relógio marcar 99:59 em Valkyrie Profile.
 * Fundos interativos, como cutucar o cadáver pendurado no estágio 1 de Castlevania: Bloodlines.
 * Cozinhando o hamster no microondas em Maniac Mansion.
 * Assistindo o apocalipse em Majora's Mask.
 * Encontrando John Romero em Doom 2.
-* Às vezes, criadores de jogos adicionam ovos de páscoa divertidos. Eles foram a milha extra para entreter o jogador com 'e se'. Mais uma vez, é nosso trabalho, como desenvolvedores, reconhecê-los e apoiá-los o máximo que pudermos.
+* Às vezes, criadores de jogos adicionam easter eggs (segredos) divertidos. Para entreter o jogador com 'e se isso estivesse ali?'. Mais uma vez, é nosso trabalho, como desenvolvedores, reconhecê-los e apoiá-los o máximo que pudermos.
+
+## Desafios
+
+Uma coisa que você deve lembrar sobre os jogadores retrô - e os jogos que eles jogam - é que a maioria de nós já jogou esses jogos um milhão de vezes antes. Esta é a mesma velha música e dança para a maioria de nós, e muitas vezes precisamos de motivação para fazê-lo novamente. Alguns de nós podem terminar o Contra sem perder uma única vida. Bem, agora é a nossa chance de provar isso!
+
+Quero dizer, pense nisso: antes deste site, a única maneira de provar que você pode fazer uma corrida impecável de Contra era convidar um amigo, sentar e mostrar a ele, ou descobrir software de gravação e fazer um vídeo no YouTube. Mas mesmo assim, muitos desses vídeos são manipulados para se parecer com jogos perfeitos. Este site, no entanto, tem o modo Hardcore, que ajuda a indicar que ninguém está trapaceando.
+
+Você pode ter Conquistas progressivas e Sidequest / Conquistas Opcionais, mas se você quiser criar uma lista de conquistas que seja realmente ótima, você precisa de pelo menos algumas Conquistas de Desafio. Tente pensar em todos os jogos que você jogou aqui neste site. Quais são algumas das realizações mais memoráveis? Eu quase posso garantir que eles eram Conquistas de Desafio. Existem exceções à regra, é claro, mas o jogador típico não vai se lembrar com carinho, 'Cleared Stage 2-6', ou 'Reached Level 30'. Eles são mais propensos a se lembrar com carinho de realizações que fizeram de seus play-throughs uma experiência única, como ...
+
+* passar o jogo inteiro sem nunca pegar um powerup ou moeda
+* derrotar um chefe sem ser atingido
+* terminar um estágio sem perder uma vida
+
+Isso é o que torna este site tão especial, e o que faz das conquistas algo mais do que apenas vencer um jogo.
+
+Mesmo os críticos mais contundentes que odeiam a idéia de realizações podem dizer: "Bem, exceto por este. Esse foi bom". E eu garanto que UM exemplo de que eles estão falando é uma conquista de desafio, algo que desafiou o jogador além do próprio jogo.
+
+Um bom desenvolvedor de realizações manterá seus olhos abertos, sua inteligência sobre eles e seus sentidos afiados ao desenvolver um jogo, procurando por desafios bons e incomuns. Eles podem perceber algo no jogo que é um feito difícil.
+
+### Desafios Speedrun
+
+Os timers apresentam uma pressão adicional que os jogadores podem nunca ter sentido antes enquanto jogam seus jogos favoritos. Poucas coisas fazem o coração bombear mais do que um relógio imponente. Adicione um elemento de temporizador, e um jogo que anteriormente era tão fácil que eles poderiam vencê-lo de olhos vendados poderia de repente ser transformado no maior desafio de jogo de suas vidas.
+
+**Exemplos de desafios do Speedrun:**
+
+* Concluindo um jogo em menos de uma hora.
+* Limpando um estágio específico em menos de três minutos.
+* Passe o temporizador em um certo número de segundos.
+* Mate 30 morcegos durante a seqüência de fuga.
+* Colete 99 moedas de bônus antes que a tela bônus desapareça.
+* Vá do ponto A ao ponto B antes que o dia mude para a noite.
+* Leaderboard - Complete o jogo com o menor tempo possível.
+* Leaderboard - Complete um determinado estágio com o menor tempo possível.
+
+Um desenvolvedor pode querer ir ao YouTube ou Twitch e ver o quão rápido as pessoas estão terminando um jogo (E, por favor, ignore o TAS - "Tool Assisted Speedruns"). Alguns corredores profissionais de velocidade são tão rápidos que o jogador típico não terá a menor chance de competir, mas você deve ser capaz de encontrar um ponto medio entre o melhor tempo dele e o seu. E se você não consegue descobrir um bom momento para desafiar os jogadores aqui, é para isso que os Leaderboards são - Transforme isso em uma competição! Na verdade, alguns de seus favoritos speed-runners podem vir a este site e colocar seus tempos.
+
+Você saberá quando você está enfrentando uma conquista de pressão quando as palmas das mãos estão suando e você se vê nervosamente olhando para o cronômetro. Como eu disse antes, nada grita: "Atenção!" mais alto que um cronômetro, especialmente quando os desenvolvedores começam a tecer esse tipo de conquista com OUTROS tipos de conquistas (e até placares de líderes) durante uma parte cronometrada de um jogo. Os Desafios Temporizadores têm uma quantidade insana de sinergia com outros tipos de conquistas.
+
+### Desafios de Limitação
+
+**Exemplos de Desafios de Limitação:**
+
+* Limpar uma batalha ou até mesmo um jogo inteiro com todos os personagens de uma classe específica. (Um exemplo famoso disso é terminar o Final Fantasy original com um grupo de White Mages.)
+* Derrote um chefe final sem equipamento.
+* Limpe um estagio sem nunca saltar.
+* Resolva um quebra-cabeça em apenas dois movimentos.
+* One-hit KOs.
+* Jogos de baixo nível (LLGs).
+* Nenhuma conquista de sucesso.
+* Nunca bata em determinado botão durante um desafio.
+* Nunca perca a invencibilidade através de uma etapa inteira do Mario 3 encontrando estrelas suficientes.
+* Derrote um certo inimigo sem usar um certo movimento.
+* Alcançando Ganon em Legend of Zelda, sem espada.
+* Derrote um certo inimigo SOMENTE usando um certo movimento.
+* Tropeçar no caminho através de um labirinto, enquanto bêbado / confuso.
+* Limpe o jogo com uma doença no status.
+
+Os sites da comunidade construídos em torno de determinados jogos são um recurso fantástico para esses tipos de realizações. Eles terão uma boa idéia sobre o que é possível e impossível, e provavelmente escreveram perguntas frequentes discutindo maneiras alternativas e desafiadoras de jogar o jogo inteiro.
+
+Muitas vezes, porém, não haverá comunidade. Não há perguntas frequentes. Nenhum quadro de mensagens. E talvez nem vídeos úteis. Nesses casos, você precisará ser uma pessoa de ideias para criar maneiras novas e interessantes de desafiar o jogador. Esteja ciente de que esse tipo de conquista requer muita prática, tempo e experiência para criar.
+
+O jeito aqui é ser criativo! E lembre-se de mantê-lo divertido!
+
+### Desafios de pontuação
+
+**Exemplos de desafios de pontuação:**
+
+* Completando um jogo ou nível com a menor pontuação possível.
+* Complete um minigame com uma pontuação perfeita (não apenas no topo do ranking da CPU).
+* Leaderboard - Complete o jogo com a maior pontuação / mais dinheiro / melhor contagem de mortes / etc. possível.
+* Leaderboard - Complete um estagio com a maior pontuação / mais dinheiro / melhor contagem de mortes / etc. possível.
+
+### Prós e Contras dos desafios
+
 
 
