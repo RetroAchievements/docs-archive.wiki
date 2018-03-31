@@ -88,9 +88,10 @@ Os jogos antigos, por si só, oferecem pouco ou nenhum incentivo para zerar um b
 
 Muitas vezes há coisas que o jogador pode fazer que estão confinados às regras do jogo, mas não são necessárias para completá-lo. Em outras palavras, um desafio contruido para o jogo pelos desenvolvedores originais do jogo. Geralmente elas são divertidos, mas merecem ser ganhos porque elas requerem trabalho duro e pesistencia para ganhar. Você tem que caminhar em uma corda bamba bem entre se jogadores dedicados são propensos a fazer algo, vs. se o objetivo é estupido. As pessoas terão visões diferentes sobre isso, então fortaleça-se.
 
-Muitas vezes, esses tipos de conquistas são até Easter Eggs ou coisas que o jogador nunca soube que existiam em toda a sua vida! Muitos jogadores adoram esses tipos de conquistas. Eu acho que é porque elas aprendem algo novo sobre o jogo que elas que elas cresceram, ou sentir que talvez eles fossem os únicos que sabiam de um determinado segredo e estavam entusiasmados em ver isso sendo apoiado aqui. **É importante para nós desenvolvedores de REALMENTE saber o jogo dentro-e-fora antes de criar uma lista de conquistas.**
+Muitas vezes, esses tipos de conquistas são até Easter Eggs ou coisas que o jogador nunca soube que existiam em toda a sua vida! Muitos jogadores adoram esses tipos de conquistas. Provavelmente porque eles acabam conhecendo algo novo  sobre um jogo que eles cresceram jogando, ou talvez por perceber que aquele segredo do jogo que "só ele conhece" está sendo suportado aqui. **É muito importante para nós desenvolvedores conhecer MUITO BEM o jogo antes de criar um set de conquistas.**
 
 **Exemplos de Sidequests:**
+
 - Entregando caudas para o Coletor de Caudas em Final Fantasy IV.
 - Encontrar ao dono do Item Insignificante em Earthbound.
 - Entregar o "Jerky" para o Rei em Guardia Castle.
@@ -100,6 +101,7 @@ Muitas vezes, esses tipos de conquistas são até Easter Eggs ou coisas que o jo
 - Descobrir uma sala secreta.
 
 Sidequests são mais frequentemente encontrados em RPGs, mas especialmente nesses dias, sidequests são encontrandas em quase todos os gêneros. Mantenha seus olhos abertos, jogos de plataforma pode tem uma ou três sidequests. Os jogos da série Kirby por exemplo, tem muitas salas e áreas escondidas. Muitas vezes, sidequests acabam com "ganhando um item" no qual acaba sendo um hibrido: Sidequest/Coletagem.
+
 
 ### Conquitas Opcionais
 
