@@ -254,5 +254,28 @@ O jeito aqui é ser criativo! E lembre-se de mantê-lo divertido!
 
 ### Prós e Contras dos desafios
 
+As conquistas de desafio são a sua chance de mostrar aos jogadores como jogar seus jogos favoritos de maneiras diferentes, únicas e até alucinantes. Embora essas conquistas possam dar vida a um conjunto de realizações que, de outra forma, é monótono, você geralmente quer que apenas um pequeno grupo delas esteja na sua lista final.
+
+**Prós**
+
+* Jogadores hardcore amam deixar suas marcas nesses tipos de conquistas.
+
+* Se alguns jogadores são muito hardcore, você pode encontrar um meio feliz implementando o Leaderboards, que satisfaz tanto os caçadores de conquistas ocasionais quanto os jogadores hardcore de uma só vez.
+
+* Esta é a sua chance de ser muito criativo e criar novos desafios para jogadores que eles nunca esperaram. Isso pode ser uma surpresa agradável e realmente tornar suas listas memoráveis.
+
+**Contras**
+
+* Esses tipos de realizações exigem uma boa quantidade de criatividade, embora haja muitas maneiras de pesquisar, maneiras incomuns de jogar, observando coisas como corridas de velocidade.
+
+* Pode exigir uma pesquisa profunda.
+
+* Estes podem ser notoriamente difíceis de codificar. Eles exigem que você faça muitas anotações de código, faça toneladas de observações mecânicas do jogo e, muitas vezes, eles exigem testes de erros antes mesmo de funcionar. Na verdade, você pode nem estar pronto para enfrentar conquistas como essa até ter alguns jogos em seu currículo com um conjunto de conquistas básicas. Felizmente, as Conquistas do Desafio sempre podem ser adicionadas mais tarde.
+
+## Fontes externas
+
+* [Best practices achievement creation guide](http://www.voidcn.com/article/p-gmokauqn-bgh.html)  escrito por Jeff Sullivan, gerente de contas de desenvolvedor do XNA Developer Connection (XDC) sobre Conquistas do XBox 360.
+* [Make them Work for it ](https://gamedevelopment.tutsplus.com/articles/make-them-work-for-it-designing-achievements-for-your-games--gamedev-3371), um guia de design de conquistas escrito por Darran Jamieson em 1º de janeiro de 2013.
+* [The Achievement Machine: Understanding Xbox 360 Achievements in Gaming Practices](http://gamestudies.org/1101/articles/jakobsson) - por Mikael Jakobsson
 
 
