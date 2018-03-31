@@ -152,13 +152,22 @@ A maioria das conquistas baseadas em coleta são opcionais, a menos que os itens
 
 **Exemplos:**
 
-* Encontrar os chapéus de Mickey escondidos no fundo para obter 1-ups em Genesis Aladdin.
+* Encontrar os chapéus de Mickey escondidos no cenário para obter 1 vida em Genesis Aladdin.
 * Encontrar itens excepcionalmente bem escondidos
 * Bestiários.
-* Desbloquear um caractere opcional.
-* Maxing out Money / kills / stats.
+* Desbloquear um personagem opcional.
+* Maximizar dinheiro / kills / status.
 * Encontrar todas as maneiras diferentes de morrer em jogos como Prince of Persia ou Shadowgate.
 * Abrindo todos os baús do tesouro em um jogo / encontrando cada powerup.
 * Todos os itens / Coletando 99 ou 255 (etc.) de um item.
-* Capturando todos eles em Pokemon (qualquer coleção de monstros, na verdade.)
+* Capturando todos os Pokemon (qualquer coleção de monstros, na verdade.)
+
+Se o jogo acompanhar uma estatística, o desenvolvedor do jogo está praticamente desafiando você a maximizá-lo. Agora, você pode ser esse tipo de jogador, e você pode não ser. Você tem que perguntar a si mesmo, como um desenvolvedor, se os outros jogadores provavelmente obterão 9999 mortes de um enemigo, mesmo que você não o faça. As vantagens disso são que as pessoas que normalmente não fazem isso sempre têm algo para voltar e trabalhar quando sentem vontade de jogar novamente. A desvantagem é que outros jogadores que normalmente não irão tão longe e talvez não o faça, mas também sentem que precisam MASTERIZAR rapidamente todos os jogos (raros de encontrar), vão reclamar. Se você receber reclamações suficientes, você pode querer reduzir 9999 algo mais razoável, como 500. Se ninguém está se divertindo com um achievement, não é no espírito de jogar ou fazer achievement.
+
+Você tem que usar seu melhor julgamento aqui e pensar no que o jogador mais gosta. Como regra geral, é melhor ter alguns achievements paralelos / opcionais do que nenhuma. Mas com um pouco de esforço extra, essas conquistas podem tornar sua lista muito memorável.
+
+Em seguida, é hora de arregaçar as mangas como desenvolvedores e ser REALMENTE criativos quando os próprios desenvolvedores desafiam o jogador além das regras do jogo.
+
+## 
+
 
