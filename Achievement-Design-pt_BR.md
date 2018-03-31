@@ -146,7 +146,7 @@ Conquistas de Sidequests/Opcional fazem complementos fantásticos para Conquista
 
 - Quando você cria uma conquista de Sidequest/Opcional para, digamos, fugir de 999 batalhas (ou outras conquistas de maximizar o status), você corre o risco de que as pessoas neste site não sintam que essa conquista em particular ofereça um desafio e é apenas um grind (grind é quando se há repetição de uma parte para se ganhar experiência). Conquistas como essas podem muito bem acabar sendo envias para o "Não-oficial", a menos que sirvam a um segundo propósito como em Final Fantasy V quando correr de batalhas pode melhor uma arma chamada 'Chicken Knife'. Isto tem SINERGIA com o jogo, ao contrário de criar uma conquista baseada no aumento de nível que não tem utilidade.
 
-## Achievements baseados em coletas
+## Conquistas baseadas em coletas
 
 A maioria das conquistas baseadas em coleta são opcionais, a menos que os itens em si sejam MacGuffins, que, nesse caso, cairiam diretamente em Progressão / Coleção.
 
@@ -162,12 +162,23 @@ A maioria das conquistas baseadas em coleta são opcionais, a menos que os itens
 * Todos os itens / Coletando 99 ou 255 (etc.) de um item.
 * Capturando todos os Pokemon (qualquer coleção de monstros, na verdade.)
 
-Se o jogo acompanhar uma estatística, o desenvolvedor do jogo está praticamente desafiando você a maximizá-lo. Agora, você pode ser esse tipo de jogador, e você pode não ser. Você tem que perguntar a si mesmo, como um desenvolvedor, se os outros jogadores provavelmente obterão 9999 mortes de um enemigo, mesmo que você não o faça. As vantagens disso são que as pessoas que normalmente não fazem isso sempre têm algo para voltar e trabalhar quando sentem vontade de jogar novamente. A desvantagem é que outros jogadores que normalmente não irão tão longe e talvez não o faça, mas também sentem que precisam MASTERIZAR rapidamente todos os jogos (raros de encontrar), vão reclamar. Se você receber reclamações suficientes, você pode querer reduzir 9999 algo mais razoável, como 500. Se ninguém está se divertindo com um achievement, não é no espírito de jogar ou fazer achievement.
+Se o jogo acompanhar uma estatística, o desenvolvedor do jogo está praticamente desafiando você a maximizá-lo. Agora, você pode ser esse tipo de jogador, e você pode não ser. Você tem que perguntar a si mesmo, como um desenvolvedor, se os outros jogadores provavelmente obterão 9999 mortes de um enemigo, mesmo que você não o faça. As vantagens disso são que as pessoas que normalmente não fazem isso sempre têm algo para voltar e trabalhar quando sentem vontade de jogar novamente. A desvantagem é que outros jogadores que normalmente não irão tão longe e talvez não o faça, mas também sentem que precisam MASTERIZAR rapidamente todos os jogos (raros de encontrar), vão reclamar. Se você receber reclamações suficientes, você pode querer reduzir 9999 algo mais razoável, como 500. Se ninguém está se divertindo com uma conquista, não é no espírito de jogar ou fazer uma conquista.
 
-Você tem que usar seu melhor julgamento aqui e pensar no que o jogador mais gosta. Como regra geral, é melhor ter alguns achievements paralelos / opcionais do que nenhuma. Mas com um pouco de esforço extra, essas conquistas podem tornar sua lista muito memorável.
+Você tem que usar seu melhor julgamento aqui e pensar no que o jogador mais gosta. Como regra geral, é melhor ter algumas conquistas paralelos / opcionais do que nenhuma. Mas com um pouco de esforço extra, essas conquistas podem tornar sua lista muito memorável.
 
 Em seguida, é hora de arregaçar as mangas como desenvolvedores e ser REALMENTE criativos quando os próprios desenvolvedores desafiam o jogador além das regras do jogo.
 
-## 
+## Conquistas divertidas
+
+Este tipo de conquistas geralmente vale apenas alguns pontos, mas eles ainda são divertidos
+
+**Exemplos de diversão:**
+
+* Deixando o relógio bater 99:59 em Valkyrie Profile.
+* Fundos interativos, como cutucar o cadáver pendurado no estágio 1 de Castlevania: Bloodlines.
+* Cozinhando o hamster no microondas em Maniac Mansion.
+* Assistindo o apocalipse em Majora's Mask.
+* Encontrando John Romero em Doom 2.
+* Às vezes, criadores de jogos adicionam ovos de páscoa divertidos. Eles foram a milha extra para entreter o jogador com 'e se'. Mais uma vez, é nosso trabalho, como desenvolvedores, reconhecê-los e apoiá-los o máximo que pudermos.
 
 
