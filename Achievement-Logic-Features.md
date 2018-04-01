@@ -39,7 +39,7 @@ These flags conditions only work if you set a manual hit count for a condition.
 
 ### `PauseIf`
 
-The `PauseIf` pauses activity for all conditions in the same group. it does NOT pause conditions on other groups (more about [groups below](#Groups)).
+The `PauseIf` pauses activity for all conditions in the same group. it does NOT pause conditions on other groups (more about [groups below](#groups)).
 
 **Note**: keep in mind that *all conditions* in the sentence above includes `ResetIf` conditions! In other words **`ResetIf` won't work while a `PauseIf` is active**.
 
