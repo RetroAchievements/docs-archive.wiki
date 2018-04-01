@@ -154,7 +154,7 @@ A maioria das conquistas baseadas em coleta são opcionais, a menos que os itens
 
 **Exemplos:**
 
-* Encontrar os chapéus de Mickey escondidos no cenário para obter 1 vida em Genesis Aladdin.
+* Encontrar os chapéus de Mickey escondidos no cenário para obter 1 vida em Aladdin (Mega Drive).
 * Encontrar itens excepcionalmente bem escondidos
 * Bestiários.
 * Desbloquear um personagem opcional.
@@ -164,7 +164,7 @@ A maioria das conquistas baseadas em coleta são opcionais, a menos que os itens
 * Todos os itens / Coletando 99 ou 255 (etc.) de um item.
 * Capturando todos os Pokemon (qualquer coleção de monstros, na verdade.)
 
-Se o jogo acompanhar uma estatística, o desenvolvedor do jogo está praticamente desafiando você a maximizá-lo. Agora, você pode ser esse tipo de jogador, e você pode não ser. Você tem que perguntar a si mesmo, como um desenvolvedor, se os outros jogadores provavelmente obterão 9999 mortes de um enemigo, mesmo que você não o faça. As vantagens disso são que as pessoas que normalmente não fazem isso sempre têm algo para voltar e trabalhar quando sentem vontade de jogar novamente. A desvantagem é que outros jogadores que normalmente não irão tão longe e talvez não o faça, mas também sentem que precisam MASTERIZAR rapidamente todos os jogos (raros de encontrar), vão reclamar. Se você receber reclamações suficientes, você pode querer reduzir 9999 algo mais razoável, como 500. Se ninguém está se divertindo com uma conquista, não é no espírito de jogar ou fazer uma conquista.
+Se o jogo acompanhar uma estatística, o desenvolvedor do jogo está praticamente desafiando você a maximizá-lo. Agora, você pode ser esse tipo de jogador, e você pode não ser. Você tem que perguntar a si mesmo, como um desenvolvedor, se os outros jogadores provavelmente obterão 9999 mortes de um inimigo, mesmo que você não o faça. As vantagens disso são que as pessoas que normalmente não fazem isso sempre têm algo para voltar e trabalhar quando sentem vontade de jogar novamente. A desvantagem é que outros jogadores que normalmente não irão tão longe e talvez não o faça, mas também sentem que precisam PLATINAR rapidamente todos os jogos (raros de encontrar), vão reclamar. Se você receber reclamações suficientes, você pode querer reduzir 9999 algo mais razoável, como 500. Se ninguém está se divertindo com uma conquista, não é no espírito de jogar ou fazer uma conquista.
 
 Você tem que usar seu melhor julgamento aqui e pensar no que o jogador mais gosta. Como regra geral, é melhor ter algumas conquistas paralelos / opcionais do que nenhuma. Mas com um pouco de esforço extra, essas conquistas podem tornar sua lista muito memorável.
 
@@ -189,7 +189,7 @@ Uma coisa que você deve lembrar sobre os jogadores retrô - e os jogos que eles
 
 Quero dizer, pense nisso: antes deste site, a única maneira de provar que você pode fazer uma corrida impecável de Contra era convidar um amigo, sentar e mostrar a ele, ou descobrir software de gravação e fazer um vídeo no YouTube. Mas mesmo assim, muitos desses vídeos são manipulados para se parecer com jogos perfeitos. Este site, no entanto, tem o modo Hardcore, que ajuda a indicar que ninguém está trapaceando.
 
-Você pode ter Conquistas progressivas e Sidequest / Conquistas Opcionais, mas se você quiser criar uma lista de conquistas que seja realmente ótima, você precisa de pelo menos algumas Conquistas de Desafio. Tente pensar em todos os jogos que você jogou aqui neste site. Quais são algumas das realizações mais memoráveis? Eu quase posso garantir que eles eram Conquistas de Desafio. Existem exceções à regra, é claro, mas o jogador típico não vai se lembrar com carinho, 'Cleared Stage 2-6', ou 'Reached Level 30'. Eles são mais propensos a se lembrar com carinho de realizações que fizeram de seus play-throughs uma experiência única, como ...
+Você pode ter Conquistas progressivas e Sidequest / Conquistas Opcionais, mas se você quiser criar uma lista de conquistas que seja realmente ótima, você precisa de pelo menos algumas Conquistas de Desafio. Tente pensar em todos os jogos que você jogou aqui neste site. Quais são algumas das realizações mais memoráveis? Eu quase posso garantir que eles eram Conquistas de Desafio. Existem exceções à regra, é claro, mas o jogador típico não vai se lembrar com carinho, Concluir a fase 2-6', ou 'Chegar ao nivel 30'. Eles são mais propensos a se lembrar com carinho de realizações que fizeram de seus jogatinas uma experiência única, como ...
 
 * passar o jogo inteiro sem nunca pegar um powerup ou moeda
 * derrotar um chefe sem ser atingido
@@ -201,7 +201,7 @@ Mesmo os críticos mais contundentes que odeiam a idéia de realizações podem 
 
 Um bom desenvolvedor de realizações manterá seus olhos abertos, sua inteligência sobre eles e seus sentidos afiados ao desenvolver um jogo, procurando por desafios bons e incomuns. Eles podem perceber algo no jogo que é um feito difícil.
 
-### Desafios Speedrun
+### Desafios de Speedrun
 
 Os timers apresentam uma pressão adicional que os jogadores podem nunca ter sentido antes enquanto jogam seus jogos favoritos. Poucas coisas fazem o coração bombear mais do que um relógio imponente. Adicione um elemento de temporizador, e um jogo que anteriormente era tão fácil que eles poderiam vencê-lo de olhos vendados poderia de repente ser transformado no maior desafio de jogo de suas vidas.
 
@@ -210,13 +210,13 @@ Os timers apresentam uma pressão adicional que os jogadores podem nunca ter sen
 * Concluindo um jogo em menos de uma hora.
 * Limpando um estágio específico em menos de três minutos.
 * Passe o temporizador em um certo número de segundos.
-* Mate 30 morcegos durante a seqüência de fuga.
-* Colete 99 moedas de bônus antes que a tela bônus desapareça.
+* Mate 30 morcegos durante a sequência de fuga.
+* Colete 99 moedas bônus antes que a tela bônus desapareça.
 * Vá do ponto A ao ponto B antes que o dia mude para a noite.
 * Leaderboard - Complete o jogo com o menor tempo possível.
 * Leaderboard - Complete um determinado estágio com o menor tempo possível.
 
-Um desenvolvedor pode querer ir ao YouTube ou Twitch e ver o quão rápido as pessoas estão terminando um jogo (E, por favor, ignore o TAS - "Tool Assisted Speedruns"). Alguns corredores profissionais de velocidade são tão rápidos que o jogador típico não terá a menor chance de competir, mas você deve ser capaz de encontrar um ponto medio entre o melhor tempo dele e o seu. E se você não consegue descobrir um bom momento para desafiar os jogadores aqui, é para isso que os Leaderboards são - Transforme isso em uma competição! Na verdade, alguns de seus favoritos speed-runners podem vir a este site e colocar seus tempos.
+Um desenvolvedor pode querer ir ao YouTube ou Twitch e ver o quão rápido as pessoas estão terminando um jogo (E, por favor, ignore o TAS - "Tool Assisted Speedruns"). Alguns corredores profissionais de velocidade são tão rápidos que o jogador típico não terá a menor chance de competir, mas você deve ser capaz de encontrar um ponto médio entre o melhor tempo dele e o seu. E se você não consegue descobrir um bom momento para desafiar os jogadores aqui, é para isso que os Leaderboards são - Transforme isso em uma competição! Na verdade, alguns de seus favoritos speed-runners podem vir a este site e colocar seus tempos.
 
 Você saberá quando você está enfrentando uma conquista de pressão quando as palmas das mãos estão suando e você se vê nervosamente olhando para o cronômetro. Como eu disse antes, nada grita: "Atenção!" mais alto que um cronômetro, especialmente quando os desenvolvedores começam a tecer esse tipo de conquista com OUTROS tipos de conquistas (e até placares de líderes) durante uma parte cronometrada de um jogo. Os Desafios Temporizadores têm uma quantidade insana de sinergia com outros tipos de conquistas.
 
@@ -226,12 +226,12 @@ Você saberá quando você está enfrentando uma conquista de pressão quando as
 
 * Limpar uma batalha ou até mesmo um jogo inteiro com todos os personagens de uma classe específica. (Um exemplo famoso disso é terminar o Final Fantasy original com um grupo de White Mages.)
 * Derrote um chefe final sem equipamento.
-* Limpe um estagio sem nunca saltar.
+* Conclua um estágio sem nunca saltar.
 * Resolva um quebra-cabeça em apenas dois movimentos.
 * One-hit KOs.
 * Jogos de baixo nível (LLGs).
 * Nenhuma conquista de sucesso.
-* Nunca bata em determinado botão durante um desafio.
+* Nunca aperte em determinado botão durante um desafio.
 * Nunca perca a invencibilidade através de uma etapa inteira do Mario 3 encontrando estrelas suficientes.
 * Derrote um certo inimigo sem usar um certo movimento.
 * Alcançando Ganon em Legend of Zelda, sem espada.
@@ -276,8 +276,8 @@ As conquistas de desafio são a sua chance de mostrar aos jogadores como jogar s
 
 ## Fontes externas
 
-* [Best practices achievement creation guide](http://www.voidcn.com/article/p-gmokauqn-bgh.html)  escrito por Jeff Sullivan, gerente de contas de desenvolvedor do XNA Developer Connection (XDC) sobre Conquistas do XBox 360.
-* [Make them Work for it ](https://gamedevelopment.tutsplus.com/articles/make-them-work-for-it-designing-achievements-for-your-games--gamedev-3371), um guia de design de conquistas escrito por Darran Jamieson em 1º de janeiro de 2013.
-* [The Achievement Machine: Understanding Xbox 360 Achievements in Gaming Practices](http://gamestudies.org/1101/articles/jakobsson) - por Mikael Jakobsson
+* [Best practices achievement creation guide](http://www.voidcn.com/article/p-gmokauqn-bgh.html) escrito por Jeff Sullivan, gerente de contas de desenvolvedor do XNA Developer Connection (XDC) sobre Conquistas do XBox 360. `texto em inglês`
+* [Make them Work for it ](https://gamedevelopment.tutsplus.com/articles/make-them-work-for-it-designing-achievements-for-your-games--gamedev-3371), um guia de design de conquistas escrito por Darran Jamieson em 1º de janeiro de 2013. `texto em inglês`
+* [The Achievement Machine: Understanding Xbox 360 Achievements in Gaming Practices](http://gamestudies.org/1101/articles/jakobsson) - por Mikael Jakobsson `texto em inglês`
 
 
