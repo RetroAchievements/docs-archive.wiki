@@ -39,11 +39,11 @@ These flags conditions only work if you set a manual hit count for a condition.
 
 ### `PauseIf`
 
-This will pause activity for all conditions in the same group.
+The `PauseIf` pauses activity for all conditions in the same group. it does NOT pause conditions on other groups (more about [groups below](#Groups)).
 
-**Note**: Keep in mind this will **not** pause conditions in other groups.
+**Note**: keep in mind that *all conditions* in the sentence above includes `ResetIf` conditions! In other words **`ResetIf` won't work while a `PauseIf` is active**.
 
-The `PauseIf` is used to pause hit count going up during a specific situation (like pausing the game). It's used when you want to keep previously earned hit count, but don't want to reset it when someone simply pauses the game, for example.
+The `PauseIf` is usually used to pause hit count going up during a specific situation (like pausing the game). It's used when you want to keep previously earned hit count, but don't want to reset it when someone simply pauses the game, for example.
 
 
 ### `ResetIf`
