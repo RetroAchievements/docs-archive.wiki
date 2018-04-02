@@ -1,9 +1,5 @@
 # [Wiki Home Page](https://github.com/RetroAchievements/docs/wiki)
 
-
-## [Editing the Wiki](Editing-the-Wiki)
-
-
 ## User docs
 
 - Users Code of Conduct
@@ -12,8 +8,8 @@
   - [Spanish version](Users-Code-of-Conduct-es)
 - [FAQ](FAQ)
 - [Downloads](Downloads)
-- [Site Change Log](Site-Change-Log)
 - [How to contribute if you are not a developer](How-to-contribute-if-you-are-not-a-developer)
+- [Contributing with the docs](Contributing-with-the-docs)
 - [Issues when NOT playing in hardcore mode](Issues-when-NOT-playing-in-hardcore-mode)
 - [My game is not loading achievements](My-game-is-not-loading-achievements)
 - [RALibretro](RALibretro)
