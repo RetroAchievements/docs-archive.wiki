@@ -22,7 +22,7 @@ Detalhes adicionais do estado do seu jogo, quando ativa/não ativa, que modo de 
 
 Se voce conhece um jogo muito bem, você provavelmente pode ter algumas ideias interessantes de desafios para o jogo. Poste suas ideias no forum relacionado ao jogo.
 
-Nos temos [um guia sobre como pensar e projetar boas conquistas] (Achievement-Design), não o lado técnico, mas o conceitual. Entao até os não-desenvolvedores pode ter alguma inspiração apartir daquela informação.
+Nos temos [um guia sobre como pensar e projetar boas conquistas](Achievement-Design-pt_BR), não o lado técnico, mas o conceitual. Entao até os não-desenvolvedores podem ter alguma inspiração a partir daquela informação.
 
 
 ## Feedback é sempre bem-vindo
