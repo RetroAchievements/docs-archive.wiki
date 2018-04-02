@@ -3,7 +3,7 @@ Even if you don't know how to create achievements there are many ways to contrib
 
 ## Report broken achievements
 
-If an achievement triggered at a wrong time or didn't trigger at all, please report it.
+If an achievement triggered at a wrong time or didn't trigger at all, please report it. We know that many users love free points, but please, even if an achievement triggered at a wrong time, report it!
 
 Another important situation that needs to be reported is a cheevo triggering by using some kind of cheat in the game (e.g. stage select code), or by loading a saved game.
 
