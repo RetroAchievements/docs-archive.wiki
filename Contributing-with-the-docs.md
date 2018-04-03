@@ -1,12 +1,10 @@
 Summing up:
 
-1. [Create a github account](https://github.com/join?source=header-home).
-2. Edit a page (or create a new one) on the [RAwiki](https://github.com/RetroAchievements/docs/wiki/).
-3. Sooner or later a maintainer will generate the pages for the [RAdocs](https://retroachievements.github.io/docs/).
+1. Log into your github account (or [create an account](https://github.com/join?source=header-home) if you don't have one).
+2. Edit a page (or create a new one) on the [RAwiki](https://github.com/RetroAchievements/docs/wiki/). You must use the Markdown markup language (more info below).
+3. Sooner or later a maintainer will generate the pages for [RAdocs](https://retroachievements.github.io/docs/).
 
 The difference between RAwiki and RAdocs is explained on the [About page](About).
-
-To edit a page you must use the Markdown markup language, more info below...
 
 
 ## Markdown
