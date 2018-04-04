@@ -9,7 +9,7 @@ The difference between RAwiki and RAdocs is explained on the [About page](About)
 
 ## Markdown
 
-Markdown is a lightweight and extremely easy to learn markup language with plain text formatting syntax. In order to contribute with this wiki you must know at least the basics of markdown. Here is a good one-page reference: [http://commonmark.org/help/](http://commonmark.org/help/), and [here you can try a 10 minutes tutorial](http://commonmark.org/help/tutorial/).
+Markdown is a lightweight and extremely easy to learn markup language with plain text formatting syntax. In order to contribute in our project you must know at least the basics of markdown. Here is a good one-page reference: [http://commonmark.org/help/](http://commonmark.org/help/), and [here you can try a 10 minutes tutorial](http://commonmark.org/help/tutorial/).
 
 Moreover, this wiki needs to be written in a certain format in order to convert cleanly to the pretty static pages. It's because we use [mkdocs](http://www.mkdocs.org/)) and it uses python markdown and github uses github flavoured markdown, so there are some minor issues of formatting that will need to be addressed.
 
