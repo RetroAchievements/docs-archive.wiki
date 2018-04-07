@@ -62,6 +62,11 @@ When developing for **N64**, there are additional *"arithmetic flag operations"*
 
 Will add the value of the source in the field labeled `Memory` to the next achievement condition. The total value will be used in the next achievement condition.
 
+![Add Source Example](https://i.imgur.com/7rMkSNt.png)
+
+In this example, conditions #1 and #2 will have their values (`5` and `3` respectively) added until they reach condition #3. At that point, the value contained in the `Memory` field will be `5 + 3 + 20`, and it's new value will be `28`. Condition #3 will now be *true* and read as:
+`28 > 20`
+
 #### `Sub Source`
 
 Works similarly to *Add Source*, but will instead subtract the source value.
@@ -69,11 +74,6 @@ Works similarly to *Add Source*, but will instead subtract the source value.
 #### `Add Hits`
 
 Will add the current hit count to the next condition. The total hit value will be used in the next achievement condition.
-
-![Add Source Example](https://i.imgur.com/7rMkSNt.png)
-
-In this example, conditions #1 and #2 will have their values (`5` and `3` respectively) added until they reach condition #3. At that point, the value contained in the `Memory` field will be `5 + 3 + 20`, and it's new value will be `28`. Condition #3 will now be *true* and read as:
-`28 > 20`
 
 
 ## Groups
