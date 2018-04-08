@@ -71,7 +71,7 @@ In this example, conditions #1 and #2 will have their values (`5` and `3` respec
 
 Works similarly to *Add Source*, but will instead subtract the source value. 
 
-Note: *Sub Source* subtracts the current value from the additive buffer. It does not subtract the next condition from the current total. The final line (without *Add Source* or *Sub Source* is still added to the additive buffer. Using the *Add Source* example, if the second item were changed to a *Sub Source*, the result would be `5 - 3 + 20`, resulting in `22`. If both were changed to *Sub Source*, the result would be `- 5 - 3 + 20`, resulting in `12`.
+Note: *Sub Source* subtracts the current value from the additive buffer. It does not subtract the next condition from the current total. The final line (without *Add Source* or *Sub Source*) is still added to the additive buffer. Using the *Add Source* example, if the second item were changed to a *Sub Source*, the result would be `5 - 3 + 20`, resulting in `22`. If both were changed to *Sub Source*, the result would be `- 5 - 3 + 20`, resulting in `12`.
 
 #### `Add Hits`
 
