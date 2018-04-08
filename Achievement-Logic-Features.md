@@ -69,11 +69,13 @@ In this example, conditions #1 and #2 will have their values (`5` and `3` respec
 
 #### `Sub Source`
 
-Works similarly to *Add Source*, but will instead subtract the source value.
+Works similarly to *Add Source*, but will instead subtract the source value. 
+
+Note: *Sub Source* subtracts the current value from the additive buffer. It does not subtract the next condition from the current total. The final line (without *Add Source* or *Sub Source* is still added to the additive buffer. Using the *Add Source* example, if the second item were changed to a *Sub Source*, the result would be `5 - 3 + 20`, resulting in `22`. If both were changed to *Sub Source*, the result would be `- 5 - 3 + 20`, resulting in `12`.
 
 #### `Add Hits`
 
-Will add the current hit count to the next condition. The total hit value will be used in the next achievement condition.
+Will add the hit count for the current condition to the next achievement condition. The total hit count will be used when determining if the hit count for the next non-*Add Hits* condition is met.
 
 
 ## Groups
