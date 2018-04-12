@@ -6,10 +6,7 @@ These don't contain Overlay themes, you can download default and custom ones usi
 - [RASnes9x](http://bit.ly/RASnes9x) - Super Nintendo Entertainment System  
 - [RAFCEUx](http://bit.ly/RAFCEUx) - Nintendo Entertainment System  
 - [RAVBA](http://bit.ly/RAVBA_) - Nintendo Gameboy/Gameboy Color/Gameboy Advance  
-- [RAOotake](http://bit.ly/RAOotake) - PCEngine/TurboGrafx  
-- [RAMeka](http://bit.ly/RAMeka_) - Sega Master System  
 - [RAP64](http://bit.ly/RAP64_) - Nintendo 64  
-- [RAHandy](http://bit.ly/RAHandy_) - Atari Lynx
 - [RALibretro](http://bit.ly/RALibRetro) - (**Work in Progress**) a libretro front-end that support many systems. More info on [RALibretro page](RALibretro).
 - [RetroArch](http://retroarch.com/?page=platforms) - **NOTE:** it's used only for playing, not for cheevos development.
 
