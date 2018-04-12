@@ -1,3 +1,8 @@
+RALibretro is a multi-emulator that can be used to develop RetroAchievements and, of course, earn them.
+
+The "multi-emulation" feature is only possible because it uses [libretro](https://github.com/libretro/) cores to do the actual emulation. What RALibretro does is to connect the emulation to the tools used to create RetroAchievements.
+
+
 ## WARNING
 
 **RALibretro is a Work-in-Progress!!!**
