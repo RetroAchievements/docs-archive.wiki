@@ -34,7 +34,7 @@ After filtering you'll see in the results window exactly what happened, how many
 
 ### 5. Watching
 
-Any properly formed value in this area will be watched in the [watch windows](#watch-window) and bound to the [code notes](code-notes) on the right. The addresses must be `0x` (that's zero, then letter x), followed by hexadecimal digits.
+Any properly formed value in this area will be watched in the [watch windows](#6-watch-window) and bound to the [code notes](#7-code-notes) on the right. The addresses must be `0x` (that's zero, then letter x), followed by hexadecimal digits.
 
 
 ### 6. Watch window
