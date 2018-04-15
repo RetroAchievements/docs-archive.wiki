@@ -1,5 +1,6 @@
 **Welcome to the world of Achievement Creation!**
 
+
 ## Basic Concepts
 
 Technically **an achievement is a group of conditions that must be met in a particular frame of the video game**.
@@ -29,15 +30,18 @@ In this guide we'll be using RAGens to demonstrate, and the game [Sonic the Hedg
 
 To begin, run the RAGens executable, and login when prompted. Next, use File -> Open and select whatever ROM you would like to find achievements for.
 
+
 ## Memory Inspector
 
 You should now have your main window running Sonic. There are 3 other dialogs we'll be using, which can be found under **RetroAchievements** in the menu. We'll be dealing with the **Memory Inspector** first:
 
-![memory_inspector](https://user-images.githubusercontent.com/8508804/33128665-55ae87e2-cf74-11e7-8085-17b3dd528b64.png)
+![memoryinspector](https://user-images.githubusercontent.com/8508804/38775207-485b706e-4053-11e8-9a94-842e7fd838e1.png)
 
 The Memory Inspector can be used to find addresses in RAM for us to use. Essentially you are on a treasure hunt for memory locations - this dialog will help you examine and filter the game's RAM while the game is running.
 
-**NOTE: If you want a step-by-step video explanation on finding memory addresses, [this video](https://www.youtube.com/watch?v=8nYb_5cgQHY) can be very useful**.
+**NOTE: If you want a step-by-step video explanation on finding memory addresses, [this old video](https://www.youtube.com/watch?v=8nYb_5cgQHY) can be useful**.
+
+See also: [Memory Inspector Overview](Memory-Inspector-Overview).
 
 To start or restart a test, click **New 8-bit Test** near the top middle.
 
