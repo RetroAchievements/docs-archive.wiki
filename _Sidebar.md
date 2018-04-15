@@ -19,6 +19,7 @@
 
 - [Intro](Developer-docs)
 - [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
+- [Memory Inspector Overview](Memory Inspector Overview)
 - [Achievement Logic Features](Achievement-Logic-Features)
 - Real Examples
   - [Intro](Real-Examples)
