@@ -7,9 +7,9 @@ The "multi-emulation" feature is only possible because it uses [libretro](https:
 
 **RALibretro is a Work-in-Progress!!!**
 
-Currently the development is going on this repo: [https://github.com/leiradel/RASuite](https://github.com/leiradel/RASuite)
+Currently the development is going on this repo: [https://github.com/RetroAchievements/RALibretro](https://github.com/RetroAchievements/RALibretro)
 
-Here's a list of known issues (feel free to report new issues if you find one): [https://github.com/leiradel/RASuite/issues](https://github.com/leiradel/RASuite/issues)
+Here's a list of known issues (feel free to report new issues if you find one): [https://github.com/RetroAchievements/RALibretro/issues](https://github.com/RetroAchievements/RALibretro/issues)
 
 
 ## Installation Instructions
@@ -63,9 +63,11 @@ Neo Geo Pocket |   |   | B | A |   |   |    |    |    |    | Start |
 Atari 2600     |   |   | o |   |L difficulty b|R difficulty b|L difficulty a|R difficulty a| | |Start | Select
 Neo Geo        | C | D | A | B |   |   |    |    |    |    | Start | Coin
 
+
 ## Keyboard Shortcuts
 
-- **pause emulation**: `p` or `Esc`
+- **see overlay**: `Esc`
+- **pause emulation**: `p`
 - **advance one frame at a time**: `;` (automatically pauses emulation)
 - **fast forward**: `=`
 - **fast forward toggle**: `-` (minus signal)
@@ -83,15 +85,10 @@ Neo Geo        | C | D | A | B |   |   |    |    |    |    | Start | Coin
 - **Switch slot**: `0`, `1`, `2`,..., `9`
 
 
-## Sound issues
-
-Some users were having problems with sound, as [reported here](https://github.com/leiradel/RASuite/issues/29). The problem was solved after updating the drivers.
-
-
 ## Missing Features
 
 - feedback to the user when save/load state, pausing, etc.
 - N64 support
 - load zipped ROMs
 - input configuration
-- more issues listed here: [https://github.com/leiradel/RASuite/issues](https://github.com/leiradel/RASuite/issues)
+- more issues listed here: [https://github.com/RetroAchievements/RALibretro/issues](https://github.com/RetroAchievements/RALibretro/issues)
