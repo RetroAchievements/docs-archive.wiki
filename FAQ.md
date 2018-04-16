@@ -86,15 +86,27 @@ See this example:
 
 ![how to report](https://media.giphy.com/media/xUA7aZDdbSvB0hctpe/giphy.gif).
 
-There's also a detailed video explaining how to use it: [https://www.youtube.com/watch?v=TTHbm700Y-Y](https://www.youtube.com/watch?v=TTHbm700Y-Y)
+There's also a way to report broken cheevos directly via website. On every achievement's page you see a link saying `Report an issue for this achievement`, like in the image below:
+
+![open-ticket-on-site](https://user-images.githubusercontent.com/8508804/38785449-9c8abffc-40f6-11e8-8d9b-d9bac5b0d5d4.png)
 
 Add details of the state of your game, when it triggered/didn't trigger, what game mode, where you were when it happened/didn't happen, if you had reset the game recently, anything else you think may be relevant to the achievement. This is necessary for our system so the devs know where there is a problem.
 
-If you have an evidence of completion you can also contact an admin and the achievement can be manually awarded to you. Make proof and post in the `#help-me` in [Discord](https://discord.gg/TdfC3r7) the tag @admin. Or send a PM (personal message) to an admin level user.
 
-**Qualified proof:** Screenshots that show that one is playing in hardcore and have completed the achievment. **Video of such (even better)**. Examples of achievements you've earned that supersede this achievement, e.g. You got the achievment for 10k points but the one for 5k points didn't trigger.
+### I completed a hard cheevo but it didn't trigger, can it be manually awarded to me?
 
-Here's a [perfect example of ideal proof provided by gr1nya](https://youtu.be/uqD-GTkZbLo).
+Yes. But you need to follow the following steps:
+
+1. Open a ticket describing with details the problem you had with the achievement.
+2. Get a proof/evidence that you completed the cheevo ([perfect example of ideal proof provided by gr1nya](https://youtu.be/uqD-GTkZbLo)). **Acceptable proofs**:
+    1. Screenshots that show that one is playing in hardcore and have completed the achievment.
+    2. **Video of such (even better)**.
+    3. Examples of achievements you've earned that supersede this achievement, e.g. You got the achievment for 10k points but the one for 5k points didn't trigger.
+3. Post in the `#help-me` channel of our [Discord server](https://discord.gg/TdfC3r7) taggin @admin or any user with admin role, providing the follwing info:
+    1. the link to your opened ticket
+    2. the link to the achievement page
+    3. what mode you were playing (hardcore/softcore)
+    4. the link to your proof (screenshot, video, whatever)
 
 
 ## I want to make achievements!
