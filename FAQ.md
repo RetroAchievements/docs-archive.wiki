@@ -102,7 +102,7 @@ Yes. But you need to follow the following steps:
     1. Screenshots that show that one is playing in hardcore and have completed the achievment.
     2. **Video of such (even better)**.
     3. Examples of achievements you've earned that supersede this achievement, e.g. You got the achievment for 10k points but the one for 5k points didn't trigger.
-3. Post in the `#help-me` channel of our [Discord server](https://discord.gg/TdfC3r7) tagging @admin or any user with admin role, providing the following info:
+3. Post in the `#help-me` channel of our [Discord server](https://discord.gg/TdfC3r7) tagging @admin or a user with admin role, providing the following info:
     1. the link to your opened ticket
     2. the link to the achievement page
     3. what mode you were playing (hardcore/softcore)
