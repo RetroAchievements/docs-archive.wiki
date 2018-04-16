@@ -177,28 +177,3 @@ ID | Special? | Type | Memory | Cmp | Type  | Mem/Val
 
 - **Note:** You can use multiple conditional resets, each one in their own alt group to have far greater control of reset behavior.
 
-
-## Concept For Not allowing worn mask in Majora's Mask in 3 certain zones and collecting and depositing all eggs
-
-```
-Core:
-Egg in fortress 1 hit (not collected)
-Egg not in fortress 1 hit (collected)
-"" above 2 for each egg
-Delta was Great Bay Area ID 1 hit (a checkpoint for before getting egg 1)
-
-ALT 1 
-ResetIf mask on
-PauseIf != Zone ID1
-
-ALT 2
-ResetIf mask on
-PauseIf != Zone ID2
-
-ALT 3
-ResetIf mask on
-PauseIf != Zone ID3
-
-ALT 4
-All eggs turned in 0 hits
-```
