@@ -78,7 +78,7 @@ Note: *Sub Source* subtracts the current value from the additive buffer. It does
 Will add the hit count for the current condition to the next achievement condition. The total hit count will be used when determining if the hit count for the next non-*Add Hits* condition is met.
 
 
-## Groups
+## Alt Groups
 
 Achievements can have groups added to them that can act as alternative requirements to unlock an achievement. These are called *Alt Groups*.
 
