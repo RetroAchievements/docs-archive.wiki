@@ -71,9 +71,7 @@ Either:
 1. It doesn't have achievements,
 2. You have the incorrect rom.
 
-For more details read this page: [My game is not loading achievements](My-game-is-not-loading-achievements).
-
-If you are a Linux user, you can use this tool to check if your ROM is OK for RetroAchievements: [https://github.com/meleu/hascheevos](https://github.com/meleu/hascheevos)
+A good practice is to check the official game's forum topic. If you still don't have an answer check this page here for more details: [My game is not loading achievements](My-game-is-not-loading-achievements).
 
 
 ## What is hardcore mode?
