@@ -8,7 +8,7 @@ In this page you can see the complete list of RALPER bot commands. The bot is en
 ```
 
 
-## getting RADocs links for users:
+## getting RAdocs links for users:
 
 ```
 !faq
