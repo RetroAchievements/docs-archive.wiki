@@ -1,4 +1,4 @@
-In this page you can see the complete command list of our RALPER [discord](https://discord.gg/TdfC3r7) bot. The bot is enabled on `#general`, `#help-me`, `#botspam` and some other channels, but if you just wanna play/test RALPER, use `#botspam`.
+In this page you can see the complete command list of our RALPER [discord](https://discord.gg/TdfC3r7) bot. The bot is enabled on `#general`, `#help-me`, `#botspam` and some other channels, but if you just wanna play with/test RALPER, use `#botspam`.
 
 
 ## getting "ralp"
