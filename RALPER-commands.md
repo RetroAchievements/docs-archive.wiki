@@ -1,5 +1,12 @@
 In this page you can see the complete list of RALPER bot commands. The bot is enabled on `#general`, `#help-me` and `#botspam` channels (if you just wanna play with it use `#botspam`).
 
+## getting "ralp"
+
+```
+!ralp
+!ralp-dev
+```
+
 
 ## getting RADocs links for users:
 
