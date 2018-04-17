@@ -38,7 +38,10 @@ Currently you can earn achievements via RetroArch on the following platforms:
 - Wii U
 - Raspberry Pi (recommended systems: [RetroPie](http://retropie.org.uk/), [lakka](http://lakka.tv/) and [RecalBox](https://www.recalbox.com/)
 
-You can [get RetroArch here](http://www.retroarch.com/index.php?page=platforms).
+**You can get RetroArch on the following links:**
+
+- [stable](http://buildbot.libretro.com/stable/)
+- [nightly](http://buildbot.libretro.com/nightly/)
 
 Once you installed and did the initial configuration, follow this guide to setup Achievements: [https://docs.libretro.com/guides/retroachievements/](https://docs.libretro.com/guides/retroachievements/)
 
