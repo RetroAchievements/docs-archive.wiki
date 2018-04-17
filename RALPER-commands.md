@@ -1,4 +1,5 @@
-In this page you can see the complete list of RALPER bot commands. The bot is enabled on `#general`, `#help-me` and `#botspam` channels (if you just wanna play with it use `#botspam`).
+In this page you can see the complete list of RALPER bot commands. The bot is enabled on `#general`, `#help-me`, `#botspam` and some other channels, but if you just wanna play/test RALPER, use `#botspam`.
+
 
 ## getting "ralp"
 
