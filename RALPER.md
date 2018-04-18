@@ -1,4 +1,6 @@
-In this page you can see the complete command list of our RALPER [discord](https://discord.gg/TdfC3r7) bot. The bot is enabled on `#general`, `#help-me`, `#botspam` and some other channels, but if you just wanna play with/test RALPER, use `#botspam`.
+In this page you can see the complete command list of our RALPER [discord](https://discord.gg/TdfC3r7) bot.
+
+The bot is enabled on `#general`, `#help-me`, `#botspam` and some other channels, but if you just wanna play with/test RALPER, use `#botspam`.
 
 
 ## getting "ralp"
@@ -6,6 +8,7 @@ In this page you can see the complete command list of our RALPER [discord](https
 ```
 !ralp
 !ralp-dev
+!about-ralper
 ```
 
 
@@ -80,3 +83,10 @@ In this page you can see the complete command list of our RALPER [discord](https
 !rompatcher
 !gamefaqs
 ```
+
+
+## About RALPER
+
+Actually RALPER is just an instance of Dyno bot, but customized to provide "ralp" to the RetroAchievements community.
+
+More info about Dyno bot can be found here: [https://www.dynobot.net/](https://www.dynobot.net/)
