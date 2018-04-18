@@ -12,36 +12,43 @@ The bot is enabled on `#general`, `#help-me`, `#botspam` and some other channels
 ```
 
 
-## getting RAdocs links for users:
+## "ralping" users
 
 ```
 !faq
 !manual-award
 !broken-cheevo
 !reset-cheevo
-!softcore
 !cheevos-dont-load
+!softcore
 !downloads
 !radocs
 !radocs-dev-start
+!contribute
 !ralibretro
+!netplay
+!get-roms
+!rapsx
+!reset-password
+!verifyme
 ```
 
 
-## getting useful RetroArch related links:
+## "ralping" RetroArch users
 
 ```
 !rarch-nightly
 !rarch-config
 !rarch-cores
 !rarch-specific
+!rarch-netplay
 ```
 
-## getting useful links for cheevos developers
+
+## links for dev docs
 
 ```
 !radocs-dev
-!radocs-dev-start
 !radocs-meminspector
 !radocs-delta
 !radocs-hitcounts
@@ -54,10 +61,10 @@ The bot is enabled on `#general`, `#help-me`, `#botspam` and some other channels
 !radocs-badges
 !radocs-leaderboards
 !radocs-richpresence
-!ralibretro
 ```
 
-## getting a link to the list of games
+
+## getting the list of games with cheevos
 
 ```
 !list-megadrive
@@ -80,13 +87,6 @@ The bot is enabled on `#general`, `#help-me`, `#botspam` and some other channels
 ## misc. links
 
 ```
-!rompatcher
 !gamefaqs
+!rompatcher
 ```
-
-
-## About RALPER
-
-Actually RALPER is just an instance of Dyno bot, but customized to provide "ralp" to the RetroAchievements community.
-
-More info about Dyno bot can be found here: [https://www.dynobot.net/](https://www.dynobot.net/)
