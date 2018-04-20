@@ -1,0 +1,21 @@
+In this page you can find games that are completely free to legally download and play on your emulators. Many of them have an achievement set at [RetroAchievements.org](http://retroachievements.org).
+
+
+## Atari 2600
+
+- [Wall Jump Ninja](http://atariage.com/forums/topic/232200-ninja-wall-jump-game-wip/page-6#entry3154689) - by Walaber
+
+
+
+## NES
+
+- [Alter Ego](https://shiru.untergrund.net/files/nes/alter_ego.zip) - by [Shiru](https://shiru.untergrund.net/software.shtml)
+- [Gotta Protectors - Amazon's Running Diet](http://www.ancient.co.jp/~game/download/GottaProtectors_AmazonsRunningDiet.zip) - by [Ancient Corp](http://www.ancient.co.jp/~game/mamotte_knight2/)
+- [LAN Master](https://shiru.untergrund.net/files/nes/lan_master.zip) - by [Shiru](https://shiru.untergrund.net/software.shtml)
+- [Lawn Mower](https://shiru.untergrund.net/files/nes/lawn_mower.zip) - by [Shiru](https://shiru.untergrund.net/software.shtml)
+- [Zooming Secretary](https://shiru.untergrund.net/files/nes/zooming_secretary.zip) - by [Shiru](https://shiru.untergrund.net/software.shtml)
+
+
+## Mega Drive/Genesis
+
+- [Uwol - Quest For Money](https://shiru.untergrund.net/files/smd/uwol_quest_for_money.zip) - by [Shiru](https://shiru.untergrund.net/software.shtml)
