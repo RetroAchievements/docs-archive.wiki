@@ -16,6 +16,7 @@ In this page you can find games that are completely free to legally download and
 ## NES
 
 - [Alter Ego](https://shiru.untergrund.net/files/nes/alter_ego.zip) - by [Shiru](https://shiru.untergrund.net/software.shtml)
+- [Blade Buster](http://hlc6502.web.fc2.com/BB_20120301.zip) - by [High Level Challenge](http://hlc6502.web.fc2.com/Bbuster.htm)
 - [Gotta Protectors - Amazon's Running Diet](http://www.ancient.co.jp/~game/download/GottaProtectors_AmazonsRunningDiet.zip) - by [Ancient Corp](http://www.ancient.co.jp/~game/mamotte_knight2/)
 - [LAN Master](https://shiru.untergrund.net/files/nes/lan_master.zip) - by [Shiru](https://shiru.untergrund.net/software.shtml)
 - [Lawn Mower](https://shiru.untergrund.net/files/nes/lawn_mower.zip) - by [Shiru](https://shiru.untergrund.net/software.shtml)
