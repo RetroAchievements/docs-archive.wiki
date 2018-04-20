@@ -7,6 +7,12 @@ In this page you can find games that are completely free to legally download and
 
 
 
+## Mega Drive/Genesis
+
+- [Uwol - Quest For Money](https://shiru.untergrund.net/files/smd/uwol_quest_for_money.zip) - by [Shiru](https://shiru.untergrund.net/software.shtml)
+
+
+
 ## NES
 
 - [Alter Ego](https://shiru.untergrund.net/files/nes/alter_ego.zip) - by [Shiru](https://shiru.untergrund.net/software.shtml)
@@ -15,7 +21,3 @@ In this page you can find games that are completely free to legally download and
 - [Lawn Mower](https://shiru.untergrund.net/files/nes/lawn_mower.zip) - by [Shiru](https://shiru.untergrund.net/software.shtml)
 - [Zooming Secretary](https://shiru.untergrund.net/files/nes/zooming_secretary.zip) - by [Shiru](https://shiru.untergrund.net/software.shtml)
 
-
-## Mega Drive/Genesis
-
-- [Uwol - Quest For Money](https://shiru.untergrund.net/files/smd/uwol_quest_for_money.zip) - by [Shiru](https://shiru.untergrund.net/software.shtml)
