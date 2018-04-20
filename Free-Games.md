@@ -1,4 +1,4 @@
-In this page you can find games that are completely free to legally download and play on your emulators. Many of them have an achievement set at [RetroAchievements.org](http://retroachievements.org).
+In this page you can find games that are **completely and legally free download and play on your emulators**. Many of them have an achievement set at [RetroAchievements.org](http://retroachievements.org).
 
 
 ## Atari 2600
@@ -22,3 +22,7 @@ In this page you can find games that are completely free to legally download and
 - [Lawn Mower](https://shiru.untergrund.net/files/nes/lawn_mower.zip) - by [Shiru](https://shiru.untergrund.net/software.shtml)
 - [Zooming Secretary](https://shiru.untergrund.net/files/nes/zooming_secretary.zip) - by [Shiru](https://shiru.untergrund.net/software.shtml)
 
+
+## SNES
+
+- [Super Boss Gaiden](https://superbossgaiden.superfamicom.org/) - by [superfamicom.org (??)](https://superfamicom.org/)
