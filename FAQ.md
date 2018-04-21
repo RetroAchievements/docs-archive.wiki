@@ -98,8 +98,7 @@ Add details of the state of your game, when it triggered/didn't trigger, what ga
 
 Yes. But you need to follow the following steps:
 
-1. Open a ticket describing with details the problem you had with the achievement (check how to open tickets on the previous question above).
-**[`Check the content above to learn how to submit a ticket.`](https://retroachievements.github.io/docs/FAQ/#this-achievement-didnt-trigger-or-triggered-at-a-wrong-time)**
+1. Open a ticket describing with details the problem you had with the achievement. **[`Check the previous question/answer to learn how to submit a ticket.`](#this-achievement-didnt-trigger-or-triggered-at-a-wrong-time)**
 2. Get a proof/evidence that you completed the cheevo ([perfect example of ideal proof provided by gr1nya](https://youtu.be/uqD-GTkZbLo)). **Acceptable proofs**:
     1. Screenshots that show that one is playing in hardcore and have completed the achievment.
     2. **Video of such (even better)**.
