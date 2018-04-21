@@ -68,7 +68,7 @@ Not here. Unfortunately it is illegal to host or distribute copyright ROMs. To e
 
 Either:
 
-1. It doesn't have achievements,
+1. It doesn't have achievements.
 2. You have the incorrect rom.
 
 A good practice is to check the official game's forum topic. If you still don't have an answer check this page here for more details: [My game is not loading achievements](My-game-is-not-loading-achievements).
@@ -99,15 +99,15 @@ Add details of the state of your game, when it triggered/didn't trigger, what ga
 Yes. But you need to follow the following steps:
 
 1. Open a ticket describing with details the problem you had with the achievement.
+**[`Check the content above to learn how to submit a ticket.`](https://retroachievements.github.io/docs/FAQ/#why-is-my-game-not-loading-up-achievement)**
 2. Get a proof/evidence that you completed the cheevo ([perfect example of ideal proof provided by gr1nya](https://youtu.be/uqD-GTkZbLo)). **Acceptable proofs**:
     1. Screenshots that show that one is playing in hardcore and have completed the achievment.
     2. **Video of such (even better)**.
     3. Examples of achievements you've earned that supersede this achievement, e.g. You got the achievment for 10k points but the one for 5k points didn't trigger.
 3. Post in the `#help-me` channel of our [Discord server](https://discord.gg/TdfC3r7) tagging @admin or an user with admin role, providing the following info:
-    1. the link to your opened ticket
-    2. the link to the achievement page
-    3. what mode you were playing (hardcore/softcore)
-    4. the link to your proof (screenshot, video, whatever)
+    1. The link to the achievement page
+    2. What mode you were playing (hardcore/softcore)
+    3. The link to your proof (screenshot, video, whatever)
 
 
 ## I want to make achievements!
@@ -145,7 +145,3 @@ Right Here:
 
 On Site, front page, while not logged in:
 ![reset password](https://i.imgur.com/3AxGYWe.png)
-
-## Why is my game not loading achievements?
-
-See: [Why is my game not loading achievements](https://github.com/RetroAchievements/docs/wiki/Why-is-my-game-not-loading-achievements%3F)
