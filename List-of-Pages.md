@@ -1,10 +1,10 @@
-## 63 Pages in Total
+## 64 Pages in Total
 
 
 ***
 
 
-### For Everyone (17)
+### For Everyone (18)
 
 - Rules & Guidelines
   - [Users Code of Conduct](https://github.com/RetroAchievements/docs/wiki/Users-Code-of-Conduct) ([es](https://github.com/RetroAchievements/docs/wiki/Users-Code-of-Conduct-es)) ([pt_BR](https://github.com/RetroAchievements/docs/wiki/Users-Code-of-Conduct-pt_BR))
