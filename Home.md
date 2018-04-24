@@ -1,7 +1,5 @@
 ## Welcome to the [RetroAchievements documentation project "RAdocs"](https://retroachievements.github.io/docs/)!
 
-##### [Official RetroAchievements Website](http://retroachievements.org) | [RetroAchievements on GitHub](https://github.com/RetroAchievements) | [RetroAchievements Discord Chat](https://discord.gg/TdfC3r7)
-
 ### [**List of Pages**](https://github.com/RetroAchievements/docs/wiki/List-of-Pages) | [**Downloads**](https://github.com/RetroAchievements/docs/wiki/Downloads) | [**Site Change Log**](https://github.com/RetroAchievements/docs/wiki/Site-Change-Log)
 
 
