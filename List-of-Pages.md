@@ -13,6 +13,7 @@
 - General
 
   - [Home](https://github.com/RetroAchievements/docs/wiki) ([pt_BR](https://github.com/RetroAchievements/docs/wiki/Home-pt_BR))
+  - [List of Pages](https://github.com/RetroAchievements/docs/wiki/List-of-Pages)
   - [Site Change Log](https://github.com/RetroAchievements/docs/wiki/Site-Change-Log)
   - [Downloads](https://github.com/RetroAchievements/docs/wiki/Downloads)
   - [About](https://github.com/RetroAchievements/docs/wiki/About)
