@@ -5,7 +5,7 @@ Before this project started the knowledge about cheevos development was scattere
 The **RetroAchievements Documentation Project** is divided into two parts:
 
 1. **[RetroAchievements wiki](https://github.com/RetroAchievements/docs/wiki/)**
-2. **[RetroAchievements docs](https://docs.retroachievements.org)**
+2. **[RetroAchievements docs](http://docs.retroachievements.org)**
 
 The wiki is where these documents are created and edited. Anyone (with a github account) is able to edit the wiki's content. Then, if you have something to share, please edit the wiki!
 
