@@ -2,7 +2,7 @@
 [![ra_logo_large](https://retroachievements.github.io/assets/images/retroachievements-logo-large.png)](http://retroachievements.org)
 ***
 
-Welcome to the [RetroAchievements documentation project](https://retroachievements.github.io/docs/)!
+Welcome to the [RetroAchievements documentation project](http://docs.retroachievements.org/)!
 
 Newcomers, please start with the [FAQ](FAQ).
 
