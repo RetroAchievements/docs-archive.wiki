@@ -8,13 +8,15 @@ We encourage all community members to join our [Discord chat server](https://dis
 
 A brief description of some pages you can find here
 
-1. [FAQ](FAQ): the Frequently Asked Questions
+- [FAQ](FAQ): the Frequently Asked Questions
 
-2. [Downloads](Downloads): our alternative downloads page.
+- [Downloads](Downloads): our alternative downloads page.
 
-3. [How to contribute if you are not a developer](How-to-contribute-if-you-are-not-a-developer): if you don't know how to develop achievements, there are many other ways to contribute with the community.
+- [RA Discord server](RA-Discord-server): a list of the most important channels on our discord server and their purpose.
 
-4. [Issues when NOT playing in hardcore mode](Issues-when-NOT-playing-in-hardcore-mode): in this page we explain why you should expect to have issues if you use save/load state while playing.
+- [How to contribute if you are not a developer](How-to-contribute-if-you-are-not-a-developer): if you don't know how to develop achievements, there are many other ways to contribute with the community.
+
+- [Issues when NOT playing in hardcore mode](Issues-when-NOT-playing-in-hardcore-mode): in this page we explain why you should expect to have issues if you use save/load state while playing.
 
 If you want to start learning how to create achievements, check our [Developer docs](Developer-docs) section.
 
