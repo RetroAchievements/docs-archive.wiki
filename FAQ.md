@@ -53,7 +53,7 @@ Currently you can earn achievements via RetroArch on the following platforms:
 Once you installed and did the initial configuration, follow this guide to setup Achievements: [https://docs.libretro.com/guides/retroachievements/](https://docs.libretro.com/guides/retroachievements/)
 
 
-#### What RetroArch core should I use to get the best compatibility with RetroAchievements?
+#### Which RetroArch core should I use?
 
 Keep in mind that not every RetroArch core is compatible with RetroAchievements. [Check this list to see wich one to choose](https://docs.libretro.com/guides/retroachievements/#cores-compatibility).
 
