@@ -49,6 +49,7 @@ The bot is enabled on `#general`, `#help-me`, `#botspam` and some other channels
 !rarch-cores
 !rarch-specific
 !rarch-netplay
+!rarch-badges
 ```
 
 
