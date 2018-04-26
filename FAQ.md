@@ -13,15 +13,22 @@ The official RetroAchievements.org emulators are all Windows-based. For other op
 
 ### Official RetroAchievements.org emulators
 
-Please download the emulator of your choice from [the download page](http://retroachievements.org/download.php), log in using your username and password, then load a ROM and play! See the following video for a demonstration:
+Please download the emulator of your choice from [the download page](http://retroachievements.org/download.php), log in using your username and password (yeah, you need to create an account first), then load a ROM and play!
 
-[https://www.youtube.com/watch?v=rKY2mZjurJw](https://www.youtube.com/watch?v=rKY2mZjurJw)
 
 #### How do I access the Achievement Overlay?
 
 Normally, this will be set up on 'ESC' keyboard key, or the pause function in the game. In most emulators, a game must be active for it to be functional.
 
-Some of the emulators should already be setup assigning a controller button to view the achievement overlay. Generally ESC on the keyboard should activate it, but if you want to assign it to a controller, see [this link](http://retroachievements.org/viewtopic.php?t=2323&c=12084).
+Some of the emulators should already be setup assigning a controller button to view the achievement overlay. Generally ESC on the keyboard should activate it, but if you want to assign it to a controller, here are some tricks for some of the official emulators:
+
+- For RAVBA, go to Tools > Customize and set FilePause to a button.
+
+- For RASNES, go to Input > Customize Hotkeys and change Pause/Overlay on page 1.
+
+- For RANES, Config > Map Hotkeys and change Pause to a button (**Note**: this can crash the emulator, do it without a rom loaded for better chances).
+
+
 
 ### RetroArch emulators
 
@@ -45,7 +52,10 @@ Currently you can earn achievements via RetroArch on the following platforms:
 
 Once you installed and did the initial configuration, follow this guide to setup Achievements: [https://docs.libretro.com/guides/retroachievements/](https://docs.libretro.com/guides/retroachievements/)
 
-**Keep in mind that not every RetroArch core is compatible with RetroAchievements. [Check this list to see wich one to choose](https://docs.libretro.com/guides/retroachievements/#cores-compatibility).**
+
+#### What RetroArch core should I use to get the best compatibility with RetroAchievements?
+
+Keep in mind that not every RetroArch core is compatible with RetroAchievements. [Check this list to see wich one to choose](https://docs.libretro.com/guides/retroachievements/#cores-compatibility).
 
 
 #### How can I see the badge when I earn a cheevo on RetroArch?
@@ -61,7 +71,7 @@ Unfortunately sometimes the welcome email has been known to go missing. If this 
 
 ## Where can I find ROMs?
 
-Not here. Unfortunately it is illegal to host or distribute copyright ROMs. To extract the ROM file from your cartridges, you can use a tool such as the Retrode or similar, then you can use the ROM file with our emulators. Other websites host ROM files that you could use with our emulators, but we do not condone downloading or playing ROMs for games you do not own.
+Not here. Unfortunately it is illegal to host or distribute copyright ROMs.
 
 
 ## Why is my game not loading up achievement?
@@ -77,6 +87,8 @@ A good practice is to check the official game's forum topic. If you still don't 
 ## What is hardcore mode?
 
 Hardcore mode is an additional feature to separate out the good gamers from the great gamers: Hardcore mode disables **all** savestate ability in the emulator: you would not be able to save and reload at any time. You would have to complete the game and get the achievements first time, just like it were on the original console. In reward for this, you will earn both the standard and the hardcore achievement, in effect earning double points! A regular game worth 400 points, is now worth 800 if you complete it fully on hardcore! For example: if you complete the game fully for 400 points, you then have the opportunity to earn another 400 on hardcore.
+
+If you want to play with the hardcore mode disabled (also known as "softcore"), expect to have some issues. More details here: [Issues when NOT playing in hardcore mode](Issues-when-NOT-playing-in-hardcore-mode)
 
 
 ## This achievement didn't trigger! (or triggered at a wrong time)
@@ -99,8 +111,9 @@ Add details of the state of your game, when it triggered/didn't trigger, what ga
 Yes. But you need to follow the following steps:
 
 1. Open a ticket describing with details the problem you had with the achievement. **[`Check the previous question/answer to learn how to submit a ticket.`](#this-achievement-didnt-trigger-or-triggered-at-a-wrong-time)**
+    1. If the achievement wasn't registered on the site due to a network problem, you don't need to open a ticket.
 2. Get a proof/evidence that you completed the cheevo ([perfect example of ideal proof provided by gr1nya](https://youtu.be/uqD-GTkZbLo)). **Acceptable proofs**:
-    1. Screenshots that show that one is playing in hardcore and have completed the achievment.
+    1. Screenshots that show that one is playing in hardcore and have completed the achievement.
     2. **Video of such (even better)**.
     3. Examples of achievements you've earned that supersede this achievement, e.g. You got the achievment for 10k points but the one for 5k points didn't trigger.
 3. Post in the `#help-me` channel of our [Discord server](https://discord.gg/TdfC3r7) tagging @admin or an user with admin role, providing the following info:
