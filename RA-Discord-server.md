@@ -14,7 +14,7 @@ A place to ask for help and getting the answers. Nothing more.
 
 On the other channels of our server we are not so rigorous of what is considered off-topic, but we want to reinforce that the `#help-me` channel should be used only for help.
 
-By the way, if you like to help others, maybe you'll find the [RALPER bot](RALPER-discord-bot) useful.
+By the way, if you like to help others, maybe you'll find the [RALPER bot](RALPER-Discord-bot) useful.
 
 
 ## `#botspam`
