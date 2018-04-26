@@ -18,6 +18,8 @@ A brief description of some pages you can find here
 
 - [Issues when NOT playing in hardcore mode](Issues-when-NOT-playing-in-hardcore-mode): in this page we explain why you should expect to have issues if you use save/load state while playing.
 
+- [A message for Achievement Hunters and Completionists about revisions](A-message-for-Achievement-Hunters-and-Completionists-about-revisions): why you shouldn't be frustrated when a revision on an achievement set is made.
+
 If you want to start learning how to create achievements, check our [Developer docs](Developer-docs) section.
 
 You can help to improve these docs editing/creating the pages at [RetroAchievements wiki](https://github.com/RetroAchievements/docs/wiki).
