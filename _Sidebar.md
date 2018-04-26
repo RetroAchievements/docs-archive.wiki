@@ -11,8 +11,9 @@
 - [RA Discord server](RA-Discord-server)
 - [RALPER Discord bot](RALPER-Discord-bot)
 - [How to contribute if you are not a developer](How-to-contribute-if-you-are-not-a-developer)
-- [Contributing with the docs](Contributing-with-the-docs)
 - [Issues when NOT playing in hardcore mode](Issues-when-NOT-playing-in-hardcore-mode)
+- [A message for Achievement Hunters and Completionists about revisions](A-message-for-Achievement-Hunters-and-Completionists-about-revisions)
+- [Contributing with the docs](Contributing-with-the-docs)
 - [My game is not loading achievements](My-game-is-not-loading-achievements)
 - [RALibretro](RALibretro)
 
