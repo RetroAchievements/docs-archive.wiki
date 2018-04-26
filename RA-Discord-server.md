@@ -63,12 +63,12 @@ A channel for our [patrons](https://www.patreon.com/bePatron?u=5403777&redirect_
 
 The channels on this category are not for chatting, but a way to let admins, mods, and other contributors make important announcements.
 
-The channels' names are pretty descriptive:
+Most of channels' names are pretty descriptive:
 
 - #achievement-news
 - #community-news
 - #developer-news
-- #retroarch-news
+- #retroarch-news - where staff announce what's new on RetroArch regarding achievements feature.
 - #mastery-news
 
 
@@ -113,3 +113,4 @@ Where people share links to let others watch them streaming gameplays.
 ## INTERNATIONAL category
 
 Channels where you can use your native language.
+
