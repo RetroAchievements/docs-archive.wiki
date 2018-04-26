@@ -8,6 +8,8 @@
   - [Spanish version](Users-Code-of-Conduct-es)
 - [FAQ](FAQ)
 - [Downloads](Downloads)
+- [RA Discord server](RA-Discord-server)
+- [RALPER Discord bot](RALPER-Discord-bot)
 - [How to contribute if you are not a developer](How-to-contribute-if-you-are-not-a-developer)
 - [Contributing with the docs](Contributing-with-the-docs)
 - [Issues when NOT playing in hardcore mode](Issues-when-NOT-playing-in-hardcore-mode)
