@@ -1,13 +1,20 @@
-Brief description of the purpose of the most important channels [RetroAchievements Discord server](https://discordapp.com/invite/TdfC3r7). **Some channels won't be visible to every user.**
+Brief description of the purpose of the most important channels at [RetroAchievements Discord server](https://discordapp.com/invite/TdfC3r7).
+
+**Note**: Some channels won't be visible to every user.
+
 
 ## #general
 
-You can discuss whatever you want
+Where you can discuss whatever you want.
 
 
 ## #help-me
 
-A place to ask for help and getting the answers. Nothing more. If you like to help others, maybe you'll find the [RALPER bot](RALPER-discord-bot) useful for it.
+A place to ask for help and getting the answers. Nothing more.
+
+On the other channels of our server we are not so rigorous of what is considered off-topic, but we want to reinforce that the #help-me channel should be used only for help.
+
+By the way, if you like to help others, maybe you'll find the [RALPER bot](RALPER-discord-bot) useful.
 
 
 ## #botspam
@@ -19,7 +26,7 @@ A channel to play with the our bots.
 
 ### #devs
 
-The channel where achievement developers and Jr. developers chat.
+The channel where achievement developers and Jr. developers share experience and chat about anything they want.
 
 
 ### #rasuite
@@ -34,6 +41,75 @@ If you're a C/C++ programmer, you'll like to join here. And even if you are not 
 A place to discuss the development of the official website and the documentation site, respectively [RAWeb](https://github.com/RetroAchievements/RAWeb) and [RADocs](https://docs.retroachievements.org/About/).
 
 
+
 ### #retroarch
 
 Many RetroAchievements users enjoy this feature through RetroArch, then this is the place where RetroArch users share knowledge and help each other.
+
+
+### #revision-voting
+
+Where achievement developers vote and discuss about revisions on achievement sets.
+
+
+### #patrons
+
+A channel for our [patrons](https://www.patreon.com/bePatron?u=5403777&redirect_uri=http%3A%2F%2Fretroachievements.org%2F&utm_medium=widget). It's just a way to let the patrons reach the leadership of RA more directly.
+
+**Note**: We do NOT give preference to patron requests to the detriment of another member of the community. We simply give preference to reasonable requests.
+
+
+## NEWS category
+
+The channels on this category are not for chatting, but a way to let admins, mods, and other contributors make important announcements.
+
+The channels' names are pretty descriptive:
+
+- #achievement-news
+- #community-news
+- #developer-news
+- #retroarch-news
+- #mastery-news
+
+
+## INFO category
+
+### #docs-log
+
+Not a chat channel.
+
+We have a bot that posts notifications on this channel everytime something change on [RAWiki](https://github.com/RetroAchievements/docs/wiki) or [RADocs](http://docs.retroachievements.org). Just an way to keep an eye on what's changing on our documentation project.
+
+
+### #core-set-log
+
+Not a chat channel.
+
+We have a bot that posts notifications on this channel everytime something change on the database where the official achievements are stored (a.k.a. Core Set). This is a useful way to keep an eye if achievements are being demoted and if new cheevos are being released. But keep in mind that this is just a bot output. The official announcement of a new achievement set will post on the #achievement-news channel.
+
+
+### #post-free-games
+
+A channel where people share links to legally free games. **PLEASE DO NOT SHARE ILLEGAL COPYRIGHTED MATERIAL HERE!**
+
+
+## MEDIA category
+
+### #wholesome-chat
+
+A place to share inspiring pictures and cute cats photos.
+
+
+### #crazydesertbusadinoparty97
+
+A place for ~~sh!tposting~~ memes.
+
+
+### #ra-streams
+
+Where people share links to let others watch them streaming gameplays.
+
+
+## INTERNATIONAL category
+
+Channels where you can use your native language.
