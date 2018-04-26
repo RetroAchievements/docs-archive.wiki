@@ -7,7 +7,7 @@ You can discuss whatever you want
 
 ## #help-me
 
-A place to ask for help and getting the answers. Nothing more. If you like to help others, maybe you'll find the [RALPER bot](RALPER discord bot) useful for it.
+A place to ask for help and getting the answers. Nothing more. If you like to help others, maybe you'll find the [RALPER bot](RALPER-discord-bot) useful for it.
 
 
 ## #botspam
