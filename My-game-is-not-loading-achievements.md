@@ -8,7 +8,9 @@ Either your game doesn't have achievements yet or more likely you have the incor
 Just to be sure, search for the game name and check matching results.  
 ![search](https://i.imgur.com/Z49H4eF.png)  
 
-If your game has achievements but your ROM isn't in our system either you'll need to find the correct ROM or get support for your ROM. Check the top post of the forum page (Example: [Super Mario Bros.](http://retroachievements.org/viewtopic.php?t=282&c=2233)). Forum pages for games are found at the bottom of the achievement list on game pages:  
+If your game has achievements but your ROM isn't in our system either you'll need to find the correct ROM or get support for your ROM.
+
+**Check the top post of the official game's forum thread**. It can be found at the bottom of the achievement list on game pages. Example for [Super Mario Bros.](http://retroachievements.org/viewtopic.php?t=282&c=2233):
 
 ![forum](https://i.imgur.com/5yQTEv3.png)
 
@@ -22,4 +24,4 @@ You can also contribute to the community by getting support for your ROM, if it'
 
 How to find the checksum of your ROM.
  
-for more details about checksumming read [here](http://retroachievements.org/viewtopic.php?t=5422&c=27355).
+For more details about checksumming read [here](http://retroachievements.org/viewtopic.php?t=5422&c=27355).
