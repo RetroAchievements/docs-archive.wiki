@@ -6,7 +6,7 @@ Welcome to the [RetroAchievements documentation project](http://docs.retroachiev
 
 We encourage all community members to join our [Discord chat server](https://discord.gg/TdfC3r7), we use this for most communication.
 
-A brief description of some pages you can find here
+The complete list of pages is on the sidebar, but here's a brief description of some of them:
 
 - [FAQ](FAQ): the Frequently Asked Questions
 
