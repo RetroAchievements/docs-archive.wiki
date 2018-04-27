@@ -69,7 +69,7 @@ the description. There is a topic about this [on the RetroArch's issue tracker](
 
 **Short answer:** Yes, it will. But there's no estimated time of arrival.
 
-**Long answer:** The current method of creating achievements has limitations that directly influence the quality of the achievements. PlayStation games are a bit more complex than the console games already supported here (except maybe Nintendo 64). And consequently the achievements for these games deserve greater elaboration and care. We all have great respect for the PlayStation console, and that is exactly why we want to implement improvements in the toolkit used to build achievements before adding this support.
+**Long answer:** The current method of creating achievements has limitations that directly influence the quality of the achievements. PlayStation games are a bit more complex than those for consoles already supported here (except maybe Nintendo 64). And consequently the achievements for PS games deserve greater elaboration and care. We all have great respect for the PlayStation console, and that is exactly why we want to implement improvements in the toolkit used to build achievements before adding this support.
 
 **Note:** if you find some other site with achievements for PlayStation, keep in mind it has nothing to do with RetroAchievements.
 
