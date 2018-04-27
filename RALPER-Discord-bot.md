@@ -86,6 +86,7 @@ The bot is enabled on `#general`, `#help-me`, `#botspam` and some other channels
 !list-n64
 !list-lynx
 !list-ngp
+!list-gamegear
 !list-atari
 !list-arcade
 !list-virtualboy
