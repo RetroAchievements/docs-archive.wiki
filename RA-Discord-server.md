@@ -85,7 +85,7 @@ We have a bot that posts notifications on this channel everytime something chang
 
 Not a chat channel.
 
-We have a bot that posts notifications on this channel everytime something change on the database where the official achievements are stored (a.k.a. Core Set). This is a useful way to keep an eye if achievements are being demoted and if new cheevos are being released. But keep in mind that this is just a bot output. The official announcement of a new achievement set will post on the `#achievement-news` channel.
+We have a bot that posts notifications on this channel everytime something change on the database where the official achievements are stored (a.k.a. Core Set). This is a useful way to keep an eye if achievements are being demoted and if new cheevos are being released. But keep in mind that this is just a bot output. The official announcement of a new achievement set will be posted on the `#achievement-news` channel.
 
 
 ### `#post-free-games`
