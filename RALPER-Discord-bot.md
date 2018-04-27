@@ -26,6 +26,7 @@ The bot is enabled on `#general`, `#help-me`, `#botspam` and some other channels
 !broken-cheevo
 !reset-cheevo
 !missing-cheevos !cheevos-dont-load
+!hashes
 !softcore
 !downloads
 !radocs
