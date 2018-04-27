@@ -63,6 +63,17 @@ Keep in mind that not every RetroArch core is compatible with RetroAchievements.
 **RetroArch doesn't support this feature**. When you earn a cheevo you only see a text with the achievement title and then
 the description. There is a topic about this [on the RetroArch's issue tracker](https://github.com/libretro/RetroArch/issues/3946), but it doesn't seem to be a priority for any active developer. Are you a C coder and wanna give it a try? Any contribution is very welcome!
 
+## Will RetroAchievements support PlayStation?
+
+**Meme answer:** Everytime someone asks about PSX cheevos the development is delayed for another month. So please, **STOP ASKING!**
+
+**Short answer:** Yes, it will. But there's no estimated time of arrival.
+
+**Long answer:** The current method of creating achievements has limitations that directly influence the quality of the achievements. PlayStation games are a bit more complex than the console games already supported here (except maybe Nintendo 64). And consequently the achievements for these games deserve greater elaboration and care. We all have great respect for the PlayStation console, and that is exactly why we want to implement improvements in the toolkit used to build achievements before adding this support.
+
+**Note:** if you find some other site with achievements for PlayStation, keep in mind it has nothing to do with RetroAchievements.
+
+
 
 ## My welcome email has gone missing!
 
