@@ -12,6 +12,8 @@ The complete list of pages is on the sidebar, but here's a brief description of 
 
 - [Downloads](Downloads): our alternative downloads page.
 
+- [Free Games](Free-Games): games that are completely and legally free download and play on your emulators.
+
 - [RA Discord server](RA-Discord-server): a list of the most important channels on our discord server and their purpose.
 
 - [My game is not loading achievements](My-game-is-not-loading-achievements): what you have to do when your game isn't loading achievements.
