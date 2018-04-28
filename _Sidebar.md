@@ -8,6 +8,7 @@
   - [Spanish version](Users-Code-of-Conduct-es)
 - [FAQ](FAQ)
 - [Downloads](Downloads)
+- [Free Games](Free-Games)
 - [RA Discord server](RA-Discord-server)
 - [RALPER Discord bot](RALPER-Discord-bot)
 - [How to contribute if you are not a developer](How-to-contribute-if-you-are-not-a-developer)
