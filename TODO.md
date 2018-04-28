@@ -4,6 +4,8 @@ Feel free to add anything you think that worths to be on the docs.
 
 - [ ] add more entries in the [Free Games](Free-Games) list.
 
+- [ ] add a brief explanation of what a hash is in the [My game is not loading achievements](My-game-is-not-loading-achievements) page.
+
 - [ ] ~~convert the post ([Testing for Demo Mode](http://retroachievements.org/viewtopic.php?t=81)) into a docs/wiki page.~~ Rewrite the [Testing for Demo mode](Testing-for-Demo-Mode) page in a more comprehensive way.
 
 - [ ] Real Example for not awarding a cheevo when playing with 2p on Fighting Games. Probably from a Street Fighter set, or even the Double Dragon (NES) set.
