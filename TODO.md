@@ -8,7 +8,7 @@ Feel free to add anything you think that worths to be on the docs.
 
 - [ ] ~~convert the post ([Testing for Demo Mode](http://retroachievements.org/viewtopic.php?t=81)) into a docs/wiki page.~~ Rewrite the [Testing for Demo mode](Testing-for-Demo-Mode) page in a more comprehensive way.
 
-- [ ] simplify what is on [this forum post about RetroArch compatibility (http://retroachievements.org/viewtopic.php?t=5361&o=0) and put on a docs page.
+- [ ] simplify what is on [this forum post about RetroArch compatibility](http://retroachievements.org/viewtopic.php?t=5361&o=0) and put on a docs page.
 
 - [ ] Real Example for not awarding a cheevo when playing with 2p on Fighting Games. Probably from a Street Fighter set, or even the Double Dragon (NES) set.
 
