@@ -35,3 +35,17 @@ You can also contribute to the community by getting support for your ROM, if it'
 How to find the checksum of your ROM.
  
 For more details about checksum and hashes, read here: http://datacrystal.romhacking.net/wiki/Hashes
+
+
+## Comprehensive lists of most of the games in RetroAchievements database
+
+The user [caricatur](http://retroachievements.org/User/caricatur) did a great job by compiling some lists of ROMs linked to games we have at RetroAchievements database. Here are the links to the respective forum posts:
+
+- [Mega Drive/Genesis](http://retroachievements.org/viewtopic.php?t=6413)
+- [Master System](http://retroachievements.org/viewtopic.php?t=6436)
+- [PC Engine](http://retroachievements.org/viewtopic.php?t=6409)
+- [Gameboy](http://retroachievements.org/viewtopic.php?t=6422)
+- [Gameboy Color](http://retroachievements.org/viewtopic.php?t=6424)
+- [Gameboy Advance](http://retroachievements.org/viewtopic.php?t=6435)
+- [SNES](http://retroachievements.org/viewtopic.php?t=6442)
+- [Nintendo 64](http://retroachievements.org/viewtopic.php?t=6416)
