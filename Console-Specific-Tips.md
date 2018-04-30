@@ -75,3 +75,20 @@ Sets the 8-bit value at 0x74E77C to 6. So this means the character you're playin
 Checks if the 8-bit value at 0x18BAB5 is equal to 0x20. This means 0x18BAB5 contains a button press variable and Bit5 (0x20) corresponds to L.
 
 [Anti-GSC](http://viper.shadowflareindustries.com/antigsc/index.php?codes&dev=gs&system=n64) and [GameHacking](https://gamehacking.org/system/n64) are both good resources for finding GameShark codes.
+
+
+## Neo Geo
+
+### Mandatory UniBIOS protection
+
+UniBIOS allows several debugging options, and also access the database of individual cheats for every game. Therefore all achievements for Neo Geo need to be protected from abusing it. The simpliest solution here is disallowing UniBIOS usage completely, directly from the level of achievement code.
+
+Fortunately part of UniBIOS data seems to be reflected in two address strings in the RAM: `0x00fe30` and `0x00fe50`. While UniBIOS is active `0x00fe30` in 32-bit size seems to always brings the same value (for every Neo Geo game) which is `80025632`, and it doesn't seem to change after the ROM was loaded. For any other BIOS, the value is always 0, (except for the moment the RAM is overloaded by the diagnostic program, after the ROM was loaded).
+
+To protect achievements from using UniBIOS all we need to do is to include a simple protection which will reset when `0x00fe30` in 32-bit size is not equal to `0`. This additionally, eventually protect the achievement from unlocking during RAM diagnostic process.
+
+**Here is how the protection should look alike (selected in the Achievement Editor):**
+![unineo1](http://bit.ly/UniNeo1)
+
+**Here is how the same RAM region looks when other BIOS are used (here MSV):**
+![unineo2](http://bit.ly/UniNeo2)
