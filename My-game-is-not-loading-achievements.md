@@ -18,13 +18,15 @@ Just to be sure, search for the game name and check matching results.
 
 If your game has achievements but your ROM isn't in our system either you'll need to find the correct ROM or get support for your ROM.
 
-**Check the top post of the official game's forum thread**. It can be found at the bottom of the achievement list on game pages. Example for [Super Mario Bros.](http://retroachievements.org/viewtopic.php?t=282&c=2233):
+**Check the top post of the official game's forum thread**. The link for it can be found at the bottom of the achievement list on game pages. Example for [Super Mario Bros.](http://retroachievements.org/viewtopic.php?t=282&c=2233):
 
 ![forum](https://i.imgur.com/5yQTEv3.png)
 
-Also check some of the last posts in the game forum page and the game page wall comments for clues on which ROM you'll need. The correct ROM name and checksum might not be listed yet and you'll need to ask for it.
+Probably the first post of the official game's forum thread has a list of valid ROMs for the respective game and also the checksum of the ROMs. 
 
-If you can't find it, request it in the game's for page or ask for help in [Discord](https://discord.gg/TdfC3r7) or on the site chat on the front page.
+**Note**: "checksum" is a number used to confirm if two copies of a file are identical. On RA we use it to assure the player is using the same ROM as the achievement developer.
+
+Also check some of the last posts in the game forum page and the game page wall comments for clues on which ROM you'll need. If the correct ROM name and checksum are not listed yet, then you'll need to ask for it (**please, do NOT ask for links to download the ROM**, only the filename and the checksum). You can request it in the game's forum page or ask for help in [Discord](https://discord.gg/TdfC3r7) or on the site chat on the front page.
 
 You can also contribute to the community by getting support for your ROM, if it's compatible. Post the checksum of your existing ROM in the forum of that game and also the exact name you have for it and a developer will review it with you to see if it is compatible.
 
@@ -32,4 +34,4 @@ You can also contribute to the community by getting support for your ROM, if it'
 
 How to find the checksum of your ROM.
  
-For more details about checksumming read [here](http://retroachievements.org/viewtopic.php?t=5422&c=27355).
+For more details about checksum and hashes, read here: http://datacrystal.romhacking.net/wiki/Hashes
