@@ -26,11 +26,10 @@ The bot is enabled on `#general`, `#help-me`, `#botspam` and some other channels
 !broken-cheevo
 !reset-cheevo
 !missing-cheevos !cheevos-dont-load
-!hashes
 !softcore
-!downloads
+!downloads !download !dl
 !radocs
-!radocs-dev-start
+!radocs-dev-start !dev-start
 !contribute
 !ralibretro
 !netplay
@@ -58,18 +57,18 @@ The bot is enabled on `#general`, `#help-me`, `#botspam` and some other channels
 
 ```
 !radocs-dev
-!radocs-meminspector
-!radocs-delta
-!radocs-hitcounts
-!radocs-pauseif
-!radocs-resetif
-!radocs-altgroups
+!radocs-meminspector !meminspector
+!radocs-delta !delta
+!radocs-hitcounts !hitcounts
+!radocs-pauseif !pauseif
+!radocs-resetif !resetif
+!radocs-altgroups !altgroups
 !radocs-real-examples
 !radocs-templates
-!radocs-dev-roadmap
-!radocs-badges
-!radocs-leaderboards
-!radocs-richpresence
+!radocs-dev-roadmap !dev-roadmap
+!radocs-badges !badges
+!radocs-leaderboards !leaderboards
+!radocs-richpresence !rps
 ```
 
 
@@ -87,7 +86,6 @@ The bot is enabled on `#general`, `#help-me`, `#botspam` and some other channels
 !list-n64
 !list-lynx
 !list-ngp
-!list-gamegear
 !list-atari
 !list-arcade
 !list-virtualboy
