@@ -9,6 +9,7 @@
 - [FAQ](FAQ)
 - [Downloads](Downloads)
 - [Free Games](Free-Games)
+- [Useful Links](Useful-Links)
 - [RA Discord server](RA-Discord-server)
 - [RALPER Discord bot](RALPER-Discord-bot)
 - [My game is not loading achievements](My-game-is-not-loading-achievements)
