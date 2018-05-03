@@ -18,7 +18,7 @@ The complete list of pages is on the sidebar, but here's a brief description of 
 
 - [My game is not loading achievements](My-game-is-not-loading-achievements): what you have to do when your game isn't loading achievements.
 
-- [Issues when NOT playing in hardcore mode](Issues-when-NOT-playing-in-hardcore-mode): why you should expect to have issues if you use save/load state while playing.
+- [Why you shouldn't use the load state feature](Why-you-shouldn't-use-the-load-state-feature): why you should expect to have issues if you use save/load state while playing.
 
 - [A message for Achievement Hunters and Completionists about revisions](A-message-for-Achievement-Hunters-and-Completionists-about-revisions): why you shouldn't be frustrated when a revision on an achievement set is made.
 
