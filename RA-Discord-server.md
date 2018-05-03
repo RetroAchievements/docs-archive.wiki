@@ -65,11 +65,11 @@ The channels on this category are not for chatting, but a way to let admins, mod
 
 Most of channels' names are pretty descriptive:
 
-- `#achievement-news`
-- `#community-news`
-- `#developer-news`
+- `#achievement-news` - any developer can post new of new sets here. user KingDice checks and post most new sets.
+- `#community-news` - general community news and events.
+- `#developer-news` - any developer can post developer news, if you're not sure if it's news worthy ask an admin.
 - `#retroarch-news` - where staff announce what's new on RetroArch regarding achievements feature.
-- `#mastery-news`
+- `#mastery-news` - a log of sets mastered by players.
 
 
 ## INFO category
@@ -102,7 +102,7 @@ A place to share inspiring pictures and cute cats photos.
 
 ### `#crazydesertbusadinoparty97`
 
-A place for ~~sh!tposting~~ memes.
+A place for ~~sh!tposting~~ memes. Dinosaurs. Busses. Mario Party.
 
 
 ### `#ra-streams`
