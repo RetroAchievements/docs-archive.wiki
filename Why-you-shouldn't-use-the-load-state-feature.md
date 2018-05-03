@@ -1,3 +1,5 @@
+*This text was previously entitled: "**Issues when NOT playing in hardcore mode**"*
+
 ## Hardcore/Softcore
 
 Some users like to use the save/load state feature to save their progress in a game. As you may know, this feature isn't allowed when playing with hardcore mode. But some users aren't hardcore gamers and prefer to keep hardcore mode disabled (let's call this mode as softcore).
