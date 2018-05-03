@@ -58,6 +58,10 @@ A channel for our [patrons](https://www.patreon.com/bePatron?u=5403777&redirect_
 
 **Note**: We do NOT give preference to patron requests to the detriment of another member of the community. We simply give preference to reasonable requests.
 
+### `#ask-a-dev`
+
+For non-devs and Jr.-Devs to ask development questions, keep on topic.
+
 
 ## NEWS category
 
