@@ -7,7 +7,7 @@
 4. [Achievement Templates](Achievement-Templates)
 ---
 
-Now a brief description of each developer page you'll see here on the Developer section.
+Now a brief description of each page you'll see in this section.
 
 1. [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer): it's for the very first contact with cheevos development tools (Memory Inspector and other Achievements dialogs). **IF YOU ARE A COMPLETE NEWBIE, START HERE!**
 
