@@ -95,7 +95,7 @@ A channel where people share links to legally free games. **PLEASE DO NOT SHARE 
 
 ## MEDIA category
 
-### `#wholesome-chat`
+### `#wholesome-memes`
 
 A place to share inspiring pictures and cute cats photos.
 
