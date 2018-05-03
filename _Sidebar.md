@@ -13,7 +13,7 @@
 - [RALPER Discord bot](RALPER-Discord-bot)
 - [My game is not loading achievements](My-game-is-not-loading-achievements)
 - [How to contribute if you are not a developer](How-to-contribute-if-you-are-not-a-developer)
-- [Issues when NOT playing in hardcore mode](Issues-when-NOT-playing-in-hardcore-mode)
+- [Why you shouldn't use the load state feature](Why-you-shouldn't-use-the-load-state-feature)
 - [A message for Achievement Hunters and Completionists about revisions](A-message-for-Achievement-Hunters-and-Completionists-about-revisions)
 - [Contributing with the docs](Contributing-with-the-docs)
 - [RALibretro](RALibretro)
