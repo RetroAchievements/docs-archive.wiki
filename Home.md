@@ -4,6 +4,8 @@
 
 Welcome to the [RetroAchievements documentation project](http://docs.retroachievements.org/)!
 
+If you're looking for docs about creating achievements, check our [Developer docs](Developer-docs) section.
+
 We encourage all community members to join our [Discord chat server](https://discord.gg/TdfC3r7), we use this for most communication.
 
 The complete list of pages is on the sidebar, but here's a brief description of some of them:
@@ -23,8 +25,6 @@ The complete list of pages is on the sidebar, but here's a brief description of 
 - [A message for Achievement Hunters and Completionists about revisions](A-message-for-Achievement-Hunters-and-Completionists-about-revisions): why you shouldn't be frustrated when a revision on an achievement set is made.
 
 - [How to contribute if you are not a developer](How-to-contribute-if-you-are-not-a-developer): if you don't know how to develop achievements, there are many other ways to contribute with the community.
-
-If you want to start learning how to create achievements, check our [Developer docs](Developer-docs) section.
 
 You can help to improve these docs editing/creating the pages at [RetroAchievements wiki](https://github.com/RetroAchievements/docs/wiki).
 
