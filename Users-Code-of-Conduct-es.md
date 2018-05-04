@@ -1,4 +1,4 @@
-# Codigo de Conducta de los Usuarios
+# Código de Conducta de los Usuarios
 
 ## Nuestros Estándares
 
