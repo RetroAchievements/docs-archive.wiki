@@ -6,7 +6,10 @@
   - [English version](Users-Code-of-Conduct)
   - [Portuguese version](Users-Code-of-Conduct-pt_BR)
   - [Spanish version](Users-Code-of-Conduct-es)
-- [FAQ](FAQ)
+- FAQ
+  - [English version](FAQ)
+  - [Portuguese version](FAQ-pt_BR)
+  - [Spanish version](FAQ-es)
 - [Downloads](Downloads)
 - [Free Games](Free-Games)
 - [Useful Links](Useful-Links)
