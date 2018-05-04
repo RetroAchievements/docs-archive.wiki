@@ -1,3 +1,5 @@
+# Código de Conduta dos Usuários
+
 ## Nossas Normas
 
 Nós queremos um ambiente aberto, agradável e acolhedor. 
