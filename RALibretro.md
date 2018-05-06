@@ -57,7 +57,7 @@ SNES           | Y | X | B | A | L | R |    |    | Start | Select|    |
 NES            |   |   | B | A |   |   |    |    | Start | Select|    |    
 Mega Drive     | A | Y | B | C | X | Z |    |    | Start |       |    |    
 Master System  |   |   | B | A |   |   |    |    | Start |       |    |    
-GG             |   |   |   |   |   |   |    |    |       |       |    |
+GG             |   |   | B | A |   |   |    |    | Start |       |    |
 GB/GBC         |   |   | B | A |   |   |    |    | Start | Select|    |    
 GBA            |   |   | B | A | L | R |    |    | Start | Select|    |    
 PC Engine      |   |   | II| I |   |   |    |    | Run   | Select|    |    
