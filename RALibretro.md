@@ -57,9 +57,9 @@ SNES           | Y | X | B | A | L | R |    |    | Start | Select|    |
 NES            |   |   | B | A |   |   |    |    | Start | Select|    |    
 Mega Drive     | A | Y | B | C | X | Z |    |    | Start |       |    |    
 Master System  |   |   | B | A |   |   |    |    | Start |       |    |    
-GG             |   |   | B | A |   |   |    |    | Start |       |    |
-GB/GBC         |   |   | B | A |   |   |    |    | Start | Select|    |    
-GBA            |   |   | B | A | L | R |    |    | Start | Select|    |    
+GameGear       |   |   | B | A |   |   |    |    | Start |       |    |
+Gameboy [Color]|   |   | B | A |   |   |    |    | Start | Select|    |    
+Gameboy Advance|   |   | B | A | L | R |    |    | Start | Select|    |    
 PC Engine      |   |   | II| I |   |   |    |    | Run   | Select|    |    
 Atari Lynx     |   |   | B | A |Option 1 |Option 2 | | | Start | | | 
 Neo Geo Pocket |   |   | B | A |   |   |    |    | Start | |    |    
