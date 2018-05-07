@@ -1,6 +1,6 @@
 # [Wiki Home Page](https://github.com/RetroAchievements/docs/wiki)
 
-## User docs
+## General
 
 - Users Code of Conduct
   - [English version](Users-Code-of-Conduct)
@@ -23,7 +23,7 @@
 - [RALibretro](RALibretro)
 
 
-## Developer docs
+## Developers
 
 - [Intro](Developer-docs)
 - [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
@@ -57,14 +57,14 @@
 - [Introdução](Home-pt_BR)
 
 
-### Docs para Usuários
+### Geral
 
   - [Código de Conduta do Usuário](Users-Code-of-Conduct-pt_BR)
   - [FAQ - Perguntas Frequentes](FAQ-pt_BR)
   - [Como contribuir se você não é um desenvolvedor](How-to-contribute-if-you-are-not-a-developer-pt_BR)
 
 
-### Docs para Desenvolvedores
+### Desenvolvedores
 
   - [Introdução](Developer-docs-pt_BR)
   - [Primeiros Passos como um Desenvolvedor de Conquistas](Getting-Started-as-an-Achievement-Developer-pt_BR)
