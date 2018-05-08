@@ -31,6 +31,7 @@ One of the worst things you can do is create achievement spam. Puzzle games are 
 The most memorable moments in gaming history are often not related to item collection or sidequests, but to specific scenes relating to the story. 
 
 **Examples:**
+
 - First encounter with Pyramid Head in the Silent Hill series. 
 - Finding out the truth about Darth Revan in Knights of the Old Republic. 
 - Finding out what will happen in the future in Chrono Trigger. 
@@ -45,6 +46,7 @@ The thing you have to be extra-careful with here is spoilers. If you catch a pro
 Progression/Collection is a common hybrid. Not only are you collecting an item, but it also launches into a memorable (and mandatory) scene. 
 
 **Examples:**
+
 - Obtaining the Master Sword in Link to the Past, which lifts the curse in the Lost Woods. 
 - Finding the sword on the beach in Link's Awakening, which launches into the first scene where the wise owl speaks to you. 
 - Picking your starter Pokemon, which happens during a beginning scene, but is a 'rite of passage' for most gamers. 
@@ -89,6 +91,7 @@ There are often things the player can do that are confined to the rules of the g
 Often times, these types of achievements are even Easter Eggs or things the player never knew existed in their entire lives! Many players adore these types of achievements. I think it's because they learn something new about a game they grew up with, or feel like maybe they were the only ones who knew about a given secret and were excited to see it supported here. **It's important for us developers to REALLY know a game inside-and-out before creating an achievement set.**
 
 **Examples of Sidequests:**
+
 - Delivering tails to the Tail Collector in Final Fantasy IV. 
 - Finding the owner of the Insignificant Item in Earthbound. 
 - Giving the Jerky to the King in Guardia Castle. 
@@ -103,6 +106,7 @@ Sidequests are most often found in RPGs, but especially these days, sidequests a
 ### Optional Achievements
 
 **Examples of Optional Achievements:**
+
 - Optional bosses. 
 - Clearing a challenge dungeon (which is a hybrid of Sidequest). 
 - Completing Expert Mode (which is a hybrid of Progression). 
@@ -153,6 +157,7 @@ Sidequest/Optional Achievements make fantastic supplements to Progression Achiev
 Most collection-based achievements are optional, unless the items themselves are MacGuffins, which in that case they would fall squarely under Progression/Collection.
 
 **Examples:**
+
 - Finding the Mickey hats hidden in the background to obtain 1-ups in Genesis Aladdin. 
 - Finding exceptionally well-hidden items. 
 - Bestiaries. 
@@ -175,6 +180,7 @@ Next, it's time to roll up our sleeves as devs and get REALLY creative when the 
 This kind of achievements usually worths just a few points, but they are still fun
 
 **Examples of For Fun:**
+
 - Letting the clock hit 99:59 in Valkyrie Profile. 
 - Interactive backgrounds, such as poking the hanging dead body in stage 1 of Castlevania: Bloodlines. 
 - Cooking the hamster in the microwave in Maniac Mansion. 
@@ -209,6 +215,7 @@ A good achievement developer will keep their eyes peeled, their wits about them,
 Timers introduce an added pressure players may have never felt before while playing their favorite games. Few things get the heart pumping more than an imposing ticking clock. Add a timer element, and a game that was previously so easy they could beat it blindfolded could suddenly be transformed into the ultimate gaming challenge of their lives. 
 
 **Examples of Speedrun Challenges:**
+
 - Completing a game in under one hour. 
 - Clearing a specific stage in under three minutes. 
 - Undercut the timer by a certain number of seconds. 
@@ -226,6 +233,7 @@ You'll know when you're facing a pressure achievement when your palms are sweati
 ### Limitation Challenges
 
 **Examples of Limitation Challenges:**
+
 - Clear a battle or even an entire game with all characters of a specific job class. (One famous example of this is clearing the original Final Fantasy with a group of White Mages.) 
 - Beat a final boss with no equipment on. 
 - Clear a stage without ever jumping. 
@@ -251,6 +259,7 @@ The takeaway here is to BE CREATIVE! And remember to keep it FUN!
 ### Score Challenges
 
 **Examples of Score Challenges:**
+
 - Completing a game or level with the lowest possible score. 
 - Complete a minigame with a perfect score (not just topping the CPU leaderboard). 
 - Leaderboard - Complete the game with the highest score/most money/best kill count/etc. possible. 
