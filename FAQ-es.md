@@ -85,7 +85,7 @@ Ya sea:
 1. No tiene logros.
 2. Es la ROM incorrecta.
 
-Una buena práctica es verificar el tema oficial del foro del juego. Si aún no tienes una respuesta, consulta esta página aquí para más detalles: [My game is not loading achievements](My-game-is-not-loading-achievements).
+Una buena práctica es verificar el tema oficial del foro del juego. Si aún no tienes una respuesta, consulta esta página aquí para más detalles: [Mi juego no esta cargando los logros](My-game-is-not-loading-achievements-es).
 
 
 ## ¿Qué es el modo "Hardcore"?
@@ -118,7 +118,7 @@ Sí. Pero debes seguir los siguientes pasos:
 2. Obtén una prueba/evidencia de que completaste el logro ([ejemplo perfecto de evidencia proporcionado por gr1nya](https://youtu.be/uqD-GTkZbLo)). **Pruebas aceptables**:
     1. Capturas de pantalla que muestran que estas jugando en Hardcore y has completado el logro.
     2. **Un video de aquello (mucho mejor)**.
-    3. Ejemplos de logros que has obtenido que reemplazan o superar este logro, por ejemplo, obtuviste el logro de 10.000 puntos, pero no el de 5.000 puntos.
+    3. Ejemplos de logros que has obtenido que reemplazan o superan este logro, por ejemplo, obtuviste el logro de 10.000 puntos, pero no el de 5.000 puntos.
 3. Publícalo en el canal `#help-me` de nuestro [Servidor de Discord](https://discord.gg/TdfC3r7), mencionando a algún @admin u otro usuario con el rol de admin, proporcionando la siguiente información:
     1. En enlace a la página del logro
     2. En que modo estabas jugando (hardcore/softcore)
