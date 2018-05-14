@@ -11,7 +11,7 @@ Agora uma breve descrição de cada página que você verá nesta seção:
 
 1. [Começando como um desenvolvedor de conquistas](Getting-Started-as-an-Achievement-Developer-pt_BR): Está aqui para todo primeiro contato com as ferramenta de desenvolvimento de conquistas (Memory Inspector e outros Diálogos de conquistas). **SE VOCE É UM COMPLETO INICIANTE, INICIE AQUI!**
 
-2. [Recursoos de Lógica para Achievements](Achievement-Logic-Features-pt_BR): Descreve as ferramentas disponíveis para um desenvolvedor tem em ordem para melhorar a lógica por trás das conquistas como os valores desta, contador de Hits, ResetIf, PauseIf, Grupos Alt, etc.
+2. [Recursos de Lógica para Achievements](Achievement-Logic-Features-pt_BR): Descreve as ferramentas disponíveis para um desenvolvedor tem em ordem para melhorar a lógica por trás das conquistas como os valores desta, contador de Hits, ResetIf, PauseIf, Grupos Alt, etc.
 
 3. [Exemplos Reais](Real-Examples-pt_BR): mostrando exemplos reais e quebrando a lógica por trás delas. **RECURSO DE APRENDIZAGEM INCRÍVEL!**
 
