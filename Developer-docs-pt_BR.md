@@ -31,7 +31,7 @@ Agora uma breve descrição de cada página que você verá nesta seção:
 
 11. [Roteiro de Desenvolvimento do Set](Set-Development-Roadmap-pt_BR): Sugestões de passos para conduzir em ordem como criar um set arrumado
 
-12. [Design de Conquistas](Achievement-Design): Um guia de como pensar e desenvolver boa conquistas, não a parte técnica, mas a parte conceitual.
+12. [Design de Conquistas](Achievement-Design-pt_BR): Um guia de como pensar e desenvolver boa conquistas, não a parte técnica, mas a parte conceitual.
 
 13. [Guia de Bonus Set](Bonus-Sets): Um tópico avançado em criar set especiais de desafios e como lançar eles.
 
