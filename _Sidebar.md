@@ -23,7 +23,7 @@
 - [A message for Achievement Hunters and Completionists about revisions](A-message-for-Achievement-Hunters-and-Completionists-about-revisions)
 - [Contributing with the docs](Contributing-with-the-docs)
 - [RALibretro](RALibretro)
-
+- [About](About)
 
 ## Developers
 
@@ -47,8 +47,6 @@
 - [Achievement Design](Achievement-Design)
 - [Bonus Set Guide](Bonus-Sets)
 - [Achievements for ROM hacks](Achievements-for-ROM-hacks)
-
-## [About](About)
 
 
 ---
