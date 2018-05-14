@@ -15,7 +15,9 @@
 - [Useful Links](Useful-Links)
 - [RA Discord server](RA-Discord-server)
 - [RALPER Discord bot](RALPER-Discord-bot)
-- [My game is not loading achievements](My-game-is-not-loading-achievements)
+- My game is not loading achievements
+  - [English version](My-game-is-not-loading-achievements)
+  - [Spanish version](My-game-is-not-loading-achievements-es)
 - [How to contribute if you are not a developer](How-to-contribute-if-you-are-not-a-developer)
 - [Why you shouldn't use the load state feature](Why-you-shouldn't-use-the-load-state-feature)
 - [A message for Achievement Hunters and Completionists about revisions](A-message-for-Achievement-Hunters-and-Completionists-about-revisions)
