@@ -47,6 +47,7 @@
 - [Achievement Design](Achievement-Design)
 - [Bonus Set Guide](Bonus-Sets)
 - [Achievements for ROM hacks](Achievements-for-ROM-hacks)
+- [I am too lazy to read the docs](I-am-too-lazy-to-read-the-docs)
 
 
 ---
