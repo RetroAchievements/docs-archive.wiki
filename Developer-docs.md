@@ -5,6 +5,9 @@
 2. [Achievement Logic Features](Achievement-Logic-Features)
 3. [Real Examples](Real-Examples)
 4. [Achievement Templates](Achievement-Templates)
+
+Oh! So you are too lazy to read those docs, huh? Then be sure to at least read this: [I am too lazy to read the docs](I-am-too-lazy-to-read-the-docs).
+
 ---
 
 Now a brief description of each page you'll see in this section.
