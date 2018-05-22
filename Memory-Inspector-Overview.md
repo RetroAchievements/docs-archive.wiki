@@ -39,7 +39,7 @@ Any properly formed value in this area will be watched in the [watch windows](#6
 
 ### 6. Watch window
 
-Any watched variable and the variables around it will be shown in this window.
+Any watched variable and the variables around it will be shown in this window. You can see more info below, in the [Reading data in the Memory Viewer](#reading-data-in-the-memory-viewer) section.
 
 
 ### 7. Code Notes
@@ -70,6 +70,7 @@ This is helpful for things like health or consumables. Frozen values can be mani
 ## Reading data in the Memory Viewer
 
 The first, and most important thing to know, is that the data shown in the memory viewer is in [hexadecimal](https://en.wikipedia.org/wiki/Hexadecimal). Data is actually stored in binary (everything is either a 1 or 0), but the smallest working unit available to the CPU is a byte (8-bits). 8-bits can represent any value from 0 to 255, but rather than showing three characters per byte in the Memory Viewer, the data is shown in hexadecimal, which only takes two characters per byte. This has been the standard way to view raw computer data for a very long time.
+
 * One hexadecimal digit represents a value from 0-15: `0 1 2 3 4 5 6 7 8 9 a b c d e f`. 
 * To indicate a value is written in hexadecimal, the prefix `0x` is used: `10 = 10`, `0x10 = 16`
 * Two hexadecimal digits represent a value from 0-255. 
@@ -81,7 +82,7 @@ The first, and most important thing to know, is that the data shown in the memor
   * `0x3b9d00f3 = 3x16^7 + 11x16^6 + ... + 15x16 + 3 = 1000145139`
   * `0x00000100 = 1x16² = 256`
 
-#### 8/16/32-bit modes
+### 8/16/32-bit modes
 
 By default, the Memory Viewer shows data in 8-bit mode. This displays each byte of memory as a separate two-character hexadecimal value. Sixteen bytes are shown per line. The address of a byte can be determined by adding the column index (displayed above the memory) to the row index (displayed to the left of the memory). Using the image above, the cursor is at `0x002a7` (`0x00200 + 7`).
 
@@ -89,11 +90,11 @@ Before we talk about 16-bit mode and 32-bit mode, you need to understand a littl
 
 When you switch the viewer to 16-bit mode, it automatically groups every two bytes and displays them as 16-bit hexadecimal values. The `0xce` and `0x39` bytes at 0x0002c0 get displayed as `0x39ce`. The next two bytes are displayed as `0x2529` at address 0x0002c2. 
 
-_NOTE_: While 16-bit values are usually aligned to even addresses, that's not always the case, there's actually a non-displayed 16-bit value at 0x0002c1. Since the byte value at 0x0002c1 is `0x39` and the byte value at 0x0002c2 is `29`, the 16-bit value at 0x0002c1 is `0x2939`.
+**NOTE**: While 16-bit values are usually aligned to even addresses, that's not always the case, there's actually a non-displayed 16-bit value at 0x0002c1. Since the byte value at 0x0002c1 is `0x39` and the byte value at 0x0002c2 is `29`, the 16-bit value at 0x0002c1 is `0x2939`.
 
 Similarly, in 32-bit mode, the four bytes from 0x0002c0 to 0x0002c3 are displayed as a single 32-bit `0x252939ce` value at address 0x0002c0, but there are also 32-bit values at 0x0002c1, 0x0002c2, and 0x0002c3.
 
-#### Sizes smaller than 8-bit
+### Sizes smaller than 8-bit
 
 In addition to the 8-bit, 16-bit and 32-bit sizes described above, there are additional sizes that can be used when writing achievements.
 
