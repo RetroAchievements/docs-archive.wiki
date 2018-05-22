@@ -6,7 +6,7 @@
 3. [Real Examples](Real-Examples)
 4. [Achievement Templates](Achievement-Templates)
 
-Oh! So you are too lazy to read those docs, huh? Then be sure to at least read this: [I am too lazy to read the docs](I-am-too-lazy-to-read-the-docs).
+Oh! **So you are too lazy to read those docs, huh?** Then be sure to at least read this: **[I am too lazy to read the docs](I-am-too-lazy-to-read-the-docs)**.
 
 ---
 
