@@ -71,16 +71,16 @@ This is helpful for things like health or consumables. Frozen values can be mani
 
 The first, and most important thing to know, is that the data shown in the memory viewer is in [hexadecimal](https://en.wikipedia.org/wiki/Hexadecimal). Data is actually stored in binary (everything is either a 1 or 0), but the smallest working unit available to the CPU is a byte (8-bits). 8-bits can represent any value from 0 to 255, but rather than showing three characters per byte in the Memory Viewer, the data is shown in hexadecimal, which only takes two characters per byte. This has been the standard way to view raw computer data for a very long time.
 
-* One hexadecimal digit represents a value from 0-15: `0 1 2 3 4 5 6 7 8 9 a b c d e f`. 
-* To indicate a value is written in hexadecimal, the prefix `0x` is used: `10 = 10`, `0x10 = 16`
-* Two hexadecimal digits represent a value from 0-255. 
-    * The first digit is multiplied by 16 and added to the second digit: `0x39 = 3x16 + 9 = 57`, `0xa0 = 10x16 + 0 = 160`.
-* Four hexadecimal digits represent a value from 0-65535.
-    * Each additional digit is multiplied by the next power of 16.
-    * `0x63a7 = 6x16³ + 3x16² + 10x16 + 7 = 25511`
-* Eight hexadecimal digits represent a value from 0-4294967295
-    * `0x3b9d00f3 = 3x16^7 + 11x16^6 + ... + 15x16 + 3 = 1000145139`
-    * `0x00000100 = 1x16² = 256`
+- One hexadecimal digit represents a value from 0-15: `0 1 2 3 4 5 6 7 8 9 a b c d e f`. 
+- To indicate a value is written in hexadecimal, the prefix `0x` is used: `10 = 10`, `0x10 = 16`
+- Two hexadecimal digits represent a value from 0-255. 
+    - The first digit is multiplied by 16 and added to the second digit: `0x39 = 3x16 + 9 = 57`, `0xa0 = 10x16 + 0 = 160`.
+- Four hexadecimal digits represent a value from 0-65535.
+    - Each additional digit is multiplied by the next power of 16.
+    - `0x63a7 = 6x16³ + 3x16² + 10x16 + 7 = 25511`
+- Eight hexadecimal digits represent a value from 0-4294967295
+    - `0x3b9d00f3 = 3x16^7 + 11x16^6 + ... + 15x16 + 3 = 1000145139`
+    - `0x00000100 = 1x16² = 256`
 
 ### 8/16/32-bit modes
 
