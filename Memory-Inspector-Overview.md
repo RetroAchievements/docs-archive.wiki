@@ -74,13 +74,13 @@ The first, and most important thing to know, is that the data shown in the memor
 * One hexadecimal digit represents a value from 0-15: `0 1 2 3 4 5 6 7 8 9 a b c d e f`. 
 * To indicate a value is written in hexadecimal, the prefix `0x` is used: `10 = 10`, `0x10 = 16`
 * Two hexadecimal digits represent a value from 0-255. 
-  * The first digit is multiplied by 16 and added to the second digit: `0x39 = 3x16 + 9 = 57`, `0xa0 = 10x16 + 0 = 160`.
+    * The first digit is multiplied by 16 and added to the second digit: `0x39 = 3x16 + 9 = 57`, `0xa0 = 10x16 + 0 = 160`.
 * Four hexadecimal digits represent a value from 0-65535.
-  * Each additional digit is multiplied by the next power of 16.
-  * `0x63a7 = 6x16³ + 3x16² + 10x16 + 7 = 25511`
+    * Each additional digit is multiplied by the next power of 16.
+    * `0x63a7 = 6x16³ + 3x16² + 10x16 + 7 = 25511`
 * Eight hexadecimal digits represent a value from 0-4294967295
-  * `0x3b9d00f3 = 3x16^7 + 11x16^6 + ... + 15x16 + 3 = 1000145139`
-  * `0x00000100 = 1x16² = 256`
+    * `0x3b9d00f3 = 3x16^7 + 11x16^6 + ... + 15x16 + 3 = 1000145139`
+    * `0x00000100 = 1x16² = 256`
 
 ### 8/16/32-bit modes
 
