@@ -66,3 +66,40 @@ The bookmarks can be renamed by double-clicking their description. If you double
 Bookmarked addresses will show in the Memory Inspector as green. From here you can also Freeze any bookmarks.
 
 This is helpful for things like health or consumables. Frozen values can be manipulated directly from the inspector. Keep in mind, freezing occurs **1 frame after gameplay.** This means even when frozen, the value will change for atleast one frame before returning to the frozen value. These will always be displayed as yellow.
+
+## Reading data in the Memory Viewer
+
+The first, and most important thing to know, is that the data shown in the memory viewer is in [hexadecimal](https://en.wikipedia.org/wiki/Hexadecimal). Data is actually stored in binary (everything is either a 1 or 0), but the smallest working unit available to the CPU is a byte (8-bits). 8-bits can represent any value from 0 to 255, but rather than showing three characters per byte in the Memory Viewer, the data is shown in hexadecimal, which only takes two characters per byte. This has been the standard way to view raw computer data for a very long time.
+* One hexadecimal digit represents a value from 0-15: `0 1 2 3 4 5 6 7 8 9 a b c d e f`. 
+* To indicate a value is written in hexadecimal, the prefix `0x` is used: `10 = 10`, `0x10 = 16`
+* Two hexadecimal digits represent a value from 0-255. 
+  * The first digit is multiplied by 16 and added to the second digit: `0x39 = 3x16 + 9 = 57`, `0xa0 = 10x16 + 0 = 160`.
+* Four hexadecimal digits represent a value from 0-65535.
+  * Each additional digit is multiplied by the next power of 16.
+  * `0x63a7 = 6x16³ + 3x16² + 10x16 + 7 = 25511`
+* Eight hexadecimal digits represent a value from 0-4294967295
+  * `0x3b9d00f3 = 3x16^7 + 11x16^6 + ... + 15x16 + 3 = 1000145139`
+  * `0x00000100 = 1x16² = 256`
+
+#### 8/16/32-bit modes
+
+By default, the Memory Viewer shows data in 8-bit mode. This displays each byte of memory as a separate two-character hexadecimal value. Sixteen bytes are shown per line. The address of a byte can be determined by adding the column index (displayed above the memory) to the row index (displayed to the left of the memory). Using the image above, the cursor is at `0x002a7` (`0x00200 + 7`).
+
+Before we talk about 16-bit mode and 32-bit mode, you need to understand a little about [little-endianness](https://en.wikipedia.org/wiki/Endianness#Little-endian). Values larger than 255 have to be stored in multiple bytes. However, for efficiency reasons, multi-byte values are stored in reverse order. For example, the value `0x39ce` (14798) will be stored in memory with `0xce` in the first byte and `0x39` in the second byte. You can see this in the image above at 0x0002c0.
+
+When you switch the viewer to 16-bit mode, it automatically groups every two bytes and displays them as 16-bit hexadecimal values. The `0xce` and `0x39` bytes at 0x0002c0 get displayed as `0x39ce`. The next two bytes are displayed as `0x2529` at address 0x0002c2. 
+
+_NOTE_: While 16-bit values are usually aligned to even addresses, that's not always the case, there's actually a non-displayed 16-bit value at 0x0002c1. Since the byte value at 0x0002c1 is `0x39` and the byte value at 0x0002c2 is `29`, the 16-bit value at 0x0002c1 is `0x2939`.
+
+Similarly, in 32-bit mode, the four bytes from 0x0002c0 to 0x0002c3 are displayed as a single 32-bit `0x252939ce` value at address 0x0002c0, but there are also 32-bit values at 0x0002c1, 0x0002c2, and 0x0002c3.
+
+#### Sizes smaller than 8-bit
+
+In addition to the 8-bit, 16-bit and 32-bit sizes described above, there are additional sizes that can be used when writing achievements.
+
+Given that a byte is two hexadecimal characters that represents 8 binary bits:
+    `0x7a = 0111 1010`
+
+Each hexadecimal character is four bits, the first four bits (repesented by the hex character `7`) is the `Upper4` bits. A condition where "Upper4 = 7" would be true for this byte. The last four bits (represented by the hex character `a` is the `Lower4` bits. A condition where "Lower4 = 10" would be true for this byte.
+
+To take things one step farther, you can write conditions for each individual bit of a byte. When in 8-bit mode, the Viewer automatically shows the bits that go into the currently selected byte just above the viewer. Each bit is labelled. The left-most bit is `Bit7`, and the right-most bit is `Bit0`. 
