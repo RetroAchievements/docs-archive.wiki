@@ -84,3 +84,4 @@
   - [Leaderboards](Leaderboards-pt_BR)
   - [Rich Presence](Rich-Presence-pt_BR)
   - [Design de Conquistas](Achievement-Design-pt_BR)
+  - [Eu sou muito preguiçoso para ler a documentação](I-am-too-lazy-to-read-the-docs)
