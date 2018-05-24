@@ -6,10 +6,10 @@ So you want to start to develop some achievements but reading the docs is a bori
 
 - **Avoid creating achievements for just entering on a stage.** As it can be earned by a password or a stage select cheat code. Prefer to make achievements for finishing a stage, [like in this template here](Achievement-Templates#finish-level-n). Also, **do not create achievements for just starting a game or "starting a game with character X"**.
 
-- If you wanna create an achievement for getting a specific and unique item in the game, add some conditions to make sure the player got the item where it is supposed to be obtained, [like in this template here](Achievement-Templates#collect-an-item-in-a-specific-level). Otherwise the achievement will be earnable by loading a state.
+- If you wanna create an achievement for getting a specific and unique item in the game, add some conditions to make sure the player got the item where it is supposed to be obtained, [like in this template here](Achievement-Templates#collect-an-item-in-a-specific-level). Otherwise the achievement will be earnable using password or loading a saved game.
 
-- **Avoid making too many achievements about simple things that need near to no effort**, for example picking single items which are common in the game, like coins or power ups.
+- **Avoid making too many achievements about simple things that need near to no effort**. Examples of what **NOT** to do: get one coin or one mushroom on Super Mario Bros.
 
-- **Be creative with your achievements**. Those covering unique features and details of the game are the most welcome.
+- **Be creative with your achievements**. Those covering unique features and details of the game are the most welcome. The players love when that little detail of a game they love is supported on an achievement. Reading a Walkthrough on [GameFAQs](https://gamefaqs.gamespot.com/) can give some inspiration too.
 
-- Try spending the game as much of the time as possible, especially if it's your first attempt on developing achievements. It takes time to know the game more from the inside, and how the memory works there is the best source of ideas for individual achievements.
+- Try spending on the game as much of the time as possible, especially if it's your first attempt on developing achievements. It takes time to know the game more from the inside, and how the memory works there is the best source of ideas for unique achievements.
