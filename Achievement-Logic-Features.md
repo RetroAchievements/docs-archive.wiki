@@ -7,7 +7,7 @@ For more help regarding these, our [Discord server](https://discord.gg/TdfC3r7) 
 
 ## Delta Values
 
-A `Delta` value is the previous frame's value.
+A `Delta` value is the previous frame's value. **Note**: when you use `Delta` it is implicit that you are referring to an address and not a value.
 
 Examples of how it can be used:
 
