@@ -74,7 +74,7 @@ Conquistas em Progresso são garantidos ao jogador em uma jogada normal. Então,
 
 - Esses tipos de conquistas são as mais faceis de codificar e são geralmente livres de erros.
 
-### Contras
+#### Contras
 
 - Muitas Conquistas em Progresso podem saturar um jogo com 'brindes', e isto é uma Coisa Muito Ruim.
 
