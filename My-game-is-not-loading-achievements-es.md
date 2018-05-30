@@ -47,5 +47,6 @@ El usuario [caricatur](http://retroachievements.org/User/caricatur) hizo un gran
 - [Gameboy](http://retroachievements.org/viewtopic.php?t=6422)
 - [Gameboy Color](http://retroachievements.org/viewtopic.php?t=6424)
 - [Gameboy Advance](http://retroachievements.org/viewtopic.php?t=6435)
+- [NES](http://retroachievements.org/viewtopic.php?t=6606)
 - [SNES](http://retroachievements.org/viewtopic.php?t=6442)
 - [Nintendo 64](http://retroachievements.org/viewtopic.php?t=6416)
