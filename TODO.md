@@ -12,7 +12,9 @@ Feel free to add anything you think that worths to be on the docs.
 
 - [ ] Real Example for not awarding a cheevo when playing with 2p on Fighting Games. Probably from a Street Fighter set, or even the Double Dragon (NES) set.
 
-- [ ] Real Example for cheat protection. Probably from Zero Wing set.
+- [ ] Real Example for cheat protection. Probably from Zero Wing set or Magic Sword.
+
+- [ ] Real Example for Alt Groups. Probably The Punisher (Mega Drive).
 
 - [ ] Real Example for "Conditional ResetIf" cheevo. Probably from the Little Mermaid bonus set (by Thoreau).
 
