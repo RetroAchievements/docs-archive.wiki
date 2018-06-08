@@ -6,7 +6,7 @@ Welcome to the [RetroAchievements documentation project](http://docs.retroachiev
 
 If you're looking for docs about creating achievements, check our [Developer docs](Developer-docs) section.
 
-We encourage all community members to join our [Discord chat server](https://discord.gg/TdfC3r7), we use this for most communication.
+We encourage all community members to join our [Discord chat server](https://discord.gg/dq2E4hE), we use this for most communication.
 
 The complete list of pages is on the sidebar, but here's a brief description of some of them:
 
