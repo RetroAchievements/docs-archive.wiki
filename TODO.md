@@ -2,6 +2,8 @@
 
 - [ ] the gif on the "[this achievement didn't trigger](FAQ/#this-achievement-didnt-trigger-or-triggered-at-a-wrong-time)" FAQ entry should enforce a good report, and don't say "THIS ACHIEVEMENT SUCKS!!!". We need a new gif.
 
+- [ ] "[this achievement didn't trigger](FAQ/#this-achievement-didnt-trigger-or-triggered-at-a-wrong-time)" FAQ entry again: it needs to mention that link to the open tickets ([screenshot](https://user-images.githubusercontent.com/8508804/41185826-e909ff8c-6b62-11e8-8160-005b24e0b4af.png)) and encourage users to check the open tickets and maybe adding comments in the existent ones if they are having similar issues.
+
 - [ ] the [My-game-is-not-loading-achievements](My-game-is-not-loading-achievements) page needs to mention the new link to the page where users can see all hashes linked to a game.
 
 
