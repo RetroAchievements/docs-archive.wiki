@@ -1,6 +1,16 @@
-Feel free to add anything you think that worths to be on the docs.
+## Info that needs to be updated
+
+- [ ] the gif on the "[this achievement didn't trigger](FAQ/#this-achievement-didnt-trigger-or-triggered-at-a-wrong-time)" FAQ entry should enforce a good report, and don't say "THIS ACHIEVEMENT SUCKS!!!". We need a new gif.
+
+- [ ] the [My-game-is-not-loading-achievements](My-game-is-not-loading-achievements) page needs to mention the new link to the page where users can see all hashes linked to a game.
+
+
+
+## Improvements for RADocs
 
 - [x] create a page explaining the Memory Inspector, similar to what Scott did in the past [with this forum post](http://retroachievements.org/viewtopic.php?t=96). Don't forget to add the features added recently by GameDragon.
+
+- [ ] a doc with an overview about the ticketmanager.
 
 - [ ] add more entries in the [Free Games](Free-Games) list.
 
