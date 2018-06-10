@@ -30,6 +30,6 @@ Los Admins que no sigan o impongan el Código de Conducta en buena fe pueden enf
 
 ## Reportando 
 
-Instancias de abuso, acoso, trampa o de otro modo comportamientos inaceptables deberán ser reportados contactando al equipo de Admins de RetroAchievements en el [Servidor de Discord](https://discord.gg/TdfC3r7) enviando un mensaje directo a uno de los Admins activos (usuarios con nombres en rojo). También puedes contactar a todos los Admins activos enviando un Mensaje Privado al [usuario RAdmin en el sitio oficial](http://retroachievements.org/user/RAdmin). 
+Instancias de abuso, acoso, trampa o de otro modo comportamientos inaceptables deberán ser reportados contactando al equipo de Admins de RetroAchievements en el [Servidor de Discord](https://discord.gg/dq2E4hE) enviando un mensaje directo a uno de los Admins activos (usuarios con nombres en rojo). También puedes contactar a todos los Admins activos enviando un Mensaje Privado al [usuario RAdmin en el sitio oficial](http://retroachievements.org/user/RAdmin). 
 
 Las quejas serán evaluadas, investigadas y respondidas cuando la circunstancia lo amerite.
