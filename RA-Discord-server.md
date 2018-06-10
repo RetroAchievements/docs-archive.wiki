@@ -1,4 +1,4 @@
-Brief description of the purpose of the most important channels at [RetroAchievements Discord server](https://discordapp.com/invite/TdfC3r7).
+Brief description of the purpose of the most important channels at [RetroAchievements Discord server](https://discord.gg/dq2E4hE).
 
 **Note**: Some channels won't be visible to every user.
 
