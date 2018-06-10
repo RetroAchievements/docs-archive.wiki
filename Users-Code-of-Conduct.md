@@ -44,7 +44,7 @@ or permanent repercussions as determined by other members of the project's leade
 ## Reporting
 
 Instances of abusive, harassing, cheating or otherwise unacceptable behavior may be reported by
-contacting the RetroAchievements admins team at [Discord Server](https://discord.gg/TdfC3r7)
+contacting the RetroAchievements admins team at [Discord Server](https://discord.gg/dq2E4hE)
 and sending a Direct Message to an active admin (Users with red names). You can also contact all
 active admins by sending a Private Message to the [RAdmin user in the official website](http://retroachievements.org/user/RAdmin).
 
