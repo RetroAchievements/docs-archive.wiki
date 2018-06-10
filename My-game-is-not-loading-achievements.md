@@ -41,11 +41,9 @@ There are *two* ways of checking what checksums/hashes are linked to the website
     ![forum](https://i.imgur.com/5yQTEv3.png)
     ![forum 2](https://user-images.githubusercontent.com/22257325/41203650-10e3cc2a-6cd2-11e8-8749-3f98f72332b1.png)
 
-    Probably the first post of the official game's forum thread has a list of valid ROMs for the respective game and also the checksum of the ROMs. 
+    The first post of the official game's forum thread usually has a list of valid ROMs for the respective game and also the checksum of the ROMs. 
 
-    Also check some of the last posts in the game forum page and the game page wall comments for clues on which ROM you'll need. If the correct ROM name and checksum are not listed yet, then you'll need to ask for it (**please, do NOT ask for links to download the ROM**, only the filename and the checksum). You can request it in the game's forum page or ask for help in [Discord](https://discord.gg/dq2E4hE) or on the site chat on the front page.
-
-You can also contribute to the community by getting support for your ROM, if it's compatible. Post the checksum of your existing ROM in the forum of that game and also the exact name you have for it and a developer will review it with you to see if it is compatible.
+   If the your ROMs name and checksum aren't listed yet, then you'll need to ask for it (**please, do NOT ask for links to download the ROM**, only the filename and the checksum). You can request it in the game's forum page or ask for help in [Discord](https://discord.gg/dq2E4hE) or on the site chat on the front page.Once you make a request, a developer will review it and make sure it works. Then they will add the hash to the 'compatible hashes page.' 
 
 ![checksum](https://i.imgur.com/cAKqUHE.png)  
 
