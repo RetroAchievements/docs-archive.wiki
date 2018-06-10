@@ -119,7 +119,7 @@ Sí. Pero debes seguir los siguientes pasos:
     1. Capturas de pantalla que muestran que estas jugando en Hardcore y has completado el logro.
     2. **Un video de aquello (mucho mejor)**.
     3. Ejemplos de logros que has obtenido que reemplazan o superan este logro, por ejemplo, obtuviste el logro de 10.000 puntos, pero no el de 5.000 puntos.
-3. Publícalo en el canal `#help-me` de nuestro [Servidor de Discord](https://discord.gg/TdfC3r7), mencionando a algún @admin u otro usuario con el rol de admin, proporcionando la siguiente información:
+3. Publícalo en el canal `#help-me` de nuestro [Servidor de Discord](https://discord.gg/dq2E4hE), mencionando a algún @admin u otro usuario con el rol de admin, proporcionando la siguiente información:
     1. En enlace a la página del logro
     2. En que modo estabas jugando (hardcore/softcore)
     3. El enlace a la evidencia (captura de pantalla, video, etc.)
@@ -129,7 +129,7 @@ Sí. Pero debes seguir los siguientes pasos:
 
 **¡Es bueno escuchar eso!** El mejor lugar para empezar es aqui: [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer). Una vez que estés familiarizado con el Memory Inspector y otros diálogos relacionados con los logros, puedes ir al resto de los [Developer Docs](Developer-docs).
 
-Por favor, no dudes en preguntar si necesitas ayuda, ¡no luches! Lo más importante es asegurarte de que estás disfrutando lo que sea que estés haciendo. Si no te estás divirtiendo, no lo hagas. Pero si te sientes frustrado y quieres persistir, simplemente deja caer un mensaje en los [foros](http://retroachievements.org/forum.php?c=7) o en el [Servidor de Discord](https://discord.gg/TdfC3r7) y alguien se comunicará contigo en breve.
+Por favor, no dudes en preguntar si necesitas ayuda, ¡no luches! Lo más importante es asegurarte de que estás disfrutando lo que sea que estés haciendo. Si no te estás divirtiendo, no lo hagas. Pero si te sientes frustrado y quieres persistir, simplemente deja caer un mensaje en los [foros](http://retroachievements.org/forum.php?c=7) o en el [Servidor de Discord](https://discord.gg/dq2E4hE) y alguien se comunicará contigo en breve.
 
 ## ¿Que son los Puntos Blancos (White points)?
 
