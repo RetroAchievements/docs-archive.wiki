@@ -30,11 +30,13 @@ There are *two* ways of checking what checksums/hashes are linked to a game:
 
 1. **Check the Linked Hashes page associated with the game.** Example for [Super Mario Bros.](http://retroachievements.org/linkedhashes.php?g=1446)
 
-    ![list of linked hashes](https://user-images.githubusercontent.com/22257325/41203649-10c9f0de-6cd2-11e8-9b14-be519c48c3c2.PNG)
+You can access this page by clicking the "Hashes linked to this game" button in the "More Info" section on the game page.
 
-    This page can be accessed by clicking the "Hashes linked to this game" button in the More Info section on the game page.
+![list of linked hashes](https://user-images.githubusercontent.com/22257325/41203649-10c9f0de-6cd2-11e8-9b14-be519c48c3c2.PNG)
 
-    ![link to linked hashes page](https://user-images.githubusercontent.com/22257325/41203651-10faa472-6cd2-11e8-97f2-933c23fb013d.png)
+It takes you to a page like this:
+
+![link to linked hashes page](https://user-images.githubusercontent.com/22257325/41203651-10faa472-6cd2-11e8-97f2-933c23fb013d.png)
 
 2. **Check the top post of the official game's forum thread**. The link for it can be found at the bottom of the achievement list on game pages OR in the More Info section. Example for [Super Mario Bros.](http://retroachievements.org/viewtopic.php?t=282&c=2233):
 
