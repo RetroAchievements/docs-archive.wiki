@@ -1,3 +1,5 @@
+**Note**: [see here some instructions about how to contribute with the docs](Contributing-with-the-docs)
+
 ## Info that needs to be updated
 
 - [ ] update the discord invite link on several doc pages. **New link: `https://discord.gg/dq2E4hE`** (old link: `https://discord.gg/TdfC3r7`)
