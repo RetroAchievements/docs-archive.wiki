@@ -11,7 +11,7 @@ To report a broken cheevo go to RetroAchievements -> Report Broken Achievements,
 
 See this example:
 
-![how to report](https://media.giphy.com/media/xUA7aZDdbSvB0hctpe/giphy.gif).
+![how to report](https://media.giphy.com/media/26S8shwuc0qaHoGp7Q/giphy.gif).
 
 Add details of the state of your game, when it triggered/didn't trigger, what game mode, where you were when it happened/didn't happen, if you had reset the game recently, anything else you think may be relevant to the achievement. This is necessary for our system so the devs know where there is a problem.
 
