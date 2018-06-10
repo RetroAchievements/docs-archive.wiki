@@ -2,14 +2,14 @@
 
 ## Info that needs to be updated
 
-- [X] Update the discord invite link on several doc pages. **New link: `https://discord.gg/dq2E4hE`** (old link: `https://discord.gg/TdfC3r7`)
+- [X] Update the discord invite link on several doc pages. **New link: `https://discord.gg/dq2E4hE`** (old link: `https://discord.gg/TdfC3r7`) (Fixed by Lilbud)
 
 - [X] the gif on the "[this achievement didn't trigger](FAQ/#this-achievement-didnt-trigger-or-triggered-at-a-wrong-time)" FAQ entry should enforce a good report, and don't say "THIS ACHIEVEMENT SUCKS!!!". We need a new gif. (New gif added by Lilbud)
 
 
-- [ ] "[this achievement didn't trigger](FAQ/#this-achievement-didnt-trigger-or-triggered-at-a-wrong-time)" FAQ entry again: it needs to mention that link to the open tickets ([screenshot](https://user-images.githubusercontent.com/8508804/41185826-e909ff8c-6b62-11e8-8160-005b24e0b4af.png)) and encourage users to check the open tickets and maybe adding comments in the existent ones if they are having similar issues.
+- [X] "[this achievement didn't trigger](FAQ/#this-achievement-didnt-trigger-or-triggered-at-a-wrong-time)" FAQ entry again: it needs to mention that link to the open tickets ([screenshot](https://user-images.githubusercontent.com/8508804/41185826-e909ff8c-6b62-11e8-8160-005b24e0b4af.png)) and encourage users to check the open tickets and maybe adding comments in the existent ones if they are having similar issues. (Added by Lilbud)
 
-- [X] the [My-game-is-not-loading-achievements](My-game-is-not-loading-achievements) page needs to mention the new link to the page where users can see all hashes linked to a game.
+- [X] the [My-game-is-not-loading-achievements](My-game-is-not-loading-achievements) page needs to mention the new link to the page where users can see all hashes linked to a game. (Added by Colon-D and Lilbud)
 
 
 
