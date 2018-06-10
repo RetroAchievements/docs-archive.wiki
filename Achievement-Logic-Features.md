@@ -2,7 +2,7 @@ There are several tools and options available to a developer. Knowing how to pro
 
 ![achievement_editor](https://user-images.githubusercontent.com/8508804/33130013-0eb07d96-cf79-11e7-8f73-6d737dfe5e16.png)
 
-For more help regarding these, our [Discord server](https://discord.gg/TdfC3r7) is always open for assistance.
+For more help regarding these, our [Discord server](https://discord.gg/dq2E4hE) is always open for assistance.
 
 
 ## Delta Values
