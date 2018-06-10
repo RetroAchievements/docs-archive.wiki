@@ -47,12 +47,11 @@ There are *two* ways of checking what checksums/hashes are linked to the website
 
 Once you make a request, a developer will review it and make sure it works. Then they will add the hash to the 'compatible hashes page.' 
 
+How to find the checksum of your ROM.
+
 ![checksum](https://i.imgur.com/cAKqUHE.png)  
 
-How to find the checksum of your ROM.
- 
 For more details about checksum and hashes, read here: http://datacrystal.romhacking.net/wiki/Hashes
-
 
 ## Comprehensive lists of most of the games in RetroAchievements database
 
