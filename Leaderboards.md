@@ -127,7 +127,7 @@ Remember that 'Format' field that can be either **Score**, **Time (Frames)**, **
 
 ## Further help
 
-There are unfortunately *MANY* ways to get this process wrong, so if you are having any trouble feel free to ask for help in our [Discord server](https://discord.gg/TdfC3r7).
+There are unfortunately *MANY* ways to get this process wrong, so if you are having any trouble feel free to ask for help in our [Discord server](https://discord.gg/dq2E4hE).
 
 If you want to practice, it's highly recommended to create your own leaderboard and attempting something on a new game, rather than using an existing leaderboard.
 
