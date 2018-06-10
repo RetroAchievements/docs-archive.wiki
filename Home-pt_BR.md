@@ -9,7 +9,7 @@ Bem-vindo ao [Projeto de documentação do Retroachievements](https://retroachie
 
 Recém chegados, por favor iniciem com o [FAQ](FAQ-pt_BR).
 
-Nós encorajamos todos os membros da comunidade a se juntar ao nosso [Servidor do Discord](https://discord.gg/TdfC3r7), nós usamos isto para maior comunicação.
+Nós encorajamos todos os membros da comunidade a se juntar ao nosso [Servidor do Discord](https://discord.gg/dq2E4hE), nós usamos isto para maior comunicação.
 
 Você pode aprender como criar suas próprias conquistas lendo nossos [Documentos para Desenvolvedores](Developer-docs-pt_BR).
 
