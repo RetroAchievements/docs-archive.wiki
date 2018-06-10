@@ -2,7 +2,7 @@
 
 ## Info that needs to be updated
 
-- [ ] update the discord invite link on several doc pages. **New link: `https://discord.gg/dq2E4hE`** (old link: `https://discord.gg/TdfC3r7`)
+- [X] update the discord invite link on several doc pages. **New link: `https://discord.gg/dq2E4hE`** (old link: `https://discord.gg/TdfC3r7`)
 
 - [ ] the gif on the "[this achievement didn't trigger](FAQ/#this-achievement-didnt-trigger-or-triggered-at-a-wrong-time)" FAQ entry should enforce a good report, and don't say "THIS ACHIEVEMENT SUCKS!!!". We need a new gif.
 
