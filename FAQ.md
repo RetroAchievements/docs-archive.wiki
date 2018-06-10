@@ -119,8 +119,9 @@ There's also a way to report broken cheevos directly via website. On every achie
 Add details of the state of your game, when it triggered/didn't trigger, what game mode, where you were when it happened/didn't happen, if you had reset the game recently, anything else you think may be relevant to the achievement. This is necessary for our system so the devs know where there is a problem.
 
 ## Am I the only one with a issue?
-Short Answer: No
-Long Answer: If an achievement doesn't pop for you, there is a very good chance it doesn't work for other people. Before submitting a new ticket, check the game page and look for where it says 'The achievement has 'X' open tickets'
+**Short Answer:** No
+
+**Long Answer:** If an achievement doesn't pop for you, there is a very good chance it doesn't work for other people. Before submitting a new ticket, check the game page and look for where it says 'The achievement has 'X' open tickets'
 
 ![open-tickets-picture](https://user-images.githubusercontent.com/9311410/41203540-8f55d26e-6ca6-11e8-8683-a16e98394c18.png)
 
