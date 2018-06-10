@@ -87,7 +87,7 @@ Esta é uma função contruida para **apenas emuladores oficiais** (não no Retr
 
 Veja este exemplo:
 
-![Como reportar](https://media.giphy.com/media/xUA7aZDdbSvB0hctpe/giphy.gif).
+![Como reportar](https://media.giphy.com/media/5R2Pn8983YVpcmGWgk/giphy.gif).
 
 Além disso, aqui está um video detalhado explicando como usar isto: [https://www.youtube.com/watch?v=TTHbm700Y-Y](https://www.youtube.com/watch?v=TTHbm700Y-Y) `Vídeo em inglês`
 
