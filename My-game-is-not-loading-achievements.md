@@ -26,7 +26,7 @@ If your ROM has the same checksum/hash as those linked to the website, then it i
 
 **Note**: a "checksum" or "hash" is a number used to confirm if two copies of a file are identical. On RA we use it to assure the player is using the same ROM as the achievement developer.
 
-There are *two* ways of checking what checksums/hashes are linked to the website.
+There are *two* ways of checking what checksums/hashes are linked to a game:
 
 1. **Check the Linked Hashes page associated with the game.** Example for [Super Mario Bros.](http://retroachievements.org/linkedhashes.php?g=1446)
 
