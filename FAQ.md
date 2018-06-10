@@ -125,7 +125,7 @@ Add details of the state of your game, when it triggered/didn't trigger, what ga
 
 ![open-tickets-picture](https://user-images.githubusercontent.com/9311410/41203540-8f55d26e-6ca6-11e8-8683-a16e98394c18.png)
 
-If the game has tickets, click on the 'open tickets' link. There will be a list to show any reports of broken cheevos. You can comment on these to say you have a problem with this cheevo too. It will cut down on the amount of tickets for the same cheevo.
+If the game has tickets, click on the 'open tickets' link. There will be a list to show any reports of broken cheevos. You can comment on these to say you have a problem with this cheevo too. It will cut down on the amount of tickets for the same achievement.
 
 ### I completed a hard cheevo but it didn't trigger, can it be manually awarded to me?
 
