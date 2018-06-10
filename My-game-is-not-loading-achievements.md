@@ -28,7 +28,9 @@ If your ROM has the same checksum/hash as those linked to the website, then it i
 
 There are *two* ways of checking what checksums/hashes are linked to a game:
 
-1. **Check the Linked Hashes page associated with the game.** Example for [Super Mario Bros.](http://retroachievements.org/linkedhashes.php?g=1446)
+### Check the Linked Hashes page associated with the game
+
+Example for [Super Mario Bros.](http://retroachievements.org/linkedhashes.php?g=1446)
 
     You can access this page by clicking the "Hashes linked to this game" button in the "More Info" section on the game page.
 
@@ -40,7 +42,9 @@ There are *two* ways of checking what checksums/hashes are linked to a game:
 
 
 
-2. **Check the top post of the official game's forum thread**. The link for it can be found at the bottom of the achievement list on game pages OR in the More Info section. Example for [Super Mario Bros.](http://retroachievements.org/viewtopic.php?t=282&c=2233):
+### Check the top post of the official game's forum thread
+
+The link for it can be found at the bottom of the achievement list on game pages OR in the More Info section. Example for [Super Mario Bros.](http://retroachievements.org/viewtopic.php?t=282&c=2233):
 
     ![forum](https://i.imgur.com/5yQTEv3.png)
 
