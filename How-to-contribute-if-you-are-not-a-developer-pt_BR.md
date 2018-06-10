@@ -39,4 +39,4 @@ Você pode ver mais informações sobre a [Página de Criação de Icones](Badge
 
 ## Participe em eventos da comunidade
 
-Como a "Conquista da Semana" (Achievement of the Week), Ranking da semana (Leaderboard of the Week) ou outros eventos que acontecem no [nosso servidor do Discord](https://discord.gg/TdfC3r7).
+Como a "Conquista da Semana" (Achievement of the Week), Ranking da semana (Leaderboard of the Week) ou outros eventos que acontecem no [nosso servidor do Discord](https://discord.gg/dq2E4hE).
