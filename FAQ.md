@@ -129,7 +129,7 @@ Yes. But you need to follow the following steps:
     1. Screenshots that show that one is playing in hardcore and have completed the achievement.
     2. **Video of such (even better)**.
     3. Examples of achievements you've earned that supersede this achievement, e.g. You got the achievment for 10k points but the one for 5k points didn't trigger.
-3. Post in the `#help-me` channel of our [Discord server](https://discord.gg/TdfC3r7) tagging @admin or an user with admin role, providing the following info:
+3. Post in the `#help-me` channel of our [Discord server](https://discord.gg/dq2E4hE) tagging @admin or an user with admin role, providing the following info:
     1. The link to the achievement page
     2. What mode you were playing (hardcore/softcore)
     3. The link to your proof (screenshot, video, whatever)
@@ -139,7 +139,7 @@ Yes. But you need to follow the following steps:
 
 **Good to hear!** The best place to start is here: [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer). Once you're familiar with the Memory Inspector and the other Achievements related dialogs, you can go to other [Developer Docs](Developer-docs).
 
-Please don't hesitate to ask if you need help, don't struggle! The most important thing is to make sure you're enjoying whatever it is you're doing. If you're not having fun, don't do it. But if you get frustrated and want to persist, just drop a message on the [forums](http://retroachievements.org/forum.php?c=7) or in [Discord server](https://discord.gg/TdfC3r7) and someone will get back to you shortly.
+Please don't hesitate to ask if you need help, don't struggle! The most important thing is to make sure you're enjoying whatever it is you're doing. If you're not having fun, don't do it. But if you get frustrated and want to persist, just drop a message on the [forums](http://retroachievements.org/forum.php?c=7) or in [Discord server](https://discord.gg/dq2E4hE) and someone will get back to you shortly.
 
 
 ## What are the White points?
