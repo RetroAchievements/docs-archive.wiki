@@ -14,7 +14,7 @@ Para reportar uma conquista quebrada, vá em RetroAchievements -> Report Broken 
 
 Veja este exemplo:
 
-![Como reportar](https://media.giphy.com/media/xUA7aZDdbSvB0hctpe/giphy.gif).
+![Como reportar](https://media.giphy.com/media/5R2Pn8983YVpcmGWgk/giphy.gif).
 
 Detalhes adicionais do estado do seu jogo, quando ativa/não ativa, que modo de jogo, onde você está quando aconteceu/não aconteceu, se você teve que resetar o jogo recentemente, qualquer outra coisa que você acha que pode ser relevante para a conquista. Isso é necessário para o nosso sistema, para que os desenvolvedores saibam onde está o problema.
 
