@@ -28,7 +28,7 @@ Probably the first post of the official game's forum thread has a list of valid 
 
 **Note**: "checksum" is a number used to confirm if two copies of a file are identical. On RA we use it to assure the player is using the same ROM as the achievement developer.
 
-Also check some of the last posts in the game forum page and the game page wall comments for clues on which ROM you'll need. If the correct ROM name and checksum are not listed yet, then you'll need to ask for it (**please, do NOT ask for links to download the ROM**, only the filename and the checksum). You can request it in the game's forum page or ask for help in [Discord](https://discord.gg/TdfC3r7) or on the site chat on the front page.
+Also check some of the last posts in the game forum page and the game page wall comments for clues on which ROM you'll need. If the correct ROM name and checksum are not listed yet, then you'll need to ask for it (**please, do NOT ask for links to download the ROM**, only the filename and the checksum). You can request it in the game's forum page or ask for help in [Discord](https://discord.gg/dq2E4hE) or on the site chat on the front page.
 
 You can also contribute to the community by getting support for your ROM, if it's compatible. Post the checksum of your existing ROM in the forum of that game and also the exact name you have for it and a developer will review it with you to see if it is compatible.
 
