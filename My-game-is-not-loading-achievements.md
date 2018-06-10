@@ -47,7 +47,7 @@ There are *two* ways of checking what checksums/hashes are linked to the website
 
 Once you make a request, a developer will review it and make sure it works. Then they will add the hash to the 'compatible hashes page.' 
 
-How to find the checksum of your ROM.
+How to find the checksum of your ROM:
 
 ![checksum](https://i.imgur.com/cAKqUHE.png)  
 
