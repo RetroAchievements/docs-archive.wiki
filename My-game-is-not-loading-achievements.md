@@ -32,13 +32,13 @@ There are *two* ways of checking what checksums/hashes are linked to a game:
 
 Example for [Super Mario Bros.](http://retroachievements.org/linkedhashes.php?g=1446)
 
-    You can access this page by clicking the "Hashes linked to this game" button in the "More Info" section on the game page.
+You can access this page by clicking the "Hashes linked to this game" button in the "More Info" section on the game page.
 
-    ![link to linked hashes page](https://user-images.githubusercontent.com/22257325/41203651-10faa472-6cd2-11e8-97f2-933c23fb013d.png)
+![link to linked hashes page](https://user-images.githubusercontent.com/22257325/41203651-10faa472-6cd2-11e8-97f2-933c23fb013d.png)
 
-    It takes you to a page like this:
+It takes you to a page like this:
 
-   ![list of linked hashes](https://user-images.githubusercontent.com/22257325/41203649-10c9f0de-6cd2-11e8-9b14-be519c48c3c2.PNG)
+![list of linked hashes](https://user-images.githubusercontent.com/22257325/41203649-10c9f0de-6cd2-11e8-9b14-be519c48c3c2.PNG)
 
 
 
@@ -46,17 +46,19 @@ Example for [Super Mario Bros.](http://retroachievements.org/linkedhashes.php?g=
 
 The link for it can be found at the bottom of the achievement list on game pages OR in the More Info section. Example for [Super Mario Bros.](http://retroachievements.org/viewtopic.php?t=282&c=2233):
 
-    ![forum](https://i.imgur.com/5yQTEv3.png)
+![forum](https://i.imgur.com/5yQTEv3.png)
 
-    ![forum 2](https://user-images.githubusercontent.com/22257325/41203650-10e3cc2a-6cd2-11e8-8749-3f98f72332b1.png)
+![forum 2](https://user-images.githubusercontent.com/22257325/41203650-10e3cc2a-6cd2-11e8-8749-3f98f72332b1.png)
 
-    The first post of the official game's forum thread usually has a list of valid ROMs for the respective game and also the checksum of the ROMs. 
+The first post of the official game's forum thread usually has a list of valid ROMs for the respective game and also the checksum of the ROMs. 
 
-   If your ROMs name and checksum aren't listed yet, then you'll need to ask for it (**please, do NOT ask for links to download the ROM**, only the filename and the checksum). You can request it in the game's forum page or ask for help in [Discord](https://discord.gg/dq2E4hE) or on the site chat on the front page.
+If your ROMs name and checksum aren't listed yet, then you'll need to ask for it (**please, do NOT ask for links to download the ROM**, only the filename and the checksum). You can request it in the game's forum page or ask for help in [Discord](https://discord.gg/dq2E4hE) or on the site chat on the front page.
 
-    Once you make a request, a developer will review it and make sure it works. Then they will add the hash to the 'compatible hashes page.' 
+Once you make a request, a developer will review it and make sure it works. Then they will add the hash to the 'compatible hashes page.' 
 
 ## How to find the checksum of your ROM:
+
+In the menubar `RetroAchievements` > `Get ROM Checksum`
 
 ![checksum](https://i.imgur.com/cAKqUHE.png)  
 
