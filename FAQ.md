@@ -110,7 +110,7 @@ There's a feature built-in to the **official emulators only** (not on RetroArch)
 
 See this example:
 
-![how to report](https://media.giphy.com/media/26S8shwuc0qaHoGp7Q/giphy.gif).
+![how to report](https://media.giphy.com/media/5R2Pn8983YVpcmGWgk/giphy.gif).
 
 There's also a way to report broken cheevos directly via website. On every achievement's page you see a link saying `Report an issue for this achievement`, like in the image below:
 
