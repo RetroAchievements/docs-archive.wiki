@@ -28,7 +28,7 @@ Probablemente el primer post del hilo oficial del juego en el foro tenga una lis
 
 **Nota**: el "checksum" es un número usado para confirmar si dos copias de un archivo son idénticas. En RA, lo usamos para asegurar que el jugador esté usando la misma ROM que el desarrollador de los logros.
 
-También verifica los últimos posts del hilo oficial del juego en el foro y los comentarios en la página del juego en busca de pistas sobre qué ROM necesitas. Si el nombre correcto de la ROM y el "checksum" aún no se encuentran en la lista, deberás solicitarlo (**por favor, NO PIDAS ENLACES PARA DESCARGAR EL ROM**, solo el nombre del archivo y el "checksum"). Puedes solicitarlo en la página del juego en el foro, o pedir ayuda en [Discord](https://discord.gg/TdfC3r7) o en el chat del sitio en la página principal.
+También verifica los últimos posts del hilo oficial del juego en el foro y los comentarios en la página del juego en busca de pistas sobre qué ROM necesitas. Si el nombre correcto de la ROM y el "checksum" aún no se encuentran en la lista, deberás solicitarlo (**por favor, NO PIDAS ENLACES PARA DESCARGAR EL ROM**, solo el nombre del archivo y el "checksum"). Puedes solicitarlo en la página del juego en el foro, o pedir ayuda en [Discord](https://discord.gg/dq2E4hE) o en el chat del sitio en la página principal.
 
 También puedes contribuir a la comunidad obteniendo soporte para tu ROM, si es que es compatible. Publica el "checksum" de tu ROM existente en el foro de ese juego y también el nombre exacto que tienes para el ROM, y un desarrollador lo revisará contigo para ver si es compatible.
 
