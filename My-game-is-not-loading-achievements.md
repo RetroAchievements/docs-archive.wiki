@@ -43,7 +43,9 @@ There are *two* ways of checking what checksums/hashes are linked to the website
 
     The first post of the official game's forum thread usually has a list of valid ROMs for the respective game and also the checksum of the ROMs. 
 
-   If the your ROMs name and checksum aren't listed yet, then you'll need to ask for it (**please, do NOT ask for links to download the ROM**, only the filename and the checksum). You can request it in the game's forum page or ask for help in [Discord](https://discord.gg/dq2E4hE) or on the site chat on the front page.Once you make a request, a developer will review it and make sure it works. Then they will add the hash to the 'compatible hashes page.' 
+   If the your ROMs name and checksum aren't listed yet, then you'll need to ask for it (**please, do NOT ask for links to download the ROM**, only the filename and the checksum). You can request it in the game's forum page or ask for help in [Discord](https://discord.gg/dq2E4hE) or on the site chat on the front page.
+
+Once you make a request, a developer will review it and make sure it works. Then they will add the hash to the 'compatible hashes page.' 
 
 ![checksum](https://i.imgur.com/cAKqUHE.png)  
 
