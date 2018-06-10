@@ -93,7 +93,7 @@ Além disso, aqui está um video detalhado explicando como usar isto: [https://w
 
 Adicionando detalhes do seu estado do jogo quando ativou/não ativou, qual o modo de jogo, onde você estava quando aconteceu/não aconteceu, se você teve que resetar o jogo recentemente, tudo que você acha que pode ser relevante para a conquista. Isto é necessário para o nosso sistema, então os desenvolvedores sabem onde está o problema.
 
-Se você tiver evidências de conclusão, você pode tambem contatar um administrador e a conquista pode ser premiada manualmente para você. Faça provas e poste em `#help-me` no [Discord](https://discord.gg/TdfC3r7) com a tag @admin. ou envie um PM (Mensagem Pessoal) para um usuário com o nivel de administrador.
+Se você tiver evidências de conclusão, você pode tambem contatar um administrador e a conquista pode ser premiada manualmente para você. Faça provas e poste em `#help-me` no [Discord](https://discord.gg/dq2E4hE) com a tag @admin. ou envie um PM (Mensagem Pessoal) para um usuário com o nivel de administrador.
 
 **Provas Qualificadas** Capturas de Tela que mostra que está jogando no hardcore e que completou a conquista. **Tal como vídeo (melhor ainda)**. Exemplos de conquistas que você ganhou que substituem esta conquista, ex. Você conseguiu a conquista por 10 mil pontos mas de 5 mil pontos não ativou.
 
@@ -104,7 +104,7 @@ Aqui está um [exemplo perfeito de prova fornecido pelo gr1nya](https://youtu.be
 
 **Que bom!!** O melhor lugar para se iniciar é aqui [Começando como um desenvolvedor de conquistas](Getting-Started-as-an-Achievement-Developer-pt_BR). Uma vez que você se familiarizar com o Memory Inspector e outros diálogos relacionados a conquistas, você pode ir em outros [Documentos para Desenvolvedores](Developer-docs-pt_BR)
 
-Por favor, não hesite em perguntar se você precisa de ajuda, não debata-se! A coisa mais importante é ter certeza que está aproveitando qualquer coisa que você esteja fazendo, Se você não está se divertindo, não faça. Mas se você estiver frustrado e quer persistir, apenas mande uma mensagem nos [foruns](http://retroachievements.org/forum.php?c=7) ou no [Servidor do Discord](https://discord.gg/TdfC3r7) e alguem irá lhe responder rapidamente.
+Por favor, não hesite em perguntar se você precisa de ajuda, não debata-se! A coisa mais importante é ter certeza que está aproveitando qualquer coisa que você esteja fazendo, Se você não está se divertindo, não faça. Mas se você estiver frustrado e quer persistir, apenas mande uma mensagem nos [foruns](http://retroachievements.org/forum.php?c=7) ou no [Servidor do Discord](https://discord.gg/dq2E4hE) e alguem irá lhe responder rapidamente.
 
 
 ## O que são os Pontos Brancos?
