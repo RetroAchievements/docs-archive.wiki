@@ -118,14 +118,15 @@ There's also a way to report broken cheevos directly via website. On every achie
 
 Add details of the state of your game, when it triggered/didn't trigger, what game mode, where you were when it happened/didn't happen, if you had reset the game recently, anything else you think may be relevant to the achievement. This is necessary for our system so the devs know where there is a problem.
 
-## Am I the only one with an issue?
-**Short Answer:** No
 
-**Long Answer:** If an achievement doesn't pop for you, there is a very good chance it doesn't work for other people. Before submitting a new ticket, check the game page and look for where it says 'The achievement has 'X' open tickets'
+### Am I the only one with an issue?
+
+If an achievement doesn't pop for you, there is a very good chance it doesn't work for other people. You can check in the achievement's page and look for where it says 'The achievement has 'X' open tickets':
 
 ![open-tickets-picture](https://user-images.githubusercontent.com/9311410/41203540-8f55d26e-6ca6-11e8-8683-a16e98394c18.png)
 
-If the game has tickets, click on the 'open tickets' link. There will be a list to show any reports of broken achievements. You can comment on these to say you have a problem with this achievement too. It will cut down on the amount of tickets for the same achievement.
+If the game has tickets, click on the 'open tickets' link. There will be a list to show any reports of broken achievements. You can comment on these to say you have a problem with this achievement too.
+
 
 ### I completed a hard cheevo but it didn't trigger, can it be manually awarded to me?
 
