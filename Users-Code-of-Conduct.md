@@ -23,6 +23,7 @@ Examples of unacceptable behavior by participants include:
 * Attempting to intentionally disrupt the stability of the community: Inciting witch-hunts,  
   bandwagoning, or "site drama", where such arguments and disagreements should be handled
   in private.
+* Advertising products, services, or other Discord servers is prohibited. These messages will be removed, and in rare occasions, may result in the offender getting muted or banned from the Discord server and/or Retroachievement.org.
 * Excessive trolling, insulting/derogatory comments, and personal or political attacks.
 * The use of sexualized imagery and unwelcome sexual attention or advances.
 * Public or private harassment.
