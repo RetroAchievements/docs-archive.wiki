@@ -18,7 +18,7 @@ Empty sets, sets without existing achievements or another developer declaring wo
 2. Keep a loose, updated list of your planned achievements in the forum. (Not strict)
 
 ### Work-in-progress
-Limit your Work-in-progress to a maximum of 3 sets. You can plan as many sets as you'd like, but a work-in-progress set is locked down for you to work on it. Declaring Work-in-progress is first come first serve. If you're no longer working on a set please remove your Work-in-progress.
+Limit your Work-in-progress to a maximum of three sets. You can plan as many sets as you'd like, but a work-in-progress set is locked down for you to work on it without others getting in your way. Declaring work-in-progress is first come first serve. If you're no longer working on a set please remove your Work-in-progress status. Helping another with a set does not count as one of your three.
 
 If a set is Work-in-progress, you alone will decide it's direction. This trust given to you as a developer. It's up to your judgement if you will accept the help or feedback from other developers and players. Afterwards if the community doesn't like your work, changes can be made to it through the revision process. In rare cases, admin may demote junk or troll sets.
 
