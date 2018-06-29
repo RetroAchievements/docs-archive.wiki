@@ -13,16 +13,18 @@ use channel #help-me and #ask-a-dev any time you have questions.
 
 ## Working on Empty Sets
 
-Empty sets, sets without existing achievements or another developer declaring work-in-progress, can be worked on by any developer. If you plan to work on one:
+Empty sets, sets without existing achievements or another developer declaring Work-In-Progress, can be worked on by any developer. If you plan to work on one:
 1. Post notice in the forum and on the game page.
 2. Keep a loose, updated list of your planned achievements in the forum. (Not strict)
 
-### Work-in-progress
-Limit your Work-in-progress to a maximum of three sets. You can plan as many sets as you'd like, but a work-in-progress set is locked down for you to work on it without others getting in your way. Declaring work-in-progress is first come first serve. If you're no longer working on a set please remove your Work-in-progress status. Helping another with a set does not count as one of your three.
+### Work-In-progress
+Work in progress means you are actively working on a set and are notifying the community achievements are coming. A Work-In-Progress set is locked down for you to work on it and determine its future.
 
-If a set is Work-in-progress, you alone will decide it's direction. This trust given to you as a developer. It's up to your judgement if you will accept the help or feedback from other developers and players. Afterwards if the community doesn't like your work, changes can be made to it through the revision process. In rare cases, admin may demote junk or troll sets.
+Limit your Work-In-Progress to a maximum of three sets. Declaring work-In-Progress is first come first serve. If you're no longer working on a set please remove your Work-In-Progress status. Helping another with a set does not count as one of your three.
 
-If a Work-in-progress game appears abandoned (has been not worked on for ~2 months or more) and you'd like to work on it attempt contact the developer and work it out with them before you begin. If they are unresponsive within a few days, feel free to proceed. Send a PM to RAdmin if you have any issues.
+If a set is Work-In-Progress, you alone will decide it's direction. This trust given to you as a developer. It's up to your judgement if you will accept the help or feedback from other developers and players. Afterwards if the community doesn't like your work, changes can be made to it through the revision process. In rare cases, admin may demote junk or troll sets.
+
+If a Work-In-Progress game appears abandoned (has been not worked on for ~2 months or more) and you'd like to work on it attempt contact the developer and work it out with them before you begin. If they are unresponsive within a few days, feel free to proceed. Send a PM to RAdmin if you have any issues.
 
 ### Rich Presence
 
