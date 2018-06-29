@@ -17,12 +17,12 @@ Empty sets, sets without existing achievements or another developer declaring wo
 1. Post notice in the forum and on the game page.
 2. Keep a loose, updated list of your planned achievements in the forum. (Not strict)
 
-### Work-in-progress (WIP)
-Limit your WIP to a maximum of 3 sets. Declaring WIP is first come first serve. If you're no longer working on a set please remove your WIP.
+### Work-in-progress
+Limit your Work-in-progress to a maximum of 3 sets. Declaring Work-in-progress is first come first serve. If you're no longer working on a set please remove your Work-in-progress.
 
-If a set is WIP, you alone will decide it's direction. This trust given to you as a developer. It's up to your judgement if you will accept the help or feedback from other developers and players. Afterwards if the community doesn't like your work, changes can be made to it through the revision process. In rare cases, admin may demote junk or troll sets.
+If a set is Work-in-progress, you alone will decide it's direction. This trust given to you as a developer. It's up to your judgement if you will accept the help or feedback from other developers and players. Afterwards if the community doesn't like your work, changes can be made to it through the revision process. In rare cases, admin may demote junk or troll sets.
 
-If a WIP game appears abandoned (has been not worked on for ~2 months or more) and you'd like to work on it attempt contact the developer and work it out with them before you begin. If they are unresponsive within a few days, feel free to proceed. Send a PM to RAdmin if you have any issues.
+If a Work-in-progress game appears abandoned (has been not worked on for ~2 months or more) and you'd like to work on it attempt contact the developer and work it out with them before you begin. If they are unresponsive within a few days, feel free to proceed. Send a PM to RAdmin if you have any issues.
 
 ### Rich Presence
 
