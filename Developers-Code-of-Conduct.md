@@ -14,11 +14,11 @@ use channel #help-me and #ask-a-dev any time you have questions.
 ## Working on Empty Sets
 
 Empty sets, sets without existing achievements or another developer declaring Work-In-Progress, can be worked on by any developer. If you plan to work on one:
-1. Post notice in the forum and on the game page.
+1. Post a Work-In-Progress notice in the forum and on the game page.
 2. Keep a loose, updated list of your planned achievements in the forum. (Not strict)
 
 ### Work-In-progress
-Work in progress means you are actively working on a set and are notifying the community achievements are coming. A Work-In-Progress set is locked down for you to work on it and determine its future.
+Work-In-Progress means you are actively working on a set and are notifying the community achievements are coming. A Work-In-Progress set is locked down for you to work on it and determine its future.
 
 Limit your Work-In-Progress to a maximum of three sets. Declaring work-In-Progress is first come first serve. If you're no longer working on a set please remove your Work-In-Progress status. Helping another with a set does not count as one of your three.
 
