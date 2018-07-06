@@ -19,7 +19,7 @@ Examples of unacceptable behavior by participants include:
 * Cheating: All cheats are disallowed unless it's specified in the achievement's
   description or comments in the achievement's page. Even in-game cheats, those that
   already exists on the original console, are considered cheating if not specified.
-  Accounts that are proven to be cheating will be set to ["Untracked"](Site-Change-Log#22-december-2017).
+  Accounts that are proven to be cheating will be set to "Untracked".
 * Attempting to intentionally disrupt the stability of the community: Inciting witch-hunts,  
   bandwagoning, or "site drama", where such arguments and disagreements should be handled
   in private.
@@ -30,7 +30,7 @@ Examples of unacceptable behavior by participants include:
 * Publishing others' private information, such as a physical or electronic address,
   without explicit permission.
 
-These behaviors may result in the offender getting muted or banned from the Discord server and/or Retroachievement.org
+These behaviors may result in the offender getting muted or banned from the Discord server and/or RetroAchievements.org
 
 ## Admins Responsibilities
 
