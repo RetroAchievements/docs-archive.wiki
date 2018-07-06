@@ -2,9 +2,9 @@
 
 Set Difficulty: 2/10  
 Approximate time to Master: 2-3 Hours  
-Minimum Number of playthroughs Needed: 1  
-Number of missable Achievements: Potentially one _(See Walkthrough)_  
-Does difficulty affect Achievements?: N/A
+Minimum Number of Playthroughs Needed: 1  
+Number of Missable Achievements: Potentially one _(See Walkthrough)_  
+Does Difficulty Affect Achievements?: N/A
 
 ## 2) Introduction
 
