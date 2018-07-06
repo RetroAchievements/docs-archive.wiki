@@ -251,7 +251,7 @@ You need to be careful here, if you are discovered, there will be a battle. So m
 
 =-----------------------------------------------------------=
 
-![](http://i.retroachievements.org/Badge/39289.png) [Happily Ever After] (http://retroachievements.org/Achievement/38356)  
+![](http://i.retroachievements.org/Badge/39289.png) [Happily Ever After](http://retroachievements.org/Achievement/38356)  
 _Get married (Complete the game)._
 
 **{Story related}**
