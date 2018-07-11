@@ -3,7 +3,15 @@ In this page you can find games that are **completely and legally free download 
 
 ## Atari 2600
 
+[AtariAge](http://atariage.com/) has plenty of Atari homebrew on their website that you can either purchase physical cartridges of or (most of the time) download from their forums for free with a quick google search.
+
+Some examples of AtariAge Atari 2600 homebrew:
+
+- [Flappy](http://atariage.com/forums/topic/222161-flappy-my-1st-released-game/) - by Michael Haas
+- [Halo 2600](http://atariage.com/forums/topic/166916-halo-for-the-2600-released-at-cge-download-the-game-here/) - by Ed Fries
+- [Princess Rescue](http://atariage.com/forums/topic/215058-princess-rescue-binaries-released/) - by Chris Spry (Due to complications with Nintendo, you can no longer purchase physical copies of this one)
 - [Wall Jump Ninja](http://atariage.com/forums/topic/232200-ninja-wall-jump-game-wip/page-6#entry3154689) - by Walaber
+- [Zippy the Porcupine](http://atariage.com/forums/topic/269247-zippy-the-porcupine-binary-released/) - by Chris Spry
 
 
 
@@ -31,8 +39,6 @@ In this page you can find games that are **completely and legally free download 
 - [NES Virus Cleaner](https://www.romhacking.net/homebrew/32/)
 - [Project Blue](http://nesdevcompo.nintendoage.com/contest17/)
 - [Zooming Secretary](https://shiru.untergrund.net/files/nes/zooming_secretary.zip) - by [Shiru](https://shiru.untergrund.net/software.shtml)
-
-
 
 
 
