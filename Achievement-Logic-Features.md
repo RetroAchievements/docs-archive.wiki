@@ -60,19 +60,33 @@ The `PauseIf` is usually used to prevent hit counts from going up during a speci
 
 ### `Add Source`
 
-Adds the value of the source in the field labeled *Memory* to the next achievement condition. The comparison, right-hand value fields, and hits fields are ignored for a condition marked with `Add Source`. The total value will be used for the next comparison. 
+When a condition has the `Add Source` flag, the value on that memory address is added to the value of the address on the condition right below, and the comparison is made on the condition below the one with the `Add Source` flag. It may sound a bit confusing, but the example below will clarify how this works:
 
-![Add Source Example](https://i.imgur.com/7rMkSNt.png)
+![Add Source Example](https://user-images.githubusercontent.com/8508804/42702176-169aaf44-869f-11e8-979c-487a040e0145.png)
 
-In this example, the values in memory addresses $8010, $8011, and $8020 are added together and compared to the memory in $8020. The resulting check is `5 + 3 + 20 > 20`, or `28 > 20`, which is true.
+In this example the value in `0x8010` will be added to the value in `0x8020` and the comparison is if this sum is greater than zero. All the comparison fields on the condition with the `Add Source` flag are ignored.
+
+If the value in `0x8010` is `1` and the value in `0x8020` is `2`, the comparison will be `1 + 2 > 0`, or `3 > 0`.
+
+Trying to summarize the explanation in an image:
+
+![Add Source Explained](https://user-images.githubusercontent.com/8508804/42702180-1712bca0-869f-11e8-9949-11021fa891bb.png)
+
+**Note**: you can use the `Add Source` flag to sum more addresses, like in the example below:
+
+![addsource1](https://user-images.githubusercontent.com/8508804/42702178-16c6d97a-869f-11e8-9c0d-84ef42ec4867.png)
+
 
 ### `Sub Source`
 
-Works similarly to `Add Source`, but will instead subtract the source value from the additive buffer. 
+Works similarly to `Add Source`, but the `Sub Source` flag makes the value in the memory address have a negative value.
 
-**Note**: `Sub Source` does not subtract the next condition from the current total. The final line (without `Add Source` or `Sub Source`) is still added to the additive buffer for the final comparison. 
+**Note 1**: `Sub Source` is **NOT** a subtraction flag. It just makes the value be negative.
 
-Using the `Add Source` example, if the second item were changed to a `Sub Source`, the result would be `5 - 3 + 20`, resulting in `22`. If both were changed to `Sub Source`, the result would be `- 5 - 3 + 20`, resulting in `12`.
+**Note 2**: The final line (without `Add Source` or `Sub Source`) is still **added** for the final comparison. 
+
+Using the [`Add Source` example](#add-source), if we replaced the flag with the `Sub Source` and the value in `0x8010` was `1` and the value in `0x8020` was `2`, the comparison would be `-1 + 2 > 0`, or `1 > 0`.
+
 
 ### `Add Hits`
 
@@ -88,7 +102,7 @@ The `Add Hits` condition does not have to be true for the achievement to trigger
 
 `ResetIf` and `PauseIf` can be applied to a condition following any number of `Add Hits`, `Add Source`, or `Sub Source` conditions. 
 
-Going back to the example above, if `ResetIf` were applied to condition 3, the achievement would reset because `5 + 3 + 20 > 20`.
+Going back to the [`Add Source` example](#add-source) above, if `ResetIf` were applied to condition 2, the achievement would reset because `1 + 2 > 0`.
 
 ## Alt Groups
 
