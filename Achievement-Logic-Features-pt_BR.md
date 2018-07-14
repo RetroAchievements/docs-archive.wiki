@@ -53,25 +53,64 @@ Isso irá zerar a contagem de hits para todas condições em que você definiu u
 
 Você pode ver como isso funciona no [Real Examples](Real-Examples-pt_BR)
 
-### N64 Special Flags
 
-Ao desenvolver para o  **N64**, existem "operações de flags aritméticas" ("arithmetic flag operations") adicionais que podem ser usadas. Esses flags são atualmente exclusivos do N64. Por favor, note que qualquer condição com flags aritméticos sempre é considerada verdadeira, independentemente dos valores de comparação.
 
-#### `Add Source`
 
-Adicionará o valor da fonte no campo denominado `Memory` à próxima condição de realização. O valor total será usado na próxima condição de conquista.
 
-#### `Sub Source`
+### `Add Source`
 
-Funciona de forma semelhante ao Add Source, mas subtrai o valor de origem.
+Quando uma condição tem a flag `Add Source` o valor daquele endereço de memória é adicionado ao valor do endereço na condição logo abaixo, e a comparação é feita na condição abaixo daquela com o `Add Source`. Isso pode soar um pouco confuso, mas o exemplo a seguir vai esclarecer como funciona:
 
-#### `Add Hits`
+![Add Source Example](https://user-images.githubusercontent.com/8508804/42702176-169aaf44-869f-11e8-979c-487a040e0145.png)
 
-Adicionará a contagem de hits atual à próxima condição. O valor de sucesso total será usado na próxima condição de achievement.
+Neste exemplo o valor em `0x8010` será adicionado ao valor em `0x8020` e a comparação é se esta soma é maior ou igual a zero.
 
-![](https://camo.githubusercontent.com/61485b9cecac30508fd3f3a788dbee448667ff1a/68747470733a2f2f692e696d6775722e636f6d2f37724d6b534e742e706e67)
+Se o valor em `0x8010` é `1` e o valor em `0x8020` é `2`, a comparação será `1 + 2 > 0`, ou `3 > 0`.
 
-Neste exemplo, as condições # 1 e # 2 terão seus valores (`5` e `3`, respectivamente) adicionados até atingirem a condição # 3. Nesse ponto, o valor contido no campo `Memory` será `5 + 3 + 20`, e o valor novo será `28`. A condição # 3 será verdadeira e será lida como: `28> 20`
+**Nota**: todos os campos de comparação na condição com a flag `Add Source` são ignorados.
+
+Tentando resumir esta explicação com uma imagem:
+
+![Add Source Explained](https://user-images.githubusercontent.com/8508804/42702180-1712bca0-869f-11e8-9949-11021fa891bb.png)
+
+**Nota**: você pode usar `Add Source` para somar mais endereços, como no exempo abaixo:
+
+![addsource1](https://user-images.githubusercontent.com/8508804/42702178-16c6d97a-869f-11e8-9c0d-84ef42ec4867.png)
+
+
+### `Sub Source`
+
+Funciona muito semelhante ao `Add Source`, porém o `Sub Source` faz o valor naquele endereço de memória ser negativo.
+
+**Nota 1**: `Sub Source` **NÃO** é um flag de subtração. Ele apenas torna o valor negativo.
+ 
+**Nota 2**: A linha final (sem `Add Source` ou `Sub Source`) ainda é **adicionada** para a comparação final.
+
+Usando aquele [exemplo de uso de `Add Source` example](#add-source), se nós o substituíssemos por `Sub Source` e com os mesmos valores (`valor(0x8010) = 1` e `valor(0x8020) = 2`), a comparação seria `-1 + 2 > 0`, or `1 > 0`.
+
+
+### `Add Hits`
+
+Adiciona o hitcount da condição atual à próxima condição. O hitcount total será usado quando 
+
+Adds the hit count for the current condition to the next achievement condition. The total hit count will be used when determining if the target hit count for the next non-`Add Hits` condition is met. If the next non-`Add Hits` condition does not have a hit target, the `Add Hits` condition has no effect on the achievement.
+
+All fields are supported on an `Add Hits` condition. If the condition is met, the hit count for the condition is incremented (and will stop incrementing if a target hit count is specified). 
+
+The `Add Hits` condition does not have to be true for the achievement to trigger. The next non-`Add Hits` condition does, which is affected by the `Add Hits` condition.
+
+#### Combining Special Flags
+
+*Coming in 0.73*
+
+`ResetIf` and `PauseIf` can be applied to a condition following any number of `Add Hits`, `Add Source`, or `Sub Source` conditions. 
+
+Going back to the [`Add Source` example](#add-source) above, if `ResetIf` were applied to condition 2, the achievement would reset because `1 + 2 > 0`.
+
+
+
+
+
 
 ## Groups
 
