@@ -64,9 +64,11 @@ When a condition has the `Add Source` flag, the value on that memory address is 
 
 ![Add Source Example](https://user-images.githubusercontent.com/8508804/42702176-169aaf44-869f-11e8-979c-487a040e0145.png)
 
-In this example the value in `0x8010` will be added to the value in `0x8020` and the comparison is if this sum is greater than zero. All the comparison fields on the condition with the `Add Source` flag are ignored.
+In this example the value in `0x8010` will be added to the value in `0x8020` and the comparison is if this sum is greater than zero.
 
 If the value in `0x8010` is `1` and the value in `0x8020` is `2`, the comparison will be `1 + 2 > 0`, or `3 > 0`.
+
+**Note**:  All the comparison fields on the condition with the `Add Source` flag are ignored.
 
 Trying to summarize the explanation in an image:
 
@@ -85,7 +87,7 @@ Works similarly to `Add Source`, but the `Sub Source` flag makes the value in th
 
 **Note 2**: The final line (without `Add Source` or `Sub Source`) is still **added** for the final comparison. 
 
-Using the [`Add Source` example](#add-source), if we replaced the flag with the `Sub Source` and the value in `0x8010` was `1` and the value in `0x8020` was `2`, the comparison would be `-1 + 2 > 0`, or `1 > 0`.
+Using that [`Add Source` usecase example](#add-source), if we replaced it with the `Sub Source` and with the same values (`value(0x8010) = 1` and `value(0x8020) = 2`), the comparison would be `-1 + 2 > 0`, or `1 > 0`.
 
 
 ### `Add Hits`
