@@ -54,9 +54,6 @@ Isso irá zerar a contagem de hits para todas condições em que você definiu u
 Você pode ver como isso funciona no [Real Examples](Real-Examples-pt_BR)
 
 
-
-
-
 ### `Add Source`
 
 Quando uma condição tem a flag `Add Source` o valor daquele endereço de memória é adicionado ao valor do endereço na condição logo abaixo, e a comparação é feita na condição abaixo daquela com o `Add Source`. Isso pode soar um pouco confuso, mas o exemplo a seguir vai esclarecer como funciona:
@@ -91,25 +88,13 @@ Usando aquele [exemplo de uso de `Add Source` example](#add-source), se nós o s
 
 ### `Add Hits`
 
-Adiciona o hitcount da condição atual à próxima condição. O hitcount total será usado quando 
+Também funciona de maneira de similar ao `Add Source`, porém relacionado aos hitcounts.
 
-Adds the hit count for the current condition to the next achievement condition. The total hit count will be used when determining if the target hit count for the next non-`Add Hits` condition is met. If the next non-`Add Hits` condition does not have a hit target, the `Add Hits` condition has no effect on the achievement.
+O `Add Hits` adiciona o hitcount da condição atual à próxima condição. O hitcount total a ser checado será aquele definido na condição logo após a última condição com `Add Hits`. Se a condição logo após o último `Add Hits` não tiver um hitcount definido, todas as condições com `Add Hits` serão ignoradas.
 
-All fields are supported on an `Add Hits` condition. If the condition is met, the hit count for the condition is incremented (and will stop incrementing if a target hit count is specified). 
+Diferentemente do `Add Source`, todos os campos são usados numa condição `Add Hits`, inclusive os campos de comparação. Se uma condição é verdadeira, o hitcount para esta condição é incrementada (e parará de incrementar se assim que o número de hitcount definido for atingido).
 
-The `Add Hits` condition does not have to be true for the achievement to trigger. The next non-`Add Hits` condition does, which is affected by the `Add Hits` condition.
-
-#### Combining Special Flags
-
-*Coming in 0.73*
-
-`ResetIf` and `PauseIf` can be applied to a condition following any number of `Add Hits`, `Add Source`, or `Sub Source` conditions. 
-
-Going back to the [`Add Source` example](#add-source) above, if `ResetIf` were applied to condition 2, the achievement would reset because `1 + 2 > 0`.
-
-
-
-
+As condições com `Add Hits` não precisam ser verdadeiras para a conquista disparar. Porém primeira condição após o último `Add Hits`, sim, precisa ser verdadeira.
 
 
 ## Groups
@@ -123,3 +108,4 @@ Uma coisa extremamente importante a notar: para uma conquista desbloquear, deve 
 `Mem 0x0001 = Mem 0x0001`
 
 Como o grupo Core agora é sempre verdadeiro, agora você pode se concentrar em diferenciar os grupos Alt.
+
