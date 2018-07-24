@@ -36,7 +36,7 @@ Here is a list of the systems supported currently:
 - Gameboy
 - Gameboy Color
 - Gameboy Advance
-- PC Engine (TurboGrafx-16/TurboGrafx-CD). **NOTE**: you need to put the BIOS file (system card) in the "system" folder to run games on CD.
+- PC Engine (TurboGrafx-16/TurboGrafx-CD). **NOTE**: you need to put the BIOS file (system card) in the RALibretro "system" folder to run games on CD.
 - Atari Lynx
 - **Game Gear** - new
 - **Neo Geo Pocket** - new
