@@ -18,11 +18,10 @@ Empty sets, sets without existing achievements or another developer declaring Wo
 2. Keep a loose, updated list of your planned achievements in the forum. (Not strict)
 
 ### Work-In-progress
+
 Work-In-Progress means you are actively working on a set and are notifying the community achievements are coming. A Work-In-Progress set is locked down for you to work on it and determine its future.
 
 Limit your Work-In-Progress to a maximum of three sets. Declaring work-In-Progress is first come first serve. If you're no longer working on a set please remove your Work-In-Progress status. Helping another with a set does not count as one of your three.
-
-If a set is Work-In-Progress, you alone will decide it's direction. This trust given to you as a developer. It's up to your judgement if you will accept the help or feedback from other developers and players. Afterwards if the community doesn't like your work, changes can be made to it through the revision process. In rare cases, admin may demote junk or troll sets.
 
 If a Work-In-Progress game appears abandoned (has been not worked on for ~2 months or more) and you'd like to work on it attempt contact the developer and work it out with them before you begin. If they are unresponsive within a few days, feel free to proceed. Send a PM to RAdmin if you have any issues.
 
