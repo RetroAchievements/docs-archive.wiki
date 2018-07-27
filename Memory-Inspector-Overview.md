@@ -1,4 +1,4 @@
-Here is a short overview of the **Memory Inspector** and its features. This tool can be found on “RetroAachievements” tab on any emulator integrated with RA.
+Here is a short overview of the **Memory Inspector** and its features. This tool can be found on "RetroAachievements" tab on any emulator integrated with RA.
 
 ## Memory Inspector Dialog
 
