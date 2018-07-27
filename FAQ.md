@@ -82,7 +82,7 @@ Unfortunately sometimes the welcome email has been known to go missing. If this 
 
 ## Where can I find ROMs?
 
-Not here. Unfortunately it is illegal to host or distribute copyright ROMs.
+Not here. It is illegal to host or distribute copyrighted ROMs. However we have a page about [Free Games](Free-Games) where you can find some really cool homebrews.
 
 
 ## Why is my game not loading up achievement?
