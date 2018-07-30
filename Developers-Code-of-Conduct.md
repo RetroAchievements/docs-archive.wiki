@@ -6,7 +6,7 @@ The purpose of this document is to inform developers of their rights and respons
 
 1. Start by learning about [creating achievements](Getting-Started-as-an-Achievement-Developer).
    - Optional but Recommended: Ask an admin to be made a Jr. Dev in the Discord server.
-use channel #help-me and #ask-a-dev any time you have questions.
+Use channel #help-me and #devs any time you have questions.
 
 2. Make some achievements in local (at least 10), promote them to unofficial.
 3. Contact an admin and ask them to review your work. They will use their judgement to approve or deny developer status and tell you what you'll need to do if you're not ready.
