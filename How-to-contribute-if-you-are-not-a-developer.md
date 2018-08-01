@@ -45,6 +45,13 @@ If you like to play with graphics you can create some art for the achievements b
 You can see more info about it on the [Badge and Icon Creation page](Badge-and-Icon-Creation).
 
 
+## Help with the documentation
+
+If you have a github account and know the basics of Markdown, you can help with the documentation. Fixing typos, grammar or inaccurate information.
+
+Take a look at this page to know the details: [Contributing with the docs](Contributing-with-the-docs)
+
+
 ## Participate in community events
 
 Such as Achievement of the Week, Leaderboard of the Week or other events that happens on [our discord server](https://discord.gg/dq2E4hE).
