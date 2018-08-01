@@ -13,8 +13,6 @@
 - [Downloads](Downloads)
 - [Free Games](Free-Games)
 - [Useful Links](Useful-Links)
-- [RA Discord server](RA-Discord-server)
-- [RALPER Discord bot](RALPER-Discord-bot)
 - My game is not loading achievements
   - [English version](My-game-is-not-loading-achievements)
   - [Spanish version](My-game-is-not-loading-achievements-es)
