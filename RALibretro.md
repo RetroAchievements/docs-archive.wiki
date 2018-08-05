@@ -27,6 +27,8 @@ Just download RALibretro from the [Downloads page](Downloads) and unzip it.
 
 ## Supported Systems
 
+**NOTE**: some systems may require system (BIOS) files in the `System` directory in order to load games correctly.
+
 Here is a list of the systems supported currently:
 
 - SNES
@@ -36,13 +38,13 @@ Here is a list of the systems supported currently:
 - Gameboy
 - Gameboy Color
 - Gameboy Advance
-- PC Engine (TurboGrafx-16/TurboGrafx-CD). **NOTE**: you need to put the BIOS file (system card) in the RALibretro "system" folder to run games on CD.
+- PC Engine (TurboGrafx-16/TurboGrafx-CD)
 - Atari Lynx
 - **Game Gear** - new
 - **Neo Geo Pocket** - new
 - **Atari 2600** - new
 - **Virtual Boy** - new
-- **Neo Geo** (Arcade) - new. **NOTE**: you need to put the  `neogeo.zip` BIOS file on the same directory as the ROMs.
+- **Neo Geo** (Arcade) - new. **NOTE**: you need to put the `neogeo.zip` BIOS file on the same directory as the ROMs.
 - **Capcom Play System 1, 2 and 3** (Arcade) - new
 
 **Nintendo 64 is currently unsupported.**
