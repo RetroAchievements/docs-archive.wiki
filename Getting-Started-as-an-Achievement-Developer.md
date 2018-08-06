@@ -73,7 +73,7 @@ OK so the memory location for the number of rings is stored at `0xfe20` - note t
 
 Go to the **RetroAchievements** in the menu, choose **Achievement Sets** and you'll see this dialog:
 
-![achievement_sets](https://i.imgur.com/KungAaI.png)
+![achievement_sets](https://user-images.githubusercontent.com/8508804/43732267-8be35738-9987-11e8-9203-c5cae1221562.png)
 
 Here we group all the achievements we know about into three sets:
 
