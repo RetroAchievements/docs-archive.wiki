@@ -23,7 +23,15 @@ The Search Function shows every Game Page that exists on the Site, it can be Gam
 
 > You need **Developer Status** to see if a Game Page has Code Notes.
 
-### 3. Currently in development
+### 3. Last Played Games
+
+![Last 5 games played](https://i.imgur.com/aRWvIcK.png)
+
+Start the Game in a RetroAchievement supported Emulator while being logged in with your RA Account. A link to the Game Page should be displayed in your RA Profile under '**Last 5 games played**'.
+
+> The MD5 of the Game needs to be in the RA Database or the link to the Game Page won't be displayed in your Profile.
+
+### 4. Currently in development
 
 It is highly recommended to find out which Achievement Set is currently in development (Work in progress) before you start working on it due to avoiding conflicts between multiple Devs working on the same Game at the same time without knowing about it.
 
@@ -34,7 +42,7 @@ You can do this by:
 
 > Some Devs leave Code Notes to help other Devs without creating Achievements for this Game.
 
-### 4. Contact a Dev
+### 5. Contact a Dev
 
 ![Private Message](https://i.imgur.com/C3pQIFE.png)
 
@@ -42,7 +50,7 @@ If you have found a Dev who is already working on a Set for a Game you are inter
 
 We encourage to work on a Achievements together and not by competing with each other, nobody owns a Achievement Set and Revision Updates can always happen based on the current condition of a Set and the Community Votes.
 
-### 5. Progression of Achievement development
+### 6. Progression of Achievement development
 
 If you want to know more about the progression of Achievement development then the following Sources can help you.
 
@@ -50,7 +58,7 @@ If you want to know more about the progression of Achievement development then t
 
 [What games you want achievements?](http://retroachievements.org/viewtopic.php?t=3519) is a popular Request Topic in the Forums, if you still don't know what Game you want to work with then this can be a good source for you.
 
-### 6. Tips before creating Achievements
+### 7. Tips before creating Achievements
 
 * If you found a Game you are interested in and it doesn't have any Achievements yet but there are some Code Notes then its recommended (due to respect to other Devs) to get in contact with the Dev who left the Code Notes and ask him if he is working on Achievements for this Game.
 * Some Devs are leaving Code Notes to help other Devs without working on Achievements.
@@ -61,6 +69,6 @@ If you want to know more about the progression of Achievement development then t
 * It is not recommended to work on a Revision Update as a User or New Dev and not every Revision Update will be approved, the Community will decide it via Voting.
 * If you have already Devevloper Status then you can ask for creating a Revision Update in our Discord Channel in #Revision-Voting.
 
-### 7. Important information before creating Achievements
+### 8. Important information before creating Achievements
 
 [Developers Code of Conduct](https://github.com/RetroAchievements/docs/wiki/Developers-Code-of-Conduct)
