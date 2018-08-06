@@ -25,7 +25,7 @@ The Search Function shows every Game Page that exists on the Site, it can be Gam
 
 ### 3. Currently in development
 
-It is highly recommended to find out what Achievement Set is currently in development (Work in progress) before you start working on it due to avoiding conflicts between multiple Devs working on the same Game at the same time without knowing about it.
+It is highly recommended to find out which Achievement Set is currently in development (Work in progress) before you start working on it due to avoiding conflicts between multiple Devs working on the same Game at the same time without knowing about it.
 
 You can do this by:
 * Checking the 'Comments' on each Game Page
