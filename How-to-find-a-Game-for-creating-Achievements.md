@@ -27,7 +27,7 @@ The Search Function shows every Game Page that exists on the Site, it can be Gam
 
 ![Last 5 games played](https://i.imgur.com/aRWvIcK.png)
 
-Start the Game in a RetroAchievement supported Emulator while being logged in with your RA Account. A link to the Game Page should be displayed in your RA Profile under '**Last 5 games played**'.
+Start the Game in a RetroAchievements supported Emulator while being logged in with your RA Account. A link to the Game Page should be displayed in your RA Profile under '**Last 5 games played**'.
 
 > The MD5 of the Game needs to be in the RA Database or the link to the Game Page won't be displayed in your Profile.
 
