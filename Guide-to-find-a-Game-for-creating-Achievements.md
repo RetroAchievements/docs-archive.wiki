@@ -1,4 +1,4 @@
-In this Guide you will learn how to find a Game you can create Achievements for include all the information you need to know before you can start working on creating Achievements.
+In this Guide you will learn how to find a game you can create achievements for, including all the information you need to know before start working.
 
 ### 1. List of Supported Games
 
