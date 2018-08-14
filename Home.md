@@ -16,8 +16,6 @@ The complete list of pages is on the sidebar, but here's a brief description of 
 
 - [Free Games](Free-Games): games that are completely and legally free download and play on your emulators.
 
-- [RA Discord server](RA-Discord-server): a list of the most important channels on our discord server and their purpose.
-
 - [My game is not loading achievements](My-game-is-not-loading-achievements): what you have to do when your game isn't loading achievements.
 
 - [Why you shouldn't use the load state feature](Why-you-shouldn't-use-the-load-state-feature): why you should expect to have issues if you use save/load state while playing.
