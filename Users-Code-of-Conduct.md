@@ -32,23 +32,23 @@ Examples of unacceptable behavior by participants include:
 
 These behaviors may result in the offender getting muted or banned from the Discord server and/or RetroAchievements.org
 
-## Admins Responsibilities
+## Admins/Mods Responsibilities
 
-Admins have the right and responsibility to remove, edit, or reject comments,
+Admins/Mods have the right and responsibility to remove, or reject comments,
 achievements, badges, forum posts, and other contributions that are not aligned to
 this Code of Conduct, or to ban temporarily or permanently any participant for other
 behaviors that they deem inappropriate, threatening, offensive, or harmful. When the
-inappropriate behavior is not very clear, the admins will discuss among themselves
+inappropriate behavior is not very clear, the admins/mods will discuss among themselves
 what action should be taken.
 
-Admins who do not follow or enforce the Code of Conduct in good faith may face temporary
+Admins/mods who do not follow or enforce the Code of Conduct in good faith may face temporary
 or permanent repercussions as determined by other members of the project's leadership.
 
 ## Reporting
 
 Instances of abusive, harassing, cheating or otherwise unacceptable behavior may be reported by
-contacting the RetroAchievements admins team at [Discord Server](https://discord.gg/dq2E4hE)
-and sending a Direct Message to an active admin (Users with red names). You can also contact all
-active admins by sending a Private Message to the [RAdmin user in the official website](http://retroachievements.org/user/RAdmin).
+contacting the RetroAchievements mods team at [Discord Server](https://discord.gg/dq2E4hE)
+and sending a Direct Message to an active mod (Users with blue names). You can also contact all
+active admins/mods by sending a Private Message to the [RAdmin user in the official website](http://retroachievements.org/user/RAdmin).
 
 Complaints will be reviewed, investigated and responded to as fitting to the circumstances.
