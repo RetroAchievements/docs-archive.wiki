@@ -27,7 +27,7 @@ You can (and should) be as creative as you can, but there are some concepts that
 
 - Achievements obtainable with zero effort for no meaningful purpose (example: start the game as character X, collect one coin). It's acceptable if there's something fun/historical/interesting you want to address, but make it worth 1 or 2 points.
 
-- Achievements that require glitches (acceptable in Bonus sets](Bonus-Sets)).
+- Achievements that require glitches (acceptable in [Bonus sets](Bonus-Sets)).
 
 - Achievements that require perfection all game (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
 
