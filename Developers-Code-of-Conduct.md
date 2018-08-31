@@ -45,11 +45,10 @@ You can (and should) be as creative as you can, but there are some concepts that
 
 ### Every Achievement Set Needs (where applicable)
 
-- Cheat code protection, where there are cheat codes that will allow the player to get achievements without effort.
-
-- Battery Save protection (for games with battery saves). Protection that prevents the player from loading a battery save and instantly unlocking achievements.
-
-- Protection from unlocking instantly one or many achievements using password systems.
+- Protection for situations where the players can get achievements without effort, such as:
+  - Ingame cheat codes;
+  - Battery save;
+  - Passwords
 
 - Add at least basic [Rich Presence](Rich-Presence). 
 
