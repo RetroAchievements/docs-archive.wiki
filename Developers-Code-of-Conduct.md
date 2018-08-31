@@ -51,7 +51,7 @@ You can (and should) be as creative as you can, but there are some concepts that
 
 - Protection from unlocking instantly one or many achievements using password systems.
 
-- Add at least basic [Rich Presence here](Rich-Presence). 
+- Add at least basic [Rich Presence](Rich-Presence). 
 
 - Game Badges for each achievement.
 
