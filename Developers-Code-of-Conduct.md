@@ -2,17 +2,24 @@ The purpose of this document is to inform developers of their rights and respons
 
 **See Also**: [Users Code of Conduct](Users-Code-of-Conduct).
 
+## Golden Rules
+
+1. Respect your fellow developer and communicate through any issues you have civilly.
+2. Make room for other developers to get a chance to work on games they like, in their own way.
+3. Anyone can become a developer if they put in the effort.
+4. All achievement sets are open for improvement.
+
 
 ## How to Become an Achievement Developer
 
 1. Start by learning about [creating achievements](Getting-Started-as-an-Achievement-Developer).
-   - Optional but recommended: join our discord server and ask a mod to give you the `jr-dev` role. Use #help-me and #devs channels any time you have questions.
+   - Optional but recommended: join our Discord server and ask a mod to give you the `jr-dev` role. Use #help-me and #devs channels any time you have questions.
 
 2. Follow the guidelines below to find a game to work on achievements for it.
 
 3. Create some achievements and promote them to Unofficial.
 
-4. Contact a mod on discord (or send a message to RAdmin if you don't use discord) and ask them to find someone to review your work. **Please, be open to receive feedback and suggestions**.
+4. Contact a mod on Discord (or send a message to RAdmin if you don't use Discord) and ask them to find someone to review your work. **Please, be open to receive feedback and suggestions**.
 
 5. Once the community reviewed your code and achievement concepts, the admins will use their judgement to approve or deny developer status and tell you what you'll need to do if you're not ready.
 
@@ -44,6 +51,14 @@ You can (and should) be as creative as you can, but there are some concepts that
 
 - Protection from unlocking instantly one or many achievements using password systems.
 
+- Add at least basic [Rich Presence here](Rich-Presence). 
+
+- Game Badges for each achievement.
+
+- All game page information filled out, and game images uploaded.
+
+(note: Rich Presence, Game page information and images, and leaderboards cannot be added until you are a full developer.)
+
 **See also**: [Achievement Templates](Achievement-Templates) for some well known protection techniques.
 
 
@@ -53,7 +68,7 @@ If you find a game you are interested in creating achievements for, you first ne
 
 If the game has a set and you want to improve it, you should go through the [revision process](#revisions---working-on-sets-with-existing-achievements).
 
-If the game is not even present on the website's database, ask for it to be added on discord (#help-me) or on our forums and some dev will add it for you. **Note**: prefer to use no-intro ROMs.
+If the game is not even present on the website's database, ask for it to be added on Discord (#help-me) or on our forums and some dev will add it for you. **Note**: prefer to use no-intro ROMs.
 
 If you want to work on a ROM hack, check this doc first: [Achievements for ROM hacks](Achievements-for-ROM-hacks).
 
@@ -65,7 +80,7 @@ Recommended ways to check if there's someone working on a game:
 - Posts on the game's official forum topic (you can find the link on the game's page).
 - Someone already left some Code Notes.
 
-If you have found a dev who is already working on a set for the game you are interested in, you must contact them via '**Private Message**' and **do not ignore them, this is very important!**. Consider talking about it on our discord server too.
+If you have found a dev who is already working on a set for the game you are interested in you must post your desire to work on the set publicly, in the forum or in the Discord developer channel, and then work it out with the existing developer.
 
 If the dev doesn't answer you in a couple of days, you can go ahead.
 
@@ -78,7 +93,7 @@ Now that you've found a game to work on, before doing any work you should do the
 
 1. Leave a comment on the game's page saying that you're going to work on a set for it.
 
-2. It's **highly recommended** that you post your plan on the official game's forum topic, so the community can leave suggestions and provide feedback about your intentions.
+2. It's required, as you work on the set, that you post your plan on the official game's forum topic, so the community can leave suggestions and provide feedback about your intentions. You alone will hold creative control of what you publish.
 
 
 ### Work-In-Progress
