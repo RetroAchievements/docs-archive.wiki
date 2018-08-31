@@ -47,8 +47,10 @@ You can (and should) be as creative as you can, but there are some concepts that
 
 - Protection for situations where the players can get achievements without effort, such as:
   - Ingame cheat codes;
-  - Battery save;
+  - Battery saves;
   - Passwords
+
+**See also**: [Achievement Templates](Achievement-Templates) and [Real Examples](Real-Examples) for some well known protection techniques.
 
 - Add at least basic [Rich Presence](Rich-Presence). 
 
@@ -56,9 +58,7 @@ You can (and should) be as creative as you can, but there are some concepts that
 
 - All game page information filled out, and game images uploaded.
 
-(note: Rich Presence, Game page information and images, and leaderboards cannot be added until you are a full developer.)
-
-**See also**: [Achievement Templates](Achievement-Templates) for some well known protection techniques.
+**Note**: Rich Presence, Game page information and images, and leaderboards cannot be added until you are a full developer.
 
 
 ## Working on Empty Sets
