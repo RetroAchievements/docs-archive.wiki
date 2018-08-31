@@ -51,7 +51,7 @@ You can (and should) be as creative as you can, but there are some concepts that
 
 If you find a game you are interested in creating achievements for, you first need to check if it already has an achievement set.
 
-If the game has a set and you want to improve it, you should go through the [revision process](#revisions).
+If the game has a set and you want to improve it, you should go through the [revision process](#revisions---working-on-sets-with-existing-achievements).
 
 If the game is not even present on the website's database, ask for it to be added on discord (#help-me) or on our forums and some dev will add it for you. **Note**: prefer to use no-intro ROMs.
 
@@ -162,4 +162,3 @@ While resolving all tickets, leave a brief summary of how you resolved the playe
 ## Achievement/Set Ownership
 
 When you publish work you are giving it over to the community to be reviewed and reworked over time.
-
