@@ -89,11 +89,16 @@ If the dev doesn't answer you in a couple of days, you can go ahead.
 
 We have a roadmap you can use as a guideline to create a good achievement set: [Set Development Roadmap](Set-Development-Roadmap). We also have a guide on how to design good achievements, not the technical side but the conceptual: [Achievement Design](Achievement-Design).
 
-Now that you've found a game to work on, before doing any work you should do the following:
+Now that you've found a game to work on, before doing any work you must do the following:
 
 1. Leave a comment on the game's page saying that you're going to work on a set for it.
 
-2. It's required, as you work on the set, that you post your plan on the official game's forum topic, so the community can leave suggestions and provide feedback about your intentions. You alone will hold creative control of what you publish.
+2. Post your plan on the official game's forum topic, so the community can leave suggestions and provide feedback.
+
+**Important Note**: If you don't agree with the feedback received, you can go ahead with your concept. But keep the following in mind:
+
+- be sure to addhere the [Basic Achievement Design Guidelines](#basic-achievement-design-guidelines), otherwise your set won't be approved.
+- once you published your work, you are giving it to the community to be [reviewed and reworked over time](#revisions---working-on-sets-with-existing-achievements).
 
 
 ### Work-In-Progress
