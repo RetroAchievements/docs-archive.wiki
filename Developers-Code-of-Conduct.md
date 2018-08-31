@@ -2,36 +2,97 @@ The purpose of this document is to inform developers of their rights and respons
 
 **See Also**: [Users Code of Conduct](Users-Code-of-Conduct).
 
+
 ## How to Become an Achievement Developer
 
 1. Start by learning about [creating achievements](Getting-Started-as-an-Achievement-Developer).
-   - Optional but Recommended: Ask an admin to be made a Jr. Dev in the Discord server.
-Use channel #help-me and #devs any time you have questions.
+   - Optional but recommended: join our discord server and ask a mod to give you the `jr-dev` role. Use #help-me and #devs channels any time you have questions.
 
-2. Make some achievements in local (at least 10), promote them to unofficial.
-3. Contact an admin and ask them to review your work. They will use their judgement to approve or deny developer status and tell you what you'll need to do if you're not ready.
+2. Follow the guidelines below to find a game to work on achievements for it.
+
+3. Create some achievements and promote them to Unofficial.
+
+4. Contact a mod on discord (or send a message to RAdmin if you don't use discord) and ask them to find someone to review your work. **Please, be open to receive feedback and suggestions**.
+
+5. Once the community reviewed your code and achievement concepts, the admins will use their judgement to approve or deny developer status and tell you what you'll need to do if you're not ready.
+
+
+
+## Basic Achievement Design Guidelines
+
+
+### Unwelcome Concepts
+
+You can (and should) be as creative as you can, but there are some concepts that are **NOT** welcome, such as:
+
+- Achievements obtainable with zero effort for no meaningful purpose (example: start the game as character X, collect one coin). It's acceptable if there's something fun/historical/interesting you want to address, but make it worth 1 or 2 points.
+
+- Achievements that require glitches (acceptable in Bonus sets](Bonus-Sets)).
+
+- Achievements that require perfection all game (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
+
+- Achievements for dying (simply), or playing bad without any purpose.
+
+**See also**: [Set Development Roadmap](Set-Development-Roadmap) and [Achievement Design](Achievement-Design).
+
+
+### Every Achievement Set Needs (where applicable)
+
+- Cheat code protection, where there are cheat codes that will allow the player to get achievements without effort.
+
+- Battery Save protection (for games with battery saves). Protection that prevents the player from loading a battery save and instantly unlocking achievements.
+
+- Protection from unlocking instantly one or many achievements using password systems.
+
+**See also**: [Achievement Templates](Achievement-Templates) for some well known protection techniques.
+
 
 ## Working on Empty Sets
 
-Empty sets, sets without existing achievements or another developer declaring Work-In-Progress, can be worked on by any developer. If you plan to work on one:
-1. Post a Work-In-Progress notice in the forum and on the game page.
-2. Keep a loose, updated list of your planned achievements in the forum. (Not strict)
+If you find a game you are interested in creating achievements for, you first need to check if it already has an achievement set.
 
-### Work-In-progress
+If the game has a set and you want to improve it, you should go through the [revision process](#revisions).
 
-Work-In-Progress means you are actively working on a set and are notifying the community achievements are coming. A Work-In-Progress set is locked down for you to work on it and determine its future.
+If the game is not even present on the website's database, ask for it to be added on discord (#help-me) or on our forums and some dev will add it for you. **Note**: prefer to use no-intro ROMs.
 
-Limit your Work-In-Progress to a maximum of three sets. Declaring work-In-Progress is first come first serve. If you're no longer working on a set please remove your Work-In-Progress status. Helping another with a set does not count as one of your three.
+If you want to work on a ROM hack, check this doc first: [Achievements for ROM hacks](Achievements-for-ROM-hacks).
+
+If the game has no achievements, you must check if there's someone working on it before doing anything. The reason is to avoid conflicts between multiple devs working on the same game at the same time without knowing about it.
+
+Recommended ways to check if there's someone working on a game:
+
+- The comments on the game's page.
+- Posts on the game's official forum topic (you can find the link on the game's page).
+- Someone already left some Code Notes.
+
+If you have found a dev who is already working on a set for the game you are interested in, you must contact them via '**Private Message**' and **do not ignore them, this is very important!**. Consider talking about it on our discord server too.
+
+If the dev doesn't answer you in a couple of days, you can go ahead.
+
+
+### So, the game is free for you to work
+
+We have a roadmap you can use as a guideline to create a good achievement set: [Set Development Roadmap](Set-Development-Roadmap). We also have a guide on how to design good achievements, not the technical side but the conceptual: [Achievement Design](Achievement-Design).
+
+Now that you've found a game to work on, before doing any work you should do the following:
+
+1. Leave a comment on the game's page saying that you're going to work on a set for it.
+
+2. It's **highly recommended** that you post your plan on the official game's forum topic, so the community can leave suggestions and provide feedback about your intentions.
+
+
+### Work-In-Progress
+
+Work-In-Progress means you are actively working on a set and are notifying the community achievements are coming. A Work-In-Progress set is locked down for you to work on it.
+
+It is preferable and recommended to work on one set at a time. But if you have more, be open for a teamwork or even delegate the set creation if another dev contact you.
+
+If you're no longer working on a set, please remove your Work-In-Progress status.
 
 If a Work-In-Progress game appears abandoned (has been not worked on for ~2 months or more) and you'd like to work on it attempt contact the developer and work it out with them before you begin. If they are unresponsive within a few days, feel free to proceed. Send a PM to RAdmin if you have any issues.
 
-### Rich Presence
 
-Add at least a basic rich presence script to every new set. Basic means for example stage lookups or or some simple dynamic information relevant to the game. If you find a published set without rich or with limited rich presence free free to add it or upgrade it, please credit yourself in the forum topic.
-
-More info about [Rich Presence here](Rich-Presence).
-
-## Working on Sets with Existing Achievements
+## Revisions - Working on Sets with Existing Achievements
 
 ### Preparing your plan
 
@@ -48,68 +109,57 @@ Working on a set with existing achievements is called a revision. Any developer 
    - In #revision-voting post a link to it
    - Notify the original developer(s), (no response is needed)
 
+
 ### Getting Community Approval
-The plan is automatically approved after 72 hours (if no one objects) after the above notices are posted.
 
 Anyone in the community can express their concerns or objections. Allow time for discussion and for the developer to adjust their plan if they decide to. If any concerns or objections were expressed, regardless of the developer adjusting the plan, a vote will take place.
 
 Once the discussion has settled a vote should be posted by a developer in the #revision-voting channel. 
 
-The vote is approved/rejected after 72 hours. It is pass/fail by simple majority. In case of a tie a strawpoll will be posted in Discord channel #community-news.
+The vote is approved/rejected after 72 hours. It is pass/fail by simple majority.
 
-### Restrictions
+
+### Guidelines
+
+- Be very cautious with demotions, otherwise players will upset some players.
+
+- If you are adding a similar concept to one found in the set, reuse the old concept and update it rather than making a new one (to avoid demotions).
+
 - Do not code new achievements that are mirrors of old ones.
-- If you are adding a similar concept to one found in the set, reuse the old concept and update it rather than making a new one.
+
+
 
 ### No need for approval to
+
 - Update badges (But post old badges side-by-side to new in forum.)
+
 - Fix bugs
+
 - Update rich presence (But explain changes or post backup of previous in forum.)
+
 - Add battery save, cheat code, or password protections to other's work
+
 - Make changes to game page information and images (But make backup of previous images in forum.)
 
+
+
 ## Code Notes
-You're free to add any code notes you discover to any set without declaring intentions to work on the game.
 
-## Every Proper Set Needs (Where applicable)
+You're free to add any code notes you discover to any set without declaring intentions to work on the game. Just be careful to not delete previous notes added by someone else.
 
-- Cheat code protection, where there are cheat codes that will allow the player to get achievements without effort
-- (For games with battery saves) Battery Save protection. Protection that prevents the player from loading a battery save and instantly unlocking one or many achievements.
-- Protection from unlocking instantly one or many achievements using password systems (where possible)
-
-See [the Achievement Templates page](Achievement-Templates) for some well known techniques.
-
-See [the Set Development Roadmap page](Set-Development-Roadmap) for a list of steps to take in order to create a really neat set.
 
 ## Handling Tickets
 
-After you've published a set or achievements be prepared for bug reports. You're expected to keep your work bug free by appropriately resolving tickets. There are many reason players create tickets: Discovering actual bugs, desyncs (when the connection to the server is disrupted), the player is using the wrong ROM version, or the player doesn't understand the achievement.
+**After you've published a set or achievements be prepared for bug reports.**
+
+You're expected to keep your work bug free by appropriately resolving tickets. There are many reason players create tickets: Discovering actual bugs, desyncs (when the connection to the server is disrupted), the player is using the wrong ROM version, or the player doesn't understand the achievement.
 
 Respond to all tickets as soon as possible, ideally within a week. This is important as the problem is fresh in the player's mind and you can use them to help discover and resolve the problem.
 
 While resolving all tickets, leave a brief summary of how you resolved the player's report. When you're unable to resolve the problem or have indication of false report leave a message showing what conclusions you've made, and then close the ticket. If the problem resurfaces you'll be able to proceed from where you left off.
 
-### Leaderboards
-
-More info about [Leaderboards Here](Leaderboards).
 
 ## Achievement/Set Ownership
 
 When you publish work you are giving it over to the community to be reviewed and reworked over time.
 
-## Disallowed Sets
-
-There should be only one official set per licenced game. The following types of sets are not allowed:
-- Sprite swap sets
-- Sets for alternative versions including language versions and official updates
-   - The exception here is for *Multi* sets. A game can have an exclusive multiplayer focused set.
-
-If a rom hack has sufficient enough differences from the licenced game insomuch that the game can be considered an entirely different game than such a set is usually acceptable. Consult admin for specific approval.
-
-## Disallowed Types of Achievements
-
-- Achievements for starting the game
-- Achievements that require glitches (acceptable in *Bonus* sets)
-- Achievements that require perfection all game. (There are cases when this doesn't apply, and they are acceptable in *Bonus* sets)
-- Achievements for dying (simply), or playing bad without any purpose.
-- Achievements for viewing, selecting or using stuff that is accessible from the start with no meaningful purpose.
