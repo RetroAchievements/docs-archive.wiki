@@ -184,3 +184,8 @@ While resolving all tickets, leave a brief summary of how you resolved the playe
 ## Achievement/Set Ownership
 
 When you publish work you are giving it over to the community to be reviewed and reworked over time.
+
+
+## Feedback about the Developer's Code of Conduct
+
+Although the Developer's Code of Conduct is the result of an intense debate, it's not an immutable document. If you have suggestions for improvements, contact us on our Discord server or send a message to RAdmin.
