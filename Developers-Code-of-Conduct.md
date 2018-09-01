@@ -43,7 +43,7 @@ You can (and should) be as creative as you can, but there are some concepts that
 **See also**: [Set Development Roadmap](Set-Development-Roadmap) and [Achievement Design](Achievement-Design).
 
 
-### Every Achievement Set Needs (where applicable)
+### Every Achievement Set MUST Have
 
 - Protection for situations where the players can get achievements without effort, such as:
   - Ingame cheat codes;
@@ -52,7 +52,10 @@ You can (and should) be as creative as you can, but there are some concepts that
 
 **See also**: [Achievement Templates](Achievement-Templates) and [Real Examples](Real-Examples) for some well known protection techniques.
 
-- Add at least basic [Rich Presence](Rich-Presence). 
+
+### Every Achievement Set SHOULD Have
+
+- At least basic [Rich Presence](Rich-Presence). 
 
 - Game Badges for each achievement.
 
