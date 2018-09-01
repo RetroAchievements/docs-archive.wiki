@@ -34,6 +34,7 @@
   - [Using Hit Counts and ResetIf](Using-Hit-Counts-and-ResetIf)
   - [Using Delta Values and ResetIf](Using-Delta-Values-and-ResetIf)
   - [Simple Example of How to Avoid Load State Abusing](Simple-Example-of-How-to-Avoid-Load-State-Abusing)
+  - [Creating a Timer with ResetIf Hits based on the Speed of the Game](Creating-a-Timer-with-ResetIf-Hits-based-on-the-Speed-of-the-Game)
 - [Tips and Tricks](Tips-and-Tricks)
 - [Console Specific Tips](Console-Specific-Tips)
 - [Achievement Templates](Achievement-Templates)
