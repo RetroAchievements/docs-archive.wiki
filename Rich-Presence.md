@@ -101,7 +101,7 @@ Begin with `Format:`, then the name of the format type. On the next line, give `
 - `SCORE`/`POINTS`: "000130 points" 
 - `TIME`/`FRAMES`: value describes the number of frames elapsed, and will be turned into 00:00.00 
 - `SECS`: value describes the number of seconds elapsed, and will be turned into 00:00 
-- `MILLISECS`: value describes the number of millisecs elapsed, and will be turned into 00:00.00 
+- `MILLISECS`: value describes the number of hundredths of a second elapsed, and will be turned into 00:00.00 
 
 ## Display
 
@@ -211,19 +211,23 @@ This is most commonly used for score and time, but often other types of display 
 
 ## Syntax Details
 
-- The RPS ignores trailing 0s in hex address lookups and values `0x00001` == `0x1`, `0xh0000245` == `0xh245`, `0x0a` == `0xa`.
-- Lookup values are Decimal by default and hex if you place the prefix of `0x`. This mean `1` == `0x1`, `2` == `0x2`, `9` == `0x9`, `10` == `0xa`, `100` == `0x64`, etc.  
+- Lookup keys are decimal by default and hex if you place the prefix of `0x`. This mean `1` == `0x1`, `2` == `0x2`, `9` == `0x9`, `10` == `0xa`, `100` == `0x64`, etc.  
+- Lookup/Format names are case specific and must exactly match the usage in the Display string: `@test(0x1234)` will not find "Format:Test"
+- Lookup/Format and not contain spaces after the lookup is defined. `@test(0x1234)` will not find "Format:test   "
+- If your Lookup/Format cannot be found, nothing will be displayed. `This is a @test(0x1234).` will result in `This is a .` if `test` cannot be found.
+- Comments can be added anywhere in the script. A double slash (`//`) indicates the remaining portion of the line should be ignored when processing the script. Note: comments still apply toward the script size limit.
 
 
 ## Tips and Tricks
 
-- Lookups must be case specific with their corresponding @ in the display and not contain spaces after the lookup is defined.
 - Lookup names can be as short as a single character if you need to squeeze in a few extra characters.
+- Leading zeros can be removed from addresses (`0xh0001` can be shortened to `0xh1`).
 - Turning all your values from hex into decimal will take up less characters.
 - Unicode characters don't always "take up less space" they often take up to four system characters.
-- If you do not define your lookups they will be left blank (no space). This is only true for NES, SNES, Gen, RAVBA. N64, Meka and Lynx will leave the word "Unknown" each time you don't define a lookup.
-- You only need one value format object. You can reference it with multiple addresses. (is this always true?)
+- If a lookup doesn't contain a mapping for a value, it will result in a blank (no space) value. You can change this behavior by adding a single line to the lookup mapping '*' to the desired fallback value.
+- Each `Lookup` or `Format` named mapping can be referenced multiple times with the same or different addresses. You can define a single `Format:Number FormatType=VALUE` instead of defining individual ones for Lives, Score, Level, etc.
 - Putting spaces in your lookups sometimes before or after can allow you to hide certain lookups when they are not needed, like how `@Pause`, `@Star`, `@Swimming`, and @Mode do. 
+
 
 ### Value Properties
 
