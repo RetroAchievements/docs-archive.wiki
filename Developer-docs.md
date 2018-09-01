@@ -1,3 +1,5 @@
+First of all, if you want to be an achievement developer, you must know and adhere the [Developer's Code of Conduct](Developers-Code-of-Conduct).
+
 ---
 **These are the pages that every newbie developer should read and understand first**:
 
