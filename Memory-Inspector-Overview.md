@@ -84,7 +84,7 @@ The first, and most important thing to know, is that the data shown in the memor
 
 ### 8/16/32-bit modes
 
-By default, the Memory Viewer shows data in 8-bit mode. This displays each byte of memory as a separate two-character hexadecimal value. Sixteen bytes are shown per line. The address of a byte can be determined by adding the column index (displayed above the memory) to the row index (displayed to the left of the memory). Using the image above, the cursor is at `0x002a7` (`0x00200 + 7`).
+By default, the Memory Viewer shows data in 8-bit mode. This displays each byte of memory as a separate two-character hexadecimal value. Sixteen bytes are shown per line. The address of a byte can be determined by adding the column index (displayed above the memory) to the row index (displayed to the left of the memory). Using the image above, the cursor is at `0x002a7` (`0x002a0 + 7`).
 
 Before we talk about 16-bit mode and 32-bit mode, you need to understand a little about [little-endianness](https://en.wikipedia.org/wiki/Endianness#Little-endian). Values larger than 255 have to be stored in multiple bytes. However, for efficiency reasons, multi-byte values are stored in reverse order. For example, the value `0x39ce` (14798) will be stored in memory with `0xce` in the first byte and `0x39` in the second byte. You can see this in the image above at 0x0002c0.
 
