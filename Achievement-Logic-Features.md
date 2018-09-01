@@ -25,7 +25,7 @@ The default is Zero, which means the condition must be true for the achievement 
 
 If you set a target hit count, like 5, it means the condition must be true for at least that many frames, and once that hit count target is met, it doesn't need to be met again at any other time.
 
-**PLEASE NOTE**: if a condition has a hit count, and reaches the number required, this condition is no longer tested. It  remains true, **UNLESS** you have a [`Reset If`](#ResetIf), which we will discuss below.
+**PLEASE NOTE**: if a condition has a non-zero hit count, and reaches the number required, this condition is no longer tested. It  remains true, **UNLESS** you have a [`Reset If`](#ResetIf), which we will discuss below.
 
 You can see how it works in the [Real Examples page](Real-Examples).
 
@@ -43,19 +43,19 @@ The achievement will not trigger if one or more `ResetIf` conditions is true, ev
 
 You can see how it works in the [Real Examples page](Real-Examples).
 
-*Coming in 0.73*: A `ResetIf` condition with a hit count target will only trigger when the hit count target is met. If another `ResetIf` condition it met, all conditions, including the `ResetIf` with the hit count will have their hit counts reset to 0.
+A `ResetIf` condition with a hit count target will only trigger when the hit count target is met. If another `ResetIf` condition it met, all conditions, including the `ResetIf` with the hit count will have their hit counts reset to 0.
 
 It is very common to use a condition with a hit count of 1 as a start marker for an achievement, and use a `ResetIf` to cancel the achievement before the end condition is met. A common example is a damageless achievement: "From start of (level/battle), reset if damage taken, trigger at end of (level/battle)". When the start condition is true, a hit count is captured. If it's still set when the end condition is true, the achievement triggers. If the `ResetIf` condition triggers, the hit count on the start condition is set back to zero, which makes the condition false when evaluating the state when the end condition is true, and the achievement will not trigger.
 
 ### `PauseIf`
 
-While true, the `PauseIf` pauses activity for all conditions **in the same group** while true. It *does not* pause conditions in other groups (more about [groups](#groups) below).
+While true, the `PauseIf` pauses activity for all conditions **in the same group**. It *does not* pause conditions in other groups (more about [groups](#groups) below).
 
 **Note**: keep in mind that *all conditions* in the sentence above includes `ResetIf` conditions! In other words **`ResetIf` won't work while a `PauseIf` is active**.
 
-The `PauseIf` is usually used to prevent hit counts from going up during a specific situation (like pausing the game). It's used when you want to keep previously earned hit count, but don't want to reset it when something happens. For example: pausing the game.
+The `PauseIf` is usually used to prevent hit counts from going up during a specific situation (like pausing the game). It's used when you want to keep previously earned hit count, but don't want to increment it or reset it while something else is going on.
 
-*Coming in 0.73*: A `PauseIf` condition with a hit count target will only trigger when the hit count target is met. Once the hit count target is met, the group **remains paused until a `ResetIf` condition in *another* group is true**. A `PauseIf` without a hit count will unpause when the condition is no longer true.
+A `PauseIf` condition with a hit count target will only trigger when the hit count target is met. Once the hit count target is met, the group **remains paused until a `ResetIf` condition in *another* group is true**. A `PauseIf` without a hit count will unpause when the condition is no longer true.
 
 
 ### `Add Source`
@@ -100,8 +100,6 @@ The `Add Hits` condition does not have to be true for the achievement to trigger
 
 #### Combining Special Flags
 
-*Coming in 0.73*
-
 `ResetIf` and `PauseIf` can be applied to a condition following any number of `Add Hits`, `Add Source`, or `Sub Source` conditions. 
 
 Going back to the [`Add Source` example](#add-source) above, if `ResetIf` were applied to condition 2, the achievement would reset because `1 + 2 > 0`.
@@ -112,7 +110,7 @@ Achievements can have groups added to them that can act as alternative requireme
 
 One extremely important thing to note: For an achievement to unlock it must have it's **Core group AND *at least one* Alt group be true.** If there are no Alt groups present, then only the Core group's conditions need to be true.
 
-**Tip:** Because the Core group always need to be active, typically you would put conditions there that is common among all the alternative requirements. However, one trick you can use to basically ignore needing a Core group is to give it a condition that is always true such as: 
+**Tip:** Because the Core group always need to be active, typically you would put conditions there that are common among all the alternative requirements. However, one trick you can use to basically ignore needing a Core group is to give it a condition that is always true such as: 
 
 `Mem 0x0001 = Mem 0x0001`
 
