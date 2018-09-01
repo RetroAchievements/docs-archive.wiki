@@ -1,12 +1,12 @@
 ## Achievement Creation Tips
 
-- **Never use / Avoid using only one condition as much as you can**. When using only one condition the achievement will most likely pop at the wrong time.  This is the **most common error by a developer** resulting in "Popped at the Wrong Time" reasoning attached to Bug Tickets received at RetroAchievements.org.  Write your achievements soundly.
+- **Avoid using only one condition as much as you can**. When using only one condition the achievement will most likely pop at the wrong time.  This is the **most common error by a developer** resulting in "Popped at the Wrong Time" reasoning attached to Bug Tickets received at RetroAchievements.org.  Write your achievements soundly.
 
 - **PauseIf Demo Mode**:  If the game has a demo mode (AI plays the game after you wait a while on the title screen), make sure to find the address for it and add `mode != demo` or something similar in your achievements. You'll probably need to know how to use [PauseIf](Achievement-Logic-Features#pauseif) and [ResetIf](Achievement-Logic-Features#resetif).
 
-- **Protect your cheevos**: If you wanna create an achieve for getting a specific and unique item in the game, add some conditions to make sure the player got the item where it is supposed to be obtained, [like in this template here](Achievement-Templates#collect-an-item-in-a-specific-level). Otherwise the achievement will be earnable by loading a state.
+- **Protect your cheevos**: If you wanna create an achievement for getting a specific and unique item in the game, add some conditions to make sure the player got the item where it is supposed to be obtained, [like in this template here](Achievement-Templates#collect-an-item-in-a-specific-level). Otherwise the achievement may trigger by loading a save game that may have been found online.
 
-- **Resetting Happens**: Some emulators send some addresses in RAM a specific value when reset/reloaded. It's only for the first frame, but it can cause achievements to pop up, so you need to prepare for it. It's usually all one value like FF. You can see the value if you use Frame Advance / Next Frame while resetting the game.
+- **Resetting Happens**: Some emulators send some addresses in RAM a specific value when reset/reloaded. It's only for the first frame, but it can cause achievements to pop up, so you need to prepare for it. It's usually all one value like FF. You can see the value if you use Frame Advance / Next Frame while resetting the game. This is largely irrelevant after the release of version 0.73 of the toolkit (2018-09-01) as we no longer process achievements for the first 100 frames. Leaving this note here as it may be useful for diagnosing tickets created before 0.73.
 
 - **Limitations**:  There's a 100 achievement cap, 400 point cap, and a character cap for single achievements (try not to put 50+ conditions in one achievement).
 
