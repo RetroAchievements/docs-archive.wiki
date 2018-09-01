@@ -3,4 +3,4 @@ One of the best learning resource is looking at some real examples. In this sect
   - [Using Hit Counts and ResetIf](Using-Hit-Counts-and-ResetIf)
   - [Using Delta Values and ResetIf](Using-Delta-Values-and-ResetIf)
   - [Simple Example of How to Avoid Load State Abusing](Simple-Example-of-How-to-Avoid-Load-State-Abusing)
-  - [How To create a Timer with ResetIf Hits based on the Speed of the Game](How-To-create-a-Timer-with-ResetIf-Hits-based-on-the-Speed-of-the-Game)
+  - [Creating a Timer with ResetIf Hits based on the Speed of the Game](Creating-a-Timer-with-ResetIf-Hits-based-on-the-Speed-of-the-Game)
