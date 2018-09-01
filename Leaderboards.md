@@ -25,9 +25,13 @@ Those last 4 fields are really important and *LOTS* of care must be taken over t
 
 The **STA** or **Start** condition is a series of values, like an achievement, that must be true in order to start looking for a leaderboard submission. Once the **STA** is true, the game will activate the other three, and will keep processing them constantly.
 
-If a **Cancel** (**CAN**) condition is true, then it will cancel all progress towards the leaderboard submission. If however the **Submit** (**SUB**) condition is true, then the leaderboard entry will be submitted.
+If a **Cancel** (**CAN**) condition is true, then it will cancel the leaderboard and no score will be submitted. 
 
-Finally, the **Value** (**VAL**) is a special case, and will be taken from memory using the formula stated in the memory box.
+If the **Submit** (**SUB**) condition is true, then the leaderboard score will be submitted. NOTE: Cancel is given priority over Submit. If both become true in the same frame, the score will not be submitted.
+
+Finally, the **Value** (**VAL**) is a special case, and will be taken from memory using the formula stated in the memory box. This is the score that gets displayed while the leaderboard is active, and the value that's submitted if **SUB** is true.
+
+NOTE: Once an active leaderboard is cancelled or submitted, it cannot be reactivated until the **Start** condition becomes false, then true again. This prevents the leaderboard from immediately reactivating after submission/cancel.
 
 ## Address Format
 
@@ -81,6 +85,9 @@ This might seem daunting, because we don't know what these addresses mean. That'
 - `0xf601` is an 8-bit memory address, and we use the prefix `0xh` instead of `0x` to signify this. The `0xf601` is the screen mode. The second and third parts of the start statement are saying "the current mode should be *ingame* (`0c`), and the mode on the previous frame should NOT be *ingame*". **Note**: that `d` prefix on the address represents delta, or "the previous frame's value". **Summing up:** trigger this if we've JUST arrived in a level (the start of the level, when we want to start testing their time).
 - Finally we also expect `0xfff0` to be equivalent to `0`, because this address is used for demo mode, and we don't want to award a leaderboard entry when the demo is active!
 
+**Tip**: the most common mistake when creating leaderboards is forgetting the `h` when trying to reference an 8-bit memory address.
+
+**Pro-tip:** **STA**, **CAN**, and **SUB** support all logic available in the [achievement editor](Achievement-Logic-Features). The easiest way to make sure you get them written correctly is to create local achievements that capture the events, then extract the serialized values from the "XXX-User.txt" file associated to the game you're working on.
 
 ### Cancel Conditions
 
@@ -124,6 +131,9 @@ The reason for this is that the values in each of these addresses signifies fram
 
 Remember that 'Format' field that can be either **Score**, **Time (Frames)**, **Time (Milliseconds)** or **Value**? **Time (Frames)** is the most common one, and represents 'frames'. **Time (Milliseconds)** expects a value that we can convert directly into millisecs (Super Mario Kart uses this). However to convert a value in frames into a human-readible format, we should divide the value by 60 to get an accurate representation of seconds, and a value in millisecs should be divided by 100 to get the number of seconds. This is used both on the website and in the app to display the value properly, and is important to distinguish so we can be sure we get the most accurate value out of the emulator, by using whatever format they use to record time.
 
+**NOTE**: **Time (Milliseconds)** is actually hundredths of a second, not thousandths of a second. i.e. a Value of 6234 would be 62.34 seconds, not 6.234 seconds.
+
+**Tip**: modifier is a decimal value, so if you need to divide by two, you can multiply by 0.5: `0xhfe24*0.5`
 
 ## Further help
 
