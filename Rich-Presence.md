@@ -259,6 +259,16 @@ This means use the Lookup or Format `Score`, and give it the sum of:
 🔑=Keys  
 💣=Bombs
 ☰=Menu  
- ❤️ or ❤=In a game with hearts (e.g. Zelda)   
+❤️ or ❤=In a game with hearts (e.g. Zelda)   
 💰=Money  
 ⚖=Difficulty  
+
+## Developing Rich Presence
+
+The toolkit does not currently have an integrated Rich Presence editor, but you can test local changes before putting them on the server. Once you've started a game and the current Rich Presence has been downloaded from the server, you can find it in `RACache\Data\XXX-Rich.txt` where XXX is the game ID. 
+
+The Rich Presence Monitor (openable from the RetroAchievments menu) reads this file and shows the current value every second while the window is open.
+
+If you make changes to the `XXX-Rich.txt` file, and reselect the menu option, it will read the new changes and allow you to immediate test them without applying the changes to the server. Continue to make changes and reselect the menu option until the script is behaving as you expect, then copy the contents to the server page to make it available to everyone else.
+
+**NOTE**: The `XXX-Rich.txt` file is overwritten with the current server data each time the game is opened. As long as you still have the file open in an editor, you can always save your changes over the updated file after reopening the game.
