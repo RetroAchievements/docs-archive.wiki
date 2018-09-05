@@ -67,9 +67,9 @@ The merit of a jr-dev receiving developer status depends on:
 - the quality and complexity of their set;
 - the time and thought they put into planning and working on the set;
 - showing the will use the Developer status with care and responsibility;
-- the extento to which the points above reflect their capabilities as a developer.
+- the extent to which the points above reflect their capabilities as a developer.
 
-Sometimes one set is enough for a jr-dev show they are ready to get Developer status, but in some cases the first set show they need more practice.
+Sometimes one set is enough for a jr-dev show they are ready, in other cases the first set shows they need more practice.
 
 
 ## Developer's Code of Conduct
