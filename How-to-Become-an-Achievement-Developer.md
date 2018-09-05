@@ -2,7 +2,7 @@ This document describes all the steps that any aspiring achievement developer mu
 
 **Anyone can become a RetroAchievements developer if they put in the effort.**
 
-Optional but **strongly** recommended: join our Discord server and ask a mod to give you the `jr-dev` role. Use #help-me and #devs channels any time you have questions.
+**Optional but *strongly* recommended**: join our Discord server and ask a mod to give you the `jr-dev` role. Use #help-me and #devs channels any time you have questions.
 
 
 ## Basic Knowledge
