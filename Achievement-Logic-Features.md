@@ -47,6 +47,7 @@ A `ResetIf` condition with a hit count target will only trigger when the hit cou
 
 It is very common to use a condition with a hit count of 1 as a start marker for an achievement, and use a `ResetIf` to cancel the achievement before the end condition is met. A common example is a damageless achievement: "From start of (level/battle), reset if damage taken, trigger at end of (level/battle)". When the start condition is true, a hit count is captured. If it's still set when the end condition is true, the achievement triggers. If the `ResetIf` condition triggers, the hit count on the start condition is set back to zero, which makes the condition false when evaluating the state when the end condition is true, and the achievement will not trigger.
 
+
 ### `PauseIf`
 
 While true, the `PauseIf` pauses activity for all conditions **in the same group**. It *does not* pause conditions in other groups (more about [groups](#groups) below).
@@ -59,6 +60,8 @@ A `PauseIf` condition with a hit count target will only trigger when the hit cou
 
 
 ### `Add Source`
+
+**Note**: this technique is not actually needed for simple games. So, it's not mandatory for jr-devs.
 
 When a condition has the `Add Source` flag, the value on that memory address is added to the value of the address on the condition right below, and the comparison is made on the condition below the one with the `Add Source` flag. It may sound a bit confusing, but the example below will clarify how this works:
 
@@ -81,6 +84,8 @@ Trying to summarize the explanation in an image:
 
 ### `Sub Source`
 
+**Note**: this technique is not actually needed for simple games. So, it's not mandatory for jr-devs.
+
 Works similarly to `Add Source`, but the `Sub Source` flag makes the value in the memory address have a negative value.
 
 **Note 1**: `Sub Source` is **NOT** a subtraction flag. It just makes the value be negative.
@@ -92,17 +97,21 @@ Using that [`Add Source` usecase example](#add-source), if we replaced it with t
 
 ### `Add Hits`
 
+**Note**: this technique is not actually needed for simple games. So, it's not mandatory for jr-devs.
+
 Adds the hit count for the current condition to the next achievement condition. The total hit count will be used when determining if the target hit count for the next non-`Add Hits` condition is met. If the next non-`Add Hits` condition does not have a hit target, the `Add Hits` condition has no effect on the achievement.
 
 All fields are supported on an `Add Hits` condition. If the condition is met, the hit count for the condition is incremented (and will stop incrementing if a target hit count is specified). 
 
 The `Add Hits` condition does not have to be true for the achievement to trigger. The next non-`Add Hits` condition does, which is affected by the `Add Hits` condition.
 
+
 #### Combining Special Flags
 
 `ResetIf` and `PauseIf` can be applied to a condition following any number of `Add Hits`, `Add Source`, or `Sub Source` conditions. 
 
 Going back to the [`Add Source` example](#add-source) above, if `ResetIf` were applied to condition 2, the achievement would reset because `1 + 2 > 0`.
+
 
 ## Alt Groups
 
