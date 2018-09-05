@@ -88,7 +88,7 @@ Now that you've found a game to work on, before doing any work you must do the f
 
 **Important Note**: If you don't agree with the feedback received, you can go ahead with your concept. But keep the following in mind:
 
-- be sure to addhere the [Basic Achievement Design Guidelines](#basic-achievement-design-guidelines), otherwise your set won't be approved.
+- be sure to add here the [Basic Achievement Design Guidelines](#basic-achievement-design-guidelines), otherwise your set won't be approved.
 - once you published your work, you are giving it to the community to be [reviewed and reworked over time](#revisions---working-on-sets-with-existing-achievements).
 
 
@@ -105,53 +105,7 @@ If a Work-In-Progress game appears abandoned (has been not worked on for ~2 mont
 
 ## Revisions - Working on Sets with Existing Achievements
 
-### Preparing your plan
-
-Working on a set with existing achievements is called a revision. Any developer wanting to revise a set need to:
-
-1. prepare a plan for each
-   - Addition
-   - Demotion
-   - Achievement rework
-   - Change to leaderboards
-
-2. Present the plan
-   - In the game page forum thread in full
-   - In #revision-voting post a link to it
-   - Notify the original developer(s), (no response is needed)
-
-
-### Getting Community Approval
-
-Anyone in the community can express their concerns or objections. Allow time for discussion and for the developer to adjust their plan if they decide to. If any concerns or objections were expressed, regardless of the developer adjusting the plan, a vote will take place.
-
-Once the discussion has settled a vote should be posted by a developer in the #revision-voting channel. 
-
-The vote is approved/rejected after 72 hours. It is pass/fail by simple majority.
-
-
-### Guidelines
-
-- Be very cautious with demotions, otherwise players will upset some players.
-
-- If you are adding a similar concept to one found in the set, reuse the old concept and update it rather than making a new one (to avoid demotions).
-
-- Do not code new achievements that are mirrors of old ones.
-
-
-
-### No need for approval to
-
-- Update badges (But post old badges side-by-side to new in forum.)
-
-- Fix bugs
-
-- Update rich presence (But explain changes or post backup of previous in forum.)
-
-- Add battery save, cheat code, or password protections to other's work
-
-- Make changes to game page information and images (But make backup of previous images in forum.)
-
+Revisions, as in working on a set that has existing achievements typically requires community approval by presenting your plan in the forum and presenting your plan in the #revision-voting channel in Discord. Not all changes need approval. See [Achievement Set Revisions](Achievement-Set-Revisions) for details.
 
 
 ## Code Notes
