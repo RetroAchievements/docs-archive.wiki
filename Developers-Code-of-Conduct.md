@@ -27,7 +27,7 @@ You can (and should) be as creative as you can, but there are some concepts that
 
 - Achievements for dying (simply), or playing bad without any purpose.
 
-- "Secret Achievements", where the players have no indication of what they're going after. If you want to prevent spoilers give at least a clue on the Achievement Title/Description. If you don't give any clue the players will start to search on web or mess with Achievement Editor/Memory Inspector, and in the process they can stumble across even worse spoilers.
+- "Secret Achievements", where the players have no indication of what they're going after. If you want to prevent spoilers give at least a clue on the Achievement Title/Description. Otherwise the players will start to search on web or mess with Achievement Editor/Memory Inspector, and in the process they can stumble across even worse spoilers.
 
 **See also**: [Set Development Roadmap](Set-Development-Roadmap) and [Achievement Design](Achievement-Design).
 
