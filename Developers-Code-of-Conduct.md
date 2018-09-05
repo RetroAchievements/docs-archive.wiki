@@ -1,6 +1,6 @@
 The purpose of this document is to inform developers of their rights and responsibilities and lay out the rules for fair play.
 
-If you don't have a Developer status yet, check [here how to become a developer](How-to-Become-an-Achievement-Developer).
+**If you don't have a Developer status yet, check [here how to become a developer](How-to-Become-an-Achievement-Developer).**
 
 **See Also**: [Users Code of Conduct](Users-Code-of-Conduct).
 
