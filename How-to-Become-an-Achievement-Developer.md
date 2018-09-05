@@ -41,9 +41,9 @@ Follow the [guidelines on the Developer's Code of Conduct](Developers-Code-of-Co
 
 ## Planning your Achievement Set
 
-Once you find a game to work on you need to plan your Achievement Set. Here is a good doc that you can use as a "checklist": [Set Development Roadmap](Set-Development-Roadmap).
+Once you find a game to work on you need to plan your Achievement Set. Here is a good guide to help you to create your plan: [Set Development Roadmap](Set-Development-Roadmap).
 
-Post your plan for an achievement set on the official game's forum topic, so the community can leave suggestions and provide feedback.
+Post your plan on the official game's forum topic, so the community can leave suggestions and provide feedback.
 
 **IMPORTANT!: be open to receive feedback and suggestions.**
 
@@ -69,10 +69,10 @@ The merit of a jr-dev receiving developer status depends on:
 - showing the will use the Developer status with care and responsibility;
 - the extent to which the points above reflect their capabilities as a developer.
 
-Sometimes one set is enough for a jr-dev show they are ready, in other cases the first set shows they need more practice.
+Sometimes one set is enough for a jr-dev show they are ready, in other cases it shows they need more practice.
 
 
 ## Developer's Code of Conduct
 
-Once you get your Developer status, you **MUST** adhere the [Developer's Code of Conduct](Developers-Code-of-Conduct). It's extremely important to create a fair environment for Achievement Developers.
+Once you get your Developer status, you **MUST** adhere the [Developer's Code of Conduct](Developers-Code-of-Conduct). That is extremely important to create a fair environment between the Achievement Developers.
 
