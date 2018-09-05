@@ -28,6 +28,7 @@
 - [Intro](Developer-docs)
 - [How to Become an Achievement Developer](How-to-Become-an-Achievement-Developer)
 - [Developer's Code of Conduct](Developers-Code-of-Conduct)
+- [Achievement Set Revisions](Achievement-Set-Revisions)
 - [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
 - [Memory Inspector Overview](Memory-Inspector-Overview)
 - [Achievement Logic Features](Achievement-Logic-Features)
