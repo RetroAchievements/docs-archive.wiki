@@ -20,7 +20,7 @@ Which means that any aspiring dev must understand how to use these techniques:
 - [Reset If](Achievement-Logic-Features#resetif)
 - [Alt Groups](Achievement-Logic-Features#alt-groups)
 
-The [Real Examples](Real-Examples) and [Achievement Templates](Achievement-Templates) pages are a useful resource to see how those techniques work.
+The [Real Examples](Real-Examples) and [Achievement Templates](Achievement-Templates) pages are useful resources to see how those techniques work.
 
 
 ## Practicing
