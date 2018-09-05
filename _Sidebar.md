@@ -26,6 +26,7 @@
 ## Developers
 
 - [Intro](Developer-docs)
+- [How to Become an Achievement Developer](How-to-Become-an-Achievement-Developer)
 - [Developer's Code of Conduct](Developers-Code-of-Conduct)
 - [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
 - [Memory Inspector Overview](Memory-Inspector-Overview)
