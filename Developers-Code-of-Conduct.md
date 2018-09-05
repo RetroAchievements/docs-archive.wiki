@@ -88,7 +88,7 @@ Now that you've found a game to work on, before doing any work you must do the f
 
 **Important Note**: If you don't agree with the feedback received, you can go ahead with your concept. But keep the following in mind:
 
-- be sure to add here the [Basic Achievement Design Guidelines](#basic-achievement-design-guidelines), otherwise your set won't be approved.
+- be sure to adhere to the [Basic Achievement Design Guidelines](#basic-achievement-design-guidelines), otherwise your set won't be approved.
 - once you published your work, you are giving it to the community to be [reviewed and reworked over time](#revisions---working-on-sets-with-existing-achievements).
 
 
