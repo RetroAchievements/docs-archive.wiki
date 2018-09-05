@@ -18,18 +18,17 @@ Which means that any aspiring dev must understand how to use these techniques:
 - [Hit counts](Achievement-Logic-Features#hit-counts)
 - [Pause If](Achievement-Logic-Features#pauseif)
 - [Reset If](Achievement-Logic-Features#resetif)
-- [Alt Groups](Achievement-Logic-Features#alt-groups)
 
 The [Real Examples](Real-Examples) and [Achievement Templates](Achievement-Templates) pages are useful resources to see how those techniques work.
 
 
 ## Practicing
 
-In order to become familiar to those techniques you must practice. You can use any game to practice, even those that already have achievements. Just be aware about these rules:
+In order to become familiar to those techniques you must practice. **You can use any game to practice**, even those that already have achievements. Just be aware about these rules:
 
 - Do **NOT** delete/overwrite any existing Code Note.
 
-- If the game already has achievements, keep your work in local and do **NOT** upload any achievement.
+- On this **practicing** phase, keep your work in local and do **NOT** upload any achievement. You'll do it later when you find a game to actually work on.
 
 
 ## Finding a Game to Work on
