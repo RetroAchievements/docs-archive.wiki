@@ -61,7 +61,7 @@ A `PauseIf` condition with a hit count target will only trigger when the hit cou
 
 ### `Add Source`
 
-**Note**: this technique is not actually needed for simple games. So, it's not mandatory for jr-devs.
+**Note**: most likely this technique is not needed for simple games. So, it's not mandatory for jr-devs.
 
 When a condition has the `Add Source` flag, the value on that memory address is added to the value of the address on the condition right below, and the comparison is made on the condition below the one with the `Add Source` flag. It may sound a bit confusing, but the example below will clarify how this works:
 
@@ -84,7 +84,7 @@ Trying to summarize the explanation in an image:
 
 ### `Sub Source`
 
-**Note**: this technique is not actually needed for simple games. So, it's not mandatory for jr-devs.
+**Note**: most likely this technique is not needed for simple games. So, it's not mandatory for jr-devs.
 
 Works similarly to `Add Source`, but the `Sub Source` flag makes the value in the memory address have a negative value.
 
@@ -97,7 +97,7 @@ Using that [`Add Source` usecase example](#add-source), if we replaced it with t
 
 ### `Add Hits`
 
-**Note**: this technique is not actually needed for simple games. So, it's not mandatory for jr-devs.
+**Note**: most likely this technique is not needed for simple games. So, it's not mandatory for jr-devs.
 
 Adds the hit count for the current condition to the next achievement condition. The total hit count will be used when determining if the target hit count for the next non-`Add Hits` condition is met. If the next non-`Add Hits` condition does not have a hit target, the `Add Hits` condition has no effect on the achievement.
 
@@ -114,6 +114,8 @@ Going back to the [`Add Source` example](#add-source) above, if `ResetIf` were a
 
 
 ## Alt Groups
+
+**Note**: most likely this technique is not needed for simple games. So, it's not mandatory for jr-devs.
 
 Achievements can have groups added to them that can act as alternative requirements to unlock an achievement. These are called *Alt Groups*.
 
