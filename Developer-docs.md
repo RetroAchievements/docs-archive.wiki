@@ -1,18 +1,8 @@
-First of all, if you want to be an achievement developer, you must know and adhere the [Developer's Code of Conduct](Developers-Code-of-Conduct).
+If you want to be an achievement developer, check [here how to become a developer](How-to-Become-an-Achievement-Developer).
 
----
-**These are the pages that every newbie developer should read and understand first**:
+Every Developer must know and adhere the [Developer's Code of Conduct](Developers-Code-of-Conduct).
 
-1. [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
-2. [Achievement Logic Features](Achievement-Logic-Features)
-3. [Real Examples](Real-Examples)
-4. [Achievement Templates](Achievement-Templates)
-
-Oh! **So you are too lazy to read those docs, huh?** Then be sure to at least read this: **[I am too lazy to read the docs](I-am-too-lazy-to-read-the-docs)**.
-
----
-
-Now a brief description of each page you'll see in this section.
+Now a brief description some pages you'll see in this section.
 
 1. [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer): it's for the very first contact with cheevos development tools (Memory Inspector and other Achievements dialogs). **IF YOU ARE A COMPLETE NEWBIE, START HERE!**
 
