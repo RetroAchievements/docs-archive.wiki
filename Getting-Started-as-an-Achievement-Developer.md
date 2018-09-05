@@ -134,16 +134,6 @@ So here are some tips you always have to keep in mind when creating your achieve
 - **`PauseIf` cheat codes**: If the game has a cheat code to increase lives, select stages, etc. Make sure to find the addresses for it and add some kind of protection in your achievements. OK, maybe it's not a very basic topic, but you have to keep it in mind when creating a real achievement set.
 
 
-## OK, the Achievement works. Now What?
-
-Once we have tested that the achievement works locally, there is a two-step commit process:
-
-1. First in the Achievements Dialog, we select our achievement and press **Commit Selected**, and agree to the dialog. This will push our achievement to the server and store it under **Unofficial User-submitted Achievements**.
-
-2. For the achievement to be enjoyed by many, it must be pushed into the **Core Achievement set**. For your few first achievements, it must be reviewed by a staff member before it can be pushed to Core. Once you have uploaded a set of achievements to Unofficial, you need to contact an admin who will, using their judgement and personal standards of quality to approve the set and give you a **Developer status** on the site. In which case you can push any achievement to Core yourself.
-
-Naturally, it's best only to submit achievements that are unique and interesting into the Core Achievements group. If there are duplicates in the Core group, the most recently added duplicates will be manually moderated and deleted. If you don't want your achievement in the Core group, or you think it might not be appropriate for the Core group (i.e. if it's incomplete, or if sometimes it appears to trigger when it's not supposed to, like when the game is showing a demo), leave it in the Unofficial/User Submitted section.
-
 ## Next Steps
 
 Now that you know how to use the Memory Inspector, and the Achievement Editor. It's time to learn new techniques and practice:
@@ -153,5 +143,8 @@ Now that you know how to use the Memory Inspector, and the Achievement Editor. I
 - You can learn by looking at existing Achievements that other devs made with an extra explanation in the [Real Examples](Real-Examples) page.
 
 - You can also see some generic examples in the [Achievement Templates](Achievement-Templates) page.
+
+- Once you learned all the basic techniques, if you want to get the Developer status you must follow the steps explained here: [How to Become an Achievement Developer](How-to-Become-an-Achievement-Developer).
+
 
 Have fun!
