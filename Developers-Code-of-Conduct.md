@@ -13,7 +13,7 @@ The document lays out for developers the rights, responsibilities and rules for 
 ## tl;dr - Developers must do the following to keep in good standing
 - Keep your work free from unwelcome concepts.  [test](###Unwelcome-Concepts)
 - Use protective code preventing potential cheating and exploits.
-- State you plans to work on games in the forum.
+- State your plans to work on games in the forum.
 - Post your current achievement plans in the forum while you work.
 - For set revisions, follow the revision policy.
 - Resolve tickets.
