@@ -73,5 +73,5 @@ Sometimes one set is enough for a jr-dev show they are ready, in other cases it 
 
 ## Developer's Code of Conduct
 
-Once you get your Developer status, you **MUST** adhere the [Developer's Code of Conduct](Developers-Code-of-Conduct). That is extremely important to create a fair environment between the Achievement Developers.
+Once you get your Developer status, you **MUST** adhere to the [Developer's Code of Conduct](Developers-Code-of-Conduct). That is extremely important to create a fair environment between the Achievement Developers.
 
