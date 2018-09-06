@@ -11,7 +11,7 @@ The document lays out for developers the rights, responsibilities and rules for 
 4. All achievement sets are open for improvement.
 
 ## tl;dr - Developers must do the following to keep in good standing
-- Keep your work free from unwelcome concepts.  [test](###Unwelcome-Concepts)
+- Keep your work free from unwelcome concepts.  [test](#unwelcome-concepts)
 - Use protective code preventing potential cheating and exploits.
 - State your plans to work on games in the forum.
 - Post your current achievement plans in the forum while you work.
