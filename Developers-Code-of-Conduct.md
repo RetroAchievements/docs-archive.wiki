@@ -1,15 +1,22 @@
-The purpose of this document is to inform developers of their rights and responsibilities and lay out the rules for fair play.
+The document lays out for developers the rights, responsibilities and rules for fairplay.
 
-**If you don't have a Developer status yet, check [here how to become a developer](How-to-Become-an-Achievement-Developer).**
-
+**If you are not a dev a [here how to become a developer](How-to-Become-an-Achievement-Developer).**  
 **See Also**: [Users Code of Conduct](Users-Code-of-Conduct).
 
 ## Golden Rules
 
 1. Respect your fellow developer and communicate through any issues you have civilly.
 2. Make room for other developers to get a chance to work on games they like, in their own way.
-3. Anyone can [become a developer](How-to-Become-an-Achievement-Developer) if they put in the effort.
+3. Anyone can become a developer if they put in the effort.
 4. All achievement sets are open for improvement.
+
+## tl;dr - Developers must do the following to keep in good standing
+- Keep your work free from unwelcome concepts.  [test](###Unwelcome-Concepts)
+- Use protective code preventing potential cheating and exploits.
+- State you plans to work on games in the forum.
+- Post your current achievement plans in the forum while you work.
+- For set revisions, follow the revision policy.
+- Resolve tickets.
 
 
 ## Basic Achievement Design Guidelines
