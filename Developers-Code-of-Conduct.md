@@ -1,6 +1,6 @@
 The document lays out for developers the rights, responsibilities and rules for fairplay.
 
-**If you are not a dev a [here how to become a developer](How-to-Become-an-Achievement-Developer).**  
+**If you are not a dev check [here how to become a developer](How-to-Become-an-Achievement-Developer).**  
 **See Also**: [Users Code of Conduct](Users-Code-of-Conduct).
 
 ## Golden Rules
