@@ -105,7 +105,7 @@ If a Work-In-Progress game appears abandoned (has been not worked on for ~2 mont
 
 ## Revisions - Working on Sets with Existing Achievements
 
-Revisions, as in working on a set that has existing achievements typically requires community approval by presenting your plan in the forum and presenting your plan in the #revision-voting channel in Discord. Not all changes need approval. See [Achievement Set Revisions](Achievement-Set-Revisions) for details.
+Revisions, as in working on a set that has existing achievements typically requires community approval by presenting your plan in the forum and in the #revision-voting channel in Discord. Not all changes need approval. See [Achievement Set Revisions](Achievement-Set-Revisions) for details.
 
 
 ## Code Notes
