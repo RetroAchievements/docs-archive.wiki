@@ -7,7 +7,7 @@ This document describes all the steps that any aspiring achievement developer mu
 
 ## Basic Knowledge
 
-Every developer **MUST** know the concepts and techniques shown in these two docs:
+Every developer must know at least the basic concepts and techniques shown in these two docs:
 
 1. [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
 2. [Achievement Logic Features](Achievement-Logic-Features)
