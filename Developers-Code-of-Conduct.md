@@ -1,6 +1,7 @@
 The document lays out for developers the rights, responsibilities and rules for fairplay.
 
-**If you are not a dev check [here how to become a developer](How-to-Become-an-Achievement-Developer).**  
+**If you are not a dev check [here how to become a developer](How-to-Become-an-Achievement-Developer).**
+  
 **See Also**: [Users Code of Conduct](Users-Code-of-Conduct).
 
 ## Golden Rules
@@ -21,17 +22,26 @@ The document lays out for developers the rights, responsibilities and rules for 
 
 ## Before you Begin
 
-If you find a game you'd like to create achievements for find out:
+If you find a game you'd like to create achievements for, find out:
 
-1. Is the game present on the database?  
-*If yes*, Great! *If no*, ask for it to be added on Discord **#help-me** or on our forums and some dev will add it for you. **Note**: It is  prefered to use no-intro ROMs. If you want to work on a ROM hack, check this [achievements for ROM hacks](Achievements-for-ROM-hacks) doc first.
+### Is the game present on the database?  
 
-2. Does the game already have an achievements?  
-*If no*, Great! You can continue. *If yes*, that's great too. You can still improve it (add to it, remove from it, rework it, make changes to titles and images, etc.), but you'll need to go through the [revision process](Achievement-Set-Revisions).
+*If yes*, Great!
 
-3. Is another developer working on the game? (And how can you find out?)  
-First, check the comments on the game. Then the game's official forum topic's recent posts. (You can find the link on the game's page.) You need to check to so we can avoid conflicts between multiple devs working on the same game at once without knowing about it.  
+*If no*, ask for it to be added on Discord **#help-me** or on our forums and some dev will add it for you. **Note**: It is  prefered to use no-intro ROMs. If you want to work on a ROM hack, check this [achievements for ROM hacks](Achievements-for-ROM-hacks) doc first.
+
+### Does the game already have an achievements?  
+
+*If no*, Great! You can continue.
+
+*If yes*, that's great too. You can still improve it (add to it, remove from it, rework it, make changes to titles and images, etc.), but you'll need to go through the [revision process](Achievement-Set-Revisions).
+
+### Is another developer working on the game? (And how can you find out?) 
+ 
+First, check the comments on the game. Then the game's official forum topic's recent posts. (You can find the link on the game's page.) You need to check to so we can avoid conflicts between multiple devs working on the same game at once without knowing about it.
+
 *If no*, good for you. You're ready to start!
+
 *If yes*, it may be possible that the set has been abandoned (has been not worked on for ~2 months or more). Or maybe it a developer is still at it. Either way, if you are interested in taking it over or joining the team you must post your desire to work on the set in the forum or in the Discord **#dev** channel, and then work it out with the existing developer. If the set is abandoned and dev doesn't answer you within a few days, you can go ahead.
 
 If you've resolved these questions then you're free to work!
@@ -47,7 +57,9 @@ Once you've done this the set is locked down for you to work on it. If the time 
 As soon as you have a development plan:  
 
 2. Post it on the official game's forum topic, so the community can leave suggestions and provide feedback. Be open!  
-If you don't agree with the feedback received, you can go ahead with your concept. But keep the following in mind: Be sure to adhere to the [Basic Achievement Design Guidelines](#basic-achievement-design-guidelines), otherwise your set won't be approved.
+If you don't agree with the feedback received, you can go ahead with your concept. But keep the following in mind:
+    - Be sure to adhere to the [Basic Achievement Design Guidelines](#basic-achievement-design-guidelines), otherwise your set won't be approved.
+    - When you publish work you are giving it over to the community to be reviewed and reworked over time.
 
 
 ## Basic Achievement Design Guidelines
@@ -114,7 +126,7 @@ While resolving all tickets, leave a brief summary of how you resolved the playe
 
 ## Achievement/Set Ownership
 
-When you publish work you are giving it over to the community to be reviewed and reworked over time.
+When you publish work you are giving it over to the community to be reviewed and reworked over time - see [Achievement Set Revisions](Achievement-Set-Revisions).
 
 
 ## Feedback about the Developer's Code of Conduct
