@@ -11,34 +11,47 @@ The document lays out for developers the rights, responsibilities and rules for 
 4. All achievement sets are open for improvement.
 
 ## tl;dr - Developers must do the following to keep in good standing
-- Keep your work free from unwelcome concepts.  [test](#unwelcome-concepts)
-- Use protective code preventing potential cheating and exploits.
-- State your plans to work on games in the forum.
-- Post your current achievement plans in the forum while you work.
-- For set revisions, follow the revision policy.
-- Resolve tickets.
+- [State your intention](#so-the-game-is-free-for-you-to-work) to work on games in the forum.
+- As soon as you have a [plan for your set](#so-the-game-is-free-for-you-to-work), post it on the forum.
+- Keep your work free from [unwelcome concepts](#unwelcome-concepts).
+- Use [protective code](#every-achievement-set-must-have) preventing potential cheating and exploits.
+- For set revisions, follow the [revision policy](Achievement-Set-Revisions).
+- [Resolve tickets](#handling-tickets), and leave notes each time you do.
+
+
+## Before you Begin
+
+If you find a game you'd like to create achievements for find out:
+1. Does the game already have an achievements?  
+If no, Great! You can continue.
+If yes, that's great too. You can still improve it (add to it, remove from it, rework it, make changes to titles and images, etc.), but you'll need to go through the [revision process](Achievement-Set-Revisions).
+
+2. Is the game present on the database?  
+If yes, Great!
+If no, ask for it to be added on Discord **#help-me** or on our forums and some dev will add it for you. **Note**: It is  prefered to use no-intro ROMs. If you want to work on a ROM hack, check this [achievements for ROM hacks](Achievements-for-ROM-hacks) doc first.
+
+3. Is another developer working on the game? (And how can you find out?)  
+First, check the comments on the game. Then the game's official forum topic's recent posts. (You can find the link on the game's page.) You need to check to so we can avoid conflicts between multiple devs working on the same game at once without knowing about it.  
+If no, good for you. You're ready to start!
+If yes, it may be possible that the set has been abandoned (has been not worked on for ~2 months or more). Or maybe it a developer is still at it. Either way, if you are interested in taking it over or joining the team you must post your desire to work on the set in the forum or in the Discord **#dev** channel, and then work it out with the existing developer. If the set is abandoned and dev doesn't answer you within a few days, you can go ahead.
+
+If you've resolved these questions then you're free to work!
+
+
+## So, the game is free for you to work
+
+Now that you've found a game to work on, before doing any work you must:  
+
+1. Leave a comment on the game's page declaring your plans on a set for it.  
+Once you've done this the set is locked down for you to work on it. If the time comes that you're no longer working on a set, please remove your declaration of plans.
+
+As soon as you have a development plan:  
+
+2. Post it on the official game's forum topic, so the community can leave suggestions and provide feedback. Be open!  
+If you don't agree with the feedback received, you can go ahead with your concept. But keep the following in mind: Be sure to adhere to the [Basic Achievement Design Guidelines](#basic-achievement-design-guidelines), otherwise your set won't be approved.
 
 
 ## Basic Achievement Design Guidelines
-
-
-### Unwelcome Concepts
-
-You can (and should) be as creative as you can, but there are some concepts that are **NOT** welcome, such as:
-
-- Achievements obtainable with zero effort for no meaningful purpose (example: start the game as character X, collect one coin). It's acceptable if there's something fun/historical/interesting you want to address, but make it worth 1 or 2 points.
-
-- Achievements that require glitches (acceptable in [Bonus sets](Bonus-Sets)).
-
-- Achievements that require perfection all game (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
-
-- Achievements for dying (simply), or playing bad without any purpose.
-
-- Achievements popping frequently with little effort from the player.
-
-- "Secret Achievements", where the players have no indication of what they're going after. If you want to prevent spoilers give at least a clue on the Achievement Title/Description. Otherwise the players will start to search on web or mess with Achievement Editor/Memory Inspector, and in the process they can stumble across even worse spoilers.
-
-**See also**: [Set Development Roadmap](Set-Development-Roadmap) and [Achievement Design](Achievement-Design).
 
 
 ### Every Achievement Set MUST Have
@@ -55,67 +68,33 @@ You can (and should) be as creative as you can, but there are some concepts that
 ### Every Achievement Set SHOULD Have
 
 - At least basic [Rich Presence](Rich-Presence). 
-
 - Game Badges for each achievement.
-
 - All game page information filled out, and game images uploaded.
 
 **Note**: Rich Presence, Game page information and images, and leaderboards cannot be added until you are a full developer.
 
 
-## Working on Empty Sets
+### Unwelcome Concepts
 
-If you find a game you are interested in creating achievements for, you first need to check if it already has an achievement set.
+You can (and should) be as creative as you can, but there are some concepts that are **NOT** welcome, such as:
 
-If the game has a set and you want to improve it, you should go through the [revision process](#revisions---working-on-sets-with-existing-achievements).
+- Achievements obtainable with zero effort for no meaningful purpose (example: start the game as character X, collect one coin). It's acceptable if there's something fun/historical/interesting you want to address, but make it worth 1 or 2 points.
+- Achievements that require glitches (acceptable in [Bonus sets](Bonus-Sets)).
+- Achievements that require perfection all game (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
+- Achievements for dying (simply), or playing bad without any purpose.
+- Achievements popping frequently with little effort from the player.
+- "Secret Achievements", where the players have no indication of what they're going after. If you want to prevent spoilers give at least a clue on the Achievement Title/Description. Otherwise the players will start to search on web or mess with Achievement Editor/Memory Inspector, and in the process they can stumble across even worse spoilers.
 
-If the game is not even present on the website's database, ask for it to be added on Discord (#help-me) or on our forums and some dev will add it for you. **Note**: prefer to use no-intro ROMs.
+### Tools to Help you Succeed
 
-If you want to work on a ROM hack, check this doc first: [Achievements for ROM hacks](Achievements-for-ROM-hacks).
+We have a [roadmap](Set-Development-Roadmap) you can use as a guideline to create a good achievement set.  
+We also have an [achievement design guide](Achievement-Design) on how to design good achievements, not the technical side but the conceptual.
 
-If the game has no achievements, you must check if there's someone working on it before doing anything. The reason is to avoid conflicts between multiple devs working on the same game at the same time without knowing about it.
-
-Recommended ways to check if there's someone working on a game:
-
-- The comments on the game's page.
-- Posts on the game's official forum topic (you can find the link on the game's page).
-- Someone already left some Code Notes.
-
-If you have found a dev who is already working on a set for the game you are interested in you must post your desire to work on the set publicly, in the forum or in the Discord developer channel, and then work it out with the existing developer.
-
-If the dev doesn't answer you in a couple of days, you can go ahead.
-
-
-### So, the game is free for you to work
-
-We have a roadmap you can use as a guideline to create a good achievement set: [Set Development Roadmap](Set-Development-Roadmap). We also have a guide on how to design good achievements, not the technical side but the conceptual: [Achievement Design](Achievement-Design).
-
-Now that you've found a game to work on, before doing any work you must do the following:
-
-1. Leave a comment on the game's page saying that you're going to work on a set for it.
-
-2. Post your plan on the official game's forum topic, so the community can leave suggestions and provide feedback.
-
-**Important Note**: If you don't agree with the feedback received, you can go ahead with your concept. But keep the following in mind:
-
-- be sure to adhere to the [Basic Achievement Design Guidelines](#basic-achievement-design-guidelines), otherwise your set won't be approved.
-- once you published your work, you are giving it to the community to be [reviewed and reworked over time](#revisions---working-on-sets-with-existing-achievements).
-
-
-### Work-In-Progress
-
-Work-In-Progress means you are actively working on a set and are notifying the community achievements are coming. A Work-In-Progress set is locked down for you to work on it.
-
-It is preferable and recommended to work on one set at a time. But if you have more, be open for a teamwork or even delegate the set creation if another dev contact you.
-
-If you're no longer working on a set, please remove your Work-In-Progress status.
-
-If a Work-In-Progress game appears abandoned (has been not worked on for ~2 months or more) and you'd like to work on it attempt contact the developer and work it out with them before you begin. If they are unresponsive within a few days, feel free to proceed. Send a PM to RAdmin if you have any issues.
-
+It is preferable and recommended to work on one set at a time. But if you have more, be open for a teamwork or even delegate the set creation if another dev contacts you.
 
 ## Revisions - Working on Sets with Existing Achievements
 
-Revisions, as in working on a set that has existing achievements typically requires community approval by presenting your plan in the forum and in the #revision-voting channel in Discord. Not all changes need approval. See [Achievement Set Revisions](Achievement-Set-Revisions) for details.
+Revisions, as in working on a set that has existing achievements typically requires community approval by presenting your plan in the forum and in the **#revision-voting** channel in Discord. Not all changes need approval. See [Achievement Set Revisions](Achievement-Set-Revisions) for details.
 
 
 ## Code Notes
