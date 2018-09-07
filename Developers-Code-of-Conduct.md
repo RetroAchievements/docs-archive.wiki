@@ -23,15 +23,15 @@ The document lays out for developers the rights, responsibilities and rules for 
 
 If you find a game you'd like to create achievements for find out:
 1. Does the game already have an achievements?  
-If no, Great! You can continue. If yes, that's great too. You can still improve it (add to it, remove from it, rework it, make changes to titles and images, etc.), but you'll need to go through the [revision process](Achievement-Set-Revisions).
+*If no*, Great! You can continue. *If yes*, that's great too. You can still improve it (add to it, remove from it, rework it, make changes to titles and images, etc.), but you'll need to go through the [revision process](Achievement-Set-Revisions).
 
 2. Is the game present on the database?  
-If yes, Great! If no, ask for it to be added on Discord **#help-me** or on our forums and some dev will add it for you. **Note**: It is  prefered to use no-intro ROMs. If you want to work on a ROM hack, check this [achievements for ROM hacks](Achievements-for-ROM-hacks) doc first.
+*If yes*, Great! *If no*, ask for it to be added on Discord **#help-me** or on our forums and some dev will add it for you. **Note**: It is  prefered to use no-intro ROMs. If you want to work on a ROM hack, check this [achievements for ROM hacks](Achievements-for-ROM-hacks) doc first.
 
 3. Is another developer working on the game? (And how can you find out?)  
 First, check the comments on the game. Then the game's official forum topic's recent posts. (You can find the link on the game's page.) You need to check to so we can avoid conflicts between multiple devs working on the same game at once without knowing about it.  
-If no, good for you. You're ready to start!
-If yes, it may be possible that the set has been abandoned (has been not worked on for ~2 months or more). Or maybe it a developer is still at it. Either way, if you are interested in taking it over or joining the team you must post your desire to work on the set in the forum or in the Discord **#dev** channel, and then work it out with the existing developer. If the set is abandoned and dev doesn't answer you within a few days, you can go ahead.
+*If no*, good for you. You're ready to start!
+*If yes*, it may be possible that the set has been abandoned (has been not worked on for ~2 months or more). Or maybe it a developer is still at it. Either way, if you are interested in taking it over or joining the team you must post your desire to work on the set in the forum or in the Discord **#dev** channel, and then work it out with the existing developer. If the set is abandoned and dev doesn't answer you within a few days, you can go ahead.
 
 If you've resolved these questions then you're free to work!
 
