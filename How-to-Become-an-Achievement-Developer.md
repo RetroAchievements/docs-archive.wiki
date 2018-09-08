@@ -40,7 +40,9 @@ Follow the [guidelines on the Developer's Code of Conduct](Developers-Code-of-Co
 
 ## Planning your Achievement Set
 
-Once you find a game to work on you need to plan your Achievement Set. Here is a good guide to help you to create your plan: [Set Development Roadmap](Set-Development-Roadmap).
+Once you find a game to work on you need to plan your Achievement Set.
+
+Be sure you know enough about the game to make a good set. Check the GameFAQs or something, try to learn more about the game, its secrets and details. Here is a good guide to help you with this: [Set Development Roadmap](Set-Development-Roadmap).
 
 Post your plan on the official game's forum topic, so the community can leave suggestions and provide feedback.
 
