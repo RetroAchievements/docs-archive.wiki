@@ -26,9 +26,8 @@
 ## Developers
 
 - [Intro](Developer-docs)
-- [How to Become an Achievement Developer](How-to-Become-an-Achievement-Developer)
 - [Developer's Code of Conduct](Developers-Code-of-Conduct)
-- [Achievement Set Revisions](Achievement-Set-Revisions)
+- [How to Become an Achievement Developer](How-to-Become-an-Achievement-Developer)
 - [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
 - [Memory Inspector Overview](Memory-Inspector-Overview)
 - [Achievement Logic Features](Achievement-Logic-Features)
@@ -38,17 +37,18 @@
   - [Using Delta Values and ResetIf](Using-Delta-Values-and-ResetIf)
   - [Simple Example of How to Avoid Load State Abusing](Simple-Example-of-How-to-Avoid-Load-State-Abusing)
   - [Creating a Timer with ResetIf Hits based on the Speed of the Game](Creating-a-Timer-with-ResetIf-Hits-based-on-the-Speed-of-the-Game)
-- [Tips and Tricks](Tips-and-Tricks)
-- [Console Specific Tips](Console-Specific-Tips)
 - [Achievement Templates](Achievement-Templates)
+- [Tips and Tricks](Tips-and-Tricks)
 - [Difficulty Scale and Balance](Difficulty-Scale-and-Balance)
+- [Achievement Design](Achievement-Design)
 - [Set Development Roadmap](Set-Development-Roadmap)
+- [Achievement Set Revisions](Achievement-Set-Revisions)
 - [Badge and Icon Creation](Badge-and-Icon-Creation)
 - [Leaderboards](Leaderboards)
 - [Rich Presence](Rich-Presence)
-- [Achievement Design](Achievement-Design)
 - [Bonus Set Guide](Bonus-Sets)
 - [Achievements for ROM hacks](Achievements-for-ROM-hacks)
+- [Console Specific Tips](Console-Specific-Tips)
 - [I am too lazy to read the docs](I-am-too-lazy-to-read-the-docs)
 
 
