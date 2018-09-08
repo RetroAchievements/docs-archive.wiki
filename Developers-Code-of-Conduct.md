@@ -62,6 +62,21 @@ If you don't agree with the feedback received, you can go ahead with your concep
 
 ## Basic Achievement Design Guidelines
 
+### Unwelcome Concepts
+
+You can (and should) be as creative as you can, but there are some concepts that are **NOT** welcome, such as:
+
+- Achievements that require glitches (acceptable in [Bonus sets](Bonus-Sets)).
+- Achievements that require perfection all game (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
+- Achievements for dying (simply), or playing bad without any purpose.
+- Achievements with profanity in text or image.
+- Achievements popping frequently with little effort from the player.
+- Achievements obtainable with zero effort for no meaningful purpose (example: start the game as character X, collect one coin). It's acceptable if there's something fun/historical/interesting you want to address.
+- Achievements that require excessive repetitive grinding, such as reaching level 99 in an RPG, for no meaningful purpose (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
+- Achievements that rely entirely on randomness, especially when there are extremely low odds. However, for games where the randomness is a major aspect, it may be appropriate.
+- "Secret Achievements", where the players have no indication of what they're going after. If you want to prevent spoilers give at least a clue on the Achievement Title/Description. Otherwise the players will start to search on web or mess with Achievement Editor/Memory Inspector, and in the process they can stumble across even worse spoilers.
+
+
 ### Every Achievement Set MUST Have
 
 **Protection** for situations where the players can get achievements without effort, such as:
@@ -81,21 +96,6 @@ If you don't agree with the feedback received, you can go ahead with your concep
 - All game page information filled out, and game images uploaded.
 
 **Note**: Rich Presence, Game page information and images, and leaderboards cannot be added until you are a full developer.
-
-
-### Unwelcome Concepts
-
-You can (and should) be as creative as you can, but there are some concepts that are **NOT** welcome, such as:
-
-- Achievements that require glitches (acceptable in [Bonus sets](Bonus-Sets)).
-- Achievements that require perfection all game (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
-- Achievements for dying (simply), or playing bad without any purpose.
-- Achievements with profanity in text or image.
-- Achievements popping frequently with little effort from the player.
-- Achievements obtainable with zero effort for no meaningful purpose (example: start the game as character X, collect one coin). It's acceptable if there's something fun/historical/interesting you want to address.
-- Achievements that require excessive repetitive grinding, such as reaching level 99 in an RPG, for no meaningful purpose (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
-- Achievements that rely entirely on randomness, especially when there are extremely low odds. However, for games where the randomness is a major aspect, it may be appropriate.
-- "Secret Achievements", where the players have no indication of what they're going after. If you want to prevent spoilers give at least a clue on the Achievement Title/Description. Otherwise the players will start to search on web or mess with Achievement Editor/Memory Inspector, and in the process they can stumble across even worse spoilers.
 
 
 ### Tools to Help you Succeed
