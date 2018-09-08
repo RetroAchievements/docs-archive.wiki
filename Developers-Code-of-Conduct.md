@@ -116,11 +116,9 @@ You're free to add any code notes you discover to any set without declaring inte
 
 **After you've published a set or achievements be prepared for bug reports.**
 
-You're expected to keep your work bug free by appropriately resolving tickets. There are many reason players create tickets: Discovering actual bugs, desyncs (when the connection to the server is disrupted), the player is using the wrong ROM version, or the player doesn't understand the achievement.
+You're expected to keep your work bug free by appropriately resolving tickets. Respond to all tickets as soon as possible, ideally within a week. This is important as the problem is fresh in the player's mind and you can use them to help discover and resolve the problem.
 
-Respond to all tickets as soon as possible, ideally within a week. This is important as the problem is fresh in the player's mind and you can use them to help discover and resolve the problem.
-
-While resolving all tickets, leave a brief summary of how you resolved the player's report. When you're unable to resolve the problem or have indication of false report leave a message showing what conclusions you've made, and then close the ticket. If the problem resurfaces you'll be able to proceed from where you left off.
+While resolving tickets, leave a brief summary of how you resolved the player's report. If you have an indication of false report leave a message showing what conclusions you've made, and then close the ticket. **Closing/Resolving a ticket without leaving any comments is an unwelcome attitude.**
 
 
 ## Achievement/Set Ownership
