@@ -64,11 +64,12 @@ If you don't agree with the feedback received, you can go ahead with your concep
 
 ### Every Achievement Set MUST Have
 
-- Protection for situations where the players can get achievements without effort, such as:
-  - Demo mode;
-  - Ingame cheat codes;
-  - Battery saves;
-  - Passwords.
+**Protection** for situations where the players can get achievements without effort, such as:
+
+- Demo mode;
+- Ingame cheat codes;
+- Battery saves;
+- Passwords.
 
 **See also**: [Achievement Templates](Achievement-Templates) and [Real Examples](Real-Examples) for some well known protection techniques.
 
