@@ -32,7 +32,7 @@ If you find a game you'd like to create achievements for, find out:
 
 ### Does the game already have an achievements?  
 
-*If no*, Great! You can continue.
+*If no*, we're almost there! Check if [there's another dev working on the game](#is-another-developer-working-on-the-game-and-how-can-you-find-out).
 
 *If yes*, that's great too. You can still improve it (add to it, remove from it, rework it, make changes to titles and images, etc.), but you'll need to go through the [revision process](Achievement-Set-Revisions).
 
