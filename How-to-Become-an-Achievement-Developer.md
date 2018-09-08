@@ -13,6 +13,7 @@ Every developer must know at least the basic concepts and techniques shown in th
 2. [Achievement Logic Features](Achievement-Logic-Features)
 
 Which means that any aspiring dev must understand how to use these techniques:
+
 - Basic RAM digging (be familiar with the [Memory Inspector](Memory-Inspector-Overview))
 - [Delta values](Achievement-Logic-Features#delta-values)
 - [Hit counts](Achievement-Logic-Features#hit-counts)
