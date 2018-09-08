@@ -42,14 +42,14 @@ First, check the comments on the game. Then the game's official forum topic's re
 
 *If no*, good for you. You're ready to start!
 
-*If yes*, it may be possible that the set has been abandoned (has been not worked on for ~2 months or more). Or maybe it a developer is still at it. Either way, if you are interested in taking it over or joining the team you must post your desire to work on the set in the forum or in the Discord **#dev** channel, and then work it out with the existing developer. If the set is abandoned and dev doesn't answer you within a few days, you can go ahead.
+*If yes*, it may be possible that the set has been abandoned (has been not worked on for ~2 months or more). Or maybe a developer is still at it. Either way, if you are interested in taking it over or joining the team you must post your desire to work on the set in the forum or in the Discord **#dev** channel, and then work it out with the existing developer. If the set is abandoned and dev doesn't answer you within a few days, you can go ahead. **Rule of Thumb**: When in doubt, consult a mod in Discord or send a message to RAdmin.
 
 If you've resolved these questions then you're free to work!
 
 
 ## So, the game is free for you to work
 
-Now that you've found a game to work on, before doing any work you must:  
+Before doing any work you must:  
 
 1. Leave a comment on the game's page declaring your plans on a set for it.  
 Once you've done this the set is locked down for you to work on it. If the time comes that you're no longer working on a set, please remove your declaration of plans.
@@ -58,12 +58,11 @@ As soon as you have a development plan:
 
 2. Post it on the official game's forum topic, so the community can leave suggestions and provide feedback. Be open!  
 If you don't agree with the feedback received, you can go ahead with your concept. But keep the following in mind:
-    - Be sure to adhere to the [Basic Achievement Design Guidelines](#basic-achievement-design-guidelines), otherwise your set won't be approved.
-    - When you publish work you are giving it over to the community to be reviewed and reworked over time.
+    - You must adhere to the [Basic Achievement Design Guidelines](#basic-achievement-design-guidelines), otherwise your set won't be approved.
+    - When you publish your work you are giving it over to the community to be reviewed and reworked over time.
 
 
 ## Basic Achievement Design Guidelines
-
 
 ### Every Achievement Set MUST Have
 
