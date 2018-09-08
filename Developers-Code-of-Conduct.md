@@ -40,11 +40,9 @@ If you find a game you'd like to create achievements for, find out:
  
 First, check the comments on the game. Then the game's official forum topic's recent posts. (You can find the link on the game's page.) You need to check to so we can avoid conflicts between multiple devs working on the same game at once without knowing about it.
 
-*If no*, good for you. You're ready to start!
-
 *If yes*, it may be possible that the set has been abandoned (has been not worked on for ~2 months or more). Or maybe a developer is still at it. Either way, if you are interested in taking it over or joining the team you must post your desire to work on the set in the forum or in the Discord **#dev** channel, and then work it out with the existing developer. If the set is abandoned and dev doesn't answer you within a few days, you can go ahead. **Rule of Thumb**: When in doubt, consult a mod in Discord or send a message to RAdmin.
 
-If you've resolved these questions then you're free to work!
+*If no*, great! You're free to work!
 
 
 ## So, the game is free for you to work
@@ -93,12 +91,10 @@ You can (and should) be as creative as you can, but there are some concepts that
 - Achievements for dying (simply), or playing bad without any purpose.
 - Achievements with profanity in text or image.
 - Achievements popping frequently with little effort from the player.
-
-These types of achievements are typically unwelcome, but also have rare very cases when they are acceptable depending on the game and context.
 - Achievements obtainable with zero effort for no meaningful purpose (example: start the game as character X, collect one coin). It's acceptable if there's something fun/historical/interesting you want to address.
-- Achievements that require excessive repetitive grinding, such as reaching level 99 in an RPG. This may be acceptable in some contexts, but should usually be avoided or put into a [Bonus set](Bonus-Sets).
-- Achievements that rely entirely on RNG, especially when there are extremely low odds. For some games, this RNG is a major aspect. In those cases it may be appropriate.
-- "Secret Achievements" or achievements with descriptions that do not clearly explain the requirements. In rare cases where you want to prevent spoilers give at least a clue in the Achievement Title/Description.
+- Achievements that require excessive repetitive grinding, such as reaching level 99 in an RPG, for no meaningful purpose (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
+- Achievements that rely entirely on randomness, especially when there are extremely low odds. However, for games where the randomness is a major aspect, it may be appropriate.
+- "Secret Achievements", where the players have no indication of what they're going after. If you want to prevent spoilers give at least a clue on the Achievement Title/Description. Otherwise the players will start to search on web or mess with Achievement Editor/Memory Inspector, and in the process they can stumble across even worse spoilers.
 
 
 ### Tools to Help you Succeed
