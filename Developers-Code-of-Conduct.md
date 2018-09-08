@@ -26,15 +26,15 @@ If you find a game you'd like to create achievements for, find out:
 
 ### Is the game present on the database?  
 
-*If yes*, Great!
-
 *If no*, ask for it to be added on Discord **#help-me** or on our forums and some dev will add it for you (or just add it if you're already a dev). **Note**: It is  prefered to use no-intro ROMs. If you want to work on a ROM hack, check the [achievements for ROM hacks](Achievements-for-ROM-hacks) doc first.
+
+*If yes*, good! Now check if it already has existing achievements.
 
 ### Does the game already have an achievements?  
 
-*If no*, we're almost there! Check if [there's another dev working on the game](#is-another-developer-working-on-the-game-and-how-can-you-find-out).
-
 *If yes*, that's great too. You can still improve it (add to it, remove from it, rework it, make changes to titles and images, etc.), but you'll need to go through the [revision process](Achievement-Set-Revisions).
+
+*If no*, we're almost there! You just need to check if there's another dev working on the game.
 
 ### Is another developer working on the game? (And how can you find out?) 
  
