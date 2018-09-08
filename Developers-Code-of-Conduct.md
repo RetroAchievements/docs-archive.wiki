@@ -70,15 +70,15 @@ If you don't agree with the feedback received, you can go ahead with your concep
   - Demo mode;
   - Ingame cheat codes;
   - Battery saves;
-  - Passwords
+  - Passwords.
 
 **See also**: [Achievement Templates](Achievement-Templates) and [Real Examples](Real-Examples) for some well known protection techniques.
 
 
 ### Every Achievement Set SHOULD Have
 
-- At least basic [Rich Presence](Rich-Presence). 
-- Game Badges for each achievement.
+- At least basic [Rich Presence](Rich-Presence); 
+- Game Badges for each achievement; 
 - All game page information filled out, and game images uploaded.
 
 **Note**: Rich Presence, Game page information and images, and leaderboards cannot be added until you are a full developer.
@@ -92,13 +92,14 @@ You can (and should) be as creative as you can, but there are some concepts that
 - Achievements that require glitches (acceptable in [Bonus sets](Bonus-Sets)).
 - Achievements that require perfection all game (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
 - Achievements for dying (simply), or playing bad without any purpose.
+- Achievements with profanity in text or image.
 - Achievements popping frequently with little effort from the player.
-- "Secret Achievements", where the players have no indication of what they're going after. If you want to prevent spoilers give at least a clue on the Achievement Title/Description. Otherwise the players will start to search on web or mess with Achievement Editor/Memory Inspector, and in the process they can stumble across even worse spoilers.
+- "Secret Achievements" or achievements with descriptions that do not clearly explain the requirements. In rare cases where want to prevent spoilers give at least a clue in the Achievement Title/Description.
 
 ### Tools to Help you Succeed
 
 We have a [roadmap](Set-Development-Roadmap) you can use as a guideline to create a good achievement set.  
-We also have an [achievement design guide](Achievement-Design) on how to design good achievements, not the technical side but the conceptual.
+We also have an [achievement design guide](Achievement-Design) on how to design good achievements, not the technical side but the conceptual. Creating a balanced set is one of the most difficult aspects of development, we have a [set balance guide](Difficulty-Scale-and-Balance) which will help you in thinking about how to create a set that flows.
 
 It is preferable and recommended to work on one set at a time. But if you have more, be open for a teamwork or even delegate the set creation if another dev contacts you.
 
