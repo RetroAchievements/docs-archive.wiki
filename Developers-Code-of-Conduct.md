@@ -88,13 +88,17 @@ If you don't agree with the feedback received, you can go ahead with your concep
 
 You can (and should) be as creative as you can, but there are some concepts that are **NOT** welcome, such as:
 
-- Achievements obtainable with zero effort for no meaningful purpose (example: start the game as character X, collect one coin). It's acceptable if there's something fun/historical/interesting you want to address, but make it worth 1 or 2 points.
 - Achievements that require glitches (acceptable in [Bonus sets](Bonus-Sets)).
 - Achievements that require perfection all game (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
 - Achievements for dying (simply), or playing bad without any purpose.
 - Achievements with profanity in text or image.
 - Achievements popping frequently with little effort from the player.
+
+These types of achievements are typically unwelcome, but also have rare very cases when they are acceptable depending on the game and context.
+- Achievements obtainable with zero effort for no meaningful purpose (example: start the game as character X, collect one coin). It's acceptable if there's something fun/historical/interesting you want to address, but make it worth 1 or 2 points.
+- Achievements that require excessive repetitive grinding, such as reaching level 99 in an RPG. This may be acceptable in some contexts, but should usually be avoided or put into a [Bonus sets](Bonus-Sets)).
 - "Secret Achievements" or achievements with descriptions that do not clearly explain the requirements. In rare cases where you want to prevent spoilers give at least a clue in the Achievement Title/Description.
+
 
 ### Tools to Help you Succeed
 
