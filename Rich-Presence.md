@@ -176,6 +176,8 @@ Playing Battle @Battle(0x 00007c*0.2) in @Landscape(0xH00016c)
 
 The existing `Display:` marker is still used to indicate the start of the display block. If the next line starts with a question mark, it is considered to be a conditional display string. The portion of the line between the two question marks is the conditional clause. If the conditional clause evaluates true, then the remaining portion of the line is used as the display string. If it does not evaluate true, then processing proceeds to the next line. If it starts with a question mark, the same process repeats. If it does not start with a question mark, the entire line is used as the default display string.
 
+**NOTE**: A default display string is required in case none of the conditional display strings match. If you only have conditional display strings, the script will appear to do nothing.
+
 Looking at this example, if the 16-bit value at $0085 is 0, the display string is `Title Screen`. If not, the next line is examined. If the 7th bit of $007C is 1, the display string is `Custom Map in @Landscape(0xH00016c)`. If not, the final line does not have a conditional clause and is used.
 
 Display strings associated with a conditional clause support all of the same syntax as the default display string. In this example, you can see the `@Landscape` lookup is used in both the conditional display string and the default display string. The lookup itself only has to be defined once.
@@ -189,6 +191,7 @@ The conditional phrase supports all of the previously mentioned address accessor
 * `?0xH1234=32_0xH2345=1S0xH2345=2?or example`
 
     if the 8-bit value at $1234 is 32 _and_ the 8-bit value at $2345 is 1 _or_ 2, display `or example`
+
 
 ## Binary Coded Decimal (BCD)
 
