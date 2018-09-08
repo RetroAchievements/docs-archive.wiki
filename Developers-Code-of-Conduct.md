@@ -94,7 +94,7 @@ You can (and should) be as creative as you can, but there are some concepts that
 - Achievements for dying (simply), or playing bad without any purpose.
 - Achievements with profanity in text or image.
 - Achievements popping frequently with little effort from the player.
-- "Secret Achievements" or achievements with descriptions that do not clearly explain the requirements. In rare cases where want to prevent spoilers give at least a clue in the Achievement Title/Description.
+- "Secret Achievements" or achievements with descriptions that do not clearly explain the requirements. In rare cases where you want to prevent spoilers give at least a clue in the Achievement Title/Description.
 
 ### Tools to Help you Succeed
 
