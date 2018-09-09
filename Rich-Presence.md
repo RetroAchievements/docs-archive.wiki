@@ -216,7 +216,7 @@ This is most commonly used for score and time, but often other types of display 
 
 - Lookup keys are decimal by default and hex if you place the prefix of `0x`. This mean `1` == `0x1`, `2` == `0x2`, `9` == `0x9`, `10` == `0xa`, `100` == `0x64`, etc.  
 - Lookup/Format names are case specific and must exactly match the usage in the Display string: `@test(0x1234)` will not find "Format:Test"
-- Lookup/Format and not contain spaces after the lookup is defined. `@test(0x1234)` will not find "Format:test   "
+- Lookup/Format cannot contain spaces before or after the lookup name. `@test(0x1234)` will not find "Format:test   " or "Format:   test"
 - If your Lookup/Format cannot be found, nothing will be displayed. `This is a @test(0x1234).` will result in `This is a .` if `test` cannot be found.
 - Comments can be added anywhere in the script. A double slash (`//`) indicates the remaining portion of the line should be ignored when processing the script. Note: comments still apply toward the script size limit.
 
