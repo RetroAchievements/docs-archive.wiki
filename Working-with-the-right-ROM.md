@@ -2,6 +2,8 @@
 
 Only one achievement set is allowed per game per console. This is true in cases of existing official revisions, official and unofficial fix patches, and over language versions.
 
+[Bonus Sets](Bonus-Sets) are an exception to this rule, but are considered an extension to a standard set and follow different rules of what types of achievements are allowed.
+
 ## Rom Selection
 
 Almost every game has multiple ROM versions out there, sometimes dozens. Often there are major differences under the hood to the point where for one game, one ROM will not be compatible with the achievements of another ROM of the same game. Thus, finding the best ROM for achievements is important and should be done carefully.
