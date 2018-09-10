@@ -18,7 +18,7 @@ Almost every game has multiple ROM versions out there, sometimes dozens. Often t
 
 ## No-Intro
 
-[No-Intro](http://www.no-intro.org/) ROMs are the preferred type of ROMs to be linked in the RA database, and should be the ones that you should use to make your set where possible. They filters out bad dumps, hacks, fakes, overdumps, underdumps, etc. and only displays the ROMs that are most accurate to the original cartridge. No-Intro ROMs can be identified by the following naming scheme:
+[No-Intro](http://www.no-intro.org/) ROMs are the preferred type of ROMs to be linked in the RA database, and should be the ones that you should use to make your set where possible. They filter out bad dumps, hacks, fakes, overdumps, underdumps, etc. and only display the ROMs that are most accurate to the original cartridge. No-Intro ROMs can be identified by the following naming scheme:
 
 **Game Name (Region) (Available Languages if Applicable) (Current Revision if Applicable)**
 _**Example:**  Diddy Kong Racing (USA) (En,Fr) (Rev A)_
