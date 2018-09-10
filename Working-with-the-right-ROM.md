@@ -14,6 +14,17 @@ Almost every game has multiple ROM versions out there, sometimes dozens. Often t
 
 - **No Trainers**: Do not use a ROM that includes an integrated cheat feature.  These are most often refereed to as after-market ``ROM trainers``, are not official, and not in any way supported by Retro Achievements.
 
+## No-Intro
+
+[No-Intro](http://www.no-intro.org/) filters out bad dumps, hacks, fakes, overdumps, underdumps, etc. and only displays the roms that are most accurate to the original cartridge. As you might expect, these are the type of roms we want linked in the RA database, and should be the ones that you should use to make your set. No-Intro roms can be identified by the following naming scheme:
+
+**Game Name (Region) (Available Languages if Applicable) (Current Revision if Applicable)**
+_**Example:**  Diddy Kong Racing (USA) (En,Fr) (Rev A)_
+
+GoodTools _Game Name (Region) [!]_ might match those in the No-Intro database but it is not guarunteed.
+
+You can verify that your rom checksum matches the No-Intro database [here](https://datomatic.no-intro.org/). Unfortunately some of the RA Emulators don't calculate the checksum correctly (namely NES) so you may need to find your rom checksum from [another source](http://www.onlinemd5.com/).
+
 ## Translation patches
 
 English is the Primary language of RetroAchievements. Translation Patches are sometimes applied by developers to non-English titles as the main MD5 for an achievement set where no licenced English version exists. In these cases patching instructions will be provided in the forum thread of that title. Providing an up-to-spec translation patch for an existing title is possibly allowed to make a game more accessible to other native language speakers. You must deep-memory inspect your translation contribution against the core set and submit it for approval before handing it over to the developer of the set for posting in their thread along with the game.
