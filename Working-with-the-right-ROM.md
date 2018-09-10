@@ -1,4 +1,4 @@
-**Related:** [Achievements for ROM hacks](Achievements-for-ROM-hacks)
+**Related:** [Achievements for ROM hacks](Achievements-for-ROM-hacks), [Bonus Sets](Bonus-Sets)
 
 Only one achievement set is allowed per game per console. This is true in cases of existing official revisions, official and unofficial fix patches, and over language versions.
 
@@ -19,7 +19,4 @@ English is the Primary language of RetroAchievements. Translation Patches are so
 Sometimes translation patches may critically differ from the developer MD5 in memory differences that you may find online. Before linking these patches check with the original developer or do deep memory tests to ensure total compatibility. You can link translation patches you find online to core sets as long as the game's core achievements all function correctly and do not make the game more or less difficult.
 
 ## Linking
-.
-
-## Bonus Sets
 .
