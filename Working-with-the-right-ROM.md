@@ -21,7 +21,7 @@ Almost every game has multiple ROM versions out there, sometimes dozens. Often t
 **Game Name (Region) (Available Languages if Applicable) (Current Revision if Applicable)**
 _**Example:**  Diddy Kong Racing (USA) (En,Fr) (Rev A)_
 
-GoodTools _Game Name (Region) [!]_ might match those in the No-Intro database but it is not guarunteed.
+GoodTools _Game Name (Region) [!]_, as well as some of the _Game Name (Region) (Rom Dumper Group)_ roms you pirated over a decade ago might match those in the No-Intro database but it is not guarunteed.
 
 You can verify that your rom checksum matches the No-Intro database [here](https://datomatic.no-intro.org/). Unfortunately some of the RA Emulators don't calculate the checksum correctly (namely NES) so you may need to find your rom checksum from [another source](http://www.onlinemd5.com/).
 
