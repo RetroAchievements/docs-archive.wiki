@@ -29,7 +29,7 @@ If a rom hack is in a beta state with potential game-breaking glitches, crashes,
 
 ## Translation Patches
 
-**Not allowed - but optional friendly contributions accepted for the original developer**
+**Possibly Allowed**
 
 English is the Primary language of RetroAchievements. Translation Patches are sometimes applied by developers to non-English titles as the main MD5 for an achievement set where no licenced English version exists. In these cases patching instructions will be provided in the forum thread of that title.  Providing an up-to-spec translation patch for an existing title is **possibly allowed** to make a game more accessible to other native language speakers.  You must deep-memory inspect your translation contribution against the core set and submit it for approval before handing it over to the developer of the set for posting in their thread along with the game.
 
