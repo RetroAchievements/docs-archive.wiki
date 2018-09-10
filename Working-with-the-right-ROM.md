@@ -8,7 +8,7 @@ Only one achievement set is allowed per game per console. This is true in cases 
 
 Almost every game has multiple ROM versions out there, sometimes dozens. Often there are major differences under the hood to the point where for one game, one ROM will not be compatible with the achievements of another ROM of the same game. Thus, finding the best ROM for achievements is important and should be done carefully.
 
-- **Region Selection**: Where possible choose no-intro ``NTSC USA`` release ROMs, because 60 FPS is a smoother gaming experience.  ``PAL European`` releases run at 50 FPS, and are to be avoided in most cases.  ``NTSC Japan`` releases also run at 60 FPS , but is only the best choice if the game was a Japan-exclusive release.  Needing to resort to a ``PAL European`` release game should be a last resort case (Europe-only exclusive), and is typically a very select few *unique* games from the entire console's library.
+- **Region Selection**: Where possible choose no-intro ``NTSC USA`` release ROMs, because 60 FPS is a smoother gaming experience.  ``PAL European`` releases run at 50 FPS, and are to be avoided in most cases.  ``NTSC Japan`` releases also run at 60 FPS , but is only the best choice if the game was a Japan-exclusive release.  Needing to resort to a ``PAL European`` release game should be a last resort case (Europe-only exclusive), and is typically a very select few *unique* games from the entire console's library. The PAL/NTSC issue does not apply to GBA emulation, which runs all region versions at the same FPS.
 
 - **No Mods**: Do not use a ROM with a modded/custom launch screen like Mode7 and RisingSun have because it messes up RAM.
 
