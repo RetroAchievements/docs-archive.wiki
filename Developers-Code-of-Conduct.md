@@ -18,7 +18,7 @@ The document lays out for developers the rights, responsibilities and rules for 
 - Use [protective code](#every-achievement-set-must-have) preventing potential cheating and exploits.
 - For set revisions, follow the [revision policy](Achievement-Set-Revisions).
 - [Resolve tickets](#handling-tickets), and leave notes each time you do.
-- Once you publish you set you are giving it over to the community to be reviewed and reworked over time.
+- Once you publish a set you are giving it over to the community to be (reviewed and reworked over time](#achievementset-ownership).
 
 
 ## Before you Begin
@@ -27,15 +27,17 @@ If you find a game you'd like to create achievements for, find out:
 
 ### Is the game present on the database?  
 
-*If no*, ask for it to be added on Discord **#help-me** or on our forums and some dev will add it for you (or just add it if you're already a dev). **Note**: check some [ROM selection tips here](Tips-and-Tricks#rom-selection-tips). It is  prefered to use no-intro ROMs. If you want to work on a ROM hack, check the [achievements for ROM hacks](Achievements-for-ROM-hacks) doc first.
+*If no*, ask for it to be added on Discord **#help-me** or on our forums and some dev will add it for you (or just add it if you're already a dev). It's essential you choose the right ROM(s) to work with, see [working with the right ROM](working-with-the-right-rom). If you want to work on a ROM hack, check the [achievements for ROM hacks](Achievements-for-ROM-hacks) doc first.
 
-*If yes*, good! Now check if it already has existing achievements.
+*If yes*, good! Now check if it already has existing achievements. 
 
 ### Does the game already have an achievements?  
 
-*If yes*, that's great too. You can still improve it (add to it, remove from it, rework it, make changes to titles and images, etc.), but you'll need to go through the [revision process](Achievement-Set-Revisions).
+*If yes*, there is an existing set, don't give up. You can still improve it (add to it, remove from it, rework it, make changes to titles and images, etc.), but you'll need to go through the [revision process](Achievement-Set-Revisions).
 
-*If no*, we're almost there! You just need to check if there's another dev working on the game.
+*If no*, look deeper. Often there are multiple entries in the database for the same game under different titles. When you know there's no existing set for the game you just need to check if there's another dev working on the game.
+
+**Note:** Only one achievement set is allowed per game per console. This is true in cases of existing official revisions, official and unofficial fix patches, and over language versions. For details see [working with the right ROM](Working-with-the-right-ROM).
 
 ### Is another developer working on the game? (And how can you find out?) 
  
@@ -70,7 +72,7 @@ You can (and should) be as creative as you can, but there are some concepts that
 - Achievements that require glitches (acceptable in [Bonus sets](Bonus-Sets)).
 - Achievements that require perfection all game (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
 - Achievements for dying (simply), or playing bad without any purpose.
-- Achievements with profanity in text or image.
+- Achievements with NSFW content in text or image.
 - Achievements popping frequently with little effort from the player.
 - Achievements obtainable with zero effort for no meaningful purpose (example: start the game as character X, collect one coin). It's acceptable if there's something fun/historical/interesting you want to address.
 - Achievements that require excessive repetitive grinding, such as reaching level 99 in an RPG, for no meaningful purpose (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
@@ -108,7 +110,7 @@ It is preferable and recommended to work on one set at a time. But if you have m
 
 ## Revisions - Working on Sets with Existing Achievements
 
-Revisions, as in working on a set that has existing achievements typically requires community approval by presenting your plan in the forum and in the **#revision-voting** channel in Discord. Not all changes need approval. See [Achievement Set Revisions](Achievement-Set-Revisions) for details.
+Revisions, as in working on a set that has existing achievements typically requires community approval by presenting your ``plan in the forum and in the **#revision-voting** channel in Discord. Not all changes need approval. See [Achievement Set Revisions](Achievement-Set-Revisions) for details.
 
 
 ## Code Notes
