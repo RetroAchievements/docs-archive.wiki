@@ -16,14 +16,14 @@ Almost every game has multiple ROM versions out there, sometimes dozens. Often t
 
 ## No-Intro
 
-[No-Intro](http://www.no-intro.org/) filters out bad dumps, hacks, fakes, overdumps, underdumps, etc. and only displays the roms that are most accurate to the original cartridge. As you might expect, these are the type of roms we want linked in the RA database, and should be the ones that you should use to make your set. No-Intro roms can be identified by the following naming scheme:
+[No-Intro](http://www.no-intro.org/) ROMs are the preferred type of ROMs to be linked in the RA database, and should be the ones that you should use to make your set where possible. They filters out bad dumps, hacks, fakes, overdumps, underdumps, etc. and only displays the ROMs that are most accurate to the original cartridge. No-Intro ROMs can be identified by the following naming scheme:
 
 **Game Name (Region) (Available Languages if Applicable) (Current Revision if Applicable)**
 _**Example:**  Diddy Kong Racing (USA) (En,Fr) (Rev A)_
 
-GoodTools _Game Name (Region) [!]_, as well as some of the _Game Name (Region) (Rom Dumper Group)_ roms you pirated over a decade ago might match those in the No-Intro database but it is not guarunteed.
+GoodTools _Game Name (Region) [!]_, as well as some of the _Game Name (Region) (Rom Dumper Group)_ ROMs from an earlier era ago might match those in the No-Intro database but it is not guaranteed.
 
-You can verify that your rom checksum matches the No-Intro database [here](https://datomatic.no-intro.org/). Unfortunately some of the RA Emulators don't calculate the checksum correctly (namely NES) so you may need to find your rom checksum from [another source](http://www.onlinemd5.com/).
+You can verify that your ROM checksum matches the No-Intro database [here](https://datomatic.no-intro.org/). Unfortunately some of the RA Emulators don't calculate the checksum correctly (namely NES) so you may need to find your ROM checksum from [another source](http://www.onlinemd5.com/).
 
 ## Translation patches
 
