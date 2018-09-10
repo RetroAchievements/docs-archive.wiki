@@ -2,7 +2,7 @@
 
 Only one achievement set is allowed per game per console. This is true in cases of existing official revisions, official and unofficial fix patches, and over language versions.
 
-[Bonus Sets](Bonus-Sets) are an exception to this rule, but are considered an extension to a standard set and follow different rules of what types of achievements are allowed.
+[Bonus Sets](Bonus-Sets) are an exception to this rule, but are considered an extension to a standard set and follow different rules for what types of achievements are allowed.
 
 ## Rom Selection
 
@@ -19,6 +19,3 @@ Almost every game has multiple ROM versions out there, sometimes dozens. Often t
 English is the Primary language of RetroAchievements. Translation Patches are sometimes applied by developers to non-English titles as the main MD5 for an achievement set where no licenced English version exists. In these cases patching instructions will be provided in the forum thread of that title. Providing an up-to-spec translation patch for an existing title is possibly allowed to make a game more accessible to other native language speakers. You must deep-memory inspect your translation contribution against the core set and submit it for approval before handing it over to the developer of the set for posting in their thread along with the game.
 
 Sometimes translation patches may critically differ from the developer MD5 in memory differences that you may find online. Before linking these patches check with the original developer or do deep memory tests to ensure total compatibility. You can link translation patches you find online to core sets as long as the game's core achievements all function correctly and do not make the game more or less difficult.
-
-## Linking
-.
