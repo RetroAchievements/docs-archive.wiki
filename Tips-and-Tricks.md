@@ -35,14 +35,6 @@
 
 - **Mind your English**: avoid grammar mistakes. As RetroAchievements is an international community, using English for Code Notes is a good practice, as another developer can use your notes in the future. If English is not your first language, running your achievement titles, names, and code notes through a spell checker will help. It is an extra step for those having difficulty with the English language, but the amount of care and attention to it reflects back of your positive qualities as a developer.
 
-## ROM Selection Tips
-
-- **Region Selection**: Choose ``NTSC USA`` release ROMs if available, because 60 FPS is a smoother gaming experience.  ``PAL European`` releases run at 50 FPS, and are to be avoided in most cases.  ``NTSC Japan`` releases also run at 60 FPS , but is only the best choice if the game was a Japan-exclusive release.  Needing to resort to a ``PAL European`` release game should be a last resort case (Europe-only exclusive), and is typically a very select few *unique* games from the entire console's library.
-
-- **No Mods**: Do not use a ROM with a modded/custom launch screen like Mode7 and RisingSun have because it messes up RAM.
-
-- **No Trainers**: Do not use a ROM that includes an integrated cheat feature.  These are most often refereed to as after-market ``ROM trainers``, are not official, and not in any way supported by Retro Achievements.
-
 ## Memory Digging Tips
 
 - You can input values in the memory viewer to see if it affects the game.
