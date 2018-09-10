@@ -104,3 +104,7 @@ Given that a byte is two hexadecimal characters that represents 8 binary bits:
 Each hexadecimal character is four bits, the first four bits (repesented by the hex character `7`) is the `Upper4` bits. A condition where "Upper4 = 7" would be true for this byte. The last four bits (represented by the hex character `a` is the `Lower4` bits. A condition where "Lower4 = 10" would be true for this byte.
 
 To take things one step farther, you can write conditions for each individual bit of a byte. When in 8-bit mode, the Viewer automatically shows the bits that go into the currently selected byte just above the viewer. Each bit is labelled. The left-most bit is `Bit7`, and the right-most bit is `Bit0`. 
+
+### Memory Sizes diagram
+
+![memsizes](https://user-images.githubusercontent.com/32680403/45276439-8cbf6580-b47f-11e8-803c-7e7e391a9e55.png)
