@@ -18,7 +18,7 @@ The document lays out for developers the rights, responsibilities and rules for 
 - Use [protective code](#every-achievement-set-must-have) preventing potential cheating and exploits.
 - For set revisions, follow the [revision policy](Achievement-Set-Revisions).
 - [Resolve tickets](#handling-tickets), and leave notes each time you do.
-- Once you publish a set you are giving it over to the community to be (reviewed and reworked over time](#achievementset-ownership).
+- Once you publish a set you are giving it over to the community to be [reviewed and reworked over time](#achievementset-ownership).
 
 
 ## Before you Begin
