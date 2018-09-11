@@ -37,7 +37,7 @@ In the Achievement Editor, it's the field titled as **Special?**
 
 ### `ResetIf`
 
-If the associated condition is true, **all** [hit counts](#hit-counts) in the achievement will be reset to 0.
+If the associated condition is true, **all** [hit counts](#hit-counts) in the achievement will be reset to 0. This includes hit counts in other groups (more about [groups](#groups) below).
 
 The achievement will not trigger if one or more `ResetIf` conditions is true, even if there are no conditions with hit count targets.
 
@@ -126,3 +126,5 @@ One extremely important thing to note: For an achievement to unlock it must have
 `Mem 0x0001 = Mem 0x0001`
 
 Since the Core group is now always true, and you can now focus on differentiating the Alt groups.
+
+Remember, when using [ResetIf](#resetif) and [PauseIf](#pauseif), PauseIf only pauses the group that it's in, but ResetIf resets hit counts in all groups.
