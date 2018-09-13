@@ -128,3 +128,14 @@ One extremely important thing to note: For an achievement to unlock it must have
 Since the Core group is now always true, and you can now focus on differentiating the Alt groups.
 
 Remember, when using [ResetIf](#resetif) and [PauseIf](#pauseif), PauseIf only pauses the group that it's in, but ResetIf resets hit counts in all groups.
+
+## Minimum required versions
+
+| Feature | RA_Integration | RetroArch |
+| ------- |:--------------:|:---------:|
+| ResetIf HitCount | 0.073 | 1.7.4 |
+| PauseIf HitCount | 0.073 | 1.7.4 |
+| Leaderboard Cancel AND | 0.073 | 1.7.0 |
+| Leaderboard Cancel OR | 0.073 | 1.7.4 |
+| Delay achievement processing on load | 0.073 | 1.7.4? |
+| Full 32-bit value support | 0.073 | 1.7.0 |
