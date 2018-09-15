@@ -38,7 +38,7 @@ These don't contain Overlay themes, you can download default and custom ones usi
 
 ## Tools 
 
-- [Lunar IPS](http://bit.ly/RALunarIPS) - ROM patcher for hacks and other ROM patches
+- [Floating IPS](https://www.romhacking.net/utilities/1040) - ROM Patcher, supports IPS and BPS
 - [Alcohol Portable](http://bit.ly/RAPortableA ) - Virtual Drive Software (For PCEngine)
 - [7-Zip](http://bit.ly/RA7zip) - For unpacking downloads from this page
 
