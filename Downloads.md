@@ -38,7 +38,7 @@ These don't contain Overlay themes, you can download default and custom ones usi
 
 ## Tools 
 
-- [ROM Hasher](http://www.romhacking.net/utilities/1002) - Calculates hashes and looks ROMs up in a ROM database
+- [ROM Hasher](https://www.romhacking.net/utilities/1002) - Calculates hashes and looks ROMs up in a ROM database
 - [Floating IPS](https://www.romhacking.net/utilities/1040) - ROM Patcher, applies and creates IPS and BPS patches
 - [Alcohol Portable](http://bit.ly/RAPortableA ) - Virtual Drive Software (For PCEngine)
 - [7-Zip](http://bit.ly/RA7zip) - For unpacking downloads from this page
