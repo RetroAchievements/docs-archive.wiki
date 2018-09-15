@@ -201,6 +201,7 @@ BCD decoding treats each hex character as a decimal digit. If the memory inspect
 
 For value objects you can use the BCD prefix, as in `b0xh1234`. This also works with [leaderboard values](Leaderboards#value-interpreter).
 Note that you still need to specify the size of the BCD memory address. `b0x1234` reads a 16-bit value. `b0xh1234` reads an 8-bit value and `b0xX1234` reads a 32-bit value.
+_NOTE_: Support for 16-bit and 32-bit BCD decoding is a feature of the 0.075 toolkit.
 
 This is most commonly used for score and time, but often other types of display values.
 
