@@ -182,7 +182,7 @@ Looking at this example, if the 16-bit value at $0085 is 0, the display string i
 
 Display strings associated with a conditional clause support all of the same syntax as the default display string. In this example, you can see the `@Landscape` lookup is used in both the conditional display string and the default display string. The lookup itself only has to be defined once.
 
-The conditional phrase supports all of the previously mentioned address accessors as well as AND (_) and OR (S) logic. Note that OR clauses still require a 'core' group, [just like achievements](https://github.com/RetroAchievements/docs/wiki/Achievement-Logic-Features#groups).
+The conditional phrase supports all of the previously mentioned address accessors as well as AND (_) and OR (S) logic. Note that OR clauses still require a 'core' group, [just like achievements](Achievement-Logic-Features#groups).
 
 * `?0xH1234=32_0xH2345=0?and example`
 
@@ -195,11 +195,12 @@ The conditional phrase supports all of the previously mentioned address accessor
 
 ## Binary Coded Decimal (BCD)
 
-BCD is when the values are store in an address from as 0-9 (one digit) or 0-99 (two digits). Keep in most often values are stored in hexidecimal, but sometime games will store them in this way and here's the best way to handle these addresses in your display.
+BCD is when the values are store in an address from as 0-9 (one digit) or 0-99 (two digits). Keep in mind that most often values are stored in hexidecimal, but sometime games will store them in this way and here's the best way to handle these addresses in your display.
 
-For value objects you can use the BCD prefix, as in `b0x1`.
-A BCD address is assumed to be 8bit, h is unnecessary but also won't cause problems. Other character prefixes work? (untested).
-When you use the b prefix and the address is stored as a BCD your out put for an address that is 10 will be 10 instead of 16 (which is 10 in hex).
+BCD decoding treats each hex character as a decimal digit. If the memory inspector shows 86 (in hex), the result of BCD decoding the value would be 86 (in decimal).
+
+For value objects you can use the BCD prefix, as in `b0xh1234`. This also works with [leaderboard values](Leaderboards#value-interpreter).
+Note that you still need to specify the size of the BCD memory address. `b0x1234` reads a 16-bit value. `b0xh1234` reads an 8-bit value and `b0xX1234` reads a 32-bit value.
 
 This is most commonly used for score and time, but often other types of display values.
 
