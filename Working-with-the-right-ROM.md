@@ -1,5 +1,3 @@
-
-***
 **Related:** [Achievements for ROM hacks](Achievements-for-ROM-hacks), [Bonus Sets](Bonus-Sets)
 
 Only one achievement set is allowed per game per console. This is true in cases of existing official revisions (ex. Rev A), official and unofficial fix patches, and over language versions.
