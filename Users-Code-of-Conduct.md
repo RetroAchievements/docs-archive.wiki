@@ -16,10 +16,10 @@ We want a free, open, positive and welcoming environment. Remember the human; we
 
 ### Unacceptable social behavior:
 
-- Asking for ROMs or posting links to download sites where others could download illegal ROMs.
+- Asking for or posting links to download sites where others could download illegal ROMs.
 - Spamming message or attempting to vandalize Discord or the website by any means.
 - Advertising products, services, or other Discord servers without approval.
-- Bigotry: This includes racism, sexism, ableism; intolerance regarding others' nation, religion, sexual orientation, political beliefs, etc.
+- Bigotry: This includes racism, sexism, elitism; intolerance regarding others' nation, religion, sexual orientation, political beliefs, etc.
 - Public or private harassment. Criticism or participating in a heated argument is not in itself harassment. Harassment implies continued bullying wherein the victim no longer feels that it's safe to participate or they are in fear of their real life safety. Witch-hunting, where many members single out one user is included in this.
 - Defamation, as in making false statements about a person that injure their reputation.
 - Threats of violence.
@@ -42,10 +42,10 @@ These affect the morale of the entire community. The moderators will step in to 
 
 ### Explicitly Allowed:
 
-- Criticism and questioning of leadership decisions. 
-- Criticism of developer's creations.
+- Reasoned criticism and questioning of leadership decisions. 
+- Reasoned criticism of developer's creations.
 
-Remember that developers, mods and admin are people too. When making a public criticism stay civil by keeping to the facts and your opinions without making personal attacks. Not following this will result in moderation.
+When making a public criticism stay civil by keeping to the facts and your opinions without making personal attacks. Not following this will result in moderation.
 
 For the sanity and morale of the community try to keep your criticism encouraging, constructive and optimistic.
 
@@ -56,7 +56,7 @@ All cheats are disallowed unless it's specified in the achievement's description
 
 ## Reporting
 
-Instances of unacceptable behavior or cheating may be reported by contacting the RetroAchievements mods team at [Discord Server](https://discord.gg/dq2E4hE) and sending a Direct Message to an active mod (Users with blue names). You can also contact all active admin/mods by sending a Private Message to the [RAdmin user in the official website](http://retroachievements.org/user/RAdmin).
+Instances of unacceptable behavior or cheating may be reported by contacting the RetroAchievements mods team at [Discord Server](https://discord.gg/dq2E4hE) (users with blue names). You can also contact all active admin/mods by sending a Private Message to the [RAdmin user in the official website](http://retroachievements.org/user/RAdmin).
 
 Complaints will be reviewed, investigated and responded to as fitting to the circumstances.
 
@@ -67,21 +67,21 @@ Admin/Mods are responsible for keeping this community functioning well. They mus
 
 ### On the website
 
-- Within the rules of the Code of Conduct remove, or reject
+- Within the rules of the Code of Conduct, remove or reject
     - comments,
     - achievements,
     - badges,
     - forum posts,
     - any other contributions that are not aligned to this Code of Conduct.
 - "Untrack" users found to be cheating.
-- Warn, ban temporarily or permanently members who are violating this Code of Conduct excessively. (Warning being given first in most cases.)
+- Warn, ban temporarily or permanently members who are violating this Code of Conduct excessively, a warning being given first in most cases.
     - When the inappropriate behavior is not very clear, the staff will discuss among themselves what action should be taken.
 
 
 ### On Discord
 
 - Provide help when it's asked for, preferably showing a doc page with the answer (so people can start to use RADocs to find the answers they need).
-- Keep channels on topic, but with a degree of looseness in the general channels, as to allow for the natural flow of conversion.
+- Keep channels on topic, but with a degree of looseness in the general channels, as to allow for the natural flow of conversation.
 - Verify users on Discord.
 - Ensure user's nickname on Discord match the website's one. Accepted exception: `DiscordNick (RA_Username)`.
 - Manage roles, like:
@@ -89,8 +89,8 @@ Admin/Mods are responsible for keeping this community functioning well. They mus
     - Give `developer` for those who have Developer status on the website.
     - Manage `AotW Winner` role.
     - Manage the `*-news` roles.
-- In cases of those who are violating this Code of Conduct excessively, admin/mods will use their judgement to kick those users from the server (when in doubt, discuss the case with other staff members).
-    - If they come back and keep the bad behavior, admin/mods will use their judgement to ban those users from the server (the first action should always be a kick).
+- In cases of those who are violating this Code of Conduct excessively, admin/mods will use their judgement to kick those users from the server, a warning being given first in most cases. If they come back and keep the bad behavior, most likely they'll be banned.
+    - When the inappropriate behavior is not very clear, the staff will discuss among themselves what action should be taken.
 
 
 Admin/mods who do not follow or enforce the Code of Conduct in good faith may face temporary or permanent repercussions as determined by other members of the project's leadership.
