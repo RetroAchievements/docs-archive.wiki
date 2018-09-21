@@ -20,7 +20,7 @@ We want a free, open, positive and welcoming environment. Remember the human; we
 - Spamming message or attempting to vandalize Discord or the website by any means.
 - Advertising products, services, or other Discord servers without approval.
 - Bigotry: This includes racism, sexism, elitism; intolerance regarding others' nation, religion, sexual orientation, political beliefs, etc.
-- Public or private harassment. Criticism or participating in a heated argument is not in itself harassment. Harassment implies continued bullying wherein the victim no longer feels that it's safe to participate or they are in fear of their real life safety. Witch-hunting, where many members single out one user is included in this.
+- Public or private harassment. Harassment on RetroAchievements is defined as systematic and/or continued actions to torment or demean someone in a way that would make a reasonable person conclude that RetroAchievements is not a safe platform to express their ideas (obviously, such ideas must not violate this Code of Conduct) or participate in the conversation, or fear for their safety.
 - Defamation, as in making false statements about a person that injure their reputation.
 - Threats of violence.
 - Unwelcome sexual attention or advances towards others.
