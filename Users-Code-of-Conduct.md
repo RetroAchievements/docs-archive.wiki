@@ -34,10 +34,10 @@ These behaviors may result in the offender getting muted, kicked or banned from 
 ### Social behavior strongly frowned upon:
 
 - Heated public arguments.
+- Excessive shitposting.
 - Personal attacks. As in making abusive remarks on or relating to one's person instead of providing evidence when examining another person's claims or comments.
-- "Shitposting" jokes and memes outside of the ``#casual`` channel.
 
-These affect the morale of the entire community. The moderators will step in to cool things down if arguments start getting out of hand. In these cases moderators may remove comments, temporarily mute users, ask users to talk in private, or take other actions they feel necessary to pacify the situation. Keep it chill, and we'll all have a much better time. 
+The moderators will step in to cool things down if arguments start getting out of hand. In these cases moderators may remove comments, temporarily mute users, ask users to talk in private, or take other actions they feel necessary to pacify the situation. Keep it chill, and we'll all have a much better time. 
 
 
 ### Explicitly Allowed:
