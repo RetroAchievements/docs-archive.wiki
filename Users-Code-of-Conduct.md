@@ -5,7 +5,7 @@
 We want a free, open, positive and welcoming environment. Remember the human; we're all here because we want to connect over a shared passion for retro gaming!
 
 
-### Examples of behavior that contributes to creating a positive environment include:
+### Examples of behavior that contributes to creating a positive environment include
 
 - Using welcoming and inclusive language.
 - Being respectful of differing viewpoints and experiences.
@@ -14,7 +14,7 @@ We want a free, open, positive and welcoming environment. Remember the human; we
 - Showing empathy towards other community members.
 
 
-### Unacceptable social behavior:
+### Unacceptable social behavior
 
 - Asking for or posting links to download sites where others could download illegal ROMs.
 - Spamming message or attempting to vandalize Discord or the website by any means.
@@ -31,7 +31,7 @@ We want a free, open, positive and welcoming environment. Remember the human; we
 These behaviors may result in the offender getting muted, kicked or banned from the Discord server and/or RetroAchievements.org
 
 
-### Social behavior strongly frowned upon:
+### Social behavior strongly frowned upon
 
 - Heated public arguments.
 - Excessive shitposting.
@@ -40,7 +40,7 @@ These behaviors may result in the offender getting muted, kicked or banned from 
 The moderators will step in to cool things down if arguments start getting out of hand. In these cases moderators may remove comments, temporarily mute users, ask users to talk in private, or take other actions they feel necessary to pacify the situation. Keep it chill, and we'll all have a much better time. 
 
 
-### Explicitly Allowed:
+### Explicitly Allowed
 
 - Reasoned criticism and questioning of leadership decisions. 
 - Reasoned criticism of developer's creations.
