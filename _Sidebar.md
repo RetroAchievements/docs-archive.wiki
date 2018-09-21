@@ -46,7 +46,7 @@
 - [Badge and Icon Creation](Badge-and-Icon-Creation)
 - [Leaderboards](Leaderboards)
 - [Rich Presence](Rich-Presence)
-- [Working with the Right ROM](Working-with-the-right-ROM)
+- [Working with the Right ROM](Working-with-the-Right-ROM)
 - [Bonus Set Guide](Bonus-Sets)
 - [Achievements for ROM hacks](Achievements-for-ROM-hacks)
 - [Console Specific Tips](Console-Specific-Tips)
