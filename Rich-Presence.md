@@ -139,7 +139,7 @@ To specify what size of address you are are checking there are various character
 - A lower4 address's character is `l` (or `L`). At 0xl10 the address is one nibble - 4 bits. `0000 xxxx`  
 - A bit0 address's character is `m` (or `M`). At 0xm10 the address is one bit, the lowest bit: `0000 000x`  
 - A bit1 address's character is `n` (or `N`). At 0xn10 the address is one bit, the second bit: `0000 00x0`  
-- A bit2 address's character is `o` (or `O`). At 0xn10 the address is one bit, the third bit: `0000 0x00`  
+- A bit2 address's character is `o` (or `O`). At 0xo10 the address is one bit, the third bit: `0000 0x00`  
 - A bit3 address's character is `p` (or `P`). At 0xp10 the address is one bit, the fourth bit: `0000 x000`  
 - A bit4 address's character is `q` (or `Q`). At 0xq10 the address is one bit, the fifth bit: `000x 0000`  
 - A bit5 address's character is `r` (or `R`). At 0xr10 the address is one bit, the sixth bit: `00x0 0000`  
