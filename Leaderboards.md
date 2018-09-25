@@ -71,13 +71,13 @@ Now we're going to break down the most important parts.
 
 **STA**: `0xfe10=h0000_0xhf601=h0c_d0xhf601!=h0c_0xfff0=0`
 
-- `0xfe10=h0000`: If RAM address 0xfe10 is equivalent to hex 0000,
+- `0xfe10=h0000`: If 16-bit RAM address 0xfe10 is equivalent to hex 0000,
 - `_`: AND,
 - `0xhf601=h0c`: If 8-bit RAM address 0xf601 is equivalent to hex 0c,
 - `_`: AND,
 - `d0xhf601!=h0c`: If the previous 8-bit RAM address 0xf601 is NOT equivalent to hex 0c,
 - `_`: AND,
-- `0xfff0=0` If RAM address 0xfff0 is equivalent to 0.
+- `0xfff0=0` If 16-bit RAM address 0xfff0 is equivalent to 0.
 
 This might seem daunting, because we don't know what these addresses mean. That's why the **Code Notes** in the right column are pretty handy! You can see how these addresses are labelled in memory. In our example we have:
 
