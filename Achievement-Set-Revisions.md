@@ -26,8 +26,10 @@ Once the discussion has settled a vote should be posted by a developer in the #r
 
 The vote is approved/rejected after 72 hours. It is pass/fail by simple majority.
 
+### When making a revision
+- Do not code new achievements that are mirrors of old ones, as in duplicate code an put your name on the new one.
 
-
+- If you are adding a similar concept to one found in the set, reuse the old concept and update it rather than making a new one.
 
 ### No need for approval to
 
