@@ -27,9 +27,11 @@ Once the discussion has settled a vote should be posted by a developer in the #r
 The vote is approved/rejected after 72 hours. It is pass/fail by simple majority.
 
 ### When making a revision
-- Do not code new achievements that are mirrors of old ones, as in duplicate code an put your name on the new one.
+- Do not make copies of existing achievements, or clone and demote existing copies. If there are issues with current achievements make fixes to the existing ones.
 
-- If you are adding a similar concept to one found in the set, reuse the old concept and update it rather than making a new one.
+- If you are adding a **similar** concept to one found in the set, where possible reuse the old concept and update it rather than make a new one.
+
+This prevents players from needing to unnecessarily re-earn achievements, restricts needless changes to sets, and preserves good quality developer work and concepts.
 
 ### No need for approval to
 
