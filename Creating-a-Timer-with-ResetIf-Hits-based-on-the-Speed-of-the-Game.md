@@ -1,8 +1,6 @@
 In this example you will learn how to create an ingame Timer based on the framerate speed of the game.
 
-**NOTE**: this technique requires RA_Integration 0.73, released in 2018-09-01.
-
-Every game has an adress which is contantly increasing, it functions like a engine in a car which is constantly moving despite what you do and starts as soon you start the game, the game itself is your car and some cars are faster than others.
+Every game has an address which is constantly increasing, it functions like a engine in a car which is constantly moving despite what you do and starts as soon you start the game, the game itself is your car and some cars are faster than others.
 
 > Please note that PAL Games (50hz) have a lower framerate than NTSC Games (60hz) and aren't compatible with this method. It is recommended to create every Timer based on the NTSC version of the game, unless PAL version is the only version existing and there is no NTSC Patch available.
 
@@ -22,7 +20,7 @@ YouTube: [ResetIfHits Demo: Contra Stage 1 60 seconds Speedrun ](https://youtu.b
 
 **Conditions**
 
-1. Activates the Cheevos 'Hit' when entering a Stage (`03`only appears once in each Stage).
+1. Activates the Cheevo's 'Hit' when entering a Stage (`03`only appears once in each Stage).
 
 2. Triggers the Cheevo when a Stage has been finished.
 
