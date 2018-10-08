@@ -207,7 +207,7 @@ This is most commonly used for score and time, but often other types of display 
 
 ## Limits
 
-- 2500 character limit for script  
+- 16,000 character limit for script  
 - 100 character limit for what is displayed  
 - Unicode characters are allowed  
 - Using `&` in text will cut off the script after the `&`  
