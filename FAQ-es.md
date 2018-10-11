@@ -15,7 +15,7 @@ Los emuladores oficiales de RetroAchievements.org son todos basados en Windows. 
 
 ### Emuladores oficiales de RetroAchievements.org
 
-Descarga el emulador de tu elección en [la página de descargas](http://retroachievements.org/download.php), inicia sesión con tu nombre de usuario y contraseña (sí, primero debes crearte una cuenta), luego carga una ROM ¡y juega!
+Descarga el emulador de tu elección en [la página de descargas](https://retroachievements.org/download.php), inicia sesión con tu nombre de usuario y contraseña (sí, primero debes crearte una cuenta), luego carga una ROM ¡y juega!
 
 #### ¿Cómo accedo a la interfaz (Overlay) de logros?
 
@@ -31,7 +31,7 @@ Algunos de los emuladores ya deberían estar configurados asignando un botón de
 
 ### Emulador RetroArch
 
-Para sistemas operativos que no sean Windows, debes usar el emulador [RetroArch](http://retroarch.com/).
+Para sistemas operativos que no sean Windows, debes usar el emulador [RetroArch](https://retroarch.com/).
 
 Actualmente se pueden obtener logros a través de RetroArch en las siguientes plataformas:
 
@@ -39,15 +39,15 @@ Actualmente se pueden obtener logros a través de RetroArch en las siguientes pl
 - Linux
 - Mac
 - Android (¡sí, puedes conseguir logros mientras viajas con tu teléfono Android!)
-- PlayStation Vita (necesita estar pirateado con [HENkaku](http://henkaku.xyz/))
+- PlayStation Vita (necesita estar pirateado con [HENkaku](https://henkaku.xyz/))
 - PlayStation 3
 - Wii U
-- Raspberry Pi (Sistemas recomendados: [RetroPie](http://retropie.org.uk/), [lakka](http://lakka.tv/) y [RecalBox](https://www.recalbox.com/))
+- Raspberry Pi (Sistemas recomendados: [RetroPie](https://retropie.org.uk/), [lakka](http://lakka.tv/) y [RecalBox](https://www.recalbox.com/))
 
 **Se puede obtener RetroArch en los siguientes enlaces:**
 
-- [stable](http://buildbot.libretro.com/stable/)
-- [nightly](http://buildbot.libretro.com/nightly/)
+- [stable](https://buildbot.libretro.com/stable/)
+- [nightly](https://buildbot.libretro.com/nightly/)
 
 Una vez que lo hayas instalado y hecho la configuración inicial, sigue esta guía para configurar los logros: [https://docs.libretro.com/guides/retroachievements/](https://docs.libretro.com/guides/retroachievements/)
 
@@ -129,11 +129,11 @@ Sí. Pero debes seguir los siguientes pasos:
 
 **¡Es bueno escuchar eso!** El mejor lugar para empezar es aqui: [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer). Una vez que estés familiarizado con el Memory Inspector y otros diálogos relacionados con los logros, puedes ir al resto de los [Developer Docs](Developer-docs).
 
-Por favor, no dudes en preguntar si necesitas ayuda, ¡no luches! Lo más importante es asegurarte de que estás disfrutando lo que sea que estés haciendo. Si no te estás divirtiendo, no lo hagas. Pero si te sientes frustrado y quieres persistir, simplemente deja caer un mensaje en los [foros](http://retroachievements.org/forum.php?c=7) o en el [Servidor de Discord](https://discord.gg/dq2E4hE) y alguien se comunicará contigo en breve.
+Por favor, no dudes en preguntar si necesitas ayuda, ¡no luches! Lo más importante es asegurarte de que estás disfrutando lo que sea que estés haciendo. Si no te estás divirtiendo, no lo hagas. Pero si te sientes frustrado y quieres persistir, simplemente deja caer un mensaje en los [foros](https://retroachievements.org/forum.php?c=7) o en el [Servidor de Discord](https://discord.gg/dq2E4hE) y alguien se comunicará contigo en breve.
 
 ## ¿Que son los Puntos Blancos (White points)?
 
-Los puntos blancos (White points) son secundarios según lo difícil que sea un logro. Explicado [en detalle aquí](http://retroachievements.org/viewtopic.php?t=1015).
+Los puntos blancos (White points) son secundarios según lo difícil que sea un logro. Explicado [en detalle aquí](https://retroachievements.org/viewtopic.php?t=1015).
 
 
 ## ¿Qué se considera hacer trampa (para el Hardcore)? ¿Qué pasa si encuentro evidencia de un tramposo?
@@ -142,7 +142,7 @@ Explotación de conjuntos de logros y alteración o modificación deliberada de 
 
 Se prohiben todas las trampas de los juegos, a menos que se especifique en la descripción o los comentarios del logro en la página del logro.
 
-Vivimos por un código de honor más que nada. Si encuentras evidencia de un tramposo, envía la evidencia a [RAdmin](http://retroachievements.org/User/RAdmin), o envía un correo electrónico a [RAmodmail@gmail.com](RAmodmail@gmail.com).
+Vivimos por un código de honor más que nada. Si encuentras evidencia de un tramposo, envía la evidencia a [RAdmin](https://retroachievements.org/User/RAdmin), o envía un correo electrónico a [RAmodmail@gmail.com](RAmodmail@gmail.com).
 
 
 ## ¿Qué pasa si obtengo un logro que no gané?
@@ -155,7 +155,7 @@ Lo mismo ocurre con no obtenerlo cuando debería, en la mayoría de los casos, q
 ## ¿Cómo puedo restablecer mi contraseña? (Si no la recuerdo)
 
 Justo aquí:
-[http://retroachievements.org/resetPassword.php](http://retroachievements.org/resetPassword.php)
+[https://retroachievements.org/resetPassword.php](https://retroachievements.org/resetPassword.php)
 
 En el sitio, página principal, mientras no esté conectado:
 
