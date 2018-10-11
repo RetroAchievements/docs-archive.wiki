@@ -8,7 +8,7 @@ Let's start jumping directly to the conclusion:
 
 Now let's elaborate why we are saying that.
 
-RetroAchievements is a "young" project and is constantly evolving. It was launched in the late 2012, and in the early days the emulators and the site (database stuff, PHP, HTML, CSS, JavaScript, etc.) were developed by a single person: [Scott](http://retroachievements.org/User/Scott). Therefore the evolution occurred slowly.
+RetroAchievements is a "young" project and is constantly evolving. It was launched in the late 2012, and in the early days the emulators and the site (database stuff, PHP, HTML, CSS, JavaScript, etc.) were developed by a single person: [Scott](https://retroachievements.org/User/Scott). Therefore the evolution occurred slowly.
 
 Another thing that was occurring very slowly in the early days was the diffusion of knowledge about achievement creation. Specially about good practices when creating achievements. There wasn't documentation at that time (RADocs only started in November/2017). People were learning to create achievements by sharing knowledge on forum threads and/or by personal messages.
 
