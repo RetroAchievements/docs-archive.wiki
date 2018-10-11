@@ -56,7 +56,7 @@ All cheats are disallowed unless it's specified in the achievement's description
 
 ## Reporting
 
-Instances of unacceptable behavior or cheating may be reported by contacting the RetroAchievements mods team at [Discord Server](https://discord.gg/dq2E4hE) (users with blue names). You can also contact all active admin/mods by sending a Private Message to the [RAdmin user in the official website](http://retroachievements.org/user/RAdmin).
+Instances of unacceptable behavior or cheating may be reported by contacting the RetroAchievements mods team at [Discord Server](https://discord.gg/dq2E4hE) (users with blue names). You can also contact all active admin/mods by sending a Private Message to the [RAdmin user in the official website](https://retroachievements.org/user/RAdmin).
 
 Complaints will be reviewed, investigated and responded to as fitting to the circumstances.
 
