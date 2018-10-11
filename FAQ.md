@@ -34,7 +34,7 @@ Some of the emulators should already be setup assigning a controller button to v
 
 ### RetroArch emulators
 
-For non-Windows operating systems you need to use [RetroArch](http://retroarch.com/).
+For non-Windows operating systems you need to use [RetroArch](https://retroarch.com/).
 
 Currently you can earn achievements via RetroArch on the following platforms:
 
@@ -171,7 +171,7 @@ Resetting unearned achievements
 ## How do I reset my password? (If I don't remember my password)
 
 Right Here:
-[http://retroachievements.org/resetPassword.php](http://retroachievements.org/resetPassword.php)
+[https://retroachievements.org/resetPassword.php](https://retroachievements.org/resetPassword.php)
 
 On Site, front page, while not logged in:
 ![reset password](https://i.imgur.com/3AxGYWe.png)
