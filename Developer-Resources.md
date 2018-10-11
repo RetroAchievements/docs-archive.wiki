@@ -1,6 +1,6 @@
 ## Helpful Website Links
 
-- http://datacrystal.romhacking.net/wiki/Main_Page  - Defined RAM maps of many games.  
+- https://datacrystal.romhacking.net/wiki/Main_Page  - Defined RAM maps of many games.  
 
 - http://www.thealmightyguru.com/Games/Hacking/Wiki/index.php?title=Category:Games - Defined RAM maps of many NES games.  
 
@@ -23,13 +23,13 @@ http://www.d.umn.edu/~bold0070/projects/game_genie_codes/javascript_game_genie_e
 
 - https://wiki.nesdev.com/w/index.php/CPU_memory_map - Shows sections of the NES memory so you'll know what area of the memory you're examining. For nes most useful addresses will be between 0x0000--0x07FF.
 
-- http://datacrystal.romhacking.net/wiki/Hashes - Explains what hashes are. If you don't know what they are you should probably read this.
+- https://datacrystal.romhacking.net/wiki/Hashes - Explains what hashes are. If you don't know what they are you should probably read this.
 
 - https://emn178.github.io/online-tools/crc32_checksum.html - Drag and drop checksum checker utility. You can also get the checksum from the rom you have loaded from the retroachievements menu in the emulators.
 
 - https://www.getpaint.net/ - Excellent freeware image editor. You can use it for making badges and icons.
 
-- http://www.marcrobledo.com/RomPatcher.js/ - An online ROM patcher utility.
+- https://www.marcrobledo.com/RomPatcher.js/ - An online ROM patcher utility.
 
 - https://gregstoll.dyndns.org/~gregstoll/floattohex/ - Floating point to decimal converter
 
@@ -41,11 +41,11 @@ Turns this:
 Into this:  
 ![after](https://i.imgur.com/prwO5C6.png)
 
-Or get a plugin for notepad++:
+Or get a plugin for Notepad++:
 - http://jsminnpp.sourceforge.net/ to do similar
 
-Speaking of notepad++
-- https://notepad-plus-plus.org/download/v7.5.2.html - One of the best text editors and it's freeware.
+Speaking of Notepad++
+- https://notepad-plus-plus.org/download/ - One of the best text editors and it's freeware (Windows only).
 
 ## Achievement Syntax
 
