@@ -1,4 +1,4 @@
-## https://www.gamefaqs.com/
+## https://gamefaqs.gamespot.com/
 
 Great place to find game guides, finding almost all you could want to know about game content, find cheat codes, for development utility and also for making proper protections against the codes.
 
