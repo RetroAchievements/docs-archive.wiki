@@ -55,7 +55,7 @@ Upper4        | `0xU`  | `0xU01234`
 
 ## Example
 
-The best place to start is to look at one of the existing leaderboards [http://retroachievements.org/leaderboardList.php](http://retroachievements.org/leaderboardList.php) and break it down to see how it works. We're going to use the [Green Hill Act 1 (Sonic the Hedgehog) Leaderboard](http://retroachievements.org/leaderboardinfo.php?i=2) for this purpose. Then let's see how it looks:
+The best place to start is to look at one of the existing leaderboards [https://retroachievements.org/leaderboardList.php](https://retroachievements.org/leaderboardList.php) and break it down to see how it works. We're going to use the [Green Hill Act 1 (Sonic the Hedgehog) Leaderboard](https://retroachievements.org/leaderboardinfo.php?i=2) for this purpose. Then let's see how it looks:
 
 ![new_leaderboard2](https://user-images.githubusercontent.com/8508804/33169120-90ddd7b2-d02a-11e7-8667-a659c980e7e5.png)
 
