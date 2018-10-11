@@ -58,9 +58,9 @@ As with badges, the actual image is not being resized. The image is scaled by th
 As the site does not in most cases have a permanent _changelog/git-style-rollback/wiki-style-rollback_ for all actions taken on a set it's recommended that when a developer makes changes of any kind to a set that they make a note of it in the forum for that game to help keep everything orderly so that in cases when rollbacks are appropriate it is much easier to do them.
 
 In relation to badges, it's easiest to just reference the old and new badges as `img` links:
-- example: `[img=http://retroachievements.org/badge/01234.png] -> [img=http://retroachivements.org/badge/56789.png]`
+- example: `[img=https://retroachievements.org/badge/01234.png] -> [img=https://retroachievements.org/badge/56789.png]`
 - make sure to capture the old badge ID from the Achievement Editor before uploading the new badge
 - the new badge ID will appear in the Achievement Editor after uploading it.
 - both values can also be captured from the web site, but you have to copy the image links as the hover link is for the achievement.
 
-Here is a perfect example of [how to properly back up changed badges](http://retroachievements.org/viewtopic.php?t=612&o=17).
+Here is a perfect example of [how to properly back up changed badges](https://retroachievements.org/viewtopic.php?t=612&o=17).
