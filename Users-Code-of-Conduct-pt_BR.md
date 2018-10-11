@@ -31,6 +31,6 @@ Administradores que não cumprirem ou impuserem, de boa-fé, o Código de Condut
 
 ## Comunicação
 
-Casos de abuso, assédio, trapaças, ou outros comportamentos inadequados podem ser informados aos administradores do RetroAchievements, no [servidor Discord](https://discord.gg/dq2E4hE) por meio de uma Mensagem Direta à um dos administradores (usuários com nomes em vermelho). Você também pode contatar um administrador enviando uma Mensagem Privada para o [usuário RAdmin no site oficial](http://retroachievements.org/user/RAdmin).
+Casos de abuso, assédio, trapaças, ou outros comportamentos inadequados podem ser informados aos administradores do RetroAchievements, no [servidor Discord](https://discord.gg/dq2E4hE) por meio de uma Mensagem Direta à um dos administradores (usuários com nomes em vermelho). Você também pode contatar um administrador enviando uma Mensagem Privada para o [usuário RAdmin no site oficial](https://retroachievements.org/user/RAdmin).
 
 As reclamações serão lidas, investigadas e respondidas caso a caso.
