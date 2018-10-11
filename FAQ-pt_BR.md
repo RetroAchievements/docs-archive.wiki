@@ -16,7 +16,7 @@ Os emuladores oficiais do RetroAchiements.org são todos baseados em Windows. Pa
 
 ### Emuladores oficiais do RetroAchievements.org
 
-Por favor, faça o download do emulador da sua escolha na [pagina de download](http://retroachievements.org/download.php), faça login usando o seu username e senha, então carregue uma ROM e jogue! Veja o vídeo a seguir para uma demonstração:
+Por favor, faça o download do emulador da sua escolha na [pagina de download](https://retroachievements.org/download.php), faça login usando o seu username e senha, então carregue uma ROM e jogue! Veja o vídeo a seguir para uma demonstração:
 
 [https://www.youtube.com/watch?v=rKY2mZjurJw](https://www.youtube.com/watch?v=rKY2mZjurJw)
 
@@ -24,11 +24,11 @@ Por favor, faça o download do emulador da sua escolha na [pagina de download](h
 
 Normalmente, isso é configurado na tecla do seu teclado'ESC', ou na função de pause no jogo. Na maioria dos emuladores, um jogo deve ser ativo para isso ser funcional.
 
-Alguns dos emuladores já devem ser configurados atribuindo um botão do controle para ver o overlay de conquistas. Geralmente ESC no teclado deve ativá-lo, mas se você quer associar isto para um controle, veja [este link](http://retroachievements.org/viewtopic.php?t=2323&c=12084).
+Alguns dos emuladores já devem ser configurados atribuindo um botão do controle para ver o overlay de conquistas. Geralmente ESC no teclado deve ativá-lo, mas se você quer associar isto para um controle, veja [este link](https://retroachievements.org/viewtopic.php?t=2323&c=12084).
 
 ### Emuladores Retroarch
 
-Para sistemas operacionais "Não-Windows" você deve usar o [RetroArch](http://retroarch.com/).
+Para sistemas operacionais "Não-Windows" você deve usar o [RetroArch](https://retroarch.com/).
 
 Atualmente você pode ganhar conquistas via RetroArch nessas seguintes plataformas:
 
@@ -36,12 +36,12 @@ Atualmente você pode ganhar conquistas via RetroArch nessas seguintes plataform
 - Linux
 - Mac
 - Android (Sim! Você pode ganhar conquista onde quiser com o seu telefone Android!)
-- PlayStation Vita (precisa ser desbloqueado com o [HENkaku](http://henkaku.xyz/))
+- PlayStation Vita (precisa ser desbloqueado com o [HENkaku](https://henkaku.xyz/))
 - PlayStation 3
 - Wii U
-- Raspberry Pi (Sistemas recomendados: [RetroPie](http://retropie.org.uk/), [lakka](http://lakka.tv/) e [RecalBox](https://www.recalbox.com/)
+- Raspberry Pi (Sistemas recomendados: [RetroPie](https://retropie.org.uk/), [lakka](http://lakka.tv/) e [RecalBox](https://www.recalbox.com/)
 
-Você pode [conseguir o RetroArch aqui](http://www.retroarch.com/index.php?page=platforms).
+Você pode [conseguir o RetroArch aqui](https://www.retroarch.com/index.php?page=platforms).
 
 Uma vez voce instalado e feito a configuração inicial, seguindo este guia para configurar as Conquistas: [https://docs.libretro.com/guides/retroachievements/](https://docs.libretro.com/guides/retroachievements/)
 
@@ -104,12 +104,12 @@ Aqui está um [exemplo perfeito de prova fornecido pelo gr1nya](https://youtu.be
 
 **Que bom!!** O melhor lugar para se iniciar é aqui [Começando como um desenvolvedor de conquistas](Getting-Started-as-an-Achievement-Developer-pt_BR). Uma vez que você se familiarizar com o Memory Inspector e outros diálogos relacionados a conquistas, você pode ir em outros [Documentos para Desenvolvedores](Developer-docs-pt_BR)
 
-Por favor, não hesite em perguntar se você precisa de ajuda, não debata-se! A coisa mais importante é ter certeza que está aproveitando qualquer coisa que você esteja fazendo, Se você não está se divertindo, não faça. Mas se você estiver frustrado e quer persistir, apenas mande uma mensagem nos [foruns](http://retroachievements.org/forum.php?c=7) ou no [Servidor do Discord](https://discord.gg/dq2E4hE) e alguem irá lhe responder rapidamente.
+Por favor, não hesite em perguntar se você precisa de ajuda, não debata-se! A coisa mais importante é ter certeza que está aproveitando qualquer coisa que você esteja fazendo, Se você não está se divertindo, não faça. Mas se você estiver frustrado e quer persistir, apenas mande uma mensagem nos [foruns](https://retroachievements.org/forum.php?c=7) ou no [Servidor do Discord](https://discord.gg/dq2E4hE) e alguem irá lhe responder rapidamente.
 
 
 ## O que são os Pontos Brancos?
 
-Pontos brancos são secundários baseados em quão dificil uma conquista é. Explicado [Aqui em detalhes](http://retroachievements.org/viewtopic.php?t=1015).
+Pontos brancos são secundários baseados em quão dificil uma conquista é. Explicado [Aqui em detalhes](https://retroachievements.org/viewtopic.php?t=1015).
 
 
 ## O que é considerado trapaça (para o hardcore)? E se eu encontrar evidêncas de um trapaceiro?
@@ -118,7 +118,7 @@ A exploração de set de conquistas e a alteração ou modificação deliberada 
 
 Todas as trapaças dos jogos não são permitidas a menos que seja especificado na descrição da conquista ou comentários na página da conquista.
 
-Nos vivemos por um código de honra acima de tudo. Se você encontar evidências de um trapaceiro, envie a evidência para o [RAdmin](http://retroachievements.org/User/RAdmin) ou para o email [RAmodmail@gmail.com](RAmodmail@gmail.com).
+Nos vivemos por um código de honra acima de tudo. Se você encontar evidências de um trapaceiro, envie a evidência para o [RAdmin](https://retroachievements.org/User/RAdmin) ou para o email [RAmodmail@gmail.com](RAmodmail@gmail.com).
 
 
 ## E se eu conseguir uma conquista que eu não ganhei?
@@ -131,7 +131,7 @@ Resetando conquistas não ganhas
 ## Como eu redefino minha senha? (Se eu não lembrar minha senha)
 
 Aqui:
-[http://retroachievements.org/resetPassword.php](http://retroachievements.org/resetPassword.php)
+[https://retroachievements.org/resetPassword.php](https://retroachievements.org/resetPassword.php)
 
 No site, na pagina frontal, enquanto não estiver logado
 ![reset password](https://i.imgur.com/3AxGYWe.png)
