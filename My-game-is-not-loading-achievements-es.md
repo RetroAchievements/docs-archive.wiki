@@ -20,7 +20,7 @@ Solo para estar seguro, busca el nombre del juego y verifica los resultados que 
 
 Si el juego tiene logros pero tu ROM no está en nuestro sistema, necesitarás encontrar la ROM correcta, u obtener soporte para tu ROM.
 
-**Verifica el primer post del hilo oficial del juego en el foro**. El enlace para ello se encuentra en la parte inferior de la lista de logros, en las respectivas páginas de los juegos. Ejemplo para [Super Mario Bros.](http://retroachievements.org/viewtopic.php?t=282&c=2233):
+**Verifica el primer post del hilo oficial del juego en el foro**. El enlace para ello se encuentra en la parte inferior de la lista de logros, en las respectivas páginas de los juegos. Ejemplo para [Super Mario Bros.](https://retroachievements.org/viewtopic.php?t=282&c=2233):
 
 ![forum](https://i.imgur.com/5yQTEv3.png)
 
@@ -35,18 +35,18 @@ También puedes contribuir a la comunidad obteniendo soporte para tu ROM, si es 
 ![checksum](https://i.imgur.com/cAKqUHE.png)  
 *Como encontrar el "checksum" de tu ROM.*
  
-Para obtener más información sobre el "checksum" y los hashes, puedes leer este articulo (en Inglés): http://datacrystal.romhacking.net/wiki/Hashes
+Para obtener más información sobre el "checksum" y los hashes, puedes leer este articulo (en Inglés): https://datacrystal.romhacking.net/wiki/Hashes
 
 
 ## Listas completas de la mayoría de los juegos en la base de datos de RetroAchievements
 
-El usuario [caricatur](http://retroachievements.org/User/caricatur) hizo un gran trabajo al compilar algunas listas de ROM vinculadas a los juegos que tenemos en la base de datos en RetroAchievements. Aquí están los enlaces a las publicaciones del foro respectivas:
-- [Mega Drive/Genesis](http://retroachievements.org/viewtopic.php?t=6413)
-- [Master System](http://retroachievements.org/viewtopic.php?t=6436)
-- [PC Engine](http://retroachievements.org/viewtopic.php?t=6409)
-- [Gameboy](http://retroachievements.org/viewtopic.php?t=6422)
-- [Gameboy Color](http://retroachievements.org/viewtopic.php?t=6424)
-- [Gameboy Advance](http://retroachievements.org/viewtopic.php?t=6435)
-- [NES](http://retroachievements.org/viewtopic.php?t=6606)
-- [SNES](http://retroachievements.org/viewtopic.php?t=6442)
-- [Nintendo 64](http://retroachievements.org/viewtopic.php?t=6416)
+El usuario [caricatur](https://retroachievements.org/User/caricatur) hizo un gran trabajo al compilar algunas listas de ROM vinculadas a los juegos que tenemos en la base de datos en RetroAchievements. Aquí están los enlaces a las publicaciones del foro respectivas:
+- [Mega Drive/Genesis](https://retroachievements.org/viewtopic.php?t=6413)
+- [Master System](https://retroachievements.org/viewtopic.php?t=6436)
+- [PC Engine](https://retroachievements.org/viewtopic.php?t=6409)
+- [Gameboy](https://retroachievements.org/viewtopic.php?t=6422)
+- [Gameboy Color](https://retroachievements.org/viewtopic.php?t=6424)
+- [Gameboy Advance](https://retroachievements.org/viewtopic.php?t=6435)
+- [NES](https://retroachievements.org/viewtopic.php?t=6606)
+- [SNES](https://retroachievements.org/viewtopic.php?t=6442)
+- [Nintendo 64](https://retroachievements.org/viewtopic.php?t=6416)
