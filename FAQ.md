@@ -42,15 +42,15 @@ Currently you can earn achievements via RetroArch on the following platforms:
 - Linux
 - Mac
 - Android (yes! you can earn cheevos on-the-go with your Android phone!)
-- PlayStation Vita (needs to be hacked with [HENkaku](http://henkaku.xyz/))
+- PlayStation Vita (needs to be hacked with [HENkaku](https://henkaku.xyz/))
 - PlayStation 3
 - Wii U
-- Raspberry Pi (recommended systems: [RetroPie](http://retropie.org.uk/), [lakka](http://lakka.tv/) and [RecalBox](https://www.recalbox.com/)
+- Raspberry Pi (recommended systems: [RetroPie](https://retropie.org.uk/), [lakka](http://lakka.tv/) and [RecalBox](https://www.recalbox.com/)
 
 **You can get RetroArch on the following links:**
 
-- [stable](http://buildbot.libretro.com/stable/)
-- [nightly](http://buildbot.libretro.com/nightly/)
+- [stable](https://buildbot.libretro.com/stable/)
+- [nightly](httsp://buildbot.libretro.com/nightly/)
 
 Once you installed and did the initial configuration, follow this guide to setup Achievements: [https://docs.libretro.com/guides/retroachievements/](https://docs.libretro.com/guides/retroachievements/)
 
@@ -144,12 +144,12 @@ Yes. But you need to follow the following steps:
 
 **Good to hear!** The best place to start is here: [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer). Once you're familiar with the Memory Inspector and the other Achievements related dialogs, you can go to other [Developer Docs](Developer-docs).
 
-Please don't hesitate to ask if you need help, don't struggle! The most important thing is to make sure you're enjoying whatever it is you're doing. If you're not having fun, don't do it. But if you get frustrated and want to persist, just drop a message on the [forums](http://retroachievements.org/forum.php?c=7) or in [Discord server](https://discord.gg/dq2E4hE) and someone will get back to you shortly.
+Please don't hesitate to ask if you need help, don't struggle! The most important thing is to make sure you're enjoying whatever it is you're doing. If you're not having fun, don't do it. But if you get frustrated and want to persist, just drop a message on the [forums](https://retroachievements.org/forum.php?c=7) or in [Discord server](https://discord.gg/dq2E4hE) and someone will get back to you shortly.
 
 
 ## What are the White points?
 
-White points are secondary based on how hard an achievement is. Explained [here in detail](http://retroachievements.org/viewtopic.php?t=1015).
+White points are secondary based on how hard an achievement is. Explained [here in detail](https://retroachievements.org/viewtopic.php?t=1015).
 
 
 ## What's considered cheating (for hardcore)? What if I find evidence of a cheater?
@@ -158,7 +158,7 @@ Exploiting of achievement sets and deliberate alteration or modification of game
 
 All in-game cheats are disallowed unless it's specified in the achievement's description or comments in the achievement's page.
 
-We live by an honor code most of all. If you find an evidence of a cheater, send the evidence to [RAdmin](http://retroachievements.org/User/RAdmin) or email to [RAmodmail@gmail.com](RAmodmail@gmail.com).
+We live by an honor code most of all. If you find an evidence of a cheater, send the evidence to [RAdmin](https://retroachievements.org/User/RAdmin) or email to [RAmodmail@gmail.com](mailto:RAmodmail@gmail.com).
 
 
 ## What if I got an achievement I didn't earn?
