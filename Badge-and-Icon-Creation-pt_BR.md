@@ -61,10 +61,10 @@ Como o site não tem, na maioria dos casos, um _rollback permanente / estilo git
 
 Em relação aos emblemas, publique na página do fórum do jogo uma das seguintes opções:
 
-* Deixando uma cópia antiga do crachá no tópico do jogo (exemplo: `[img = "http://retroarchievement.org/badge/1234]`)
+* Deixando uma cópia antiga do crachá no tópico do jogo (exemplo: `[img = "https://retroarchievement.org/badge/1234]`)
 
 * Anotação do antigo ID do emblema (número exibido no URL da imagem do emblema)
 
-Aqui está um exemplo perfeito de [como fazer o backup corretamente de emblemas alterados.](http://retroachievements.org/viewtopic.php?t=612&o=17)
+Aqui está um exemplo perfeito de [como fazer o backup corretamente de emblemas alterados.](https://retroachievements.org/viewtopic.php?t=612&o=17)
 
 é recomendado, para ajudar a manter tudo em ordem, de modo que, nos casos em que as reversões ou alterações sejam adequadas, é muito mais fácil fazê-las.
