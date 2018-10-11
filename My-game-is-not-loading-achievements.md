@@ -30,7 +30,8 @@ There are *two* ways of checking what checksums/hashes are linked to a game:
 
 ### Check the Linked Hashes page associated with the game
 
-Example for [Super Mario Bros.](http://retroachievements.org/linkedhashes.php?g=1446)
+Example for [Super Mario Bros.](https://retroachievements.org/linkedhashes.php?g=1446)
+NOTE: You must be logged in to view linked hashes.
 
 You can access this page by clicking the "Hashes linked to this game" button in the "More Info" section on the game page.
 
@@ -44,7 +45,7 @@ It takes you to a page like this:
 
 ### Check the top post of the official game's forum thread
 
-The link for it can be found at the bottom of the achievement list on game pages OR in the More Info section. Example for [Super Mario Bros.](http://retroachievements.org/viewtopic.php?t=282&c=2233):
+The link for it can be found at the bottom of the achievement list on game pages OR in the More Info section. Example for [Super Mario Bros.](https://retroachievements.org/viewtopic.php?t=282&c=2233):
 
 ![forum](https://i.imgur.com/5yQTEv3.png)
 
@@ -58,22 +59,22 @@ Once you make a request, a developer will review it and make sure it works. Then
 
 ## How to find the checksum of your ROM:
 
-In the menubar `RetroAchievements` > `Get ROM Checksum`
+In the menu bar `RetroAchievements` > `Get ROM Checksum`
 
 ![checksum](https://i.imgur.com/cAKqUHE.png)  
 
-For more details about checksum and hashes, read here: http://datacrystal.romhacking.net/wiki/Hashes
+For more details about checksum and hashes, read here: https://datacrystal.romhacking.net/wiki/Hashes
 
 ## Comprehensive lists of most of the games in RetroAchievements database
 
-The user [caricatur](http://retroachievements.org/User/caricatur) did a great job by compiling some lists of ROMs linked to games we have at RetroAchievements database. Here are the links to the respective forum posts:
+The user [caricatur](https://retroachievements.org/User/caricatur) did a great job by compiling some lists of ROMs linked to games we have at RetroAchievements database. Here are the links to the respective forum posts:
 
-- [Mega Drive/Genesis](http://retroachievements.org/viewtopic.php?t=6413)
-- [Master System](http://retroachievements.org/viewtopic.php?t=6436)
-- [PC Engine](http://retroachievements.org/viewtopic.php?t=6409)
-- [Gameboy](http://retroachievements.org/viewtopic.php?t=6422)
-- [Gameboy Color](http://retroachievements.org/viewtopic.php?t=6424)
-- [Gameboy Advance](http://retroachievements.org/viewtopic.php?t=6435)
-- [NES](http://retroachievements.org/viewtopic.php?t=6606)
-- [SNES](http://retroachievements.org/viewtopic.php?t=6442)
-- [Nintendo 64](http://retroachievements.org/viewtopic.php?t=6416)
+- [Mega Drive/Genesis](https://retroachievements.org/viewtopic.php?t=6413)
+- [Master System](https://retroachievements.org/viewtopic.php?t=6436)
+- [PC Engine](https://retroachievements.org/viewtopic.php?t=6409)
+- [Gameboy](https://retroachievements.org/viewtopic.php?t=6422)
+- [Gameboy Color](https://retroachievements.org/viewtopic.php?t=6424)
+- [Gameboy Advance](https://retroachievements.org/viewtopic.php?t=6435)
+- [NES](https://retroachievements.org/viewtopic.php?t=6606)
+- [SNES](https://retroachievements.org/viewtopic.php?t=6442)
+- [Nintendo 64](https://retroachievements.org/viewtopic.php?t=6416)
