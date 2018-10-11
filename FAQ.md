@@ -15,7 +15,7 @@ The official RetroAchievements.org emulators are all Windows-based. For other op
 
 ### Official RetroAchievements.org emulators
 
-Please download the emulator of your choice from [the download page](http://retroachievements.org/download.php), log in using your username and password (yeah, you need to create an account first), then load a ROM and play!
+Please download the emulator of your choice from [the download page](https://retroachievements.org/download.php), log in using your username and password (yeah, you need to create an account first), then load a ROM and play!
 
 
 #### How do I access the Achievement Overlay?
