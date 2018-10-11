@@ -73,8 +73,5 @@ Define o valor de 8 bits em 0x74E77C para 6. Portanto, isso significa que o cara
 
 Verifica se o valor de 8 bits em 0x18BAB5 é igual a 0x20. Isso significa que 0x18BAB5 contém uma variável de pressionamento de botão e Bit5 (0x20) corresponde a L.
 
-[Anti-GSC](http://viper.shadowflareindustries.com/antigsc/index.php?codes&dev=gs&system=n64) e [GameHacking](https://gamehacking.org/system/n64) ambos são bons recursos para encontrar códigos de GameShark.
-
-
-
+[Anti-GSC](https://viper.shadowflareindustries.com/antigsc/index.php?codes&dev=gs&system=n64) e [GameHacking](https://gamehacking.org/system/n64) ambos são bons recursos para encontrar códigos de GameShark.
 
