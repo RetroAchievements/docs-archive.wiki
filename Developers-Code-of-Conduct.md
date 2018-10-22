@@ -70,6 +70,7 @@ If you don't agree with the feedback received, you can go ahead with your concep
 You can (and should) be as creative as you can, but there are some concepts that are **NOT** welcome, such as:
 
 - Achievements that require glitches (acceptable in [Bonus sets](Bonus-Sets)).
+- Achievements that require two players, or allow two players where it could give an advantage.
 - Achievements that require perfection all game (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
 - Achievements for dying (simply), or playing bad without any purpose.
 - Achievements with NSFW content in text or image.
