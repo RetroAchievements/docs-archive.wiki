@@ -109,6 +109,8 @@ The submit section checks if the current frame has the 'endlevel' flag set to tr
 
 ### Value Interpreter
 
+See also: [Binary Coded Decimal](/Rich-Presence/#binary-coded-decimal-bcd)
+
 **VAL**: `0xhfe24*1_0xhfe25*60_0xhfe22*3600`
 
 Finally, value. Once the player has reached the start condition, they will be shown a popup which remains on-screen, showing their progress so far. If it's a time leaderboard, it will be a clock, and if it's a score, it will just be the value. If they fulfill the cancel condition, they will be told that they have failed, and the popup will be removed. If they successfully reach the submit condition, the current value will be taken and submitted as their score, and on successful submission, an ingame popup will inform the player of the leaderboard so far, and their position in the leaderboard.
