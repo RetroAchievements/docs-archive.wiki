@@ -260,13 +260,16 @@ This means use the Lookup or Format `Score`, and give it the sum of:
 🚶=Lives. Other symbols that represent the game clearly are also suitable. 🐰=in a Bugs bunny Game, 🐵=in a Donkey Kong Country game, ✈=In a jet plane game,  
 💞=Continues  
 💯=Points  
-⏰=In Game Time/Game Clock  
-🔑=Keys  
+⏰=In Game Time/Game Clock 
+🔑=Keys
 💣=Bombs
-☰=Menu  
 ❤️ or ❤=In a game with hearts (e.g. Zelda)   
 💰=Money  
 ⚖=Difficulty  
+🚩=Level/Stage  
+ 
+
+For custom unicode [ShapeCatcher](http://shapecatcher.com/) is an excellent resource, you can draw what you're looking for and an AI will find similar matches. Just be careful to not use unicode that *too obscure*. They don't all display on all systems.
 
 ## Developing Rich Presence
 
