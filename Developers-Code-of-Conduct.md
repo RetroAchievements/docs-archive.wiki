@@ -12,7 +12,7 @@ The document lays out for developers the rights, responsibilities and rules for 
 4. All achievement sets are open for improvement.
 
 ## tl;dr - Developers must do the following to keep in good standing
-- [State your intention](#so-the-game-is-free-for-you-to-work) to work on games in the forum.
+- [State your intention](#so-the-game-is-free-for-you-to-work) to work on games on the game page.
 - As soon as you have a [plan for your set](#so-the-game-is-free-for-you-to-work), post it on the forum.
 - Keep your work free from [unwelcome concepts](#unwelcome-concepts).
 - Use [protective code](#every-achievement-set-must-have) preventing potential cheating and exploits.
