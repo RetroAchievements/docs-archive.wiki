@@ -33,6 +33,22 @@ Finally, the **Value** (**VAL**) is a special case, and will be taken from memor
 
 NOTE: Once an active leaderboard is cancelled or submitted, it cannot be reactivated until the **Start** condition becomes false, then true again. This prevents the leaderboard from immediately reactivating after submission/cancel.
 
+## Logic Symbols
+
+Place these symbols in/between conditions to cause the stated effects:
+
+Symbol |             Where to Use the Symbol               |                     Meaning
+:-----:|:-------------------------------------------------:|:-------------------------------------------:
+   =   | Connect an address with a value/another address   | equals
+  !=   | Connect an address with a value/another address   | does not equal
+   >   | Connect an address with a value/another address   | is greater than
+  >=   | Connect an address with a value/another address   | is greater than or equal to
+   <   | Connect an address with a value/another address   | is less than
+  <=   | Connect an address with a value/another address   | is less than or equal to
+   _   | Connect two conditions                            | and, use condition 1 AND condition 2
+   s   | Connect two conditions                            | or, use condition 1 OR condition 2
+   $   | Connect two addresses (only in Value Interpreter) | max, use the value of whichever address has the highest value
+
 ## Address Format
 
 The memory addresses for STA/CAN/SUB/VAL have the following format:
