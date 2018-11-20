@@ -33,22 +33,6 @@ Finally, the **Value** (**VAL**) is a special case, and will be taken from memor
 
 NOTE: Once an active leaderboard is cancelled or submitted, it cannot be reactivated until the **Start** condition becomes false, then true again. This prevents the leaderboard from immediately reactivating after submission/cancel.
 
-## Logic Symbols
-
-Place these symbols in/between conditions to cause the stated effects:
-
-Symbol |             Where to Use the Symbol               |           Meaning
-:-----:|:-------------------------------------------------:|:--------------------------:
-   =   | Connect an address with a value/another address   | equals
-  !=   | Connect an address with a value/another address   | does not equal
-   >   | Connect an address with a value/another address   | is greater than
-  >=   | Connect an address with a value/another address   | is greater than or equal to
-   <   | Connect an address with a value/another address   | is less than
-  <=   | Connect an address with a value/another address   | is less than or equal to
-   _   | Connect two conditions                            | and
-   s   | Connect two conditions                            | or
-   $   | Connect two addresses (only in Value Interpreter) | max/use highest value
-
 ## Address Format
 
 The memory addresses for STA/CAN/SUB/VAL have the following format:
@@ -111,7 +95,7 @@ This might seem daunting, because we don't know what these addresses mean. That'
 
 - 0xfe13 is the number of lives.
 
-The cancel section checks if the player's LIVES counter ever becomes lower. Literally, it says "Cancel if the CURRENT value at 0xfe13 is less than the PREVIOUS value at 0xfe13". We want to do this because you could reach the final checkpoint and run out of time, resetting your timer to 0:00. We don't want to allow this, because it's not the correct way of completing the level. So if the player dies, we reset their leaderboard progress.
+The cancel section checks if the player's LIVES counter ever becomes lower. Literally, it says "Cancel if the CURRENT value at 0xfe13 is less than the PREVIOUS value at 0xfe13". We want to do this because you could reach the final checkpoint and run out of time, resetting your timer to 0:00. We don't want to allow this, because it's not the correct way of completing the level. So if the player dies, we reset their leaderboard progress. If you connect two cancel conditions with `s`, the leaderboard will cancel when either one of them are true.
 
 ### Submit Conditions
 
@@ -148,6 +132,8 @@ represents:
 The reason for this is that the values in each of these addresses signifies frames, seconds, and minutes respectively. When we add these values together, we get a grand total in frames that we submit to the database.
 
 Remember that 'Format' field that can be either **Score**, **Time (Frames)**, **Time (Milliseconds)** or **Value**? **Time (Frames)** is the most common one, and represents 'frames'. **Time (Milliseconds)** expects a value that we can convert directly into millisecs (Super Mario Kart uses this). However to convert a value in frames into a human-readible format, we should divide the value by 60 to get an accurate representation of seconds, and a value in millisecs should be divided by 100 to get the number of seconds. This is used both on the website and in the app to display the value properly, and is important to distinguish so we can be sure we get the most accurate value out of the emulator, by using whatever format they use to record time.
+
+There is also a symbol which only works in this category. Connecting two value conditions with `$` will cause only the one with the highest value to be used.
 
 **NOTE**: **Time (Milliseconds)** is actually hundredths of a second, not thousandths of a second. i.e. a Value of 6234 would be 62.34 seconds, not 6.234 seconds.
 
