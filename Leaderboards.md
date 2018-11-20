@@ -133,7 +133,7 @@ The reason for this is that the values in each of these addresses signifies fram
 
 Remember that 'Format' field that can be either **Score**, **Time (Frames)**, **Time (Milliseconds)** or **Value**? **Time (Frames)** is the most common one, and represents 'frames'. **Time (Milliseconds)** expects a value that we can convert directly into millisecs (Super Mario Kart uses this). However to convert a value in frames into a human-readible format, we should divide the value by 60 to get an accurate representation of seconds, and a value in millisecs should be divided by 100 to get the number of seconds. This is used both on the website and in the app to display the value properly, and is important to distinguish so we can be sure we get the most accurate value out of the emulator, by using whatever format they use to record time.
 
-There is also a symbol which only works in this category. Connecting two value conditions with `$` will cause only the one with the highest value to be used.
+There is also a symbol which only works in this field. Connecting two value conditions with `$` will cause only the one with the highest value to be used.
 
 **NOTE**: **Time (Milliseconds)** is actually hundredths of a second, not thousandths of a second. i.e. a Value of 6234 would be 62.34 seconds, not 6.234 seconds.
 
