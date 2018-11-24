@@ -5,6 +5,51 @@ There are several tools and options available to a developer. Knowing how to pro
 For more help regarding these, our [Discord server](https://discord.gg/dq2E4hE) is always open for assistance.
 
 
+## Hit Counts
+
+In the Achievement Editor, the field on the far right side is Hit Count.
+![image](https://user-images.githubusercontent.com/32706333/48969526-38774c80-efbd-11e8-98ec-9d6c16dba022.png)
+
+
+The default is Zero, which means the condition must be true for the achievement to trigger.
+
+If you set a target hit count, like 5, it means the condition must be true for at least that many frames, and once that hit count target is met, it doesn't need to be met again at any other time.
+
+**PLEASE NOTE**: if a condition has a non-zero hit count, and reaches the number required, this condition is no longer tested. It  remains true, **UNLESS** you have a [`ResetIf`](#ResetIf), which we will discuss below.
+
+Conditions with [`Reset If`](#ResetIf) and [`PauseIf`](#PauseIf) flags can also have hits. Follow the links for details.
+
+You can see how hit counts works on the [Real Examples page](Real-Examples).
+
+
+## Alt Groups
+
+Achievements can have groups added to them that allow for alternative requirements to unlock an achievement. These are called *Alt Groups*,
+
+When using *Alt groups*, for the achievement to trigger, all the conditions in the *Core group* MUST be true. And then all the conditions of ANY *Alt group* must be true. In other words, each *Alt group* uses ``OR`` logic.
+
+#### Example
+In this dummy example for Contra (NES) the achievement requires, "While on stage look up or crouch." Lets look at what's in the *Core group* and in the *Alt groups*: 
+
+![image](https://user-images.githubusercontent.com/32706333/48969080-7de44b80-efb6-11e8-88f2-92de405fe306.png)  
+In the core group: ``0x18 = 5``. This checks that the player is on stage.
+
+![image](https://user-images.githubusercontent.com/32706333/48969094-9eaca100-efb6-11e8-9f8b-4d64a7aff9b0.png)  
+In ``Alt 01``: ``0xbc = 1``. This checks that the player is looking up.
+
+![image](https://user-images.githubusercontent.com/32706333/48969096-b4ba6180-efb6-11e8-9c86-2744509fbb5b.png)  
+In ``Alt 02``: ``0xbc = 2``. This checks that the player is crouching.
+
+As long as the player is on stage. The core group is true. If the player looks up, Alt 01 is true. If the player crouches, Alt 02 is true. If core + Alt 01 OR Alt 02 are true, the achievement will trigger.
+
+#### Facts about Alt Groups
+- To add or remove *Alt groups* click the ``+`` or ``-`` button in the bottom left of the achievement editor.  
+![image](https://user-images.githubusercontent.com/32706333/48969436-bdf9fd00-efbb-11e8-98ab-2cc730026836.png) 
+- If you want to simply test for **this** ``OR`` **that** you can leave the core group blank and add **this** in ``Alt 01``, and **that** in ``Alt 02``.
+- No matter how many ``Alt groups`` an achievement has, only one has to be true for the achievement to trigger.
+- When using [ResetIf](#resetif) and [PauseIf](#pauseif), PauseIf only pauses the group that it's in, but ResetIf resets hit counts in all groups and prevents achievements from triggering so long as the reset is active.
+- **Advanced:** An *Alt group* can have conditions that are NEVER true. When using pauses and resets in an *Alt group* it is possible to create a pausable reset. In other words, a reset that will only reset under certain (paused) conditions. Remember: the reset will affect all group, including your core group. This can be applied to multiple *Alt groups* in the same achievement. Just **make sure** that you have at least one *Alt group* that is will be true. One possible always true condition ``Value 1 = Value 1``.
+
 ## Delta Values
 
 A `Delta` value is the previous frame's value. **Note**: when you use `Delta` it is implicit that you are referring to an address and not a value.
@@ -17,22 +62,10 @@ Examples of how it can be used:
 You can see how it works in the [Real Examples page](Real-Examples).
 
 
-## Hit Counts
+## Flags
 
-In the Achievement Editor, the field on the far right side is Hit Count.
-
-The default is Zero, which means the condition must be true for the achievement to trigger.
-
-If you set a target hit count, like 5, it means the condition must be true for at least that many frames, and once that hit count target is met, it doesn't need to be met again at any other time.
-
-**PLEASE NOTE**: if a condition has a non-zero hit count, and reaches the number required, this condition is no longer tested. It  remains true, **UNLESS** you have a [`Reset If`](#ResetIf), which we will discuss below.
-
-You can see how it works in the [Real Examples page](Real-Examples).
-
-
-## Special Flags
-
-In the Achievement Editor, it's the field titled as **Special?**
+In the Achievement Editor, it's the field titled as **Flags**
+![image](https://user-images.githubusercontent.com/32706333/48969671-0e268e80-efbf-11e8-9425-2a0b376de490.png)
 
 
 ### `ResetIf`
@@ -43,7 +76,7 @@ The achievement will not trigger if one or more `ResetIf` conditions is true, ev
 
 You can see how it works in the [Real Examples page](Real-Examples).
 
-A `ResetIf` condition with a hit count target will only trigger when the hit count target is met. If another `ResetIf` condition it met, all conditions, including the `ResetIf` with the hit count will have their hit counts reset to 0.
+A `Reset If` condition with a hit count target will only trigger when the hit count target is met. If another `ResetIf` condition it met, all conditions, including the `ResetIf` with the hit count will have their hit counts reset to 0.
 
 It is very common to use a condition with a hit count of 1 as a start marker for an achievement, and use a `ResetIf` to cancel the achievement before the end condition is met. A common example is a damageless achievement: "From start of (level/battle), reset if damage taken, trigger at end of (level/battle)". When the start condition is true, a hit count is captured. If it's still set when the end condition is true, the achievement triggers. If the `ResetIf` condition triggers, the hit count on the start condition is set back to zero, which makes the condition false when evaluating the state when the end condition is true, and the achievement will not trigger.
 
@@ -56,7 +89,7 @@ While true, the `PauseIf` pauses activity for all conditions **in the same group
 
 The `PauseIf` is usually used to prevent hit counts from going up during a specific situation (like pausing the game). It's used when you want to keep previously earned hit count, but don't want to increment it or reset it while something else is going on.
 
-A `PauseIf` condition with a hit count target will only trigger when the hit count target is met. Once the hit count target is met, the group **remains paused until a `ResetIf` condition in *another* group is true**. A `PauseIf` without a hit count will unpause when the condition is no longer true.
+A `PauseIf` condition with a hit count target will only trigger when the hit count target is met. Once the hit count target is met, the group **remains paused until a `ResetIf` condition in *another* group is true** or until the game is reset. A `PauseIf` without a hit count will unpause when the condition is no longer true.
 
 
 ### `Add Source`
@@ -110,28 +143,13 @@ All fields are supported on an `Add Hits` condition. If the condition is met, th
 The `Add Hits` condition does not have to be true for the achievement to trigger. The next non-`Add Hits` condition does, which is affected by the `Add Hits` condition.
 
 
-#### Combining Special Flags
+#### Combining Flags
 
 `ResetIf` and `PauseIf` can be applied to a condition following any number of `Add Hits`, `Add Source`, or `Sub Source` conditions. 
 
 Going back to the [`Add Source` example](#add-source) above, if `ResetIf` were applied to condition 2, the achievement would reset because `1 + 2 > 0`.
 
 
-## Alt Groups
-
-**Note**: most likely this technique is not needed for simple games. So, it's not mandatory for jr-devs.
-
-Achievements can have groups added to them that can act as alternative requirements to unlock an achievement. These are called *Alt Groups*.
-
-One extremely important thing to note: For an achievement to unlock it must have it's **Core group AND *at least one* Alt group be true.** If there are no Alt groups present, then only the Core group's conditions need to be true.
-
-**Tip:** Because the Core group always need to be active, typically you would put conditions there that are common among all the alternative requirements. However, one trick you can use to basically ignore needing a Core group is to give it a condition that is always true such as: 
-
-`Mem 0x0001 = Mem 0x0001`
-
-Since the Core group is now always true, and you can now focus on differentiating the Alt groups.
-
-Remember, when using [ResetIf](#resetif) and [PauseIf](#pauseif), PauseIf only pauses the group that it's in, but ResetIf resets hit counts in all groups.
 
 ## Minimum required versions
 
