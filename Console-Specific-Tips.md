@@ -36,6 +36,9 @@ Similarly to the NES, certain variables may show up twice when searching in the 
 
 The Game Boy has 4KB of RAM starting at 0xC000. ECHO RAM starts at 0xE000, so if your address begins with an E you'll want to replace the first non-zero character with a C. Remember: C is correct, E is echo!
 
+### GBC
+0xD000-0xDFFF is a block of memory called the reverse echo ram. Multiple banks of memory are saved here, which will visually display as flickering. **0xFF70** (bits 0 to 2) can tell the CPU which bank of memory of memory to access. It's a "feature" used to expand the storage available to GBC ROMs while still supporting GB.
+
 ## Nintendo 64 (RAP64)
 
 ### Using GameShark Codes for Addresses
