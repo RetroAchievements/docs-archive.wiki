@@ -41,7 +41,7 @@ On the GBC, the 4KB of memory from 0xD000-0xDFFF is a bank from a larger 32KB me
 
 Bank switching (changing the value of 0xFF70) causes the memory in the 0xD000-0xDFFF range to update. This appears as flickering in the Memory Viewer and makes tracking down values in that memory range difficult. If you are writing conditions dependent on memory in that block, you should also require that 0xFF70 have a specific value to ensure you are looking at the correct bank. The 4KB of memory from 0xC000-0xCFFF is not bank-switched and can be used safely without additional conditions.
 
-It is not advisable to use these addresses for achievements if there is any alternative to doing so. As of December 2018, RALibretro and RetroArch will only display bank 0x00 at 0xFF70. Since nearly all achievements require using separate banks, they would not be functional outside of RAVisualBoyAdvance.
+It is not advisable to use these addresses for achievements if there is any alternative to doing so. As of December 2018, RALibretro and RetroArch will only display bank 0x00 at 0xFF70. Since nearly all achievements using these addresses would require using separate banks, they would not be functional outside of RAVisualBoyAdvance.
 
 ## Nintendo 64 (RAP64)
 
