@@ -12,7 +12,7 @@ We encourage all community members to join our [Discord Server](https://discord.
 
 The complete list of pages is on the sidebar, but here's a brief description of some of them:
 
-- [FAQ](FAQ): the Frequently Asked Questions
+- [FAQ](FAQ): the Frequently Asked Questions (like [which RetroArch core should I use?](http://docs.retroachievements.org/FAQ/#which-retroarch-core-should-i-use)).
 
 - [Downloads](Downloads): our alternative downloads page.
 
