@@ -1,75 +1,69 @@
-# Unified Achievement Hunting Rules
+Detailed Rules & Regulations Guidebook for RetroAchievement Hunting
 
-Detailed Rules & Regulations Guidebook for Achievement Hunting
+**NOTE**: This document is heavily based on the [100pals Unified Achievement Hunting Rules](https://100pals.co/rules). This version is just a trimmed down version only with topics that are relevant to the RetroAchievements context.
+
 
 ## Mission Statement & Philosophy
 
 Users are required to earn their achievements fairly and legitimately.
 
-**In general, a player must unlock achievements: a) inside of a game by in-game actions; b) by their own control; c) without outside-modifying game files or game code; d) without using another player’s save file, and; e) without using outside cheat programs.**
+In general, a player must unlock achievements:
+1. inside of a game by in-game actions;
+2. by their own control;
+3. without outside-modifying game files or game code;
+4. without using another player’s save file, and;
+5. without using outside cheat programs.
 
 These rules are designed to keep players honest in their gameplay and honest towards each other in competition. It is important to understand that "achievement hunting rules" are not the rules for how to have fun playing a game or how to play a game as it was intended. Achievement Hunting is a community very much like speedrunning or high-score attack where we are playing our games in a non-standard, meta-competitive way. Some rules may seem contradictory because there are certain methods that are not considered "cheating" here even though they are unorthodox in normal play - those rules will be explained below, but it is because they still meet the "physical, mechanical, or digital" conditions needed to trigger those achievements in-game. These rules have been voted on, heavily discussed, and adjusted over the years by experienced achievement hunters since achievements were first released on Steam in 2007.
 
 
 ## Table of Contents
 
--  Not Allowed - General Rules
--  Allowed - General Rules
--  Game-By-Game Rules / Edge Cases
--  Penalties for Cheating
--  How to Clean & Appeal Cheating
--  Changelog
-
+-  [Not Allowed - General Rules](#not-allowed---general-rules-index)
+-  [Allowed - General Rules](#allowed---general-rules-index)
+-  [Penalties for Cheating](#penalties-for-cheating)
+-  [How to Clean & Appeal Cheating](#how-to-clean--appeal-cheating)
 
 ## Not Allowed - General Rules Index
 
-1. Do not EVER use programs that circumvent game code to instantly unlock/relock achievements, such as Steam Achievement Manager (SAM).
-1. Do not use save files that are not your own.
-1. Do not modify game code.
-1. Do not edit registry values for games.
-1. Do not use outside game programs known as "trainers" or the Cheat Engine program.
-1. Do not use unofficial mods that alter gameplay.
-1. Do not use "workaround achievement-enabling" mods or "Achievement Unlocker" mods.
-1. Do not use TAS (tool-assisted speedrunning), Bots, or Complex Scripting to gain achievements.
-1. Do not alter the system clock in order to unlock achievements that require a passage of time.
-1. Do not use console commands or debug menu options which allow you to speed up the passage of time.
-1. Do not use any "depot method" to access "easier" versions of games.
-1. Do not use console commands which directly and instantly unlock achievements.
-1. Do not allow other users to access your account and earn achievements for you.
-1. Do not be abusive to developers.
-1. Do not create or share cheating methods.
+1. Do not EVER use methods that circumvent game code to instantly unlock achievements.
+2. Do not use save files that are not your own.
+3. Do not modify game code.
+4. Do not use outside game programs known as "trainers" or the Cheat Engine program.
+5. Do not use TAS (tool-assisted speedrunning), Bots, or Complex Scripting to gain achievements.
+6. Do not allow other users to access your account and earn achievements for you.
+7. Do not be abusive to developers.
+8. Do not create or share cheating methods.
 
 
 ## Allowed - General Rules Index
 
 1. Console commands that do not directly/instantly unlock achievements are allowed.
-1. In-game cheat codes/modes and in-game debug tools are allowed.
-1. Making use of in-game glitches, in-game exploits, and "cheesy" tactics are allowed.
-1. "Save-scumming" and copying/transferring your own save files are allowed.
-1. Using online guides/walkthroughs is allowed.
-1. "Clickers / Autoclickers / Macros" are allowed.
-1. Getting "carried" or "twinked" in coop games is allowed.
-1. "Farming" and "boosting" achievements is allowed.
-1. Changing your OS system clock to get Date-Specific achievements is allowed.
-1. Deleting Registry Values is allowed.
-1. Use of in-game buttons and button combinations that developers add into the game to unlock achievements is allowed.
-1. Using in-game/in-app DLC and microtransactions ("p2w" / "Pay-to-Win") is allowed.
-1. Creating or using custom maps for games that support custom maps is allowed.
-1. Simplistic Scripting is allowed to facilitate gameplay but not fully replace/emulate gameplay.
-1. The "Depot Method" is allowed for games that broke themselves with an update.
-1. Most Steam Workshop Mods and Official Mods/Official Patches are allowed.
-1. Fully Cosmetic Mods are allowed.
-1. Modifying certain standard settings via .ini files is allowed.
-1. Reading game files and game code is allowed.
+2. In-game cheat codes/modes and in-game debug tools are allowed.
+3. Making use of in-game glitches, in-game exploits, and "cheesy" tactics are allowed.
+4. "Save-scumming" and copying/transferring your own save files are allowed.
+5. Using online guides/walkthroughs is allowed.
+6. "Clickers / Autoclickers / Macros" are allowed.
+7. Getting "carried" or "twinked" in coop games is allowed.
+8. "Farming" and "boosting" achievements is allowed.
+9. Changing your OS system clock to get Date-Specific achievements is allowed.
+10. Deleting Registry Values is allowed.
+11. Use of in-game buttons and button combinations that developers add into the game to unlock achievements is allowed.
+12. Using in-game/in-app DLC and microtransactions ("p2w" / "Pay-to-Win") is allowed.
+13. Creating or using custom maps for games that support custom maps is allowed.
+14. Simplistic Scripting is allowed to facilitate gameplay but not fully replace/emulate gameplay.
+15. The "Depot Method" is allowed for games that broke themselves with an update.
+16. Most Steam Workshop Mods and Official Mods/Official Patches are allowed.
+17. Fully Cosmetic Mods are allowed.
+18. Modifying certain standard settings via .ini files is allowed.
+19. Reading game files and game code is allowed.
 
 
 ## Not Allowed - General Rules
 
-### 1. Do not EVER use programs that circumvent game code to instantly unlock/relock achievements, such as Steam Achievement Manager (SAM).
+### 1. Do not EVER use methods that circumvent game code to instantly unlock achievements.
 
-Even if you "should have" unlocked the achievement. Even if the game is bugged. Even if the achievement is removed or broken entirely. This is extremely easy to detect because of the way it interacts with game stats in the API pull and is harshly punished. There is NO situation where using SAM-type programs to unlock/relock an achievement is allowed, except for appeals with moderator direction.
-
-**Examples**: Using SAM to unlock the broken achievement in Cave Story+; using SAM to unlock DLC achievement in a game you previously 100%ed before DLC was added; using SAM to modify a game stat to be 499/500 and then getting the last one yourself; using an achievement locker/unlocker to relock achievements you do not want; etc.
+Even if you "should have" unlocked the achievement. Even if the game is bugged. Even if the achievement is removed or broken entirely. When it's detected it will most likely lead the account to be **Untracked**.
 
 
 ### 2. Do not use save files that are not your own.
@@ -81,88 +75,40 @@ Even if your save got lost/corrupted or you need a save from earlier in the game
 
 ### 3. Do not modify game code.
 
-**Examples**: Opening up specific game files with a text/hex editor and changing values to what you want; editing properties such as "read-only" for game files; editing TF2 files and pointing it towards a YouTube video you do not own for the YouTube views achievements; swapping certain .dll files or other game files between similar games to attempt to "fix" broken games; editing the images of puzzle pieces in puzzle games to have a number so you see exactly where to put them; modifying an .ini file for a Unity game to change enemy health; etc.
+**Examples**: Opening up specific game files with a text/hex editor and changing values to what you want; editing properties such as "read-only" for game files; etc.
 
 
-### 4. Do not edit registry values for games.
-
-**Examples**: Going into the registry folder for a game and updating a registry file that keeps track of how many kills you have to get closer to a "Kill 1000 enemies" type of achievement; etc.
-
-
-### 5. Do not use outside game programs known as "trainers" or the Cheat Engine
+### 4. Do not use outside game programs known as "trainers" or the Cheat Engine
 
 Programs which can boost your powers in games, unlock debug modes, speed the game up, modify game code, etc.
 
-**Examples**: Using Cheat Engine for anything; downloading a Devil May Cry trainer to enable invincibility/infinite Devil Trigger; downloading and using cheat toolsets or trainers for GTA V; using unofficial mods that act as trainers or debug/cheat toolsets; Game Genie / Action Replay and other such similar cheat tools; etc.
+**Examples**: Using Cheat Engine for anything; downloading and using cheat toolsets or trainers; using unofficial mods that act as trainers or debug/cheat toolsets; Game Genie / Action Replay and other such similar cheat tools; etc.
 
 
-### 6. Do not use unofficial mods that alter gameplay.
+### 5. Do not use TAS (tool-assisted speedrunning), Bots, or Complex Scripting to gain achievements.
 
-  1. All Steam Workshop mods are allowed except for mods that instantly/directly unlock achievements or circumvent games that block achievements when they detect any mod use (Not Allowed Rule 7).
-  2. Outside of Steam Workshop, only fully cosmetic mods are allowed. No unofficial mods that alter gameplay are allowed.
+These are all advanced scripting of a game far beyond simple tasks (sometimes even synced to clockspeed) to allow complex, unique, and/or non-monotonous/non-repetitive sections of a game to be played without human interaction.
 
-Please see Allowed Rules 16 and 17 below for more information on allowed mods.
-
-**Examples**: Installing unofficial debug-style mods similar to a trainer; Installing unofficial and gameplay-altering mods from sites such Nexus Mods or GameBanana or ModDB or random forums; installing a mod from NexusMods that increases your carry capacity or increases your XP gain or enables fast travel and other such gameplay-altering mods; etc.
+**Examples**: using a TAS to complete a difficult speedrun or no-death achievement; using a complex script with advanced functionality; using complex scripts that complete entire games or large portions of games with no human input but requiring many unique actions; etc.
 
 
-### 7. Do not use "workaround achievement-enabling" mods or "Achievement Unlocker mods.
-
-Do not use "workaround achievement-enabling" mods for games that disable achievements when any mod is being used. Do not use "Achievement Unlocker" type mods that grant options such as a teleport power you can use to go to an achievement room with buttons you simply press for achievements or items you can use that unlock achievements directly/instantly, etc.
-
-**Examples**: Fallout 4 and Cities: Skylines disable achievements when they detect any mod being used and it is not allowed to circumvent this with mods; installing Steam Workshop cheat mods for Skyrim, such as the "Achievement Unlocker" mod; do not use any mods that allow you to instantly/directly unlock achievements via command/button/power; etc.
-
-
-### 8. Do not use TAS (tool-assisted speedrunning), Bots, or Complex Scripting to gain achievements.
-
-These are all advanced scripting of a game far beyond simple tasks (sometimes even synced to clockspeed) to allow complex, unique, and/or non-monotonous/non-repetitive sections of a game to be played without human interaction. (See Allowed Rule 14 below for allowed simple scripts).
-
-**Examples**: Using a bot for an MMO game to gather resources/level up for you; using a TAS to complete a difficult speedrun or no-death achievement; using a complex script with advanced functionality (such as PixelSearch/ImageSearch, OCR, AI/ML, etc.) and/or decision-making ability; using complex scripts that complete entire games or large portions of games with no human input but requiring many unique actions such as completing Portal 1’s gold challenge rooms; etc.
-
-
-### 9. Do not alter the system clock in order to unlock achievements that require a passage of time.
-
-See Allowed Rule 9 below for allowed date-change rules.
-
-**Examples**: The Stanley Parable’s achievement to not play for five years; Garry’s Mod/Universe Sandbox achievements to play for one year; Tabletop Simulator’s 1000 hours achievement, Chivalry: Medieval Warfare’s 80 hours achievement; etc.
-
-
-### 10. Do not use console commands or debug menu options which allow you to speed up the passage of time
-
-Do not use console commands or debug menu options which allow you to speed up the passage of time in order to more quickly achieve passage of time-based achievements such as "play for x hours".
-
-**Examples**: aoc_slomo in Chivalry: Medieval Warfare; "survive 100 days" achievement in The Forest; "1001 Nights" achievement in Cities: Skylines; etc.
-
-
-### 11. Do not use any "depot method" to access "easier" versions of games.
-
-Depot methods are only to be used as described in Allowed Rule 15 below.
-
-**Examples**: If a developer updates their game and changes the "difficulty" or design of a game then you are not allowed to depot back to an easier time in the game’s design history; etc.
-
-
-### 12. Do not use console commands which directly and instantly unlock achievements.
-
-**Examples**: "caqs" in Skyrim and Fallout 4; "unlock ach" in Into The Breach; anything similar to a "unlock_achievement x" type of command; etc.
-
-
-### 13. Do not allow other users to access your account and earn achievements for you.
+### 6. Do not allow other users to access your account and earn achievements for you.
 
 Including your "little brother" or your "cousin". You must earn your achievements yourself. Letting people earn achievements on your account is not allowed in general and if anyone cheats or breaks the rules on your account, you will still be held accountable.
 
-**Examples**: Having a friend who is more skilled at a game complete a difficult section for you in a single-player game; letting someone log into your Steam account to beat a difficult part of a game for you on your account; letting your little brother work on a grindy achievement for you; etc.
+**Examples**: Having a friend who is more skilled at a game complete a difficult section for you in a single-player game; letting someone log into your RA account to beat a difficult part of a game for you on your account; letting your little brother work on a grindy achievement for you; etc.
 
 
-### 14. Do not be abusive to developers
+### 7. Do not be abusive to developers
 
-Via their Steam forums, social media, email, doxxing, etc. You’re allowed to complain, ask for changes, leave negative reviews/comments and other such respectful criticisms, but you give all of us in the achievement hunting community a really bad name when you harass/attack developers because of what they did to their game’s achievements. Do not abuse Steam’s refund policy by purchasing a game, quickly 100%ing (hundoing) it, and then refunding it ("refundo").
+Via forums, PMs, discord, email, etc. You’re allowed to complain, ask for changes, leave negative reviews/comments and other such respectful criticisms, but you give all of us in the achievement hunting community a really bad name when you harass/attack developers because of what they did to their game’s achievements.
 
-**Examples**: Issuing death threats or flagrant insults to devs because they added achievements to their game that you do not like; using extreme/excessive rudeness while demanding a developer remove or change achievements; etc.
+**Examples**: Issuing threats or flagrant insults to devs because they added achievements to their game that you do not like; using extreme/excessive rudeness while demanding a developer remove or change achievements; etc.
 
 
-### 15. Do not create or share cheating methods.
+### 8. Do not create or share cheating methods.
 
-**Examples**: Teaching someone how to use SAM; sharing a non-allowed complex script; posting on the Steam forums to promote an egregious game file edit method; sending someone a link to Cheat Engine or a trainer; teaching someone how to hide cheating; creating a non-allowed complex script and sharing it around even if you never use it yourself; etc.
+**Examples**: Teaching someone how to use Cheat Engine; posting on the forums to promote an egregious game file edit method; sending someone a link to Cheat Engine or a trainer; teaching someone how to hide cheating; creating a non-allowed complex script and sharing it around even if you never use it yourself; etc.
 
 
 ## Allowed - General Rules
@@ -287,35 +233,6 @@ As long as you are not modifying any actual game file or game code, you are allo
 
 **Examples**: Opening up a ren.py Visual Novel game’s text file to see when a certain achievement unlocks; etc.
 
-
-## Game-By-Game Rules / Edge Cases
-
-- aMaze Achievements : Darkness AStats allows the copy and pasting of an identical "sister" file "Assembly-CSharp.dll" from aMaze Achievements: Forest to "fix" aMaze Achievements: darkness by replacing the "Assembly-CSharp.dll" file in Darkness without penalty. AStats allowed this due to previous rulings on other games that involved copying files you own from one game to another version of the same game, specifically Red Orchestra 2 Single Player into Multiplayer. We will not penalize users for doing this because this is a long-established, unique AStats ruling.
-
-- Company of Heroes 2 - Use of the Steam Workshop Mod "Achievement M.10 - Zero-Risk Market Unlocker" is not allowed as it exhibits SAM-like behavior in auto-unlocking an achievement upon loading a map.
-
-- Dungeons of Dredmor - The workshop mod to fix the Deadshot achievement by adding the skill back into the game is allowed on AStats. The workshop mod to fix the wand achievement has not been ruled on (not known how it operates at the moment) so it is not currently allowed. The mod for "Sewer Brew" is not allowed on AStats as it just triggers the achievement on load (SAM-like) and does not actually meet the criteria of the achievement (drink a beer with a developer).
-
-- Eversion - What Have You Done Achievement. It requires you to edit a mock, fake .txt file with any text and save it to then trigger the achievement the next time you start the game. We allow this as it is required for the Achievement and does not interact with any other configurations for the game. The fake empty .txt file was put there specifically by the developer to use for this achievement.
-
-- Garry’s Mod - On Christmas Eve, 2015 a large amount of achievement hunters were tricked by a "fake Garry" in a public server who was actually a hacker troll granting people the "Yes, I am the real Garry!" achievement. Typically this would be against the rules for achieving something via hacking instead of fulfilling the real requirements, but since so many achievement hunters were affected that day, it was deemed to be allowed for this one case.
-
-- Microtransaction Simulator - The "Brick your game (intentionally)" achievement requires you to open a game save file and type some gibberish and then open your game, which will result in crashing the game and earning the achievement - this is normally disallowed game file editing (Not Allowed Rule 3) but is allowed in this case. (Steam Guide)
-
-- Payday 2
-  1. Use of Visual HUD mods/UI Improvement mods are allowed (HoxHUD/WolfHUD). While Payday 2 does not use Steam Workshop, a good amount of these mods have been "approved" by the developers.
-  2. This does not allow other lua scripting/mods that alter the game in other ways outside of HUD/UI and do things such as: auto grant XP, increase XP gain, despawn enemies, grant achievements directly, allow more players in a game, allow players to carry more bags, increase loot, grant infinite ammo, grant invulnerability, etc.
-  3. Playing with hackers or people obviously using these types of game-altering mods mentioned in point 2 above is not allowed. Please leave the game as soon as possible after noticing a hacker and realize that playing with a hacker may render your entire game invalidated as it will make your achievement and/or in-game stats appear as cheated.
-
-- Pixel Puzzles Ultimate - Deleting a local copy of a file used to store Christmas event "advent calendar" data allowed users to gain near-infinite amounts of in-game currencies such as hints and golden puzzle pieces. While file deletion was "okayed" by AStats mods, users went further by changing file properties (specifically, making the file read-only), to speed up the process of deleting the save file again and again. This breaks the standard "do not edit game files" rule but is allowed in this one case.
-
-- Red Orchestra 2 - The Developers, Tripwire removed the Singleplayer mode from the Base Game of Red Orchestra 2, now renamed Red Orchestra 2 Multiplayer, and moved it to Red Orchestra 2 Singleplayer. The achievements still exist in the base game achievements list. AStats allows users to copy the SinglePlayer folder entirely over to the root folder of the Multiplayer Game to allow for play and earning of Singleplayer Achievements. We also allow and will not penalize users for this.
-
-- Skyrim - Downloading the non-Steam Workshop "Skyrim Script Extender" for use with various official mods, including SkyUI, is allowed.
-
-- Ted By Dawn - Ted by Dawn’s exe is actually a .zip compressed file not a traditional exe. Within that .zip folder is a steamapi.dll . This dll is outdated and does not properly trigger achievements. Astats allows users to open that exe/zip and replace the dll with a working dll from any steam game available, usually the steamapi.dll from "Super Blue Boy Planet" a free to play game and dll downloaded directly from steam. Create new text file with name "steam_appid.txt" and insert value to file "381090", then save.
-
-- Zero Gear - BFF Achievement. Currently AStats allows you to use a console command to unlock this achievement. We do not allow use of console commands to directly unlock achievements, but we will not penalize users for this specific achievement as this AStats rule has been established too long for us to effectively disallow it. We do discourage users from doing it. All other console commands that directly unlock achievements in a "get.achievement()" fashion are disallowed (See Not Allowed Rule 12).
 
 ## Penalties for Cheating
 
