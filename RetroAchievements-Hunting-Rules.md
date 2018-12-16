@@ -1,6 +1,15 @@
 Detailed Rules & Regulations Guidebook for RetroAchievement Hunting
 
-**NOTE**: This document is heavily based on the [100pals Unified Achievement Hunting Rules](https://100pals.co/rules). This version is just a trimmed down version only with topics that are relevant to the RetroAchievements context.
+**NOTE**: This document is heavily based on the [100Pals Unified Achievement Hunting Rules](https://100pals.co/rules). This version is just a trimmed down version only with topics that are relevant to the RetroAchievements context.
+
+
+## Table of Contents
+
+- [Mission Statement & Philosophy](#mission-statement--philosophy)
+- [Not Allowed - General Rules](#not-allowed---general-rules-index)
+- [Allowed - General Rules](#allowed---general-rules-index)
+- [Penalties for Cheating](#penalties-for-cheating)
+- [How to Clean & Appeal Cheating](#how-to-clean--appeal-cheating)
 
 
 ## Mission Statement & Philosophy
@@ -20,15 +29,14 @@ It is important to understand that "achievement hunting rules" are not the rules
 
 Some rules here may seem contradictory because there are certain methods that are not considered "cheating" here even though they are unorthodox in normal play - those rules will be explained below, but it is because they still meet the "physical, mechanical, or digital" conditions needed to trigger those achievements in-game.
 
-The [100pals Unified Achievement Hunting Rules](https://100pals.co/rules), from which the rules here were derived,  have been voted on, heavily discussed, and adjusted over the years by experienced achievement hunters since achievements were first released on Steam in 2007.
+The [100Pals Unified Achievement Hunting Rules](https://100pals.co/rules), from which the rules here were derived,  have been voted on, heavily discussed, and adjusted over the years by experienced achievement hunters since achievements were first released on Steam in 2007.
 
 
-## Table of Contents
+## Untracked status
 
--  [Not Allowed - General Rules](#not-allowed---general-rules-index)
--  [Allowed - General Rules](#allowed---general-rules-index)
--  [Penalties for Cheating](#penalties-for-cheating)
--  [How to Clean & Appeal Cheating](#how-to-clean--appeal-cheating)
+When an account is set as **Untracked** it still can enjoy the RetroAchievements and get the badges for completing games, but it doesn't appear in the global ranking and its activities are not shown in the feed.
+
+This status was created so people can do whatever they want with their accounts without ruining the competitive aspect of the global leaderboards.
 
 
 ## Not Allowed - General Rules Index
@@ -129,115 +137,26 @@ As explained in [Developer's Code of Conduct](Developers-Code-of-Conduct#every-a
 **Examples**: In [Tetris (Game Boy)](http://retroachievements.org/game/508) you should activate the speed cheat to earn the [Challenge of the Gods](http://retroachievements.org/achievement/46820) achievement, where you have to clear 20 lines on speed 19. In [Guerrilla War (NES)](http://retroachievements.org/game/1727) you're allowed to use the "level and difficulty select screen" cheat to earn the achievements where you have to beat the stages without killing any hostages.
 
 
-### 3. Making use of in-game glitches, in-game exploits, and "cheesy" tactics are allowed.
+### 2. Making use of in-game glitches, in-game exploits, and "cheesy" tactics are allowed.
+
+In-game glitches/exploits/cheesy tactics are allowed, **however developers can code their achievements to disallow them programatically.**
 
 **Examples**: breaking out out of normal bounds to avoid enemies; doing something strange inside of a game to "bug a game out" so you become invincible; accessing powerful items earlier than intended; standing somewhere enemies can’t hit you; etc.
 
-
-### 4. "Save-scumming" and copying/transferring your own save files are allowed.
-
-Please realize that transferring save files between platforms may cause identical unlock timestamps for the achievements that were imported. Having proof of your original progress is strongly recommended.
-
-**Examples**: quicksaving/quickloading often; manually backing up your save file and moving it back into your save folder; using your own Steam Cloud on multiple PCs to play the same game; transfering your own save file to a new PC; importing your mobile save file for Time Clickers, Final Fantasy Mobius, Realm Grinder, etc. (See: https://goo.gl/imGkqk for a list of mobile games with Steam transfer capabilities); transferring GTA V save between console and Steam; etc.
+**Examples where developers disallow it**: Megaman (NES) damageless bosses without using the pause glitch.
 
 
-### 5. Using online guides/walkthroughs is allowed.
+### 3. Using online guides/walkthroughs is allowed.
 
-**Examples**: Steam guides; youtube video guides; GameFAQs; puzzle solutions; collectible lists; etc.
-
-
-### 6. "Clickers / Autoclickers / Macros" are allowed.
-
-A clicker is defined as hardware or software that manually or digitally mimics button presses. Clickers/autoclickers typically press one key rapidly or at a specific pace whereas macros might press 3 or more different keys in a specific order again and again. These tools are only allowed if they are for monotonous simple tasks and if they meet the "mechanical" conditions of achievement. This could be a weight on a key, a rubber band on a thumbstick, a turbo controller, an autoclicker program (AutoClicker, NIAutoClicker, FastClicker, etc.), a macro program (Joy2Key, Macro Recorder, etc.), and many mouse drivers come with macro programs installed by default as well.
-
-**Examples**: Turning on an autoclicker in a clicker game to rapidly click the enemy; making a simple macro that forces your character to jump over and over to earn a "jump x times" achievement; using an autoclicker to rapidly fire your gun in a space shooter style game; letting an auto-clicker rapidly left-click through an entire kinetic novel; etc.
+**Examples**: youtube video guides; GameFAQs; puzzle solutions; collectible lists; etc.
 
 
-### 7. Getting "carried" or "twinked" in multiplayer games is allowed.
+### 4. Getting "carried" or "twinked" in coop games is allowed.
 
-**Examples**: a skilled friend playing some Payday heists or Killing Floor games with you at a higher level than you could handle alone; a friend inviting you into their Terraria world and helping you kill some bosses; high-level friends donating gear to you; etc.
+**Examples**: a skilled friend playing Streets of Rage or Goofy Troop with you; etc.
 
+**NOTE**: achievement developers can disallow multiplayer if they want. It's usually said in the achievement's description.
 
-### 8. "Farming" and "boosting" achievements is allowed.
-
-Note that although this is allowed in general for achievement hunting, many various online game communities are very against this sort of organized farming and will ban you for it.
-
-**Examples**: trading kills back and forth in a shooter game; camping some location for a special item again and again; having one friend join and leave your game so you auto-win over and over; running a program such as Sandboxie in order to have multiple instances of a game open and farm yourself; etc.
-
-
-### 9. Changing your OS system clock to get Date-Specific achievements is allowed.
-
-Date-changing is allowed only for date-specific achievements that specify a certain single date. Date changing is not allowed to produce a passage of a specific amount of time (See Not Allowed Rule 9). Changing your OS system clock to complete more "daily challenge" type achievements without waiting is allowed also. Date-changing for date-specific achievements is allowed because of many games having many issues relating to time zones or natural de-sync with PCs, but these issues should not be present for longer-term "passage of time" achievements.
-
-**Examples**: changing your PC’s date to the twelve dates needed for Calendar Man’s "Storyteller" achievement in Batman Arkham City; changing date to April 29th for "Happy Birthday Pixel!" in Cave Story+; completing multiple LYNE daily puzzles within a single day by changing OS date; etc.
-
-
-### 10. Deleting Registry Values is allowed.
-
-Sometimes games will break or add achievements and require a full reset to unlock further achievements - this is common with idle/spam games where achievements are triggered through registry values. You are allowed to delete those registry entries and reinstall the game to re-idle the time and try again to get it to trigger properly. You are not allowed to "edit" registry values (See Not Allowed Rule 4) to any specific number or value.
-
-**Examples**: Many various spam/idle type games require either a registry wipe or playing on a new PC to "reset" the game and thereby re-idle the needed time (often for newly-added achievements or patches to these types of games); etc.
-
-
-### 11. Use of in-game buttons and button combinations that developers add into the game to unlock achievements is allowed.
-
-Note that using one of these may get your game invalidated on AStats since the rules/enforcement on this have been extremely varied on AStats over the years. We will not penalize users for these actions here because this type of action is done fully in-game and we cannot really control what devs add to their games.
-
-**Examples**: Incredipede; Redactem; Sweatshop; Daily Run; Plandzz; Rogue Legacy; etc.
-
-
-### 12. Using in-game/in-app DLC and microtransactions ("p2w" / "Pay-to-Win") is allowed.
-
-**Examples**: Purchasing gems in Crush Crush with real world money; purchasing items/in-game currency with real world money to get a boost in many clicker games and f2p (Free-to-Play) games; purchasing powerful items with real world money in Warframe or TF2; etc.
-
-
-### 13. Creating or using custom maps for games that support custom maps is allowed.
-
-They still need to follow the other rules in terms of not auto-unlocking achievements, etc.
-
-**Examples**: Creating or using custom maps in: Counter-Strike Source, CS:GO, Day of Defeat: Source, Pirates vs. Vikings II, Booster Trooper, ORION: Prelude; etc.
-
-
-### 14. Simplistic Scripting is allowed to facilitate gameplay but not fully replace/emulate gameplay.
-
-"Simple Scripting" is a macro or sequence of commands that helps facilitate "monotonous/repetitive" gameplay but does not entirely replace gameplay. Complex Scripting such as TAS-type scripts or Bots (typically used for MMOs) are not allowed (See Not Allowed Rule 8 above). Many of these simple scripts are written in AutoHotKey (AHK).
-
-**Examples**: Writing a script to have your second PC and alt steam account auto-join your lobby and ready up so you can farm kills/wins against it; creating a .bat file to open and close a game rapidly for "open game x number of times" achievements as found in Garry’s Mod; simple AHK scripts to click multiple places on the screen at different intervals in clicker games; simple AHK scripts to start/end a game for "play as x character y times" type achievements such as in Metal Slug; etc.
-
-
-### 15. The "Depot Method" is allowed only for games that broke themselves with an update.
-
-This is a valid method of obtaining older or unique versions of games directly from Steam. This method is allowed because we can accurately determine where these files were sourced from (Valve) and obtaining them through Steam directly instead of a third party warez/torrent site does not break any copyright law, TOS, GNU/GPL, or SSA. This method is only allowed to obtain a working version of a game if the current present date version of the game is broken, or an achievement is broken due to a patch/update. This is not allowed to be used to access "easier" versions of a game (See Not Allowed Rule 11).
-
-**Examples**: Ubinota - A March 28th, 2015 patch to the game seemingly broke the functionality for the achievement "Challenge n°1", preventing the trigger from working properly. You can depot back to the March 4th, 2015 version of the game where the achievement functionality works; etc.
-
-
-### 16. Most Steam Workshop Mods and Official Mods/Official Patches are allowed.
-
-Steam Workshop mods are considered official and generally allowed (even Steam Workshop mods that alter gameplay) except in cases of "workaround achievement-enabling" mods or "Achievement Unlocker" mods (See Not Allowed Rule 7).
-
-**Examples**: Installing and using most Steam Workshop mods, as long as they do not circumvent a game blocking achievements when it detects mods or grant you ways to instantly/directly unlock achievements (Not Allowed Rule 7); installing official, dev-provided H-patches (Hentai / Adult Content patches) which were downloaded outside of Steam in games where this is required for an achievement (many VN hentai games); downloading and using dev-provided accessory tools/patches to games; etc.
-
-
-### 17. Fully Cosmetic Mods are allowed.
-
-100% cosmetic-only mods are allowed, as long as they completely do not alter gameplay - this includes: texture packs, accessibility mods, mesh/lighting mods, nude mods, character portrait mods, mods that change how your player character looks, widescreen/aspect ratio mods, FoV mods, UI mods, HUD mods, and graphics overhaul mods. Unofficial mods that enable see-through walls/doors, wallhacking, outline/glow of enemies/items/etc. are not considered "cosmetic" and not allowed. Note that using any mods at all for online games might get you banned or VACed.
-
-**Examples**: Installing high-resolution texture pack mods or lighting fixes for The Witcher 3 is allowed; changing the character portrait artwork for the villagers in Stardew Valley is allowed; reskinning your Skyrim character into a beautiful naked magical hentai pony is allowed; etc.
-
-
-### 18. Modifying certain standard settings via .ini files is allowed.
-
-Certain games contain an Initialization file (.ini file) which may be the only way to configure standard in-game options such as: resolution, aspect ratio, v-sync, windowed/fullscreen mode, directx version, standard keybindings, etc. Some games (namely Source games) use .ini files which can mimic "Launch Options" under a Steam game’s properties view or can auto-launch standard console commands upon running the game - these are allowed. Modifying any .ini file value outside of these typical (in-game visual/audio settings / console commands / launch options / standard keybinds) type of situations is not allowed and will be considered as game file editing, unless a specific game-by-game rule exists below.
-
-**Examples**: Changing an .ini file to the exact 4:3 resolution your older monitor needs because the in-game settings only allow for widescreen; enabling v-sync for a game via .ini file because it lacks an in-game setting; hard-forcing directx9 for a game via .ini file; etc.
-
-
-### 19. Reading game files and game code is allowed.
-
-As long as you are not modifying any actual game file or game code, you are allowed to open game files/registry entries and simply read them. Unzipping/decompiling/decrypting a game file in order to read it is allowed as long as it does not violate the either the game’s or Steam’s Terms of Service.
-
-**Examples**: Opening up a ren.py Visual Novel game’s text file to see when a certain achievement unlocks; etc.
 
 
 ## Penalties for Cheating
@@ -268,4 +187,3 @@ The 100Pals Staff Team
 
 With generous assistance from:
 Several moderators and developers of: AStats, Completionist.me, MetaGamerScore, and Steam Hunters.
-
