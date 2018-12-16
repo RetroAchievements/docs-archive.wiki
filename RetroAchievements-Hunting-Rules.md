@@ -122,11 +122,11 @@ Via forums, PMs, discord, email, etc. You’re allowed to complain, ask for chan
 
 ### 1. WHEN EXPLICITLY SAID IN ACHIEVEMENT'S DESCRIPTION, in-game cheat codes/modes and in-game debug tools are allowed.
 
-As explained in [Developer's Code of Conduct](Developers-Code-of-Conduct#every-achievement-set-must-have), the developers must protect their work so the achievement's can't be unlocked so easily by simply using a cheat code. However, some cool and fun challenges can be created taking advantage of some cheats. In these specific cases, using ingame cheats are allowed.
+As explained in [Developer's Code of Conduct](Developers-Code-of-Conduct#every-achievement-set-must-have), the developers must protect their work so the achievements can't be unlocked so easily by simply using a cheat code. However, some cool and fun challenges can be created taking advantage of some cheats. In these specific cases, using in-game cheats are allowed.
 
-**NOTE**: if you find achievements unlockable by using ingame cheats with no pertinent description, consider opening a ticket and reporting it.
+**NOTE**: if you find achievements unlockable by using in-game cheats with no pertinent description, consider opening a ticket and reporting it.
 
-**Examples**: ***TODO: add examples of challenges accessible by ingame cheats (Zero Wing)***
+**Examples**: In [Tetris (Game Boy)](http://retroachievements.org/game/508) you should activate the speed cheat to earn the [Challenge of the Gods](http://retroachievements.org/achievement/46820) achievement. In [Guerrilla War](http://retroachievements.org/game/1727) you're allowed to use the "level and difficulty select screen" cheat to earn the achievements where you have to beat the stages without killing any hostages.
 
 
 ### 3. Making use of in-game glitches, in-game exploits, and "cheesy" tactics are allowed.
