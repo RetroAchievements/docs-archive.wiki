@@ -42,7 +42,7 @@ So, if you want to enjoy the RetroAchievements but not compete in the global lea
 
 ## Not Allowed
 
-1. Do not use methods that circumvent achievement code to instantly unlock achievements.
+1. [Do not use methods that circumvent achievement code to instantly unlock achievements.](#not-allowed-1)
 2. Do not earn achievements in a way that is unintended by the achievement developer.
 3. Do not use save files that are not your own.
 4. Do not modify the game's file(s) or memory by any means.
@@ -53,7 +53,7 @@ So, if you want to enjoy the RetroAchievements but not compete in the global lea
 9. Do not create or share cheating methods.
 
 
-### 1. Do not use methods that circumvent achievement code to instantly unlock achievements.
+### <a name="not-allowed-1"></a>1. Do not use methods that circumvent achievement code to instantly unlock achievements.
 
 Even if you "should have" unlocked the achievement. Even if the game is bugged. Even if the achievement is removed or broken entirely. When it's detected it will most likely lead the account to be **Untracked**.
 
