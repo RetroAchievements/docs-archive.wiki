@@ -6,8 +6,8 @@ Detailed Rules & Regulations Guidebook for RetroAchievement Hunting
 ## Table of Contents
 
 - [Mission Statement & Philosophy](#mission-statement--philosophy)
-- [Not Allowed - General Rules](#not-allowed---general-rules-index)
-- [Allowed - General Rules](#allowed---general-rules-index)
+- [Not Allowed - General Rules Index](#not-allowed---general-rules-index)
+- [Allowed - General Rules Index](#allowed---general-rules-index)
 - [Penalties for Cheating](#penalties-for-cheating)
 - [How to Clean & Appeal Cheating](#how-to-clean--appeal-cheating)
 
