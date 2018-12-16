@@ -13,7 +13,7 @@ These rules are designed to keep players honest in their gameplay and honest tow
 
 ## Table of Contents
 
-- [Introduction to the Global Leaderboard](#global-leaderboard)
+- [Global Leaderboard](#global-leaderboard)
 - [Untracked](#untracked)
 - [Not Allowed - General Rules](#not-allowed---general-rules)
 - [Allowed - General Rules](#allowed---general-rules)
