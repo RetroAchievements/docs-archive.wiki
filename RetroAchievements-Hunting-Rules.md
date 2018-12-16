@@ -123,7 +123,7 @@ Via forums, PMs, discord, email, etc. You’re allowed to complain, ask for chan
 1. *When explicitly said in achievement's description*, in-game cheat codes/modes and in-game debug tools are allowed.
 2. Making use of in-game glitches, in-game exploits, and "cheesy" tactics are allowed.
 3. Using online guides/walkthroughs is allowed.
-4. Playing co-op/competitive games with another player or players, unless prohibited by the achievement developer.
+4. Playing co-op/competitive games with another player or players, unless prohibited by the achievement developer is allowed.
 
 ### 1. *When explicitly said in achievement's description*, in-game cheat codes/modes and in-game debug tools are allowed.
 
@@ -150,7 +150,7 @@ This does not include when there are flaws in the achievement developer's code. 
 **Examples**: youtube video guides; GameFAQs; puzzle solutions; collectible lists; etc.
 
 
-### 4. Playing co-op/competitive games with another player or players, unless prohibited by the achievement developer.
+### 4. Playing co-op/competitive games with another player or players, unless prohibited by the achievement developer is allowed.
 
 **Examples**: a skilled friend playing Streets of Rage or Goof Troop with you; etc.
 
