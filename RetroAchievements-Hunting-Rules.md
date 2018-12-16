@@ -3,11 +3,12 @@
 Users are required to earn their achievements fairly and legitimately.
 
 In general, a player must unlock achievements:
-1. inside of a game by in-game actions;
-2. by their own control;
-3. without outside-modifying game files or game code;
-4. without using another player’s save file, and;
-5. without using outside cheat programs.
+1. using the latest release version of an approved supported emulator;
+2. inside of a game by in-game actions;
+3. by their own control;
+4. without outside-modifying game files or game code;
+5. without using another player’s save file, and;
+6. without using outside cheat programs.
 
 These rules are designed to keep players honest in their gameplay and honest towards each other in competition.
 
@@ -57,6 +58,8 @@ So, if you want to enjoy the RetroAchievements but not compete in the global lea
 Even if you "should have" unlocked the achievement. Even if the game is bugged. Even if the achievement is removed or broken entirely. When it's detected it will most likely lead the account to be **Untracked**.
 
 In the cases where you "should have" unlocked the achievement but it didn't triggered or it didn't get registered in the site due to a network problem, you should [follow the steps described in FAQ to request a manual unlock](FAQ/#i-completed-a-hard-cheevo-but-it-didnt-trigger-can-it-be-manually-awarded-to-me).
+
+**NOTE**: be sure you are using the latest release version of an approved supported emulator.
 
 ### 2. Do not earn achievements in a way that is unintended by the achievement developer.
 
