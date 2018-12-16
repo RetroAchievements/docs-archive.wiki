@@ -115,7 +115,7 @@ Via forums, PMs, discord, email, etc. You’re allowed to complain, ask for chan
 
 
 
-## Allowed - General Rules Index
+## Allowed - General Rules
 
 1. *When explicitly said in achievement's description*, in-game cheat codes/modes and in-game debug tools are allowed.
 2. Making use of in-game glitches, in-game exploits, and "cheesy" tactics are allowed.
@@ -155,9 +155,11 @@ This does not include when there are flaws in the achievement developer's code. 
 
 
 
+
 ## Penalties for Cheating
 
 Upon cheating being detected, the account will be set as [Untracked](#untracked-status). There are some cases where the account will be banned.
+
 
 
 ### How to Clean & Appeal Cheating
@@ -169,11 +171,13 @@ If you have ways to prove you played without cheating, send a message to RAdmin,
 If you wish to come forward and admit cheating, this will be greatly appreciated and taken into consideration during your appeal.
 
 
+
 ## If You Need Help
 
 If you ever have a question, comment, or suggestions - feel welcome to contact RAdmin or the RA staff (@mods and @admins) on our discord server.
 
 These rules will be amended from time to time as needed.
+
 
 
 ## Special Thanks
