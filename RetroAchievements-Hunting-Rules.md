@@ -14,7 +14,13 @@ In general, a player must unlock achievements:
 4. without using another player’s save file, and;
 5. without using outside cheat programs.
 
-These rules are designed to keep players honest in their gameplay and honest towards each other in competition. It is important to understand that "achievement hunting rules" are not the rules for how to have fun playing a game or how to play a game as it was intended. Achievement Hunting is a community very much like speedrunning or high-score attack where we are playing our games in a non-standard, meta-competitive way. Some rules may seem contradictory because there are certain methods that are not considered "cheating" here even though they are unorthodox in normal play - those rules will be explained below, but it is because they still meet the "physical, mechanical, or digital" conditions needed to trigger those achievements in-game. These rules have been voted on, heavily discussed, and adjusted over the years by experienced achievement hunters since achievements were first released on Steam in 2007.
+These rules are designed to keep players honest in their gameplay and honest towards each other in competition.
+
+It is important to understand that "achievement hunting rules" are not the rules for how to have fun playing a game or how to play a game as it was intended. Achievement Hunting is a community very much like speedrunning or high-score attack where we are playing our games in a non-standard, meta-competitive way.
+
+Some rules here may seem contradictory because there are certain methods that are not considered "cheating" here even though they are unorthodox in normal play - those rules will be explained below, but it is because they still meet the "physical, mechanical, or digital" conditions needed to trigger those achievements in-game.
+
+The [100pals Unified Achievement Hunting Rules](https://100pals.co/rules), from which the rules here were derived,  have been voted on, heavily discussed, and adjusted over the years by experienced achievement hunters since achievements were first released on Steam in 2007.
 
 
 ## Table of Contents
