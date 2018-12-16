@@ -46,7 +46,7 @@ This status was created so people can do whatever they want with their accounts 
 3. Do not modify game code.
 4. Do not use outside game programs known as "trainers" or the Cheat Engine program.
 5. Do not use TAS (tool-assisted speedrunning), Bots, or Complex Scripting to gain achievements.
-6. Do not allow other users to access your account and earn achievements for you.
+6. Do not allow other people to access your account and earn achievements for you.
 7. Do not be abusive to developers.
 8. Do not create or share cheating methods.
 
