@@ -138,7 +138,7 @@ In-game glitches/exploits/cheesy tactics are allowed, **however developers can c
 
 ### 4. Getting "carried" or "twinked" in coop games is allowed.
 
-**Examples**: a skilled friend playing Streets of Rage or Goofy Troop with you; etc.
+**Examples**: a skilled friend playing Streets of Rage or Goof Troop with you; etc.
 
 **NOTE**: achievement developers can disallow multiplayer if they want. It's usually said in the achievement's description.
 
