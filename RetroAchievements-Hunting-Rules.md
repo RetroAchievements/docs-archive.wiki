@@ -30,6 +30,7 @@ The [100pals Unified Achievement Hunting Rules](https://100pals.co/rules), from 
 -  [Penalties for Cheating](#penalties-for-cheating)
 -  [How to Clean & Appeal Cheating](#how-to-clean--appeal-cheating)
 
+
 ## Not Allowed - General Rules Index
 
 1. Do not EVER use methods that circumvent game code to instantly unlock achievements.
@@ -119,14 +120,13 @@ Via forums, PMs, discord, email, etc. You’re allowed to complain, ask for chan
 
 ## Allowed - General Rules
 
-### 1. Console commands that do not directly/instantly unlock achievements are allowed.
+### 1. WHEN EXPLICITLY SAID IN ACHIEVEMENT'S DESCRIPTION, in-game cheat codes/modes and in-game debug tools are allowed.
 
-**Examples**: "sv_cheats 1, x, sv_cheats 0"; god; tgm; spawn enemy; npc_kill; noclip; godmode; fly; most Steam console commands; etc.
+As explained in [Developer's Code of Conduct](Developers-Code-of-Conduct#every-achievement-set-must-have), the developers must protect their work so the achievement's can't be unlocked so easily by simply using a cheat code. However, some cool and fun challenges can be created taking advantage of some cheats. In these specific cases, using ingame cheats are allowed.
 
+**NOTE**: if you find achievements unlockable by using ingame cheats with no pertinent description, consider opening a ticket and reporting it.
 
-### 2. In-game cheat codes/modes and in-game debug tools are allowed.
-
-**Examples**: noclip; godmode; fly; etc.; cheat code style commands typed into older FPS games or cheat options unlocked in certain games such as Duke Nukem 3D; speedup options in Steam’s Final Fantasy re-releases; etc.
+**Examples**: ***TODO: add examples of challenges accessible by ingame cheats (Zero Wing)***
 
 
 ### 3. Making use of in-game glitches, in-game exploits, and "cheesy" tactics are allowed.
@@ -268,3 +268,4 @@ The 100Pals Staff Team
 
 With generous assistance from:
 Several moderators and developers of: AStats, Completionist.me, MetaGamerScore, and Steam Hunters.
+
