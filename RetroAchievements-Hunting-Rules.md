@@ -32,7 +32,7 @@ What is considered fair and legitimate play versus unfair (cheating) on the glob
 
 ## Untracked
 
-An **untracked** account doesn't appear in the global ranking, its activities do not appear in the feed, it's no long be listed among all other earners of each achievement (on the achievement page) and their entries on specific leaderboards will not be publicly visible.
+An **untracked** account doesn't appear in the global ranking, its activities do not appear in the feed, it's no longer listed among all other earners of each achievement (on the achievement page) and their entries on specific leaderboards will not be publicly visible.
 
 However an **untracked** account still can enjoy the RetroAchievements and get the badges for completing games.
 
