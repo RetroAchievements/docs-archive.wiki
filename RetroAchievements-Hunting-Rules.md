@@ -16,8 +16,8 @@ These rules are designed to keep players honest in their gameplay and honest tow
 
 - [Global Leaderboard](#global-leaderboard)
 - [Untracked](#untracked)
-- [Not Allowed - General Rules](#not-allowed---general-rules)
-- [Allowed - General Rules](#allowed---general-rules)
+- [Not Allowed](#not-allowed)
+- [Allowed](#allowed)
 - [Penalties for Cheating](#penalties-for-cheating)
 - [How to Clean & Appeal Cheating](#how-to-clean--appeal-cheating)
 - [If You Need Help](#if-you-need-help)
@@ -40,7 +40,7 @@ This status was created so people can do whatever they want with their accounts 
 So, if you want to enjoy the RetroAchievements but not compete in the global leaderboard you can ask to have your account untracked. Just send a message to RAdmin requesting that.
 
 
-## Not Allowed - General Rules
+## Not Allowed
 
 1. Do not use methods that circumvent achievement code to instantly unlock achievements.
 2. Do not earn achievements in a way that is unintended by the achievement developer.
@@ -118,7 +118,7 @@ Via forums, PMs, discord, email, etc. You’re allowed to complain, ask for chan
 
 
 
-## Allowed - General Rules
+## Allowed
 
 1. *When explicitly said in achievement's description*, in-game cheat codes/modes and in-game debug tools are allowed.
 2. Making use of in-game glitches, in-game exploits, and "cheesy" tactics are allowed.
