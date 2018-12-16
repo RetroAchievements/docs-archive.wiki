@@ -41,7 +41,6 @@ Players must earn any achievements:
 2. Making use of in-game glitches, in-game exploits, and "cheesy" tactics are allowed.
 3. Using online guides/walkthroughs is allowed.
 4. Playing co-op/competitive games with another player or players, unless prohibited by the achievement developer.
-5. Letting family or friends use your account on a trivial basis.
 
 
 ## Not Allowed - General Rules
