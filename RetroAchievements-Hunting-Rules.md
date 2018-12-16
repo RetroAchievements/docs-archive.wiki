@@ -1,28 +1,45 @@
+## TL;DR - Golden Rules
+
+Users are required to earn their achievements fairly and legitimately.
+
+In general, a player must unlock achievements:
+1. inside of a game by in-game actions;
+2. by their own control;
+3. without outside-modifying game files or game code;
+4. without using another player’s save file, and;
+5. without using outside cheat programs.
+
+These rules are designed to keep players honest in their gameplay and honest towards each other in competition.
+
 ## Table of Contents
 
-- [Introduction to the Global Leaderboard](#introduction-and--philosophy)
-- [Not Allowed - General Rules Index](#not-allowed---general-rules-index)
-- [Allowed - General Rules Index](#allowed---general-rules-index)
+- [Introduction to the Global Leaderboard](#global-leaderboard)
+- [Untracked](#untracked)
+- [Not Allowed - General Rules](#not-allowed---general-rules)
+- [Allowed - General Rules](#allowed---general-rules)
 - [Penalties for Cheating](#penalties-for-cheating)
 - [How to Clean & Appeal Cheating](#how-to-clean--appeal-cheating)
+- [If You Need Help](#if-you-need-help)
+- [Special Thanks](#special-thanks)
 
 
-## Introduction to the Global Leaderboard
+## Global Leaderboard
 
-The global leaderboard ranking system is Retroachievement's main official community competition. This includes a unique site rank based on the sum of achievement points earned (blue points) in comparison with every other ranked player. Each account with points greater than 0 is ranked by default.
+The RetroAchievements global leaderboard is the main official community competition. This includes a unique site rank based on the sum of achievement points earned in comparison with every other ranked player. Each account with points greater than 0 is ranked by default.
 
-What is considered fair and legitimate play versus unfair (cheating) on the global leaderboard has been shaped continually by the community since it's inception. The rules below are what we, as a community, expect from every player who would like to continue to  participate in the ranking system. Any indication of a player's failure to follow the rules herein may lose use of the global leaderboard. See: [untracked](#untracked-status). 
+What is considered fair and legitimate play versus unfair (cheating) on the global leaderboard has been shaped continually by the community since it's inception. The rules below are what we expect from every player who would like to participate in the ranking system. Any indication of a player's failure to follow the rules herein may lose use of the global leaderboard, also known as **Untracked** status.
 
-If you would like to opt out of use of the global leaderboard, please send a personal message to RAdmin, with that request to be [untracked](#untracked-status).
+## Untracked
 
-## Required - General Rules
-Players must earn any achievements:
-1. using the latest release version of an approved, supported emulator.
-2. inside of a supported game;
-3. by in-game actions;
-4. through their own control.
+An **untracked** account doesn't appear in the global ranking, its activities do not appear in the feed, it's no long be listed among all other earners of each achievement (on the achievement page) and their entries on specific leaderboards will not be publicly visible.
 
-## Not Allowed - General Rules Index
+However an **untracked** account still can enjoy the RetroAchievements and get the badges for completing games.
+
+This status was created so people can do whatever they want with their accounts (like cheating or sharing the account between friends/family) without messing with the fair competitive aspect of the global leaderboards.
+So, if you want to enjoy the RetroAchievements but not compete in the global leaderboard you can ask to have your account untracked. Just send a message to RAdmin requesting that.
+
+
+## Not Allowed - General Rules
 
 1. Do not use methods that circumvent achievement code to instantly unlock achievements.
 2. Do not earn achievements in a way that is unintended by the achievement developer.
@@ -35,20 +52,11 @@ Players must earn any achievements:
 9. Do not create or share cheating methods.
 
 
-## Allowed - General Rules Index
-
-1. WHEN EXPLICITLY SAID IN ACHIEVEMENT'S DESCRIPTION, in-game cheat codes/modes and in-game debug tools are allowed.
-2. Making use of in-game glitches, in-game exploits, and "cheesy" tactics are allowed.
-3. Using online guides/walkthroughs is allowed.
-4. Playing co-op/competitive games with another player or players, unless prohibited by the achievement developer.
-
-
-## Not Allowed - General Rules
-
 ### 1. Do not use methods that circumvent achievement code to instantly unlock achievements.
 
 Even if you "should have" unlocked the achievement. Even if the game is bugged. Even if the achievement is removed or broken entirely. When it's detected it will most likely lead the account to be **Untracked**.
 
+In the cases where you "should have" unlocked the achievement but it didn't triggered or it didn't get registered in the site due to a network problem, you should [follow the steps described in FAQ to request a manual unlock](FAQ/#i-completed-a-hard-cheevo-but-it-didnt-trigger-can-it-be-manually-awarded-to-me).
 
 ### 2. Do not earn achievements in a way that is unintended by the achievement developer.
 
@@ -105,9 +113,16 @@ Via forums, PMs, discord, email, etc. You’re allowed to complain, ask for chan
 **Examples**: Teaching someone how to use Cheat Engine; posting on the forums to promote an egregious game file edit method; sending someone a link to Cheat Engine or a trainer; teaching someone how to hide cheating; creating a non-allowed complex script and sharing it around even if you never use it yourself; etc.
 
 
-## Allowed - General Rules
 
-### 1. WHEN EXPLICITLY SAID IN ACHIEVEMENT'S DESCRIPTION, in-game cheat codes/modes and in-game debug tools are allowed.
+
+## Allowed - General Rules Index
+
+1. *When explicitly said in achievement's description*, in-game cheat codes/modes and in-game debug tools are allowed.
+2. Making use of in-game glitches, in-game exploits, and "cheesy" tactics are allowed.
+3. Using online guides/walkthroughs is allowed.
+4. Playing co-op/competitive games with another player or players, unless prohibited by the achievement developer.
+
+### 1. *When explicitly said in achievement's description*, in-game cheat codes/modes and in-game debug tools are allowed.
 
 As explained in [Developer's Code of Conduct](Developers-Code-of-Conduct#every-achievement-set-must-have), the developers must protect their work so the achievements can't be unlocked so easily by simply using a cheat code. However, some cool and fun challenges can be created taking advantage of some cheats. In these specific cases, using in-game cheats are allowed.
 
@@ -145,15 +160,6 @@ This does not include when there are flaws in the achievement developer's code. 
 Upon cheating being detected, the account will be set as [Untracked](#untracked-status). There are some cases where the account will be banned.
 
 
-### Untracked status
-
-An **untracked** account doesn't appear in the global ranking and its activities do not appear in the feed. However an **untracked** account still can enjoy the RetroAchievements and get the badges for completing games.
-
-This status was created so people can do whatever they want with their accounts (like cheating or sharing the account between friends/family) without messing with the fair competitive aspect of the global leaderboards.
-
-An **untracked** user will also no long be listed among all other earners of each achievement, on the achievement page. Also, their high scores for high score leaderboards will not be publicly visible.
-
-
 ### How to Clean & Appeal Cheating
 
 The fastest way: Reset all your points. If you've been previously **untracked** and would like it reversed please inform RAdmin of your action.
@@ -171,4 +177,7 @@ These rules will be amended from time to time as needed.
 
 
 ## Special Thanks
+
 This document is heavily based on the [100Pals Unified Achievement Hunting Rules](https://100pals.co/rules). This version is trimmed down and tailored with topics that are relevant to the RetroAchievements context.
+
+The [100Pals](https://100pals.co/) is a community with experienced achievement hunters that exist since achievements were first released on Steam in 2007.
