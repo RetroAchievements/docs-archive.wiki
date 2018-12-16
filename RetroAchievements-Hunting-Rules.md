@@ -34,9 +34,9 @@ The [100Pals Unified Achievement Hunting Rules](https://100pals.co/rules), from 
 
 ## Untracked status
 
-When an account is set as **Untracked** it still can enjoy the RetroAchievements and get the badges for completing games, but it doesn't appear in the global ranking and its activities are not shown in the feed.
+An **Untracked** account doesn't appear in the global ranking and its acitivities do not appear in the feed. However an **Untracked** account still can enjoy the RetroAchievements and get the badges for completing games.
 
-This status was created so people can do whatever they want with their accounts without ruining the competitive aspect of the global leaderboards.
+This status was created so people can do whatever they want with their accounts (like cheating or sharing the account between friends/family) without messing with the fair competitive aspect of the global leaderboards.
 
 
 ## Not Allowed - General Rules Index
@@ -53,25 +53,10 @@ This status was created so people can do whatever they want with their accounts 
 
 ## Allowed - General Rules Index
 
-1. Console commands that do not directly/instantly unlock achievements are allowed.
-2. In-game cheat codes/modes and in-game debug tools are allowed.
-3. Making use of in-game glitches, in-game exploits, and "cheesy" tactics are allowed.
-4. "Save-scumming" and copying/transferring your own save files are allowed.
-5. Using online guides/walkthroughs is allowed.
-6. "Clickers / Autoclickers / Macros" are allowed.
-7. Getting "carried" or "twinked" in coop games is allowed.
-8. "Farming" and "boosting" achievements is allowed.
-9. Changing your OS system clock to get Date-Specific achievements is allowed.
-10. Deleting Registry Values is allowed.
-11. Use of in-game buttons and button combinations that developers add into the game to unlock achievements is allowed.
-12. Using in-game/in-app DLC and microtransactions ("p2w" / "Pay-to-Win") is allowed.
-13. Creating or using custom maps for games that support custom maps is allowed.
-14. Simplistic Scripting is allowed to facilitate gameplay but not fully replace/emulate gameplay.
-15. The "Depot Method" is allowed for games that broke themselves with an update.
-16. Most Steam Workshop Mods and Official Mods/Official Patches are allowed.
-17. Fully Cosmetic Mods are allowed.
-18. Modifying certain standard settings via .ini files is allowed.
-19. Reading game files and game code is allowed.
+1. WHEN EXPLICITLY SAID IN ACHIEVEMENT'S DESCRIPTION, in-game cheat codes/modes and in-game debug tools are allowed.
+2. Making use of in-game glitches, in-game exploits, and "cheesy" tactics are allowed.
+3. Using online guides/walkthroughs is allowed.
+4. Getting "carried" or "twinked" in coop games is allowed.
 
 
 ## Not Allowed - General Rules
@@ -161,29 +146,22 @@ In-game glitches/exploits/cheesy tactics are allowed, **however developers can c
 
 ## Penalties for Cheating
 
-100Pals is in partnership with most all of the Achievement Trackers, including AStats, , Completionist.me (CME), MetaGamerScore (MGS), Steam Hunters (SH) and TrueSteamAchievements (TSA).
+Upon cheating being detected, the account will be set as [Untracked](#untracked-status). There are some cases where the account will be banned.
 
-SAMing (Not Allowed Rule 1), egregious game file editing (Not Allowed Rule 3), and trainer/cheat program usage (Not Allowed Rule 5) can result in you being immediately fully banned from the achievement trackers in addition to losing "verified" status on the 100Pals Discord until you complete cleaning and appeal via 100Pals staff member. Other forms of cheating and "not allowed" actions as described above can result in the point value of those individual games being invalidated and marked as cheated on your tracker profiles. If a user has a substantial amount of invalidated games or purposefully hides their cheating, that also may result in a de-verification on the 100Pals Discord and potential tracker-ban until a cleaning and appeal is completed. Violations of Not Allowed Rules 14 & 15 regarding harassing devs and sharing cheat methods can result in losing verification or being banned from the 100Pals Discord.
-
-If a user refuses to appeal, abandons their appeal, or is dishonest during their appeal, they will be banned from the 100Pals Community and recommended for ban on the achievement trackers and partner communities. Note that certain trackers give cheaters one single chance to appeal, and perma-ban for all ban-worthy infractions following that.
+If a user refuses to appeal, abandons their appeal, or is dishonest during their appeal, they will be kept as untracked (or banned, depending on the case).
 
 
 ## How to Clean & Appeal Cheating
 
-Various automatic-detection systems and inspector suite toolsets exist for moderation/inspector staff to police cheating across the achievement trackers. Players are also manually deep-dived at random and during initial verification by 100Pals Staff.
+The fastest way: reset all your points.
 
-Upon ban-worthy cheating being detected, a 100Pals staff member will be in contact with you to let you know that cheating was detected. You will be instructed by the staff member and required to wipe the achievements of those cheated games either by in-game console commands or a relocker tool that the staff member will provide you with (please do not ever use SAM or relocker tools to lock achievements before speaking with a mod). A log of this will be created, archived, and provided to the achievement tracker moderation teams.
+If you have ways to prove you played without cheating, send a message to RAdmin, but keep in mind that RA staff are all volunteers and it can take time to judge your case.
 
-If you wish to come forward and admit cheating, please PM a moderator on the 100Pals Discord, this will be greatly appreciated and taken into consideration during your appeal.
+If you wish to come forward and admit cheating, this will be greatly appreciated and taken into consideration during your appeal.
 
 
 ## If You Need Help
 
-If you ever have a question, comment, or game-by-game rule suggestion - feel welcome to contact the 100Pals Ambassadors or Mod Team (@Ambassadors, @100Pals Mod Team, Discord PM, Steam Group, social media, etc.). These rules will be amended from time to time and game-by-game rules will be created to clarify edge cases as needed.
+If you ever have a question, comment, or suggestions - feel welcome to contact RAdmin or the RA staff (@mods and @admins) on our discord server.
 
-Written with love by:
-
-The 100Pals Staff Team
-
-With generous assistance from:
-Several moderators and developers of: AStats, Completionist.me, MetaGamerScore, and Steam Hunters.
+These rules will be amended from time to time as needed.
