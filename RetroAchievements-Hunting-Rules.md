@@ -43,14 +43,14 @@ So, if you want to enjoy the RetroAchievements but not compete in the global lea
 ## Not Allowed
 
 1. [Do not use methods that circumvent achievement code to instantly unlock achievements.](#not-allowed-1)
-2. Do not earn achievements in a way that is unintended by the achievement developer.
-3. Do not use save files that are not your own.
-4. Do not modify the game's file(s) or memory by any means.
-5. Do not use game files or programs known as "trainers".
-6. Do not use TAS (tool-assisted speedrunning), bots, or complex scripting to gain achievements.
-7. Do not allow other people to access your account and earn achievements for you.
-8. Do not be abusive to developers.
-9. Do not create or share cheating methods.
+2. [Do not earn achievements in a way that is unintended by the achievement developer.](#not-allowed-2)
+3. [Do not use save files that are not your own.](#not-allowed-3)
+4. [Do not modify the game's file(s) or memory by any means.](#not-allowed-4)
+5. [Do not use game files or programs known as "trainers".](#not-allowed-5)
+6. [Do not use TAS (tool-assisted speedrunning), bots, or complex scripting to gain achievements.](#not-allowed-6)
+7. [Do not allow other people to access your account and earn achievements for you.](#not-allowed-7)
+8. [Do not be abusive to developers.](#not-allowed-8)
+9. [Do not create or share cheating methods.](#not-allowed-9)
 
 
 ### <a name="not-allowed-1"></a>1. Do not use methods that circumvent achievement code to instantly unlock achievements.
@@ -61,7 +61,7 @@ In the cases where you "should have" unlocked the achievement but it didn't trig
 
 **NOTE**: be sure you are using the latest release version of an approved supported emulator.
 
-### 2. Do not earn achievements in a way that is unintended by the achievement developer.
+### <a name="not-allowed-2"></a>2. Do not earn achievements in a way that is unintended by the achievement developer.
 
 If you discover a back-door to an achievement this is a bug. Please report this bug using a ticket report. 
 
@@ -69,49 +69,49 @@ If you discover a back-door to an achievement this is a bug. Please report this 
 
 You've found a method of earning a damageless boss achievements while taking damage during the fights.
 
-### 3. Do not use save files that are not your own.
+### <a name="not-allowed-3"></a>3. Do not use save files that are not your own.
 
 Even if your save got lost/corrupted or you need a save from earlier in the game because you missed something.
 
 **Examples**: Downloading a clicker game save online; begging a friend to send you his save file because your house burned down and you lost all your PC files; etc.
 
 
-### 4. Do not modify the game's file(s) or memory by any means.
+### <a name="not-allowed-4"></a>4. Do not modify the game's file(s) or memory by any means.
 
 **Examples**: Opening up specific game files with a text/hex editor and changing values to what you want; editing properties such as "read-only" for game files; etc. 
 
 Editing the stats or unlocks in a game, and then saving the data.
 
 
-### 5. Do not use game files or programs known as "trainers".
+### <a name="not-allowed-5"></a>5. Do not use game files or programs known as "trainers".
 
 Programs which can boost your powers in games, unlock debug modes, speed the game up, modify game code, etc.
 
 **Examples**: Using a trainer program for anything; using trained ROMs for any game (they will not be linked); using unofficial mods that act as trainers or debug/cheat toolsets; Game Genie / Action Replay and other such similar cheat tools; etc.
 
 
-### 6. Do not use TAS (tool-assisted speedrunning), bots, or complex scripting to gain achievements.
+### <a name="not-allowed-6"></a>6. Do not use TAS (tool-assisted speedrunning), bots, or complex scripting to gain achievements.
 
 These are all advanced scripting of a game far beyond simple tasks (sometimes even synced to clockspeed) to allow complex, unique, and/or non-monotonous/non-repetitive sections of a game to be played without human interaction.
 
 **Examples**: using a TAS to complete a difficult speedrun or no-death achievement; using a complex script with advanced functionality; using complex scripts that complete entire games or large portions of games with no human input but requiring many unique actions; etc.
 
 
-### 7. Do not allow other users to access your account and earn achievements for you.
+### <a name="not-allowed-7"></a>7. Do not allow other users to access your account and earn achievements for you.
 
 Including your "little brother" or your "cousin". You must earn your achievements yourself. Letting people earn achievements on your account is not allowed in general and if anyone cheats or breaks the rules on your account, you will still be held accountable.
 
 **Examples**: Having a friend who is more skilled at a game complete a difficult section for you in a single-player game; letting someone log into your RA account to beat a difficult part of a game for you on your account; letting your little brother work on a grindy achievement for you; etc.
 
 
-### 8. Do not be abusive to developers
+### <a name="not-allowed-8"></a>8. Do not be abusive to developers
 
 Via forums, PMs, discord, email, etc. You’re allowed to complain, ask for changes, leave negative reviews/comments and other such respectful criticisms, but you give all of us in the achievement hunting community a really bad name when you harass/attack developers because of what they did to their game’s achievements.
 
 **Examples**: Issuing threats or flagrant insults to devs because they added achievements to their game that you do not like; using extreme/excessive rudeness while demanding a developer remove or change achievements; etc.
 
 
-### 9. Do not create or share cheating methods.
+### <a name="not-allowed-9"></a>9. Do not create or share cheating methods.
 
 **Examples**: Teaching someone how to use Cheat Engine; posting on the forums to promote an egregious game file edit method; sending someone a link to Cheat Engine or a trainer; teaching someone how to hide cheating; creating a non-allowed complex script and sharing it around even if you never use it yourself; etc.
 
@@ -120,12 +120,12 @@ Via forums, PMs, discord, email, etc. You’re allowed to complain, ask for chan
 
 ## Allowed
 
-1. *When explicitly said in achievement's description*, in-game cheat codes/modes and in-game debug tools are allowed.
-2. Making use of in-game glitches, in-game exploits, and "cheesy" tactics are allowed.
-3. Using online guides/walkthroughs is allowed.
-4. Playing co-op/competitive games with another player or players, unless prohibited by the achievement developer is allowed.
+1. [*When explicitly said in achievement's description*, in-game cheat codes/modes and in-game debug tools are allowed.](#allowed-1)
+2. [Making use of in-game glitches, in-game exploits, and "cheesy" tactics are allowed.](#allowed-2)
+3. [Using online guides/walkthroughs is allowed.](#allowed-3)
+4. [Playing co-op/competitive games with another player or players, unless prohibited by the achievement developer is allowed.](#allowed-4)
 
-### 1. *When explicitly said in achievement's description*, in-game cheat codes/modes and in-game debug tools are allowed.
+### <a name="allowed-1"></a>1. *When explicitly said in achievement's description*, in-game cheat codes/modes and in-game debug tools are allowed.
 
 As explained in [Developer's Code of Conduct](Developers-Code-of-Conduct#every-achievement-set-must-have), the developers must protect their work so the achievements can't be unlocked so easily by simply using a cheat code. However, some cool and fun challenges can be created taking advantage of some cheats. In these specific cases, using in-game cheats are allowed.
 
@@ -134,7 +134,7 @@ As explained in [Developer's Code of Conduct](Developers-Code-of-Conduct#every-a
 **Examples**: In [Tetris (Game Boy)](http://retroachievements.org/game/508) you should activate the speed cheat to earn the [Challenge of the Gods](http://retroachievements.org/achievement/46820) achievement, where you have to clear 20 lines on speed 19. In [Guerrilla War (NES)](http://retroachievements.org/game/1727) you're allowed to use the "level and difficulty select screen" cheat to earn the achievements where you have to beat the stages without killing any hostages.
 
 
-### 2. Making use of in-game glitches, in-game exploits, and "cheesy" tactics are allowed.
+### <a name="allowed-2"></a>2. Making use of in-game glitches, in-game exploits, and "cheesy" tactics are allowed.
 
 In-game glitches/exploits/cheesy tactics are allowed, **however developers can code their achievements to disallow them programatically.**
 
@@ -145,12 +145,12 @@ This does not include when there are flaws in the achievement developer's code. 
 **Examples where developers disallow it**: Megaman (NES) damageless bosses without using the pause glitch.
 
 
-### 3. Using online guides/walkthroughs is allowed.
+### <a name="allowed-3"></a>3. Using online guides/walkthroughs is allowed.
 
 **Examples**: youtube video guides; GameFAQs; puzzle solutions; collectible lists; etc.
 
 
-### 4. Playing co-op/competitive games with another player or players, unless prohibited by the achievement developer is allowed.
+### <a name="allowed-4"></a>4. Playing co-op/competitive games with another player or players, unless prohibited by the achievement developer is allowed.
 
 **Examples**: a skilled friend playing Streets of Rage or Goof Troop with you; etc.
 
@@ -188,3 +188,4 @@ These rules will be amended from time to time as needed.
 This document is heavily based on the [100Pals Unified Achievement Hunting Rules](https://100pals.co/rules). This version is trimmed down and tailored with topics that are relevant to the RetroAchievements context.
 
 The [100Pals](https://100pals.co/) is a community with experienced achievement hunters that exist since achievements were first released on Steam in 2007.
+
