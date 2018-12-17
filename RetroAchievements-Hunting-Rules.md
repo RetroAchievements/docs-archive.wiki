@@ -144,7 +144,7 @@ Via forums, PMs, discord, email, etc. You’re allowed to complain, ask for chan
 2. [*When explicitly said in achievement's description*, in-game cheat codes/modes and in-game debug tools are allowed.](#allowed-2)
 3. [Making use of in-game glitches, in-game exploits, and "cheesy" tactics are allowed.](#allowed-3)
 4. [Using online guides/walkthroughs is allowed.](#allowed-4)
-5. [Playing co-op/competitive games with another player or players, unless prohibited by the achievement developer is allowed.](#allowed-5)
+5. [Playing co-op/competitive games with another player or players.](#allowed-5)
 6. [Turbo is allowed.](#allowed-6)
 
 
@@ -173,7 +173,7 @@ The achievement developer's are instructed to [protect their work so the achieve
 
 In-game glitches/exploits/cheesy tactics are allowed, *however developers can code their achievements to disallow them programatically.* It's usually mentioned in the achievement's description.
 
-This does not include when there are flaws in the achievement developer's code. In such cases, please create a ticket report, and earn the achievement as intended by the developer.
+This does not include when there are flaws in the achievement developer's code. In such cases, please create a ticket report, and earn the achievement as intended by the developer. See also [not allowed rule 2](#not-allowed-2).
 
 **Examples**: breaking out out of normal bounds to avoid enemies; doing something strange inside of a game to "bug a game out" so you become invincible; accessing powerful items earlier than intended; standing somewhere enemies can’t hit you; etc.
 
@@ -188,6 +188,8 @@ This does not include when there are flaws in the achievement developer's code. 
 ### <a name="allowed-5"></a>5. Playing co-op/competitive games with another player or players is allowed.
 
 Playing co-op is allowed, *however developers can code their achievements to disallow them programatically.* It's usually mentioned in the achievement's description.
+
+See also [not allowed rule 2](#not-allowed-2).
 
 **Examples**: a skilled friend playing Streets of Rage or Goof Troop with you; etc.
 
