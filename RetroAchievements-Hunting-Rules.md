@@ -35,7 +35,7 @@ What is considered fair and legitimate play versus unfair (cheating) on the glob
 
 ## Hardcore mode
 
-Hardcore mode is a feature where the emulator disables **all** savestate ability, rewind and the slow motion. The *fast-forward feature is the only accepted exception*.
+Hardcore mode is a feature where the emulator disables **all** savestate ability, rewind and the slow motion. The [fast-forward feature is the only accepted exception](#allowed-1).
 
 When playing in hardcore mode the points you earn worth double the achievement's points. So if the achievement set worths 400 points and you complete it in hardcore mode you'll get 800 points.
 
@@ -70,19 +70,24 @@ So, if you want to enjoy the RetroAchievements but not compete in the global lea
 
 ### <a name="not-allowed-1"></a>1. Do not use methods that circumvent achievement code to instantly unlock achievements.
 
-Even if you "should have" unlocked the achievement. Even if the game is bugged. Even if the achievement is removed or broken entirely. When it's detected it will most likely lead the account to be **Untracked**.
+Even if you "should have" unlocked the achievement. Even if the game is bugged. Even if the achievement is removed or broken entirely. When it's detected it will most likely lead the account to be **[Untracked](#untracked)**.
 
-In the cases where you "should have" unlocked the achievement but it didn't triggered or it didn't get registered in the site due to a network problem, you should [follow the steps described in FAQ to request a manual unlock](FAQ/#i-completed-a-hard-cheevo-but-it-didnt-trigger-can-it-be-manually-awarded-to-me).
+In the cases where you should have unlocked the achievement but it didn't triggered or it didn't get registered in the site due to a network problem, you should [follow the steps described in FAQ to request a manual unlock](FAQ/#i-completed-a-hard-cheevo-but-it-didnt-trigger-can-it-be-manually-awarded-to-me).
 
 **NOTE**: be sure you are using the latest release version of an approved supported emulator.
 
 ### <a name="not-allowed-2"></a>2. Do not earn achievements in a way that is unintended by the achievement developer.
 
-If you discover a back-door to an achievement this is a bug. Please report this bug using a ticket report. 
+If you discover a back-door to an achievement this is a bug. Please report this bug using a ticket report.
 
-**Examples**: You notice that if you go back and forth between two rooms you unlock achievements intended for progressing though the game.
+See also the [allowed rule 2](#allowed-2).
 
-You've found a method of earning a damageless boss achievements while taking damage during the fights.
+**Examples:** 
+
+- You unlock achievements for finishing levels via a level select cheat code, it's a bug and must be reported/fixed.
+- You notice that if you go back and forth between two rooms you unlock achievements intended for progressing though the game.
+- You've found a method of earning a damageless boss achievements while taking damage during the fights.
+
 
 ### <a name="not-allowed-3"></a>3. Do not use save files that are not your own.
 
@@ -93,9 +98,10 @@ Even if your save got lost/corrupted or you need a save from earlier in the game
 
 ### <a name="not-allowed-4"></a>4. Do not modify the game's file(s) or memory by any means.
 
-**Examples**: Opening up specific game files with a text/hex editor and changing values to what you want; editing properties such as "read-only" for game files; etc. 
+**Examples**:
 
-Editing the stats or unlocks in a game, and then saving the data.
+- Opening up specific game files with a text/hex editor and changing values to what you want; editing properties such as "read-only" for game files; etc. 
+- Editing the stats or unlocks in a game, and then saving the data.
 
 
 ### <a name="not-allowed-5"></a>5. Do not use game files or programs known as "trainers".
@@ -132,7 +138,6 @@ Via forums, PMs, discord, email, etc. You’re allowed to complain, ask for chan
 
 
 
-
 ## Allowed
 
 1. [Fast-forward is allowed.](#allowed-1)
@@ -152,16 +157,21 @@ Even in hardcore mode fast-forward is allowed, as a modern convenience. It's ~~a
 
 ### <a name="allowed-2"></a>2. *When explicitly said in achievement's description*, in-game cheat codes/modes and in-game debug tools are allowed.
 
-As explained in [Developer's Code of Conduct](Developers-Code-of-Conduct#every-achievement-set-must-have), the developers must protect their work so the achievements can't be unlocked so easily by simply using a cheat code. However, some cool and fun challenges can be created taking advantage of some cheats. In these specific cases, using in-game cheats are allowed.
+This is a complement to the [not allowed rule 2](#not-allowed-2).
+
+The achievement developer's are instructed to [protect their work so the achievements can't be unlocked easily by simply using a cheat code](Developers-Code-of-Conduct#every-achievement-set-must-have). However, some cool and fun challenges can be created taking advantage of some cheats. In these specific cases, using in-game cheats are allowed.
 
 **NOTE**: if you find achievements unlockable by using in-game cheats with no pertinent description, consider opening a ticket and reporting it.
 
-**Examples**: In [Tetris (Game Boy)](http://retroachievements.org/game/508) you should activate the speed cheat to earn the [Challenge of the Gods](http://retroachievements.org/achievement/46820) achievement, where you have to clear 20 lines on speed 19. In [Guerrilla War (NES)](http://retroachievements.org/game/1727) you're allowed to use the "level and difficulty select screen" cheat to earn the achievements where you have to beat the stages without killing any hostages.
+**Examples**:
+
+- In [Tetris (Game Boy)](http://retroachievements.org/game/508) you should activate the speed cheat to earn the [Challenge of the Gods](http://retroachievements.org/achievement/46820) achievement, where you have to clear 20 lines on speed 19.
+- In [Guerrilla War (NES)](http://retroachievements.org/game/1727) you're allowed to use the "level and difficulty select screen" cheat to earn the achievements where you have to beat the stages without killing any hostages.
 
 
 ### <a name="allowed-3"></a>3. Making use of in-game glitches, in-game exploits, and "cheesy" tactics are allowed.
 
-In-game glitches/exploits/cheesy tactics are allowed, **however developers can code their achievements to disallow them programatically.**
+In-game glitches/exploits/cheesy tactics are allowed, *however developers can code their achievements to disallow them programatically.* It's usually mentioned in the achievement's description.
 
 This does not include when there are flaws in the achievement developer's code. In such cases, please create a ticket report, and earn the achievement as intended by the developer.
 
@@ -175,11 +185,12 @@ This does not include when there are flaws in the achievement developer's code. 
 **Examples**: youtube video guides; GameFAQs; puzzle solutions; collectible lists; etc.
 
 
-### <a name="allowed-5"></a>5. Playing co-op/competitive games with another player or players, unless prohibited by the achievement developer is allowed.
+### <a name="allowed-5"></a>5. Playing co-op/competitive games with another player or players is allowed.
+
+Playing co-op is allowed, *however developers can code their achievements to disallow them programatically.* It's usually mentioned in the achievement's description.
 
 **Examples**: a skilled friend playing Streets of Rage or Goof Troop with you; etc.
 
-**NOTE**: achievement developers can disallow multiplayer if they want. It's usually said in the achievement's description.
 
 ### <a name="allowed-6"></a>6. Turbo is allowed.
 
