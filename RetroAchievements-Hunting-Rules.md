@@ -12,9 +12,11 @@ In general, a player must unlock achievements:
 
 These rules are designed to keep players honest in their gameplay and honest towards each other in competition.
 
+
 ## Table of Contents
 
 - [Global Leaderboard](#global-leaderboard)
+- [Hardcore mode](#hardcore-mode)
 - [Untracked](#untracked)
 - [Not Allowed](#not-allowed)
 - [Allowed](#allowed)
@@ -28,7 +30,20 @@ These rules are designed to keep players honest in their gameplay and honest tow
 
 The RetroAchievements global leaderboard is the main official community competition. This includes a unique site rank based on the sum of achievement points earned in comparison with every other ranked player. Each account with points greater than 0 is ranked by default.
 
-What is considered fair and legitimate play versus unfair (cheating) on the global leaderboard has been shaped continually by the community since it's inception. The rules below are what we expect from every player who would like to participate in the ranking system. Any indication of a player's failure to follow the rules herein may lose use of the global leaderboard, also known as **Untracked** status.
+What is considered fair and legitimate play versus unfair (cheating) on the global leaderboard has been shaped continually by the community since it's inception. The rules below are what we expect from every player who would like to participate in the ranking system. Any indication of a player's failure to follow the rules herein may lose use of the global leaderboard, also known as **[Untracked** status](#untracked).
+
+
+## Hardcore mode
+
+Hardcore mode is a feature where the emulator disables **all** savestate ability, rewind and the slow motion. The *fast-forward feature is the only accepted exception*.
+
+When playing in hardcore mode the points you earn worth double the achievement's points. So if the achievement set worths 400 points and you complete it in hardcore mode you'll get 800 points.
+
+Users who take the global leaderboard seriously will most likely earn achievements in hardcore mode to get more points.
+
+**NOTE**: when playing with hardcore mode disabled (also known as "softcore"), expect to have some issues. Read in [this link Why you shouldn't use the load state feature](Why-you-shouldn't-use-the-load-state-feature).
+
+
 
 ## Untracked
 
@@ -120,12 +135,21 @@ Via forums, PMs, discord, email, etc. You’re allowed to complain, ask for chan
 
 ## Allowed
 
-1. [*When explicitly said in achievement's description*, in-game cheat codes/modes and in-game debug tools are allowed.](#allowed-1)
-2. [Making use of in-game glitches, in-game exploits, and "cheesy" tactics are allowed.](#allowed-2)
-3. [Using online guides/walkthroughs is allowed.](#allowed-3)
-4. [Playing co-op/competitive games with another player or players, unless prohibited by the achievement developer is allowed.](#allowed-4)
+1. [Fast-forward is allowed.](#allowed-1)
+2. [*When explicitly said in achievement's description*, in-game cheat codes/modes and in-game debug tools are allowed.](#allowed-2)
+3. [Making use of in-game glitches, in-game exploits, and "cheesy" tactics are allowed.](#allowed-3)
+4. [Using online guides/walkthroughs is allowed.](#allowed-4)
+5. [Playing co-op/competitive games with another player or players, unless prohibited by the achievement developer is allowed.](#allowed-5)
 
-### <a name="allowed-1"></a>1. *When explicitly said in achievement's description*, in-game cheat codes/modes and in-game debug tools are allowed.
+
+### <a name="allowed-1"></a>1. Fast-forward is allowed.
+
+Even in hardcore mode fast-forward is allowed, as a modern convenience. It's ~~almost~~ a consensus that fast-forward offers no risk to the fairplay and then it's available for everyone to use it.
+
+**NOTE**: in *softcore* mode savestates, rewind and slow motion are also allowed, but expect to have some issues. Read in [this link Why you shouldn't use the load state feature](Why-you-shouldn't-use-the-load-state-feature).
+
+
+### <a name="allowed-2"></a>2. *When explicitly said in achievement's description*, in-game cheat codes/modes and in-game debug tools are allowed.
 
 As explained in [Developer's Code of Conduct](Developers-Code-of-Conduct#every-achievement-set-must-have), the developers must protect their work so the achievements can't be unlocked so easily by simply using a cheat code. However, some cool and fun challenges can be created taking advantage of some cheats. In these specific cases, using in-game cheats are allowed.
 
@@ -134,7 +158,7 @@ As explained in [Developer's Code of Conduct](Developers-Code-of-Conduct#every-a
 **Examples**: In [Tetris (Game Boy)](http://retroachievements.org/game/508) you should activate the speed cheat to earn the [Challenge of the Gods](http://retroachievements.org/achievement/46820) achievement, where you have to clear 20 lines on speed 19. In [Guerrilla War (NES)](http://retroachievements.org/game/1727) you're allowed to use the "level and difficulty select screen" cheat to earn the achievements where you have to beat the stages without killing any hostages.
 
 
-### <a name="allowed-2"></a>2. Making use of in-game glitches, in-game exploits, and "cheesy" tactics are allowed.
+### <a name="allowed-3"></a>3. Making use of in-game glitches, in-game exploits, and "cheesy" tactics are allowed.
 
 In-game glitches/exploits/cheesy tactics are allowed, **however developers can code their achievements to disallow them programatically.**
 
@@ -145,12 +169,12 @@ This does not include when there are flaws in the achievement developer's code. 
 **Examples where developers disallow it**: Megaman (NES) damageless bosses without using the pause glitch.
 
 
-### <a name="allowed-3"></a>3. Using online guides/walkthroughs is allowed.
+### <a name="allowed-4"></a>4. Using online guides/walkthroughs is allowed.
 
 **Examples**: youtube video guides; GameFAQs; puzzle solutions; collectible lists; etc.
 
 
-### <a name="allowed-4"></a>4. Playing co-op/competitive games with another player or players, unless prohibited by the achievement developer is allowed.
+### <a name="allowed-5"></a>5. Playing co-op/competitive games with another player or players, unless prohibited by the achievement developer is allowed.
 
 **Examples**: a skilled friend playing Streets of Rage or Goof Troop with you; etc.
 
@@ -188,4 +212,3 @@ These rules will be amended from time to time as needed.
 This document is heavily based on the [100Pals Unified Achievement Hunting Rules](https://100pals.co/rules). This version is trimmed down and tailored with topics that are relevant to the RetroAchievements context.
 
 The [100Pals](https://100pals.co/) is a community with experienced achievement hunters that exist since achievements were first released on Steam in 2007.
-
