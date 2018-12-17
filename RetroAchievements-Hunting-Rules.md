@@ -140,6 +140,7 @@ Via forums, PMs, discord, email, etc. You’re allowed to complain, ask for chan
 3. [Making use of in-game glitches, in-game exploits, and "cheesy" tactics are allowed.](#allowed-3)
 4. [Using online guides/walkthroughs is allowed.](#allowed-4)
 5. [Playing co-op/competitive games with another player or players, unless prohibited by the achievement developer is allowed.](#allowed-5)
+6. [Turbo is allowed.](#allowed-6)
 
 
 ### <a name="allowed-1"></a>1. Fast-forward is allowed.
@@ -180,6 +181,11 @@ This does not include when there are flaws in the achievement developer's code. 
 
 **NOTE**: achievement developers can disallow multiplayer if they want. It's usually said in the achievement's description.
 
+### <a name="allowed-6"></a>6. Turbo is allowed.
+
+Turbo is where you hold a single button down and the button is automatically re-pressed again and again quickly. Turbo is either built into controllers, or into emulation software. In either case it is allowed.
+
+In cases where there is any more complex scripting than repeating the same button in quick succession, this is not allowed. See [Not allowed 6](#not-allowed-6).
 
 
 
