@@ -149,14 +149,22 @@ Please don't hesitate to ask if you need help, don't struggle! The most importan
 
 ## What are the White points?
 
-White points are secondary based on how hard an achievement is. Explained [here in detail](https://retroachievements.org/viewtopic.php?t=1015).
+White points are secondary based on how hard an achievement is, **however this feature is not very accurate currently**. Explained [here in detail](https://retroachievements.org/viewtopic.php?t=1015).
 
 
 ## What's considered cheating (for hardcore)? What if I find evidence of a cheater?
 
-Exploiting of achievement sets and deliberate alteration or modification of game, emulator, memory, speed (fast-forward allowed) or set. Loading battery saves to get achievements out of place without earning them during normal gameplay.
+Users are required to earn their achievements fairly and legitimately.
 
-All in-game cheats are disallowed unless it's specified in the achievement's description or comments in the achievement's page.
+In general, a player must unlock achievements:
+1. using the latest release version of an approved supported emulator;
+2. inside of a game by in-game actions;
+3. by their own control;
+4. without outside-modifying game files or game code;
+5. without using another player’s save file, and;
+6. without using outside cheat programs.
+
+If this is not clear enough and you need an in-depth ruleset to understand what is cheating, check the [Global Leaderboard and Achievement Hunting Rules](Global-Leaderboard-and-Achievement-Hunting-Rules).
 
 We live by an honor code most of all. If you find an evidence of a cheater, send the evidence to [RAdmin](https://retroachievements.org/User/RAdmin) or email to [RAmodmail@gmail.com](mailto:RAmodmail@gmail.com).
 
