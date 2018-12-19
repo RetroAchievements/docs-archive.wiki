@@ -157,6 +157,7 @@ White points are secondary based on how hard an achievement is, **however this f
 Users are required to earn their achievements fairly and legitimately.
 
 In general, a player must unlock achievements:
+
 1. using the latest release version of an approved supported emulator;
 2. inside of a game by in-game actions;
 3. by their own control;
