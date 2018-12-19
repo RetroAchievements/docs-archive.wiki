@@ -1,6 +1,6 @@
 ## TL;DR - Golden Rules
 
-Users are required to earn their achievements fairly and legitimately.
+Participants of the [Global Leaderboard](#global-leaderboard) are required to earn their achievements fairly and legitimately.
 
 In general, a player must unlock achievements:
 
@@ -11,7 +11,7 @@ In general, a player must unlock achievements:
 5. without using another player’s save file, and;
 6. without using outside cheat programs.
 
-These rules are designed to keep players honest in their gameplay and honest towards each other in competition.
+These rules are designed to keep players honest in their gameplay and honest towards each other in [Global Leaderboard](#global-leaderboard) competition.
 
 
 ## Table of Contents
