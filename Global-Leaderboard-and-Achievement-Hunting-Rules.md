@@ -3,6 +3,7 @@
 Users are required to earn their achievements fairly and legitimately.
 
 In general, a player must unlock achievements:
+
 1. using the latest release version of an approved supported emulator;
 2. inside of a game by in-game actions;
 3. by their own control;
@@ -93,7 +94,10 @@ See also the [allowed rule 2](#allowed-2).
 
 Even if your save got lost/corrupted or you need a save from earlier in the game because you missed something.
 
-**Examples**: Downloading a clicker game save online; begging a friend to send you his save file because your house burned down and you lost all your PC files; etc.
+**Examples**:
+
+- Downloading a clicker game save online.
+- Begging a friend to send you his save file because your house burned down and you lost all your PC files.
 
 
 ### <a name="not-allowed-4"></a>4. Do not modify the game's file(s) or memory by any means.
@@ -108,21 +112,34 @@ Even if your save got lost/corrupted or you need a save from earlier in the game
 
 Programs which can boost your powers in games, unlock debug modes, speed the game up, modify game code, etc.
 
-**Examples**: Using a trainer program for anything; using trained ROMs for any game (they will not be linked); using unofficial mods that act as trainers or debug/cheat toolsets; Game Genie / Action Replay and other such similar cheat tools; etc.
+**Examples**:
+
+- Using a trainer program for anything.
+- Using trained ROMs for any game (they will not be linked).
+- Using unofficial/old mods/emulators that act as trainers or debug/cheat toolsets.
+- Game Genie / Action Replay and other such similar cheat tools.
 
 
 ### <a name="not-allowed-6"></a>6. Do not use TAS (tool-assisted speedrunning), bots, or complex scripting to gain achievements.
 
 These are all advanced scripting of a game far beyond simple tasks (sometimes even synced to clockspeed) to allow complex, unique, and/or non-monotonous/non-repetitive sections of a game to be played without human interaction.
 
-**Examples**: using a TAS to complete a difficult speedrun or no-death achievement; using a complex script with advanced functionality; using complex scripts that complete entire games or large portions of games with no human input but requiring many unique actions; etc.
+**Examples**:
+
+- using a TAS to complete a difficult speedrun or no-death achievement.
+- using a complex script with advanced functionality.
+- using complex scripts that complete entire games or large portions of games with no human input but requiring many unique actions.
 
 
 ### <a name="not-allowed-7"></a>7. Do not allow other users to access your account and earn achievements for you.
 
 Including your "little brother" or your "cousin". You must earn your achievements yourself. Letting people earn achievements on your account is not allowed in general and if anyone cheats or breaks the rules on your account, you will still be held accountable.
 
-**Examples**: Having a friend who is more skilled at a game complete a difficult section for you in a single-player game; letting someone log into your RA account to beat a difficult part of a game for you on your account; letting your little brother work on a grindy achievement for you; etc.
+**Examples**:
+
+- Having a friend who is more skilled at a game complete a difficult section for you in a single-player game.
+- Letting someone log into your RA account to beat a difficult part of a game for you.
+- Letting your little brother work on a grindy achievement for you.
 
 
 ### <a name="not-allowed-8"></a>8. Do not be abusive to developers
@@ -134,7 +151,13 @@ Via forums, PMs, discord, email, etc. You’re allowed to complain, ask for chan
 
 ### <a name="not-allowed-9"></a>9. Do not create or share cheating methods.
 
-**Examples**: Teaching someone how to use Cheat Engine; posting on the forums to promote an egregious game file edit method; sending someone a link to Cheat Engine or a trainer; teaching someone how to hide cheating; creating a non-allowed complex script and sharing it around even if you never use it yourself; etc.
+**Examples**:
+
+- Teaching someone how to use Cheat Engine.
+- Posting on the forums to promote an egregious game file edit method.
+- Sending someone a link to Cheat Engine or a trainer.
+- Teaching someone how to hide cheating.
+- Creating a non-allowed complex script and sharing it around even if you never use it yourself.
 
 
 
@@ -175,9 +198,14 @@ In-game glitches/exploits/cheesy tactics are allowed, *however developers can co
 
 This does not include when there are flaws in the achievement developer's code. In such cases, please create a ticket report, and earn the achievement as intended by the developer. See also [not allowed rule 2](#not-allowed-2).
 
-**Examples**: breaking out out of normal bounds to avoid enemies; doing something strange inside of a game to "bug a game out" so you become invincible; accessing powerful items earlier than intended; standing somewhere enemies can’t hit you; etc.
+**Examples**:
 
-**Examples where developers disallow it**: Megaman (NES) damageless bosses without using the pause glitch.
+- Breaking out out of normal bounds to avoid enemies.
+- Doing something strange inside of a game to "bug a game out" so you become invincible.
+- Accessing powerful items earlier than intended.
+- Standing somewhere enemies can’t hit you.
+
+**Examples where developers disallow it**: Megaman (NES) - beat bosses damageless without using the pause glitch.
 
 
 ### <a name="allowed-4"></a>4. Using online guides/walkthroughs is allowed.
