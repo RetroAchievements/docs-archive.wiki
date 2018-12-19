@@ -10,6 +10,7 @@
   - [English version](FAQ)
   - [Portuguese version](FAQ-pt_BR)
   - [Spanish version](FAQ-es)
+- [Global Leaderboard and Achievement Hunting Rules](Global-Leaderboard-and-Achievement-Hunting-Rules)
 - [Downloads](Downloads)
 - [Free Games](Free-Games)
 - [Useful Links](Useful-Links)
