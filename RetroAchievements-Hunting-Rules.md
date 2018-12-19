@@ -144,7 +144,7 @@ Via forums, PMs, discord, email, etc. You’re allowed to complain, ask for chan
 2. [*When explicitly said in achievement's description*, in-game cheat codes/modes and in-game debug tools are allowed.](#allowed-2)
 3. [Making use of in-game glitches, in-game exploits, and "cheesy" tactics are allowed.](#allowed-3)
 4. [Using online guides/walkthroughs is allowed.](#allowed-4)
-5. [Playing co-op/competitive games with another player or players.](#allowed-5)
+5. [Playing co-op/competitive games with another player or players is allowed.](#allowed-5)
 6. [Turbo is allowed.](#allowed-6)
 
 
