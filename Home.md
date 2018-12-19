@@ -14,6 +14,8 @@ The complete list of pages is on the sidebar, but here's a brief description of 
 
 - [FAQ](FAQ): the Frequently Asked Questions (like [which RetroArch core should I use?](http://docs.retroachievements.org/FAQ/#which-retroarch-core-should-i-use)).
 
+- [Global Leaderboard and Achievement Hunting Rules](Global-Leaderboard-and-Achievement-Hunting-Rules): explains the rules for the Global Leaderboard, what's the Untracked status, what can be considered cheating, etc.
+
 - [Downloads](Downloads): our alternative downloads page.
 
 - [Free Games](Free-Games): games that are completely and legally free download and play on your emulators.
