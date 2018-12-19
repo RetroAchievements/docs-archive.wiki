@@ -6,13 +6,15 @@ Revisions, as in working on a set that has existing achievements typically requi
 
 Any developer wanting to revise a set need to:
 
-1. prepare a plan for each
+1. Prepare a plan for each
    - Addition
    - Demotion
    - Achievement rework
    - Change to leaderboards
 
-2. Present the plan
+2. Resolve the open tickets for all achievements that will be kept in the set.
+
+3. Present the plan
    - In the game page forum thread in full
    - In #revision-voting post a link to it
    - Notify the original developer(s), (no response is needed)
