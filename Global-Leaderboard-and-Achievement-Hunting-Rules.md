@@ -21,7 +21,7 @@ These rules are designed to keep players honest in their gameplay and honest tow
 - [Not Allowed](#not-allowed)
 - [Allowed](#allowed)
 - [Penalties for Cheating](#penalties-for-cheating)
-- [How to Clean & Appeal Cheating](#how-to-clean--appeal-cheating)
+- [How to Clean and Appeal Cheating](#how-to-clean-and-appeal-cheating)
 - [If You Need Help](#if-you-need-help)
 - [Special Thanks](#special-thanks)
 
@@ -208,7 +208,7 @@ Upon cheating being detected, the account will be set as [Untracked](#untracked-
 
 
 
-### How to Clean & Appeal Cheating
+## How to Clean and Appeal Cheating
 
 The fastest way: Reset all your points. If you've been previously **untracked** and would like it reversed please inform RAdmin of your action.
 
