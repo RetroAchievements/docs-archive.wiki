@@ -46,3 +46,5 @@ This prevents players from needing to unnecessarily re-earn achievements, restri
 - Add battery save, cheat code, or password protections to other's work
 
 - Make changes to game page information and images (But make backup of previous images in forum.)
+
+- Make changes to an achievment where you are the original author and no other developer has revised it
