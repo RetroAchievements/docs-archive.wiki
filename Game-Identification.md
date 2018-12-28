@@ -11,10 +11,12 @@ The entire file is loaded into memory and byte-swapped (if necessary). The resul
 
 ### GB ###
 The entire file is hashed.
+
 _NOTE_: RAVBA appears to 0-pad the data if the the size specified by the ROM (address $148) is larger than the file. I have yet to find a case where this occurs.
 
 ### GBC ###
 The entire file is hashed.
+
 _NOTE_: RAVBA appears to 0-pad the data if the the size specified by the ROM (address $148) is larger than the file. I have yet to find a case where this occurs.
 
 ### GBA ###
@@ -34,6 +36,7 @@ The entire file is hashed.
 
 ### Sega CD ###
 _TODO_: Need to investigate this further. Is this system even supported?
+
 A 1KB buffer is hashed. The first 512 bytes of the buffer are the first 512 bytes of track 0. I'm not sure what's in the second 512 bytes.
 
 ### GameGear ###
@@ -47,6 +50,7 @@ The entire file is hashed.
 
 ### Atari Lynx ###
 The 512 bytes starting at address 0x40 are hashed. If the file is less than 576 bytes, it's not supported.
+
 _TODO_: This seems arbitrary and leaves much of the ROM unprotected from modification.
 
 ### NeoGeo Pocket ###
