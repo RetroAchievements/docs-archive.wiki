@@ -52,11 +52,11 @@ Here is a list of the systems supported currently:
 
 ## Keyboard Input
 
-Keyboard       | a | s | z | x | d | c | f  | v  | Enter | Tab| g  | h  
+Keyboard       | a | s | z | x | d | c | f  | v  | Enter | Tab| g  | h 
 ---------------|:-:|:-:|:-:|:-:|:-:|:-:|:--:|:--:|:-----:|:---:|:--:|:--:
 RetroPad       | Y | X | B | A | L | R | L2 | R2 | Start | Select| L3 | R3 
 SNES           | Y | X | B | A | L | R |    |    | Start | Select|    |    
-NES            |   |   | B | A |   |   |    |    | Start | Select|    |    
+NES            |   |   | B | A | Swap disk side (FDS) | Insert/Eject disk (FDS) |    |    | Start | Select|    |    
 Mega Drive     | A | Y | B | C | X | Z |    |    | Start |       |    |    
 Master System  |   |   | B | A |   |   |    |    | Start |       |    |    
 GameGear       |   |   | B | A |   |   |    |    | Start |       |    |
