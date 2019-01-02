@@ -7,7 +7,9 @@ If the ROM starts with "NES\1a", the first 16 bytes are ignored and the remainin
 If the size of the file is 512 bytes more than a multiple of 8K, the first 512 bytes are ignored and the remaining file contents are hashed. If the size of the file is not 512 bytes more than a multiple of 8K, the entire file is hashed.
 
 ### N64 ###
-The entire file is loaded into memory and byte-swapped (if necessary). The result is hashed.
+The entire file is hashed. 
+
+This may result in three unique hashes for each game. The z64 extension is big endian (ABCD). The n64 extension is little endian (DCBA). And the v64 extension is middle endian (BADC).
 
 ### GB ###
 The entire file is hashed.
