@@ -3,6 +3,11 @@ This page details the hashing method used for each supported system:
 ### NES ###
 If the ROM starts with "NES\1a", the first 16 bytes are ignored and the remaining file contents are hashed. If the ROM does not start with "NES\1a", the entire file is hashed.
 
+### Famicom Disk System ###
+The entire file is hashed.
+
+__NOTE__: As saving mutates disk data, local copies of loaded images are required to ensure that their hashes do not change across sessions.
+
 ### SNES ###
 If the size of the file is 512 bytes more than a multiple of 8K, the first 512 bytes are ignored and the remaining file contents are hashed. If the size of the file is not 512 bytes more than a multiple of 8K, the entire file is hashed.
 
@@ -66,3 +71,8 @@ _TODO_: I'm not really sure how this works. RAPCE hashes the "Mainboard Main ROM
 
 ### FBA (Arcade) ###
 The filename (xxx.zip) is hashed. It is case-sensitive.
+
+### PC-8001 / PC-8801 ###
+Load tape images and disk images loaded in drive 1 (program disk data) are fully hashed.
+
+__NOTE__: As saving and other manipulations can mutate disk data, local copies of loaded images are required to ensure that their hashes do not change across sessions.
