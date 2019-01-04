@@ -1,4 +1,4 @@
-// No need to sign your changes. We can see them in the draft history. Just change the document as you see fit. Add cases, examples, exceptions and proposed solutions. Ideally at the end we will have a strong policy that most everyone can support as the best long term solution (including things only possible in v2)
+// No need to sign your changes. We can see them in the draft history. Just change the document as you see fit. Add cases, examples, exceptions and proposed solutions, or whatever you think is needed. Ideally at the end we will have a strong policy that most everyone can support as the best long term solution (including things only possible in v2)
 
 See: https://docs.retroachievements.org/Working-with-the-Right-ROM/
 
