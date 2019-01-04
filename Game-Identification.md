@@ -1,7 +1,7 @@
 This page details the hashing method used for each supported system:
 
 ### NES ###
-If the ROM starts with "NES\1a", the first 16 bytes are ignored and the remaining file contents are hashed. If the ROM does not start with "NES\1a", the entire file is hashed.
+If the ROM starts with `NES\1a`, the first 16 bytes are ignored and the remaining file contents are hashed. If the ROM does not start with `NES\1a`, the entire file is hashed.
 
 ### Famicom Disk System ###
 The entire file is hashed.
