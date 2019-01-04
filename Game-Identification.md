@@ -72,7 +72,7 @@ _TODO_: I'm not really sure how this works. RAPCE hashes the "Mainboard Main ROM
 ### FBA (Arcade) ###
 The filename string without the extension (xxx.zip) is hashed. It is case-sensitive.
 
-### NEC PC-8000 / PC-8800 series ###
+### PC-8001 / PC-8801 ###
 Load tape images and disk images loaded in drive 1 (program disk data) are fully hashed.
 
 __NOTE__: As saving and other manipulations can mutate disk data, local copies of loaded images are required to ensure that their hashes do not change across sessions.
