@@ -70,9 +70,9 @@ The entire file is hashed.
 _TODO_: I'm not really sure how this works. RAPCE hashes the "Mainboard Main ROM", but I couldn't get it to work. RALibRetro doesn't appear to hash anything, and there's no special code in RetroArch, so it would appear to be hashing the entire file, but which file? The zip is a bin/cue with multiple track files.
 
 ### FBA (Arcade) ###
-The filename (xxx.zip) is hashed. It is case-sensitive.
+The filename string without the extension (xxx.zip) is hashed. It is case-sensitive.
 
-### PC-8001 / PC-8801 ###
+### NEC PC-8000 / PC-8800 series ###
 Load tape images and disk images loaded in drive 1 (program disk data) are fully hashed.
 
 __NOTE__: As saving and other manipulations can mutate disk data, local copies of loaded images are required to ensure that their hashes do not change across sessions.
