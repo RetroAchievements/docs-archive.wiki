@@ -51,7 +51,9 @@ For the sanity and morale of the community try to keep your criticism encouragin
 
 ## Cheating
 
-All cheats are disallowed unless it's specified in the achievement's description or comments in the achievement's page. Even in-game cheats, those that already exists on the original console, are considered cheating if not specified. Accounts that are proven to be cheating will be set to "Untracked".
+Check the [Global Leaderboard and Achievement Hunting Rules](Global-Leaderboard-and-Achievement-Hunting-Rules).
+
+Accounts that are proven to be cheating will be set to "[Untracked](Global-Leaderboard-and-Achievement-Hunting-Rules#untracked)" and in some cases they can be banned.
 
 
 ## Reporting
