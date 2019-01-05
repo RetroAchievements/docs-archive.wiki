@@ -1,8 +1,8 @@
 # **NOTE**: this page is NOT for RADocs!!
 
-The purpose here is just to list what the staff (or any other community member) is doing that worth to mention to the community. **Every staff member is welcome *and encouraged* to add stuff here.**
+The purpose here is just to list what the we are doing that worth to mention to the community. **Every staff member is welcome *and encouraged* to add stuff here.**
 
-I (meleu) plan to post a "Staff News" in the forums on a monthly basis.
+I (meleu) plan to post a "RA News" in the forums on a monthly basis.
 
 ## January / 2019
 
