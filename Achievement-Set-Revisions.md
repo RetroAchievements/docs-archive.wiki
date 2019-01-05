@@ -48,3 +48,8 @@ This prevents players from needing to unnecessarily re-earn achievements, restri
 - Make changes to game page information and images (But make backup of previous images in forum.)
 
 - Make changes to an achievment where you are the original author and no other developer has revised it
+
+
+## Making changes to game icons/trophies
+
+Due to the importance of game icons making changes to these these are handled though a community vote. See [Changing Game Icons](Changing-Game-Icons).
