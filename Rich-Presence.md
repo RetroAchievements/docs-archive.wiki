@@ -260,9 +260,9 @@ This means use the Lookup or Format `Score`, and give it the sum of:
 🚶=Lives. Other symbols that represent the game clearly are also suitable. 🐰=in a Bugs bunny Game, 🐵=in a Donkey Kong Country game, ✈=In a jet plane game,  
 💞=Continues  
 💯=Points  
-⏰=In Game Time/Game Clock 
-🔑=Keys
-💣=Bombs
+⏰=In Game Time/Game Clock  
+🔑=Keys  
+💣=Bombs  
 ❤️ or ❤=In a game with hearts (e.g. Zelda)   
 💰=Money  
 ⚖=Difficulty  
