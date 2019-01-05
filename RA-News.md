@@ -8,7 +8,7 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
 
 ### Done
 
-- ???
+- ??? Game Icon Gauntlet ??? [please add more info here]
 
 ### Work in Progress
 
