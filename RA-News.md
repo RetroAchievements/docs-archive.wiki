@@ -10,6 +10,8 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
 
 - ??? Game Icon Gauntlet ??? [please add more info here]
 
+- RAWeb: banned users are logged off. meleu.
+
 ### Work in Progress
 
 - RAQUASI88, a NEC PC-8000/8800 emulator with RetroAchievements support. Mainly by Euclide, with some support from Jamiras on the RAEmus front and meleu on the RAWeb side.
