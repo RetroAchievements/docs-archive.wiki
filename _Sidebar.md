@@ -21,6 +21,7 @@
 - [Why you shouldn't use the load state feature](Why-you-shouldn't-use-the-load-state-feature)
 - [A message for Achievement Hunters and Completionists about revisions](A-message-for-Achievement-Hunters-and-Completionists-about-revisions)
 - [Contributing with the docs](Contributing-with-the-docs)
+- [Updating Existing Game Icons](Updating-Existing-Game-Icons)
 - [RALibretro](RALibretro)
 - [About](About)
 
