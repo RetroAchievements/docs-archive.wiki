@@ -8,11 +8,17 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
 
 ### Done
 
-- ??? Game Icon Gauntlet ??? [please add more info here]
-
 - RAWeb: banned users are logged off. meleu.
 
+- A [2018 Retrospective](https://retroachievements.org/viewtopic.php?t=8060) was complied by meleu.
+
+- All 0.015 NES hashes have been identified and labeled in each game forum thread. By Caricatur
+
+- The [Achievement of the Week](https://retroachievements.org/viewtopic.php?t=8050) contest has been revamped by Flara and Ikki5. A trophy system based on the number of weeks you've completed AotW's and the top three players will be given permanent site awards!
+
 ### Work in Progress
+
+- The [Game Icon Gauntlet](Changing-Game-Icons) is an improved method for community determined game icons getting selected. Basically the standing icon and a challenger are pitted against one another via a popular vote. The winner takes all! (Previously it was a less organized king-of-the-hill system that was influenced by forum debate.)
 
 - RAQUASI88, a NEC PC-8000/8800 emulator with RetroAchievements support. Mainly by Euclide, with some support from Jamiras on the RAEmus front and meleu on the RAWeb side.
 
