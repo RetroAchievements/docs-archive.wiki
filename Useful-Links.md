@@ -3,14 +3,19 @@
 Great place to find game guides, finding almost all you could want to know about game content, find cheat codes, for development utility and also for making proper protections against the codes.
 
 
+## https://www.vgmaps.com/
+
+Thousands of maps/screenshots of your favourite video games.
+
+
 ## https://tcrf.net/
 
-is a site dedicated to unearthing and researching unused and cut content from video games. From debug menus, to unused music, graphics, enemies, or levels, many games have content never meant to be seen by anybody but the developers — or even meant for everybody, but cut due to time/budget constraints.
+It is a site dedicated to unearthing and researching unused and cut content from video games. From debug menus, to unused music, graphics, enemies, or levels, many games have content never meant to be seen by anybody but the developers — or even meant for everybody, but cut due to time/budget constraints.
 
 
 ## https://www.romhacking.net
 
-biggest repository of hacked roms. 
+The biggest repository of patches to hack ROMs. 
 
 
 ## http://datacrystal.romhacking.net/wiki/Hashes
@@ -31,6 +36,7 @@ An online ROM patcher utility.
 ## http://jsonviewer.stack.hu
 
 Excellent for viewing raw achievements
+
 
 ## http://gamehacking.org
 
