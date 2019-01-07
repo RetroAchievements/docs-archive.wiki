@@ -25,3 +25,5 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
 - RAQUASI88, a NEC PC-8000/8800 emulator with RetroAchievements support. Mainly by Euclide, with some support from Jamiras on the RAEmus front and meleu on the RAWeb side.
 
 - New, and more reasonable, hashing method for NES, SNES and Lynx ROMs. This needs to be coded on RAEmus, RALibretro and RetroArch. Jamiras, Euclide and meleu.
+
+- RA toolkit: Support for `AndNext` and `Prior` memory types (which will open a new world of possibilities in the achievement logic), by Jamiras. It's actually already done, but unable to go official yet because we need to first integrate rcheevos into RetroArch (solve rcheevos issues [#3](https://github.com/RetroAchievements/rcheevos/issues/3) and [#7](https://github.com/RetroAchievements/rcheevos/issues/7)).
