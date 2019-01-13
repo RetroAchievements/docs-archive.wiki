@@ -45,6 +45,8 @@
 
 - If you absolutely cannot reduce the results of a filter, you can try guessing some values or at least how the value is acting (`>` or `<`). For example, no health is usually `0`, Stage 1 is usually value `0`, Stage 2 is usually value `1` depending on the type of game. Another example, maybe each segment of health has 4 pie slices - Should you be searching when "4" goes to "3" when you lose a slice?
 
+- When trying to find the address for Demo `==` True, quite often the demo value will be `1`. If you edit it to `0` and you are given control this is the address you're looking for. If the guess and check doesn't work create a new search at the title screen and filter `==` many times until the demo. Once the demo starts create a `!=` filter and then a series of `==` filters while the demo is running. Then start the game; change your filter to `!=` followed by a series of `==` while you are in game. Usually one of the demo `==` True addresses will be left as a result and you can test them by going back to the demo and changing the address to the value used for playing the game, typically 0.
+
 ### Tips by Skill Level
 
 #### Level 1 - Easy
@@ -73,4 +75,18 @@ One will run if the gamer is running on an LE core, one wont.  You'll then perfo
 
 Confusing? Yes. This is why most beginners and intermediate developers should not worry.
 
+## Tricks
+
+### Address Watcher
+
+Here's an easy trick using a dummy achievement to watch an address for any changes, which is something you'll quite often want to know.
+
+![](https://user-images.githubusercontent.com/32706333/51081767-dbdb0880-16b4-11e9-9672-4b39721accd3.png)
+
+**Conditions Explained**  
+1: ``Value 1 == Value 0``; This is to prevent the achievement from ever being true, as the value 0 never equals 1.
+2: ``Value 1 == Value 1``; For this trick to work the achievement needs hits to reset. When 1 == 1 hits will be added to this condition.
+3: ``ResetIf Mem 0x10 != Delta 0x10``; This is the address you want to watch. Any time there is a change the achievement will reset.
+
+- Last of all make sure that ``Pause on Reset`` and ``Active`` are both checked. Now you will get a pop-up and emulation will pause each time this address changes.
 
