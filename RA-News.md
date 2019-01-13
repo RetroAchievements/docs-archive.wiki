@@ -10,20 +10,28 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
 
 - RAWeb: banned users are logged off. By meleu.
 
-- RAdocs: the script used to generate the doc pages now adds a changelog with the last 10 commits at the end of each page. By meleu.
+3. A [2018 Retrospective](https://retroachievements.org/viewtopic.php?t=8060) was compiled by meleu, with some input from Jamiras and kdecks.
 
-- A [2018 Retrospective](https://retroachievements.org/viewtopic.php?t=8060) was compiled by meleu, with some input from Jamiras and kdecks.
+3. The [Achievement of the Week](https://retroachievements.org/viewtopic.php?t=8050) contest has been revamped by Flara and ikki5. A trophy system based on the number of weeks you've completed AotW's and the top three players will be given permanent site awards!
 
-- All 0.015 NES hashes have been identified and labeled in each game forum topic by caricatur.
+5. The [Icon Gauntlet](Changing-Game-Icons) is an improved method for community determined game icons getting selected. Basically the standing icon and a challenger are pitted against one another via a popular vote. The winner takes all! (Previously it was a less organized king-of-the-hill system that was influenced by forum debate.)
 
-- The [Achievement of the Week](https://retroachievements.org/viewtopic.php?t=8050) contest has been revamped by Flara and ikki5. A trophy system based on the number of weeks you've completed AotW's and the top three players will be given permanent site awards!
+6. RAdocs: the script used to generate the doc pages now adds a changelog with the last 10 commits at the end of each page. By meleu.
+
+8. All 0.015 NES hashes have been identified and labeled in each game forum topic by caricatur.
+
+10. A [2018 Achievement Year in Review](https://retroachievements.org/viewtopic.php?t=8099&c=40407) was complied by kdecks showing all the sets created in 2018, and some other site stats too.
+
+12. A Jr. Devs Discord channel was created to foster better communication between Code Reviewers and Jr. Devs.
 
 ### Work in Progress
-
-- The [Game Icon Gauntlet](Changing-Game-Icons) is an improved method for community determined game icons getting selected. Basically the standing icon and a challenger are pitted against one another via a popular vote. The winner takes all! (Previously it was a less organized king-of-the-hill system that was influenced by forum debate.)
 
 - RAQUASI88, a NEC PC-8000/8800 emulator with RetroAchievements support. Mainly by Euclide, with some support from Jamiras on the RAEmus front and meleu on the RAWeb side.
 
 - New, and more reasonable, hashing method for NES, SNES and Lynx ROMs. This needs to be coded on RAEmus, RALibretro and RetroArch. Jamiras, Euclide and meleu.
 
-- RA toolkit: Support for `AndNext` and `Prior` memory types (which will open a new world of possibilities in the achievement logic), by Jamiras. It's actually already done, but unable to go official yet because we need to first integrate rcheevos into RetroArch (solve rcheevos issues [#3](https://github.com/RetroAchievements/rcheevos/issues/3) and [#7](https://github.com/RetroAchievements/rcheevos/issues/7)).
+7. The Discord channel structure was streamlined, merging removing and renaming many channels. It feels great! kdecks
+
+8. RA toolkit: Support for `AndNext` and `Prior` memory types (which will open a new world of possibilities in the achievement logic), by Jamiras. It's actually already done, but unable to go official yet because we need to first integrate rcheevos into RetroArch (solve rcheevos issues [#3](https://github.com/RetroAchievements/rcheevos/issues/3) and [#7](https://github.com/RetroAchievements/rcheevos/issues/7)).
+
+10. The Devs have agreed that we want to remove the set cap and rescore all sets. Details are not yet settled.
