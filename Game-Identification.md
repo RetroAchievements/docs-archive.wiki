@@ -56,9 +56,7 @@ The entire file is hashed.
 The entire file is hashed.
 
 ### Atari Lynx ###
-The 512 bytes starting at address 0x40 are hashed. If the file is less than 576 bytes, it's not supported.
-
-_TODO_: This seems arbitrary and leaves much of the ROM unprotected from modification.
+If the ROM starts with `LYNX\0`, the first 64 bytes are ignored and the remaining file contents are hashed. If the ROM does not start with `LYNX\0`, the entire file is hashed.
 
 ### NeoGeo Pocket ###
 The entire file is hashed.
