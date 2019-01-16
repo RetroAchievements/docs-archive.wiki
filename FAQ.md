@@ -184,3 +184,10 @@ Right Here:
 
 On Site, front page, while not logged in:
 ![reset password](https://i.imgur.com/3AxGYWe.png)
+
+
+## Will I have any privilege if I become a patron?
+
+On the website you'll have a badge to mean "I helped fund RA!". On the discord server you'll have access to a dedicated channel. Although **we are all immensely grateful for the contributions of the patrons**, there is no other bonus besides those ones.
+
+Thanks to the [patreon contributions](https://www.patreon.com/bePatron?u=5403777) the RetroAchievements project can pay for a decent server to run the website, run the discord bot and also have periodic backups (to recover data in the event of a disaster), and all this with an ad-free experience. The whole community owe a big thank you to the patrons.
