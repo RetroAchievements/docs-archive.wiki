@@ -6,7 +6,10 @@
 
 - **Protect your cheevos**: If you wanna create an achievement for getting a specific and unique item in the game, add some conditions to make sure the player got the item where it is supposed to be obtained, [like in this template here](Achievement-Templates#collect-an-item-in-a-specific-level). Otherwise the achievement may trigger by loading a save game that may have been found online.
 
-- **Resetting Happens**: Some emulators send some addresses in RAM a specific value when reset/reloaded. It's only for the first frame, but it can cause achievements to pop up, so you need to prepare for it. It's usually all one value like FF. You can see the value if you use Frame Advance / Next Frame while resetting the game. This is largely irrelevant after the release of version 0.73 of the toolkit (2018-09-01) as we no longer process achievements for the first 100 frames. Leaving this note here as it may be useful for diagnosing tickets created before 0.73.
+- **Resetting Happens**: Some emulators send some addresses in RAM a specific value when reset/reloaded. It's only for the first frame, but it can cause achievements to pop up, so you need to prepare for it. It's usually all one value like FF. You can see the value if you use Frame Advance / Next Frame while resetting the game. 
+  - Version 0.73 of the toolkit (2018-09-01) disabled achievement processing for the first 100 frames after loading a game and after resetting the system. This prevented triggering caused by uninitialized memory, but introduced a problem where some title screen HitCounts weren't seen because the player got passed the title screen in less than 100 frames.
+  - Version 0.75 of the toolkit (2019-XX-XX) changed the logic again. Achievements that are true when a game is loaded or reset are ignored until they are false for at least one frame. If resetting the system causes an achievement to become true, it cannot trigger until it is no longer considered true.
+  - Make sure you understand the implications of these changes if you are working on a ticket related to resetting the system, and compare the ticket timestamp to the toolkit releases to determine which behavior the player would have been subject to.
 
 - **Limitations**:  There's a 100 achievement cap, 400 point cap, and a character cap for single achievements (try not to put 50+ conditions in one achievement).
 
