@@ -11,18 +11,19 @@
   - [Portuguese version](FAQ-pt_BR)
   - [Spanish version](FAQ-es)
 - [Global Leaderboard and Achievement Hunting Rules](Global-Leaderboard-and-Achievement-Hunting-Rules)
-- [Downloads](Downloads)
-- [Free Games](Free-Games)
-- [Useful Links](Useful-Links)
 - My game is not loading achievements
   - [English version](My-game-is-not-loading-achievements)
   - [Spanish version](My-game-is-not-loading-achievements-es)
 - [How to contribute if you are not a developer](How-to-contribute-if-you-are-not-a-developer)
 - [Why you shouldn't use the load state feature](Why-you-shouldn't-use-the-load-state-feature)
 - [A message for Achievement Hunters and Completionists about revisions](A-message-for-Achievement-Hunters-and-Completionists-about-revisions)
+- [RABot, the RA Discord Robot](RABot,-the-RA-Discord-Robot)
 - [Contributing with the docs](Contributing-with-the-docs)
 - [Updating Existing Game Icons](Updating-Existing-Game-Icons)
 - [RALibretro](RALibretro)
+- [Downloads](Downloads)
+- [Free Games](Free-Games)
+- [Useful Links](Useful-Links)
 - [About](About)
 
 ## Developers
