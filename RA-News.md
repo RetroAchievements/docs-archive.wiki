@@ -12,17 +12,21 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
 
 - A [2018 Retrospective](https://retroachievements.org/viewtopic.php?t=8060) was compiled by meleu, with some input from Jamiras and kdecks.
 
+- A [2018 Achievement Year in Review](https://retroachievements.org/viewtopic.php?t=8099&c=40407) was complied by kdecks showing all the sets created in 2018, and some other site stats too.
+
 - The [Achievement of the Week](https://retroachievements.org/viewtopic.php?t=8050) contest has been revamped by Flara and ikki5. A trophy system based on the number of weeks you've completed AotW's and the top three players will be given permanent site awards!
 
 - The [Icon Gauntlet](Changing-Game-Icons) is an improved method for community determined game icons getting selected. Basically the standing icon and a challenger are pitted against one another via a popular vote. The winner takes all! (Previously it was a less organized king-of-the-hill system that was influenced by forum debate.)
 
 - RAdocs: the script used to generate the doc pages now adds a changelog with the last 10 commits at the end of each page. By meleu.
 
-- All 0.015 NES hashes have been identified and labeled in each game forum topic by caricatur.
-
-- A [2018 Achievement Year in Review](https://retroachievements.org/viewtopic.php?t=8099&c=40407) was complied by kdecks showing all the sets created in 2018, and some other site stats too.
+- Many hashes have been updated, identified and labeled in each game forum topic by caricatur.
 
 - A Jr. Devs Discord channel was created to foster better communication between Code Reviewers and Jr. Devs.
+
+- RABot: new command, `!calculator`, by meleu (request from SporyTike).
+
+- RAWeb: fixed an `[url=][/url]` bug, by meleu.
 
 ### Work in Progress
 
