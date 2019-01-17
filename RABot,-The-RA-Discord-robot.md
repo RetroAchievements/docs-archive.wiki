@@ -176,11 +176,26 @@ Google for a game at howlongtobeat.com and show the link.
 
 ## Miscellaneous
 
-### `!youtube`
+### `!define`
 
-Search for a video on youtube and post the first one found.
+Defines a word.
 
-![youtube](https://user-images.githubusercontent.com/8508804/51226564-194ec880-1937-11e9-8435-c48c3c5552a7.png)
+![define](https://user-images.githubusercontent.com/8508804/51226574-1b188c00-1937-11e9-97fc-1d926d7777d0.png)
+
+
+### `!translate`
+
+Translates text to a specific language. **Powered by <https://translate.yandex.com/>**
+
+![translate](https://user-images.githubusercontent.com/8508804/51320293-81400480-1a46-11e9-9075-738ac91bd7e1.png)
+
+![translate1](https://user-images.githubusercontent.com/8508804/51320291-81400480-1a46-11e9-9b9c-980262a8d276.png)
+
+### `!urban`
+
+Defines a word, but with Urban Dictionary.
+
+![urban](https://user-images.githubusercontent.com/8508804/51226567-19e75f00-1937-11e9-96b6-373ac32da597.png)
 
 
 ### `!wikipedia`
@@ -190,18 +205,11 @@ Searches Wikipedia for your query.
 ![wikipedia](https://user-images.githubusercontent.com/8508804/51226566-19e75f00-1937-11e9-8cd7-ca05ad9c045a.png)
 
 
-### `!define`
+### `!youtube`
 
-Defines a word.
+Search for a video on youtube and post the first one found.
 
-![define](https://user-images.githubusercontent.com/8508804/51226574-1b188c00-1937-11e9-97fc-1d926d7777d0.png)
-
-
-### `!urban`
-
-Defines a word, but with Urban Dictionary.
-
-![urban](https://user-images.githubusercontent.com/8508804/51226567-19e75f00-1937-11e9-96b6-373ac32da597.png)
+![youtube](https://user-images.githubusercontent.com/8508804/51226564-194ec880-1937-11e9-8435-c48c3c5552a7.png)
 
 
 ### `!bulbapedia`
