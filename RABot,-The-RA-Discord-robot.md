@@ -160,6 +160,13 @@ Search for a longplay video on youtube and post the link.
 ![longplay](https://user-images.githubusercontent.com/8508804/51226571-1a7ff580-1937-11e9-8f54-50a7a9a7c645.png)
 
 
+### `!vgmaps`
+
+Searches vgmaps.com for a video game's map.
+
+![vgmaps](https://user-images.githubusercontent.com/8508804/51319802-35409000-1a45-11e9-8bfc-736b9247fde6.png)
+
+
 ### `!howlongtobeat`
 
 Google for a game at howlongtobeat.com and show the link.
