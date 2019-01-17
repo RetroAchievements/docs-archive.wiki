@@ -78,7 +78,7 @@ Creates a timed poll. In this kind of poll only the first reaction is considered
 ![tpoll](https://user-images.githubusercontent.com/8508804/51226583-1ce24f80-1937-11e9-875d-7508227f4ab2.png)
 
 
-## Converting number notation
+## Dealing with numbers
 
 ### `!hex`
 
@@ -92,6 +92,14 @@ Converts a non-negative integer from decimal (or binary) to hexadecimal (or vice
 Converts a non-negative integer from decimal (or hexadecimal) to binary (or vice-versa).
 
 ![bin](https://user-images.githubusercontent.com/8508804/51226582-1ce24f80-1937-11e9-9ad1-92f73dbeb2f0.png)
+
+
+### `!calculator`
+
+Evaluates the given math expression and responds with the result.
+
+![calculator](https://user-images.githubusercontent.com/8508804/51320685-ca448880-1a47-11e9-85da-174bd8e2ae99.png)
+
 
 
 ## Getting RetroAchievements.org info/links
