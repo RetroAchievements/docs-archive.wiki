@@ -11,8 +11,6 @@
     - Version 0.75 of the toolkit (2019-XX-XX) changed the logic again. Achievements that are true when a game is loaded or reset are ignored until they are false for at least one frame. If resetting the system causes an achievement to become true, it cannot trigger until it is no longer considered true.
     - Make sure you understand the implications of these changes if you are working on a ticket related to resetting the system, and compare the ticket timestamp to the toolkit releases to determine which behavior the player would have been subject to.
 
-- **Limitations**:  There's a 100 achievement cap, 400 point cap, and a character cap for single achievements (try not to put 50+ conditions in one achievement).
-
 - **Alt groups** (left side of editor) are used for "or" conditions. The core group is always there and must always be true with at least one alt group being completely true to get the achievement. The entire group is your "or" condition. More info on the [Achievement Logic Features page](Achievement-Logic-Features).
 
 - **Avoid Achievement spam**. If a game has 100 levels, do not make an achievement for each level. Do every 25 or so.  It is generally looked down upon by RA's development team to code these "Filler" type Achievements.  If you intend to create a few progressive unlocks in this manner - the words: ("Easy", "Medium", "Hard") will help to put you in context.  Consider the time segment a casual player would unlock these progressive Achievements in.  If generally you could unlock all in a progressive set of Achievements of this nature in under half an hour as a casual player, that's filler design, and not recommended.
