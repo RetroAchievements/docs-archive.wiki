@@ -96,6 +96,8 @@ Converts a non-negative integer from decimal (or hexadecimal) to binary (or vice
 
 ### `!calculator`
 
+**Alias**: `!calc`
+
 Evaluates the given math expression and responds with the result.
 
 ![calculator](https://user-images.githubusercontent.com/8508804/51320685-ca448880-1a47-11e9-85da-174bd8e2ae99.png)
@@ -105,6 +107,8 @@ Evaluates the given math expression and responds with the result.
 ## Getting RetroAchievements.org info/links
 
 ### `!ragame`
+
+**Alias**: `!game`
 
 Google for a game at RetroAchievements.org and show the link.
 
@@ -120,6 +124,8 @@ Return the URL for the open tickets page of the given game name.
 
 ### `!whatgame`
 
+**Alias**: `!wg`
+
 Responds with a random game that has achievements.
 
 ![whatgame](https://user-images.githubusercontent.com/8508804/51226560-18b63200-1937-11e9-992e-a5290c986a1c.png)
@@ -134,7 +140,7 @@ Responds with a random achievement.
 
 ## Random facts
 
-### `!funfacts`
+### `!funfact`
 
 Responds with a retrogaming fun fact.
 
@@ -144,6 +150,8 @@ Responds with a retrogaming fun fact.
 
 
 ### `!memefact`
+
+**Alias**: `!meme`
 
 Responds with a RetroAchievements meme fact.
 
@@ -156,12 +164,16 @@ Responds with a RetroAchievements meme fact.
 
 ### `!gamefaqs`
 
+**Aliases**: `!gamefaq`, `!gfaq`
+
 Google for a game at GameFAQs and show the link.
 
 ![gamefaqs](https://user-images.githubusercontent.com/8508804/51226573-1b188c00-1937-11e9-998e-b39cb9b60bd4.png)
 
 
 ### `!longplay`
+
+**Aliases**: `!lplay`, `!lp`
 
 Search for a longplay video on youtube and post the link.
 
@@ -170,12 +182,16 @@ Search for a longplay video on youtube and post the link.
 
 ### `!vgmaps`
 
+**Alias**: `!vgmap`
+
 Searches vgmaps.com for a video game's map.
 
 ![vgmaps](https://user-images.githubusercontent.com/8508804/51319802-35409000-1a45-11e9-8bfc-736b9247fde6.png)
 
 
 ### `!howlongtobeat`
+
+**Alias**: `!hltb`
 
 Google for a game at howlongtobeat.com and show the link.
 
@@ -186,12 +202,16 @@ Google for a game at howlongtobeat.com and show the link.
 
 ### `!define`
 
+**Aliases**: `!dictionary`, `!dict`
+
 Defines a word.
 
 ![define](https://user-images.githubusercontent.com/8508804/51226574-1b188c00-1937-11e9-97fc-1d926d7777d0.png)
 
 
 ### `!translate`
+
+**Alias**: `!tr`
 
 Translates text to a specific language. **Powered by <https://translate.yandex.com/>**
 
@@ -208,12 +228,16 @@ Defines a word, but with Urban Dictionary.
 
 ### `!wikipedia`
 
+**Alias**: `!wp`
+
 Searches Wikipedia for your query.
 
 ![wikipedia](https://user-images.githubusercontent.com/8508804/51226566-19e75f00-1937-11e9-8cd7-ca05ad9c045a.png)
 
 
 ### `!youtube`
+
+**Alias**: `!yt`
 
 Search for a video on youtube and post the first one found.
 
@@ -251,5 +275,7 @@ Searches AniList for your query, getting anime results.
 ## Bot games
 
 ### `!akinator`
+
+**Alias**: `!aki`
 
 You think about a real or fictional character, the bot will try to guess who it is.
