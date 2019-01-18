@@ -83,6 +83,15 @@ Unfortunately sometimes the welcome email has been known to go missing. If this 
 Not here. It is illegal to host or distribute copyrighted ROMs. However we have a page about [Free Games](Free-Games) where you can find some really cool homebrews.
 
 
+## RetroArch/RALibretro doesn't launch my arcade game. What should I do?
+
+**First things first**: be sure you're using the correct RetroArch core. Check here which core you should use to get the RetroAchievements feature for arcade games: https://docs.libretro.com/guides/retroachievements/#arcade
+
+**Second thing**: Arcade ROMs are more complicated than console ROMs. There are a few concepts and terminology you need to understand and then it will start to make sense. Here is a good text on this matter: [Demystifying MAME ROMs](https://web.archive.org/web/20161116054839/http://choccyhobnob.com/articles/demystifying-mame-roms/).
+
+**Pro tip**: use your favorite websearch engine and look for a "reference set" (using ROMs randomly obtained from different sources is a "trial and error" method and will most likely lead you to a lot of frustration).
+
+
 ## Why is my game not loading up achievement?
 
 Either:
