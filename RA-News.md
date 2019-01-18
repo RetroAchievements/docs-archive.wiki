@@ -8,7 +8,27 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
 
 ### Done
 
-- RAWeb: banned users are logged off. By meleu.
+- RAWeb:
+    - banned users are logged off. By meleu.
+    - fixed a `[url=][/url]` bug, by meleu.
+
+- RAdocs:
+    - the script used to generate the doc pages now adds a changelog with the last 10 commits at the end of each page. By meleu.
+    - added a page showing some RABot's commands, by meleu. https://docs.retroachievements.org/RABot,-The-RA-Discord-robot/
+    - added a page detailing the hashing methods for each emulated system, by Jamiras. https://docs.retroachievements.org/Game-Identification/
+
+- RABot:
+    - new command, `!calculator`, by meleu (request by SporyTike).
+
+- RAIntegration:
+    - confirmation dialog to delete note. Jamiras
+    - retry achievement unlock on network error. Jamiras.
+    - require latest emulator version for hardcore mode. Jamiras
+    - and many other cool improvements. Jamiras and SyrianBallaS
+
+- Emulators
+    - New, and more reasonable, hashing method for NES, SNES and Lynx ROMs. This needs to be coded on RAEmus, RALibretro and RetroArch. Jamiras, Euclide and meleu.
+    - RANes: added a cheat prevention related to TAS videos. Jamiras
 
 - A [2018 Retrospective](https://retroachievements.org/viewtopic.php?t=8060) was compiled by meleu, with some input from Jamiras and kdecks.
 
@@ -18,21 +38,14 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
 
 - The [Icon Gauntlet](Changing-Game-Icons) is an improved method for community determined game icons getting selected. Basically the standing icon and a challenger are pitted against one another via a popular vote. The winner takes all! (Previously it was a less organized king-of-the-hill system that was influenced by forum debate.)
 
-- RAdocs: the script used to generate the doc pages now adds a changelog with the last 10 commits at the end of each page. By meleu.
-
 - Many hashes have been updated, identified and labeled in each game forum topic by caricatur.
 
 - A Jr. Devs Discord channel was created to foster better communication between Code Reviewers and Jr. Devs.
 
-- RABot: new command, `!calculator`, by meleu (request from SporyTike).
-
-- RAWeb: fixed an `[url=][/url]` bug, by meleu.
 
 ### Work in Progress
 
 - RAQUASI88, a NEC PC-8000/8800 emulator with RetroAchievements support. Mainly by Euclide, with some support from Jamiras on the RAEmus front and meleu on the RAWeb side.
-
-- New, and more reasonable, hashing method for NES, SNES and Lynx ROMs. This needs to be coded on RAEmus, RALibretro and RetroArch. Jamiras, Euclide and meleu.
 
 - The Discord channel structure was streamlined, merging removing and renaming many channels. It feels great! kdecks
 
