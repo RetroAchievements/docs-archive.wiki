@@ -18,7 +18,8 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
     - added a page detailing the hashing methods for each emulated system, by Jamiras. https://docs.retroachievements.org/Game-Identification/
 
 - RABot:
-    - new command, `!calculator`, by meleu (request by SporyTike).
+    - added `!event-news` command, so users can add/remove the `@event-news` role to/from them. By meleu.
+    - new command: `!calculator`, by meleu (request by SporyTike).
 
 - RAIntegration:
     - confirmation dialog to delete note. Jamiras
