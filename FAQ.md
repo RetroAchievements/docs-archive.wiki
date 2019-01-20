@@ -50,7 +50,7 @@ Currently you can earn achievements via RetroArch on the following platforms:
 **You can get RetroArch on the following links:**
 
 - [stable](https://buildbot.libretro.com/stable/)
-- [nightly](httsp://buildbot.libretro.com/nightly/)
+- [nightly](https://buildbot.libretro.com/nightly/)
 
 Once you installed and did the initial configuration, follow this guide to setup Achievements: [https://docs.libretro.com/guides/retroachievements/](https://docs.libretro.com/guides/retroachievements/)
 
@@ -111,17 +111,27 @@ If you want to play with the hardcore mode disabled (also known as "softcore"), 
 
 ## This achievement wasn't awarded! (or was awarded at a wrong time)
 
-There's a feature built-in to the **official emulators only** (not on RetroArch) that allows you to report broken achievements that occur at the wrong time, or not at all. Go to the RetroAchievements -> Report Broken Achievements.
+There's a feature built-in to the **official emulators only** that allows you to report broken achievements that occur at the wrong time, or not at all. Go to the RetroAchievements -> Report Broken Achievements (RetroArch users should submit via website).
 
 See this example:
 
 ![how to report](https://media.giphy.com/media/5R2Pn8983YVpcmGWgk/giphy.gif).
 
-There's also a way to report broken cheevos directly via website. On every achievement's page you see a link saying `Report an issue for this achievement`, like in the image below:
+There's also a way to report broken cheevos directly via website (useful for RetroArch users). On every achievement's page you see a link saying `Report an issue for this achievement`, like in the image below:
 
 ![open-ticket-on-site](https://cdn.discordapp.com/attachments/484977989470126081/533009389490012171/unknown.png)
 
-Add details of the state of your game, when it was awarded/wasn't awarded, what game mode, where you were when it happened/didn't happen, if you had reset the game recently, anything else you think may be relevant to the achievement. This is necessary for our system so the devs know where there is a problem.
+Add details like:
+
+- when it was/wasn't awarded,
+- what game mode (hardcore/softcore),
+- What difficulty level or other settings you've selected  
+- How long you were playing  
+- When you most recently died or continued  
+- If you had reset the game recently,
+- What you think the problem might be or any details you think could be helpful  
+
+This is necessary so the achievement developers know where the problem is.
 
 
 ### Am I the only one with an issue?
@@ -134,40 +144,30 @@ If the game has tickets, click on the 'open tickets' link. There will be a list 
 
 
 ### I completed an achievement but it didn't wasn't awarded to me, what can I do?
+
 You can request that the achievement is awarded to you manually.
+
 #### In short how to request a manual unlock
+
 Post in the Discord [#help-me](https://discord.gg/FswPDnu) channel a request that looks similar to this:  
-``@manual-unlock http://retroachievements.org/ticketmanager.php?i=9577. Proof: https://youtu.be/uqD-GTkZbLo ``  
+``@manual-unlock http://retroachievements.org/ticketmanager.php?i=9577. hardcore Proof: https://youtu.be/uqD-GTkZbLo``  
 OR  
-``@manual-unlock http://retroachievements.org/ticketmanager.php?i=16705. Proof: https://i.imgur.com/83bJE43.png``
+``@manual-unlock http://retroachievements.org/ticketmanager.php?i=16705. softcore Proof: https://i.imgur.com/83bJE43.png``
+
 
 #### In detail how to request a manual unlock
-**1a.** Create a ticket for the problem achievement inside the RA-emulator:  
-![ticket-from-emulator](https://media.giphy.com/media/5R2Pn8983YVpcmGWgk/giphy.gif)  
-OR  
-**1b.** If you're playing on Retroarch create the ticket from the achievement page: 
-![ticket-from-website](https://cdn.discordapp.com/attachments/484977989470126081/533009389490012171/unknown.png)
 
-In the ticket describe any details that might help: (These details help the problem to get permanently fixed)  
-- What you expected to happen but didn't, and when  
-- What difficulty level or other settings you've selected  
-- How long you were playing  
-- When you most recently died or continued  
-- What you think the problem might be or any details you think could be helpful  
-- Include a link to an image of proof of the problem or completion if possible  
+1. Open a ticket describing with details the problem you had with the achievement. **[`Check the previous question/answer to learn how to submit a ticket.`](#this-achievement-wasnt-awarded-or-was-awarded-at-a-wrong-time)**
+    1. If the achievement wasn't registered on the site due to a network problem, you don't need to open a ticket.
+2. <a name="qualified-proof"></a>Get a proof/evidence that you completed the cheevo. **Acceptable proofs**:
+    1. Screenshots that show that one is playing in hardcore and have completed the achievement.
+    2. **Video of such (even better)** ([perfect example of ideal proof provided by gr1nya](https://youtu.be/uqD-GTkZbLo)).
+    3. Examples of achievements you've earned that prove you've earned this achievment. Example: You got the achievment for 10k points but the one for 5k points wasn't awarded to you.
+3. If you're on our discord server, send a message on the [`#help-me` channel](https://discord.gg/FswPDnu) tagging the **@manual-unlock** role; if you're not on discord, send a message to the [RAdmin user](https://retroachievements.org/user/RAdmin). Your message must have:
+    1. The link to the ticket url. You can find the ticket here: http://retroachievements.org/ticketmanager.php
+    2. What mode you were playing (hardcore/softcore)
+    3. Link to your [qualified proof](#qualified-proof) of completion. Include proof that the achievment was earned in Hardcore, if you were playing in hardcore.
 
-**2a.** In the Discord [#help-me](https://discord.gg/FswPDnu) channel type **@manual-unlock**  
-AND  
-**2b.** Link to the ticket url. You can find the ticket here: http://retroachievements.org/ticketmanager.php  
-AND  
-**2c.** Link to your [qualified proof](qualified-proof) of completion. Include proof that the achievment was earned in Hardcore, if you were playing in hardcore.
-
-#### Qualified proof of completion
-- Screenshot(s) that show that you are playing in hardcore and have completed the achievment in hardcore.  
-OR  
-- Video of such (even better).  
-OR
-- Examples of achievements you've earned that prove you've earned this achievment. Example: You got the achievment for 10k points but the one for 5k points wasn't awarded to you.  
 
 ## I want to make achievements!
 
@@ -211,7 +211,7 @@ Resetting unearned achievements
 Right Here:
 [https://retroachievements.org/resetPassword.php](https://retroachievements.org/resetPassword.php)
 
-On Site, front page, while not logged in:  
+On Site, front page, while not logged in:
 ![reset password](https://i.imgur.com/3AxGYWe.png)
 
 
