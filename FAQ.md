@@ -212,6 +212,7 @@ Right Here:
 [https://retroachievements.org/resetPassword.php](https://retroachievements.org/resetPassword.php)
 
 On Site, front page, while not logged in:
+
 ![reset password](https://i.imgur.com/3AxGYWe.png)
 
 
