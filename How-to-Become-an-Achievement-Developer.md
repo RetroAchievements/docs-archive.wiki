@@ -1,4 +1,4 @@
-This document describes all the steps that any aspiring achievement developer must follow before getting Developer status. These requirement are also a checklist for code reviewers (developers who inspect the code of new developers).
+This document describes all the steps that any aspiring achievement developer must follow before getting Developer status. These requirement are also a checklist for Code Reviewers (developers who inspect the code of new developers).
 
 **Anyone can become a RetroAchievements developer if they put in the effort.**
 
@@ -12,8 +12,8 @@ Every developer must know at least the basic concepts and techniques shown in th
 1. [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
 2. [Achievement Logic Features](Achievement-Logic-Features)
 
-Any aspiring dev must understand how to use these techniques:
-(You do not need mastery of all these concepts to have a set published, but you do need them to be allowed to publish work without assistance from a code reviewer.)
+Any aspiring dev must demonstrate understanding of the following concepts:
+(You do not need mastery of all these concepts to have a set published, but you do need them to be allowed to publish work without assistance from a Code Reviewer.)
 
 - Basic RAM digging (be familiar with the [Memory Inspector](Memory-Inspector-Overview))
 - [Delta values](Achievement-Logic-Features#delta-values)
@@ -28,7 +28,7 @@ Any aspiring dev must understand how to use these techniques:
 - Added appropriate [protections](#avoiding-bugs)
 - Made a [stable achievement set](#avoiding-bugs)
 
-### Advanced Techniques
+### Advanced Concepts
 Here are some Advanced techniques not required to become a Developer, but if used will increase the chance of promotion.
 - Hit count as [timer](Achievement-Design#speedrun-challenges)
 - [ResetIf Checkpoints](Achievement-Templates#finish-level-n-without-dying-or-getting-hit-using-a-weapon-etc)
@@ -79,27 +79,24 @@ Post your plans on the official game's forum topic, so the community can leave s
 
 ## Post your achievements to Unofficial for reviewing
 
-After creating some achievements, promote them to Unofficial and then contact a @mod or @code-reviewer on our Discord server (if you don't use Discord, send a message to RAdmin) and ask them to find someone to review your work.
+After creating some achievements, promote them to Unofficial and then contact a @mod or @code-reviewer on our Discord server (if you don't use Discord, send a message to [RAdmin](http://retroachievements.org/user/RAdmin)) and ask them to find someone to review your work.
 
 Again, **it's extremely important that you are open to receive constructive criticism and helpful advice from the community at any time**.
 
 
 ## Am I ready to get the Developer status?
 
-Once the community reviewed your achievement's code and concepts, the admins will use their judgement to approve or deny developer status and tell you what you'll need to do if you're not ready.
-
-A common question is "how many sets do I need to create in order to get Developer status?". This is a misplaced question as the answer is not about the number.
+Once the Code Reviewers have inspected your achievement's code and concepts, they and the admin will use the checklist posted above to determine if you're ready. If you're not fully qualified to be a developer but but your set is complete and stable the set will get published. You can then ask which concepts you still need to demonstrate proficiency in to be given developer status.
 
 The merit of a jr-dev receiving developer status depends on:
-- the quality and complexity of their set;
-- the time and thought they put into planning and working on the set;
+- their ability to publish work that meets the standards of the [Developer's Code of Conduct](Developers-Code-of-Conduct);
+- demonstration of [required knowledge](#required-knowledge) and [advanced concepts](#advanced-techniques);
+- the quality and complexity of their work;
+- the time and thought they put into planning and working on achievements;
 - showing the will use the Developer status with care and responsibility;
 - the extent to which the points above reflect their capabilities as a developer.
-
-Sometimes one set is enough for a jr-dev show they are ready, in other cases it shows they need more practice.
 
 
 ## Developer's Code of Conduct
 
 Once you get your Developer status, you **MUST** adhere to the [Developer's Code of Conduct](Developers-Code-of-Conduct). That is extremely important to create a fair environment between the Achievement Developers.
-
