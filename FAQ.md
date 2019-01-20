@@ -201,7 +201,7 @@ We live by an honor code most of all. If you find an evidence of a cheater, send
 
 ## What if I got an achievement I didn't earn?
 
-Same with not getting it when you should in most cases you'll want to create a ticket report (see above), leaving an explanation of what went wrong. You'll also want to remove these achievements from your account so you can get the satisfaction of truly earning them.
+Same with not getting it when you should in most cases you'll want to [create a ticket report](#this-achievement-wasnt-awarded-or-was-awarded-at-a-wrong-time), leaving an explanation of what went wrong. You'll also want to remove these achievements from your account so you can get the satisfaction of truly earning them.
 
 ![Reset Achievement](https://i.imgur.com/zI3VD8w.gif)  
 Resetting unearned achievements
