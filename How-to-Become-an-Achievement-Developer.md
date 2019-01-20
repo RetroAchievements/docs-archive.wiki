@@ -1,24 +1,49 @@
-This document describes all the steps that any aspiring achievement developer must follow before getting Developer status. This also works as a checklist for admins to check before giving Developer status to a member.
+This document describes all the steps that any aspiring achievement developer must follow before getting Developer status. These requirement are also a checklist for code reviewers (developers who inspect the code of new developers).
 
 **Anyone can become a RetroAchievements developer if they put in the effort.**
 
 **Optional but *strongly* recommended**: join our Discord server and ask a mod to give you the `jr-dev` role. Use #help-me and #devs channels any time you have questions.
 
 
-## Basic Knowledge
+## Required Knowledge
 
 Every developer must know at least the basic concepts and techniques shown in these two docs:
 
 1. [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
 2. [Achievement Logic Features](Achievement-Logic-Features)
 
-Which means that any aspiring dev must understand how to use these techniques:
+Any aspiring dev must understand how to use these techniques:
+(You do not need mastery of all these concepts to have a set published, but you do need them to be allowed to publish work without assistance from a code reviewer.)
 
 - Basic RAM digging (be familiar with the [Memory Inspector](Memory-Inspector-Overview))
 - [Delta values](Achievement-Logic-Features#delta-values)
 - [Hit counts](Achievement-Logic-Features#hit-counts)
 - [Pause If](Achievement-Logic-Features#pauseif)
 - [Reset If](Achievement-Logic-Features#resetif)
+- [Alt Groups](Achievement-Logic-Features#alt-groups)
+- Memory sizes: [8-bit, 16-bit,](Memory-Inspector-Overview#81632-bit-modes) [single bit](Memory-Inspector-Overview#sizes-smaller-than-8-bit)
+- Achievement logic comparisons besides ``=``, such as ``>``, ``<``, ``!=``
+- [Adding badges to an achievment](How-to-contribute-if-you-are-not-a-developer#make-badges-for-achievements)
+- [Creating accurate descriptions of achievement](Developers-Code-of-Conduct#basic-achievement-design-guidelines)
+- Added appropriate [protections](#avoiding-bugs)
+- Made a [stable achievement set](#avoiding-bugs)
+
+### Advanced Techniques
+Here are some Advanced techniques not required to become a Developer, but if used will increase the chance of promotion.
+- Hit count as [timer](Achievement-Design#speedrun-challenges)
+- [ResetIf Checkpoints](Achievement-Templates#finish-level-n-without-dying-or-getting-hit-using-a-weapon-etc)
+- [ResetIf with Hitcount](Achievement-Logic-Features#hit-counts)
+- [PauseIf with Hitcount](Achievement-Logic-Features#pauseif)
+- [AddSource](Achievement-Logic-Features#add-source) and [SubSource](Achievement-Logic-Features#add-source) Flags
+- [Add Hits](Achievement-Logic-Features#add-hits) Flag
+- [Mem > Del Counter](Using-Delta-Values-and-ResetIf)
+- [Delta Hit Counter, pause technique](Achievement-Templates/#check-for-a-specific-value-changing-to-another-specific-value-ten-times)
+- Memory size: [Lower4, Upper4,](Memory-Inspector-Overview#sizes-smaller-than-8-bit) [32-bit](Memory-Inspector-Overview#81632-bit-modes)
+- Dynamic [Rich Presence](Rich-Presence)
+- [Leaderboards](Leaderboards)
+- [Pausable Resets](Achievement-Templates#conditional-resets)
+- Conditional Pause (in alt)
+- [SubSource increment counter](Achievement-Logic-Features#sub-source)
 
 The [Real Examples](Real-Examples) and [Achievement Templates](Achievement-Templates) pages are useful resources to see how those techniques work.
 
@@ -34,7 +59,7 @@ In order to become familiar to those techniques you must practice. **You can use
 
 ## Finding a Game to Work on
 
-Follow the [guidelines on the Developer's Code of Conduct](Developers-Code-of-Conduct#working-on-empty-sets) to find a game to work on achievements for it.
+Follow the [guidelines on the Developer's Code of Conduct](Developers-Code-of-Conduct#working-on-empty-sets) to find a game to work on achievements for it. The basics are that you must declare you plans to work on the game on in the forum, and then as you work on the game, add your plans for the game in the forum.
 
 **Tip**: for your first achievement set it's recommended to choose a game that doesn't yet have achievements **and** is not very popular.
 
@@ -45,7 +70,7 @@ Once you find a game to work on you need to plan your Achievement Set.
 
 Be sure you know enough about the game to make a good set. Check the GameFAQs or something, try to learn more about the game, its secrets and details. Here is a good guide to help you with this: [Set Development Roadmap](Set-Development-Roadmap).
 
-Post your plan on the official game's forum topic, so the community can leave suggestions and provide feedback.
+Post your plans on the official game's forum topic, so the community can leave suggestions and provide feedback. This is required behavior for all devs and jr-dev.
 
 **IMPORTANT!: be open to receive feedback and suggestions.**
 
@@ -54,7 +79,7 @@ Post your plan on the official game's forum topic, so the community can leave su
 
 ## Post your achievements to Unofficial for reviewing
 
-After creating some achievements, promote them to Unofficial and then contact a mod on our Discord server (if you don't use Discord, send a message to RAdmin) and ask them to find someone to review your work.
+After creating some achievements, promote them to Unofficial and then contact a @mod or @code-reviewer on our Discord server (if you don't use Discord, send a message to RAdmin) and ask them to find someone to review your work.
 
 Again, **it's extremely important that you are open to receive constructive criticism and helpful advice from the community at any time**.
 
