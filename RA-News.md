@@ -10,7 +10,7 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
 
 - RAWeb:
     - banned users are logged off. By meleu.
-    - fixed a `[url=][/url]` bug, by meleu.
+    - fixed a `[url=][/url]` bug for forum posts, by meleu.
 
 - RAdocs:
     - the script used to generate the doc pages now adds a changelog with the last 10 commits at the end of each page. By meleu.
@@ -25,10 +25,10 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
     - confirmation dialog to delete note. Jamiras
     - retry achievement unlock on network error. Jamiras.
     - require latest emulator version for hardcore mode. Jamiras
-    - and many other cool improvements. Jamiras and SyrianBallaS
+    - and many other fixes and cool improvements. Jamiras and SyrianBallaS
 
 - Emulators
-    - New, and more reasonable, hashing method for NES, SNES and Lynx ROMs. This needs to be coded on RAEmus, RALibretro and RetroArch. Jamiras, Euclide and meleu.
+    - New, and more reasonable, hashing method for NES, SNES and Lynx ROMs, coded on RAEmus, RALibretro and RetroArch. Jamiras, Euclide and meleu.
     - RANes: added a cheat prevention related to TAS videos. Jamiras
 
 - A [2018 Retrospective](https://retroachievements.org/viewtopic.php?t=8060) was compiled by meleu, with some input from Jamiras and kdecks.
