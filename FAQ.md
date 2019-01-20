@@ -1,4 +1,28 @@
 # Frequently Asked Questions
+- [What is RetroAchievements.org?](#what-is-retroachievementsorg-)
+- [What is hardcore mode?](#what-is-hardcore-mode-)
+- [Which emulator do I need to use?](#which-emulator-do-i-need-to-use-)
+  * [Official RetroAchievements.org emulators](#official-retroachievementsorg-emulators)
+    + [How do I access the Achievement Overlay?](#how-do-i-access-the-achievement-overlay-)
+  * [RetroArch emulators](#retroarch-emulators)
+    + [Which RetroArch core should I use?](#which-retroarch-core-should-i-use-)
+    + [How can I see the badge when I earn a cheevo on RetroArch?](#how-can-i-see-the-badge-when-i-earn-a-cheevo-on-retroarch-)
+- [Where can I find ROMs?](#where-can-i-find-roms-)
+- [Why is my game not loading up achievement?](#why-is-my-game-not-loading-up-achievement-)
+- [RetroArch/RALibretro doesn't launch my arcade game. What should I do?](#retroarch-ralibretro-doesn-t-launch-my-arcade-game-what-should-i-do-)
+- [Will RetroAchievements support PlayStation?](#will-retroachievements-support-playstation-)
+- [This achievement wasn't awarded! (or was awarded at a wrong time)](#this-achievement-wasn-t-awarded---or-was-awarded-at-a-wrong-time-)
+  * [Am I the only one with an issue?](#am-i-the-only-one-with-an-issue-)
+  * [I completed an achievement but it wasn't awarded to me, what can I do?](#i-completed-an-achievement-but-it-wasn-t-awarded-to-me--what-can-i-do-)
+    + [In short how to request a manual unlock](#in-short-how-to-request-a-manual-unlock)
+    + [In detail how to request a manual unlock](#in-detail-how-to-request-a-manual-unlock)
+- [What if I got an achievement I didn't earn?](#what-if-i-got-an-achievement-i-didn-t-earn-)
+- [What's considered cheating (for hardcore)? What if I find evidence of a cheater?](#what-s-considered-cheating--for-hardcore---what-if-i-find-evidence-of-a-cheater-)
+- [I want to make achievements!](#i-want-to-make-achievements-)
+- [What are the White points?](#what-are-the-white-points-)
+- [My welcome email has gone missing!](#my-welcome-email-has-gone-missing-)
+- [How do I reset my password? (If I don't remember my password)](#how-do-i-reset-my-password---if-i-don-t-remember-my-password-)
+- [Will I have any privilege if I become a patron?](#will-i-have-any-privilege-if-i-become-a-patron-)
 
 
 
@@ -209,6 +233,7 @@ We live by an honor code most of all. If you find an evidence of a cheater, send
 Please don't hesitate to ask if you need help, don't struggle! The most important thing is to make sure you're enjoying whatever it is you're doing. If you're not having fun, don't do it. But if you get frustrated and want to persist, just drop a message on the [forums](https://retroachievements.org/forum.php?c=7) or in [Discord server](https://discord.gg/dq2E4hE) and someone will get back to you shortly.
 
 
+
 ## What are the White points?
 
 White points are secondary based on how hard an achievement is, **however this feature is not very accurate currently**. Explained [here in detail](https://retroachievements.org/viewtopic.php?t=1015).
@@ -220,6 +245,7 @@ White points are secondary based on how hard an achievement is, **however this f
 Unfortunately sometimes the welcome email has been known to go missing. If this happens, please log in with your username/password you registered with, then visit your settings page. At the top you'll find the option to resend your registration email.
 
 
+
 ## How do I reset my password? (If I don't remember my password)
 
 Right Here:
@@ -228,6 +254,7 @@ Right Here:
 On Site, front page, while not logged in:
 
 ![reset password](https://i.imgur.com/3AxGYWe.png)
+
 
 
 ## Will I have any privilege if I become a patron?
