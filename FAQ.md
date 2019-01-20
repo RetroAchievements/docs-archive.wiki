@@ -45,7 +45,7 @@ Currently you can earn achievements via RetroArch on the following platforms:
 - PlayStation Vita (needs to be hacked with [HENkaku](https://henkaku.xyz/))
 - PlayStation 3
 - Wii U
-- Raspberry Pi (recommended systems: [RetroPie](https://retropie.org.uk/), [lakka](http://lakka.tv/) and [RecalBox](https://www.recalbox.com/)
+- Raspberry Pi (recommended systems: [RetroPie](https://retropie.org.uk/), [lakka](http://lakka.tv/) and [RecalBox](https://www.recalbox.com/))
 
 **You can get RetroArch on the following links:**
 
