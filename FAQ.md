@@ -150,9 +150,9 @@ You can request that the achievement is awarded to you manually.
 #### In short how to request a manual unlock
 
 Post in the Discord [#help-me](https://discord.gg/FswPDnu) channel a request that looks similar to this:  
-``@manual-unlock http://retroachievements.org/ticketmanager.php?i=9577. hardcore Proof: https://youtu.be/uqD-GTkZbLo``  
+``@manual-unlock http://retroachievements.org/ticketmanager.php?i=9577 hardcore Proof: https://youtu.be/uqD-GTkZbLo``  
 OR  
-``@manual-unlock http://retroachievements.org/ticketmanager.php?i=16705. softcore Proof: https://i.imgur.com/83bJE43.png``
+``@manual-unlock http://retroachievements.org/ticketmanager.php?i=16705 softcore Proof: https://i.imgur.com/83bJE43.png``
 
 
 #### In detail how to request a manual unlock
