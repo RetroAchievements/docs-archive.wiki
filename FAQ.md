@@ -1,5 +1,7 @@
 # Frequently Asked Questions
 
+
+
 ## What is RetroAchievements.org?
 
 **RetroAchievements.org** is a community who collaborate and compete to earn custom-made achievements in classic games through emulation. Achievements are made by and for the community. We provide various custom-built emulators for you to use which will detect when you have completed various challenges. Once logged in, the emulators will post the achievements you've completed back to the site, so you can check and compare your progress to your friends.
@@ -7,6 +9,15 @@
 Here's an example of RAGens, playing Streets of Rage 2. You will see two leaderboard attempt counters (bottom-right), one achievement popping and finally the overlay (press ESC):
 
 ![sor2-cheevos](https://user-images.githubusercontent.com/8508804/32685494-854ad72a-c679-11e7-9bef-6717a5bad046.gif)
+
+
+
+## What is hardcore mode?
+
+Hardcore mode is an additional feature to separate out the good gamers from the great gamers: Hardcore mode disables **all** savestate ability in the emulator: you would not be able to save and reload at any time. You would have to complete the game and get the achievements first time, just like it were on the original console. In reward for this, you will earn both the standard and the hardcore achievement, in effect earning double points! A regular game worth 400 points, is now worth 800 if you complete it fully on hardcore! For example: if you complete the game fully for 400 points, you then have the opportunity to earn another 400 on hardcore.
+
+**Note**: If you want to play with the hardcore mode disabled (also known as "softcore"), expect to have some issues. Read in [this link Why you shouldn't use the load state feature](Why-you-shouldn't-use-the-load-state-feature).
+
 
 
 ## Which emulator do I need to use?
@@ -29,7 +40,6 @@ Some of the emulators should already be setup assigning a controller button to v
 - For RASNES, go to Input > Customize Hotkeys and change Pause/Overlay on page 1.
 
 - For RANES, Config > Map Hotkeys and change Pause to a button (**Note**: this can crash the emulator, do it without a rom loaded for better chances).
-
 
 
 ### RetroArch emulators
@@ -65,31 +75,12 @@ Keep in mind that not every RetroArch core is compatible with RetroAchievements.
 **RetroArch doesn't support this feature**. When you earn a cheevo you only see a text with the achievement title and then
 the description. There is a topic about this [on the RetroArch's issue tracker](https://github.com/libretro/RetroArch/issues/3946), but it doesn't seem to be a priority for any active developer. Are you a C coder and wanna give it a try? Any contribution is very welcome!
 
-## Will RetroAchievements support PlayStation?
-
-**Short answer:** Yes, it will. But there's no estimated time of arrival.
-
-**Long answer:** The current method of creating achievements has limitations that directly influence the quality of the achievements. PlayStation games are a bit more complex than those for consoles already supported here (except maybe Nintendo 64). And consequently the achievements for PS games deserve a greater elaboration and care. We all have great respect for the PlayStation console, and that is exactly why we want to implement improvements in the toolkit used to build achievements before adding this support.
-
-
-
-## My welcome email has gone missing!
-
-Unfortunately sometimes the welcome email has been known to go missing. If this happens, please log in with your username/password you registered with, then visit your settings page. At the top you'll find the option to resend your registration email.
 
 
 ## Where can I find ROMs?
 
 Not here. It is illegal to host or distribute copyrighted ROMs. However we have a page about [Free Games](Free-Games) where you can find some really cool homebrews.
 
-
-## RetroArch/RALibretro doesn't launch my arcade game. What should I do?
-
-**First things first**: be sure you're using the correct RetroArch core. Check here which core you should use to get the RetroAchievements feature for arcade games: https://docs.libretro.com/guides/retroachievements/#arcade
-
-**Second thing**: Arcade ROMs are more complicated than console ROMs. There are a few concepts and terminology you need to understand and then it will start to make sense. Here is a good text on this matter: [Demystifying MAME ROMs](https://web.archive.org/web/20161116054839/http://choccyhobnob.com/articles/demystifying-mame-roms/).
-
-**Pro tip**: use your favorite websearch engine and look for a "reference set" (using ROMs randomly obtained from different sources is a "trial and error" method and will most likely lead you to a lot of frustration).
 
 
 ## Why is my game not loading up achievement?
@@ -102,11 +93,23 @@ Either:
 A good practice is to check the official game's forum topic. If you still don't have an answer check this page here for more details: [My game is not loading achievements](My-game-is-not-loading-achievements).
 
 
-## What is hardcore mode?
 
-Hardcore mode is an additional feature to separate out the good gamers from the great gamers: Hardcore mode disables **all** savestate ability in the emulator: you would not be able to save and reload at any time. You would have to complete the game and get the achievements first time, just like it were on the original console. In reward for this, you will earn both the standard and the hardcore achievement, in effect earning double points! A regular game worth 400 points, is now worth 800 if you complete it fully on hardcore! For example: if you complete the game fully for 400 points, you then have the opportunity to earn another 400 on hardcore.
+## RetroArch/RALibretro doesn't launch my arcade game. What should I do?
 
-**Note**: If you want to play with the hardcore mode disabled (also known as "softcore"), expect to have some issues. Read in [this link Why you shouldn't use the load state feature](Why-you-shouldn't-use-the-load-state-feature).
+**First things first**: be sure you're using the correct RetroArch core. Check here which core you should use to get the RetroAchievements feature for arcade games: https://docs.libretro.com/guides/retroachievements/#arcade
+
+**Second thing**: Arcade ROMs are more complicated than console ROMs. There are a few concepts and terminology you need to understand and then it will start to make sense. Here is a good text on this matter: [Demystifying MAME ROMs](https://web.archive.org/web/20161116054839/http://choccyhobnob.com/articles/demystifying-mame-roms/).
+
+**Pro tip**: use your favorite websearch engine and look for a "reference set" (using ROMs randomly obtained from different sources is a "trial and error" method and will most likely lead you to a lot of frustration).
+
+
+
+## Will RetroAchievements support PlayStation?
+
+**Short answer:** Yes, it will. But there's no estimated time of arrival.
+
+**Long answer:** The current method of creating achievements has limitations that directly influence the quality of the achievements. PlayStation games are a bit more complex than those for consoles already supported here (except maybe Nintendo 64). And consequently the achievements for PS games deserve a greater elaboration and care. We all have great respect for the PlayStation console, and that is exactly why we want to implement improvements in the toolkit used to build achievements before adding this support.
+
 
 
 ## This achievement wasn't awarded! (or was awarded at a wrong time)
@@ -143,9 +146,10 @@ If an achievement doesn't pop for you, there is a very good chance it doesn't wo
 If the game has tickets, click on the 'open tickets' link. There will be a list to show any reports of broken achievements. You can comment on these to say you have a problem with this achievement too.
 
 
-### I completed an achievement but it didn't wasn't awarded to me, what can I do?
+### I completed an achievement but it wasn't awarded to me, what can I do?
 
 You can request that the achievement is awarded to you manually.
+
 
 #### In short how to request a manual unlock
 
@@ -169,16 +173,14 @@ OR
     3. Link to your [qualified proof](#qualified-proof) of completion. Include proof that the achievment was earned in Hardcore, if you were playing in hardcore.
 
 
-## I want to make achievements!
 
-**Good to hear!** The best place to start is here: [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer). Once you're familiar with the Memory Inspector and the other Achievements related dialogs, you can go to other [Developer Docs](Developer-docs).
+## What if I got an achievement I didn't earn?
 
-Please don't hesitate to ask if you need help, don't struggle! The most important thing is to make sure you're enjoying whatever it is you're doing. If you're not having fun, don't do it. But if you get frustrated and want to persist, just drop a message on the [forums](https://retroachievements.org/forum.php?c=7) or in [Discord server](https://discord.gg/dq2E4hE) and someone will get back to you shortly.
+Same with not getting it when you should in most cases you'll want to [create a ticket report](#this-achievement-wasnt-awarded-or-was-awarded-at-a-wrong-time), leaving an explanation of what went wrong. You'll also want to remove these achievements from your account so you can get the satisfaction of truly earning them.
 
+![Reset Achievement](https://i.imgur.com/zI3VD8w.gif)  
+Resetting unearned achievements
 
-## What are the White points?
-
-White points are secondary based on how hard an achievement is, **however this feature is not very accurate currently**. Explained [here in detail](https://retroachievements.org/viewtopic.php?t=1015).
 
 
 ## What's considered cheating (for hardcore)? What if I find evidence of a cheater?
@@ -199,12 +201,24 @@ If this is not clear enough and you need an in-depth ruleset to understand what 
 We live by an honor code most of all. If you find an evidence of a cheater, send the evidence to [RAdmin](https://retroachievements.org/User/RAdmin) or email to [RAmodmail@gmail.com](mailto:RAmodmail@gmail.com).
 
 
-## What if I got an achievement I didn't earn?
 
-Same with not getting it when you should in most cases you'll want to [create a ticket report](#this-achievement-wasnt-awarded-or-was-awarded-at-a-wrong-time), leaving an explanation of what went wrong. You'll also want to remove these achievements from your account so you can get the satisfaction of truly earning them.
+## I want to make achievements!
 
-![Reset Achievement](https://i.imgur.com/zI3VD8w.gif)  
-Resetting unearned achievements
+**Good to hear!** The best place to start is here: [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer). Once you're familiar with the Memory Inspector and the other Achievements related dialogs, you can go to other [Developer Docs](Developer-docs).
+
+Please don't hesitate to ask if you need help, don't struggle! The most important thing is to make sure you're enjoying whatever it is you're doing. If you're not having fun, don't do it. But if you get frustrated and want to persist, just drop a message on the [forums](https://retroachievements.org/forum.php?c=7) or in [Discord server](https://discord.gg/dq2E4hE) and someone will get back to you shortly.
+
+
+## What are the White points?
+
+White points are secondary based on how hard an achievement is, **however this feature is not very accurate currently**. Explained [here in detail](https://retroachievements.org/viewtopic.php?t=1015).
+
+
+
+## My welcome email has gone missing!
+
+Unfortunately sometimes the welcome email has been known to go missing. If this happens, please log in with your username/password you registered with, then visit your settings page. At the top you'll find the option to resend your registration email.
+
 
 ## How do I reset my password? (If I don't remember my password)
 
