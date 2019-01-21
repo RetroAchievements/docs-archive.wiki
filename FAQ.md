@@ -182,8 +182,8 @@ Also add details like:
 
 - when it was/wasn't awarded;
 - what game mode (HARDCORE/softcore);
-- What difficulty level or other settings you've selected;
-- wow long you were playing;
+- what difficulty level or other settings you've selected;
+- how long you were playing;
 - when you most recently died or continued;
 - what you think the problem might be or any details you think could be helpful;
 
