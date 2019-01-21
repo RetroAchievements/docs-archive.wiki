@@ -16,7 +16,7 @@
 - [Will RetroAchievements support PlayStation?](#will-retroachievements-support-playstation)
 - [What do I do when the achievement isn't working right?](#what-do-i-do-when-the-achievement-isnt-working-right)
     - [How do I report a broken achievement?](#how-do-i-report-a-broken-achievement)
-        - [What details should I add to a broken achievment report?](#what-details-should-i-add-to-a-ticket) 
+        - [What details should I add to a broken achievement report?](#what-details-should-i-add-to-a-broken-achievement-report)
     - [How can I get credit for an achievement I earned but wasn't awarded?](#how-can-i-get-credit-for-an-achievement-i-earned-but-wasnt-awarded)
         - [In short how to request a manual unlock](#in-short-how-to-request-a-manual-unlock)
         - [In detail how to request a manual unlock](#in-detail-how-to-request-a-manual-unlock)
@@ -26,7 +26,7 @@
 - [I want to make achievements!](#i-want-to-make-achievements)
 - [How do I reset my password? (If I don't remember my password)](#how-do-i-reset-my-password-if-i-dont-remember-my-password)
 - [Will I have any privilege if I become a patron?](#will-i-have-any-privilege-if-i-become-a-patron)
-- [Is RetroAchievement.org profiting off of emulation?](#is-retroachievements-profiting-off-of-emulation)
+- [Is RetroAchievements profiting off of emulation?](#is-retroachievements-profiting-off-of-emulation)
 
 
 
@@ -154,9 +154,9 @@ A good practice is to check the official game's forum topic. If you still don't 
 
 ## What do I do when the achievement isn't working right?
 
-When problems with achievements occur, either where the achievement wasn't awarded to you or it was awarded at the wrong time, there are solutions to get the problems fixed and for proper credit to be given to you! First you'll want to [report the broken achievement](#how-do-i-report-a-broken-achievment). (This is an excellent way to contribute to the betterment of the community!) It creates a ticket report for the achievement developers who will then review the problem and look for a solution.
+When problems with achievements occur, either where the achievement wasn't awarded to you or it was awarded at the wrong time, there are solutions to get the problems fixed and for proper credit to be given to you! First you'll want to [report the broken achievement](#how-do-i-report-a-broken-achievement). (This is an excellent way to contribute to the betterment of the community!) It creates a ticket report for the achievement developers who will then review the problem and look for a solution.
 
-If the achievement wasn't awarded to you can get it [manually awarded](#how-can-i-get-credit-for-an-achievement-i-earned-but-wasnt-awarded). You'll need to [report the broken achievement](#how-do-i-report-a-broken-achievment) and provide [proof of completion](#in-detail-how-to-request-a-manual-unlock).
+If the achievement wasn't awarded to you can get it [manually awarded](#how-can-i-get-credit-for-an-achievement-i-earned-but-wasnt-awarded). You'll need to [report the broken achievement](#how-do-i-report-a-broken-achievement) and provide [proof of completion](#in-detail-how-to-request-a-manual-unlock).
 
 
 ### How do I report a broken achievement?
@@ -206,16 +206,16 @@ OR
 
 #### In detail how to request a manual unlock
 
-1. Open a ticket describing with details the problem you had with the achievement. ([How do I report a broken achievment?](#how-do-i-report-a-broken-achievement))
+1. Open a ticket describing with details the problem you had with the achievement. ([How do I report a broken achievement?](#how-do-i-report-a-broken-achievement))
     1. If the achievement wasn't registered on the site due to a network problem, you don't need to open a ticket.
 2. <a name="qualified-proof"></a>Get a proof/evidence that you completed the achievement. **Acceptable proofs**:
     1. Screenshots that show that one is playing in HARDCORE and have completed the achievement.
     2. **Video of such (even better)** ([perfect example of ideal proof provided by gr1nya](https://youtu.be/uqD-GTkZbLo)).
-    3. Examples of achievements you've earned that prove you've earned this achievment. Example: You got the achievment for 10k points but the one for 5k points wasn't awarded to you.
+    3. Examples of achievements you've earned that prove you've earned this achievement. Example: You got the achievement for 10k points but the one for 5k points wasn't awarded to you.
 3. If you're on our discord server, send a message on the [`#help-me` channel](https://discord.gg/FswPDnu) tagging the **@manual-unlock** role; if you're not on discord, send a message to the [RAdmin user](https://retroachievements.org/user/RAdmin). Your message must have:
     1. The link to the ticket url. You can find the ticket here: http://retroachievements.org/ticketmanager.php
     2. What mode you were playing (HARDCORE/softcore)
-    3. Link to your [qualified proof](#qualified-proof) of completion. Include proof that the achievment was earned in HARDCORE, if you were playing in HARDCORE.
+    3. Link to your [qualified proof](#qualified-proof) of completion. Include proof that the achievement was earned in HARDCORE, if you were playing in HARDCORE.
 
 
 ### What if I got an achievement I didn't earn?
@@ -280,4 +280,4 @@ Thanks to the [Patreon contributions](https://www.patreon.com/bePatron?u=5403777
 
 ## Is RetroAchievements profiting off of emulation?
 
-No. RetroAchievments is a community of devoted fans who want to pay tribute to their favorite games by creating and playing achievements! While we do accept donations through [Patreon](https://www.patreon.com/bePatron?u=5403777) all of the money donated is given to fund server expenses. All programmers and developers give their time the betterment of the community at their own expense.
+No. RetroAchievements is a community of devoted fans who want to pay tribute to their favorite games by creating and playing achievements! While we do accept donations through [Patreon](https://www.patreon.com/bePatron?u=5403777) all of the money donated is given to fund server expenses. All programmers and developers give their time the betterment of the community at their own expense.
