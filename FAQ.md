@@ -1,70 +1,75 @@
 # Frequently Asked Questions
 
 - [What is RetroAchievements.org?](#what-is-retroachievementsorg)
-- [What is hardcore mode?](#what-is-hardcore-mode)
+- [What is HARDCORE mode?](#what-is-hardcore-mode)
 - [Which emulator do I need to use?](#which-emulator-do-i-need-to-use)
     - [Official RetroAchievements.org emulators](#official-retroachievementsorg-emulators)
-        - [How do I access the Achievement Overlay?](#how-do-i-access-the-achievement-overlay)
+        - [What is the Achievement Overlay and how do I access it?](#what-is-the-achievement-overlay-and-how-do-i-access-it)
     - [RetroArch emulators](#retroarch-emulators)
         - [Which RetroArch core should I use?](#which-retroarch-core-should-i-use)
-        - [How can I see the badge when I earn a cheevo on RetroArch?](#how-can-i-see-the-badge-when-i-earn-a-cheevo-on-retroarch)
+        - [How can I see the badge when I earn an achievement on RetroArch?](#how-can-i-see-the-badge-when-i-earn-an-achievement-on-retroarch)
+- [What are the white points?](#what-are-the-white-points)
+- [My welcome email has gone missing!](#my-welcome-email-has-gone-missing)
 - [Where can I find ROMs?](#where-can-i-find-roms)
-- [Why is my game not loading up achievement?](#why-is-my-game-not-loading-up-achievement)
+- [Why is my game not loading up achievements?](#why-is-my-game-not-loading-up-achievements)
 - [RetroArch/RALibretro doesn't launch my arcade game. What should I do?](#retroarchralibretro-doesnt-launch-my-arcade-game-what-should-i-do)
 - [Will RetroAchievements support PlayStation?](#will-retroachievements-support-playstation)
-- [This achievement wasn't awarded! (or was awarded at a wrong time)](#this-achievement-wasnt-awarded-or-was-awarded-at-a-wrong-time)
-    - [Am I the only one with an issue?](#am-i-the-only-one-with-an-issue)
-    - [I completed an achievement but it wasn't awarded to me, what can I do?](#i-completed-an-achievement-but-it-wasnt-awarded-to-me-what-can-i-do)
+- [What do I do when the achievement isn't working right?](#what-do-i-do-when-the-achievement-isnt-working-right)
+    - [How do I report a broken achievement?](#how-do-i-report-a-broken-achievement)
+        - [What details should I add to a broken achievment report?](#what-details-should-i-add-to-a-ticket) 
+    - [How can I get credit for an achievement I earned but wasn't awarded?](#how-can-i-get-credit-for-an-achievement-i-earned-but-wasnt-awarded)
         - [In short how to request a manual unlock](#in-short-how-to-request-a-manual-unlock)
         - [In detail how to request a manual unlock](#in-detail-how-to-request-a-manual-unlock)
-- [What if I got an achievement I didn't earn?](#what-if-i-got-an-achievement-i-didnt-earn)
-- [What's considered cheating (for hardcore)? What if I find evidence of a cheater?](#whats-considered-cheating-for-hardcore-what-if-i-find-evidence-of-a-cheater)
+    - [What if I got an achievement I didn't earn?](#what-if-i-got-an-achievement-i-didnt-earn)
+    - [Am I the only one with an issue?](#am-i-the-only-one-with-an-issue)
+- [What's considered cheating (for HARDCORE)? What if I find evidence of a cheater?](#whats-considered-cheating-for-hardcore-what-if-i-find-evidence-of-a-cheater)
 - [I want to make achievements!](#i-want-to-make-achievements)
-- [What are the White points?](#what-are-the-white-points)
-- [My welcome email has gone missing!](#my-welcome-email-has-gone-missing)
 - [How do I reset my password? (If I don't remember my password)](#how-do-i-reset-my-password-if-i-dont-remember-my-password)
 - [Will I have any privilege if I become a patron?](#will-i-have-any-privilege-if-i-become-a-patron)
+- [Is RetroAchievement.org profiting off of emulation?](#is-retroachievements-profiting-off-of-emulation)
 
 
 
 ## What is RetroAchievements.org?
 
-**RetroAchievements.org** is a community who collaborate and compete to earn custom-made achievements in classic games through emulation. Achievements are made by and for the community. We provide various custom-built emulators for you to use which will detect when you have completed various challenges. Once logged in, the emulators will post the achievements you've completed back to the site, so you can check and compare your progress to your friends.
+**RetroAchievements.org** is a [zero profit](#is-retroachievements-profiting-off-of-emulation) community who collaborate and compete to earn custom-made achievements in classic games through emulation. Achievements are made by and for the community. We provide various custom-built emulators for you to use which will detect when you have completed various challenges. Once logged in, the emulators will post the achievements you've completed back to the site, so you can check and compare your progress to your friends.
 
-Here's an example of RAGens, playing Streets of Rage 2. You will see two leaderboard attempt counters (bottom-right), one achievement popping and finally the overlay (press ESC):
+Here's an example of RAGens, playing Streets of Rage 2. You will see two leaderboard attempt counters (bottom-right), one achievement popping and finally the [Achievement Overlay](#what-is-the-achievement-overlay-and-how-do-i-access-it) (press ``ESC``):
 
-![sor2-cheevos](https://user-images.githubusercontent.com/8508804/32685494-854ad72a-c679-11e7-9bef-6717a5bad046.gif)
+![sor2-achievements](https://user-images.githubusercontent.com/8508804/32685494-854ad72a-c679-11e7-9bef-6717a5bad046.gif)
 
 
 
-## What is hardcore mode?
+## What is HARDCORE mode?
 
-Hardcore mode is an additional feature to separate out the good gamers from the great gamers: Hardcore mode disables **all** savestate ability in the emulator: you would not be able to save and reload at any time. You would have to complete the game and get the achievements first time, just like it were on the original console. In reward for this, you will earn both the standard and the hardcore achievement, in effect earning double points! A regular game worth 400 points, is now worth 800 if you complete it fully on hardcore! For example: if you complete the game fully for 400 points, you then have the opportunity to earn another 400 on hardcore.
+HARDCORE mode is an additional feature to separate out the good gamers from the great gamers: HARDCORE mode disables **all** savestate ability in the emulator: you would not be able to save and reload at any time. You would have to complete the game and get the achievements first time, just like it were on the original console. In reward for this, you will earn both the standard and the HARDCORE achievement, in effect earning double points! A regular game worth 400 points, is now worth 800 if you complete it fully on HARDCORE! For example: if you complete the game fully for 400 points, you then have the opportunity to earn another 400 on HARDCORE.
 
-**Note**: If you want to play with the hardcore mode disabled (also known as "softcore"), expect to have some issues. Read in [this link Why you shouldn't use the load state feature](Why-you-shouldn't-use-the-load-state-feature).
+**Note**: If you want to play with the HARDCORE mode disabled (also known as "softcore"), expect to have some issues. Read in [this link Why you shouldn't use the load state feature](Why-you-shouldn't-use-the-load-state-feature).
 
 
 
 ## Which emulator do I need to use?
 
-The official RetroAchievements.org emulators are all Windows-based. For other operating systems you can use RetroArch. More information below:
+The official **RetroAchievements.org** emulators are all Windows-based. For other operating systems you can use RetroArch. More information below:
 
 ### Official RetroAchievements.org emulators
 
 Please download the emulator of your choice from [the download page](https://retroachievements.org/download.php), log in using your username and password (yeah, you need to create an account first), then load a ROM and play!
 
 
-#### How do I access the Achievement Overlay?
+#### What is the Achievement Overlay and how do I access it?
 
-Normally, this will be set up on 'ESC' keyboard key, or the pause function in the game. In most emulators, a game must be active for it to be functional.
+The Achievement Overlay is a built-in RetroAchievements screen that shows the achievements you can earn and their descriptions of what is required, which achievements you have earned, your achievement score, details on high score leaderboard scores, and more.
 
-Some of the emulators should already be setup assigning a controller button to view the achievement overlay. Generally ESC on the keyboard should activate it, but if you want to assign it to a controller, here are some tricks for some of the official emulators:
+Normally, to access it, this will be set up on ``ESC`` keyboard key, or the pause function in the game. In most emulators, a game must be active for it to be functional.
 
-- For RAVBA, go to Tools > Customize and set FilePause to a button.
+Some of the emulators should already be setup assigning a controller button to view the achievement overlay. Generally ``ESC`` on the keyboard should activate it, but if you want to assign it to a controller, here are some tricks for some of the official emulators:
 
-- For RASNES, go to Input > Customize Hotkeys and change Pause/Overlay on page 1.
+- For RAVBA, go to Tools ⇒ Customize and set FilePause to a button.
 
-- For RANES, Config > Map Hotkeys and change Pause to a button (**Note**: this can crash the emulator, do it without a rom loaded for better chances).
+- For RASNES, go to Input ⇒ Customize Hotkeys and change Pause/Overlay on page 1.
+
+- For RANES, Config ⇒ Map Hotkeys and change Pause to a button (**Note**: this can crash the emulator, do it without a rom loaded for better chances).
 
 
 ### RetroArch emulators
@@ -76,7 +81,7 @@ Currently you can earn achievements via RetroArch on the following platforms:
 - Windows
 - Linux
 - Mac
-- Android (yes! you can earn cheevos on-the-go with your Android phone!)
+- Android (yes! you can earn achievements on-the-go with your Android phone!)
 - PlayStation Vita (needs to be hacked with [HENkaku](https://henkaku.xyz/))
 - PlayStation 3
 - Wii U
@@ -95,10 +100,20 @@ Once you installed and did the initial configuration, follow this guide to setup
 Keep in mind that not every RetroArch core is compatible with RetroAchievements. [Check this list to see wich one to choose](https://docs.libretro.com/guides/retroachievements/#cores-compatibility).
 
 
-#### How can I see the badge when I earn a cheevo on RetroArch?
+#### How can I see the badge when I earn an achievement on RetroArch?
 
-**RetroArch doesn't support this feature**. When you earn a cheevo you only see a text with the achievement title and then
+**RetroArch doesn't support this feature**. When you earn an achievement you only see a text with the achievement title and then
 the description. There is a topic about this [on the RetroArch's issue tracker](https://github.com/libretro/RetroArch/issues/3946), but it doesn't seem to be a priority for any active developer. Are you a C coder and wanna give it a try? Any contribution is very welcome!
+
+
+
+## What are the white points?
+
+White points, known as Retro Ratio points, are secondary points based on how hard an achievement is, **however this feature is not very accurate currently**. Explained [here in detail](https://retroachievements.org/viewtopic.php?t=1015).
+
+## My welcome email has gone missing!
+
+Unfortunately sometimes the welcome email has been known to go missing. If this happens, please log in with your username/password you registered with, then visit your settings page. At the top you'll find the option to resend your registration email.
 
 
 
@@ -108,7 +123,7 @@ Not here. It is illegal to host or distribute copyrighted ROMs. However we have 
 
 
 
-## Why is my game not loading up achievement?
+## Why is my game not loading up achievements?
 
 Either:
 
@@ -137,69 +152,73 @@ A good practice is to check the official game's forum topic. If you still don't 
 
 
 
-## This achievement wasn't awarded! (or was awarded at a wrong time)
+## What do I do when the achievement isn't working right?
 
-There's a feature built-in to the **official emulators only** that allows you to report broken achievements that occur at the wrong time, or not at all. Go to the RetroAchievements -> Report Broken Achievements (RetroArch users should submit via website).
+When problems with achievements occur, either where the achievement wasn't awarded to you or it was awarded at the wrong time, there are solutions to get the problems fixed and for proper credit to be given to you! First you'll want to [report the broken achievement](#how-do-i-report-a-broken-achievment). (This is an excellent way to contribute to the betterment of the community!) It creates a ticket report for the achievement developers who will then review the problem and look for a solution.
 
-See this example:
+If the achievement wasn't awarded to you can get it [manually awarded](#how-can-i-get-credit-for-an-achievement-i-earned-but-wasnt-awarded). You'll need to [report the broken achievement](#how-do-i-report-a-broken-achievment) and provide [proof of completion](#in-detail-how-to-request-a-manual-unlock).
+
+
+### How do I report a broken achievement?
+There are two ways to report broken achievements. In the emulator title bar go to **RetroAchievements** ⇒ **Report Broken Achievements**:
+
+1. For [Official RetroAchevement emulators](#official-retroachievementsorg-emulators) only:
 
 ![how to report](https://media.giphy.com/media/5R2Pn8983YVpcmGWgk/giphy.gif).
 
-There's also a way to report broken cheevos directly via website (useful for RetroArch users). On every achievement's page you see a link saying `Report an issue for this achievement`, like in the image below:
+2. For [RetroArch](#retroarch-emulators) users you can submit the report directly via website. On every achievement's page you'll see a link saying `Report an issue for this achievement`, like in the image below:
 
 ![open-ticket-on-site](https://cdn.discordapp.com/attachments/484977989470126081/533009389490012171/unknown.png)
 
-Add details like:
+If you use the [Official RetroAchevement emulators](#official-retroachievementsorg-emulators) you can also report problems from the website achievement page, but it is preferred that you use the method built into the emulators. 
+
+
+
+#### What details should I add to a broken achievement report?
+
+If possible, in the broken achievement report **Comment** paste a link to a screenshot or video (even better) of where the problem occurred. It's recommended to post screenshots on [imgur](https://imgur.com/) and videos on [YouTube](https://www.youtube.com).
+
+Also add details like:
 
 - when it was/wasn't awarded;
-- what game mode (hardcore/softcore);
+- what game mode (HARDCORE/softcore);
 - What difficulty level or other settings you've selected;
-- How long you were playing;
-- When you most recently died or continued;
-- If you had reset the game recently;
-- What you think the problem might be or any details you think could be helpful;
+- wow long you were playing;
+- when you most recently died or continued;
+- what you think the problem might be or any details you think could be helpful;
 
 This is necessary so the achievement developers know where the problem is.
 
 
-### Am I the only one with an issue?
 
-If an achievement doesn't pop for you, there is a very good chance it doesn't work for other people. You can check in the achievement's page and look for where it says 'The achievement has 'X' open tickets':
+### How can I get credit for an achievement I earned but wasn't awarded?
 
-![open-tickets-picture](https://user-images.githubusercontent.com/9311410/41203540-8f55d26e-6ca6-11e8-8683-a16e98394c18.png)
-
-If the game has tickets, click on the 'open tickets' link. There will be a list to show any reports of broken achievements. You can comment on these to say you have a problem with this achievement too.
-
-
-### I completed an achievement but it wasn't awarded to me, what can I do?
-
-You can request that the achievement is awarded to you manually.
 
 
 #### In short how to request a manual unlock
 
 Post in the Discord [#help-me](https://discord.gg/FswPDnu) channel a request that looks similar to this:  
-``@manual-unlock http://retroachievements.org/ticketmanager.php?i=9577 hardcore Proof: https://youtu.be/uqD-GTkZbLo``  
+``@manual-unlock http://retroachievements.org/ticketmanager.php?i=9577 HARDCORE Proof: https://youtu.be/uqD-GTkZbLo``  
 OR  
 ``@manual-unlock http://retroachievements.org/ticketmanager.php?i=16705 softcore Proof: https://i.imgur.com/83bJE43.png``
+
 
 
 #### In detail how to request a manual unlock
 
 1. Open a ticket describing with details the problem you had with the achievement. **[`Check the previous question/answer to learn how to submit a ticket.`](#this-achievement-wasnt-awarded-or-was-awarded-at-a-wrong-time)**
     1. If the achievement wasn't registered on the site due to a network problem, you don't need to open a ticket.
-2. <a name="qualified-proof"></a>Get a proof/evidence that you completed the cheevo. **Acceptable proofs**:
-    1. Screenshots that show that one is playing in hardcore and have completed the achievement.
+2. <a name="qualified-proof"></a>Get a proof/evidence that you completed the achievement. **Acceptable proofs**:
+    1. Screenshots that show that one is playing in HARDCORE and have completed the achievement.
     2. **Video of such (even better)** ([perfect example of ideal proof provided by gr1nya](https://youtu.be/uqD-GTkZbLo)).
     3. Examples of achievements you've earned that prove you've earned this achievment. Example: You got the achievment for 10k points but the one for 5k points wasn't awarded to you.
 3. If you're on our discord server, send a message on the [`#help-me` channel](https://discord.gg/FswPDnu) tagging the **@manual-unlock** role; if you're not on discord, send a message to the [RAdmin user](https://retroachievements.org/user/RAdmin). Your message must have:
     1. The link to the ticket url. You can find the ticket here: http://retroachievements.org/ticketmanager.php
-    2. What mode you were playing (hardcore/softcore)
-    3. Link to your [qualified proof](#qualified-proof) of completion. Include proof that the achievment was earned in Hardcore, if you were playing in hardcore.
+    2. What mode you were playing (HARDCORE/softcore)
+    3. Link to your [qualified proof](#qualified-proof) of completion. Include proof that the achievment was earned in HARDCORE, if you were playing in HARDCORE.
 
 
-
-## What if I got an achievement I didn't earn?
+### What if I got an achievement I didn't earn?
 
 Same with not getting it when you should in most cases you'll want to [create a ticket report](#this-achievement-wasnt-awarded-or-was-awarded-at-a-wrong-time), leaving an explanation of what went wrong. You'll also want to remove these achievements from your account so you can get the satisfaction of truly earning them.
 
@@ -207,8 +226,16 @@ Same with not getting it when you should in most cases you'll want to [create a 
 Resetting unearned achievements
 
 
+### Am I the only one with an issue?
 
-## What's considered cheating (for hardcore)? What if I find evidence of a cheater?
+If an achievement doesn't work correctly for you, there is a very good chance it doesn't work for other people. You can check in the achievement's page and look for where it says 'The achievement has 'X' open tickets':
+
+![open-tickets-picture](https://user-images.githubusercontent.com/9311410/41203540-8f55d26e-6ca6-11e8-8683-a16e98394c18.png)
+
+If the game has tickets, click on the 'open tickets' link. There will be a list to show any reports of broken achievements. You can comment on these to add helpful details or say you have a problem with this achievement too.
+
+
+## What's considered cheating (for HARDCORE)? What if I find evidence of a cheater?
 
 Users are required to earn their achievements fairly and legitimately.
 
@@ -234,19 +261,6 @@ We live by an honor code most of all. If you find an evidence of a cheater, send
 Please don't hesitate to ask if you need help, don't struggle! The most important thing is to make sure you're enjoying whatever it is you're doing. If you're not having fun, don't do it. But if you get frustrated and want to persist, just drop a message on the [forums](https://retroachievements.org/forum.php?c=7) or in [Discord server](https://discord.gg/dq2E4hE) and someone will get back to you shortly.
 
 
-
-## What are the White points?
-
-White points are secondary based on how hard an achievement is, **however this feature is not very accurate currently**. Explained [here in detail](https://retroachievements.org/viewtopic.php?t=1015).
-
-
-
-## My welcome email has gone missing!
-
-Unfortunately sometimes the welcome email has been known to go missing. If this happens, please log in with your username/password you registered with, then visit your settings page. At the top you'll find the option to resend your registration email.
-
-
-
 ## How do I reset my password? (If I don't remember my password)
 
 Right Here:
@@ -263,3 +277,7 @@ On Site, front page, while not logged in:
 On the website you'll have a badge to mean "I helped fund RA!". On the discord server you'll have access to a dedicated channel. Although **we are all immensely grateful for the contributions of the patrons**, there is no other bonus besides those ones.
 
 Thanks to the [patreon contributions](https://www.patreon.com/bePatron?u=5403777) the RetroAchievements project can pay for a decent server to run the website, run the discord bot and also have periodic backups (to recover data in the event of a disaster), and all this with an ad-free experience. The whole community owe a big thank you to the patrons.
+
+## Is RetroAchievements profiting off of emulation?
+
+No. RetroAchievments is a community of devoted fans who want to pay tribute to their favorite games by creating and playing achievements! While we do accept donations through [patreon](https://www.patreon.com/bePatron?u=5403777) all of the money donated is given to fund server expenses. All programmers and developers give their time the betterment of the community at their own expense.
