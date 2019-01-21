@@ -13,7 +13,6 @@ Every developer must know at least the basic concepts and techniques shown in th
 2. [Achievement Logic Features](Achievement-Logic-Features)
 
 Any aspiring dev must demonstrate understanding of the following concepts:
-(You do not need mastery of all these concepts to have a set published, but you do need them to be allowed to publish work without assistance from a Code Reviewer.)
 
 - Basic RAM digging (be familiar with the [Memory Inspector](Memory-Inspector-Overview))
 - [Delta values](Achievement-Logic-Features#delta-values)
@@ -24,11 +23,16 @@ Any aspiring dev must demonstrate understanding of the following concepts:
 - Memory sizes: [8-bit, 16-bit,](Memory-Inspector-Overview#81632-bit-modes) [single bit](Memory-Inspector-Overview#sizes-smaller-than-8-bit)
 - Achievement logic comparisons besides ``=``, such as ``>``, ``<``, ``!=``
 - [Adding badges to an achievment](How-to-contribute-if-you-are-not-a-developer#make-badges-for-achievements)
-- [Creating accurate descriptions of achievement](Developers-Code-of-Conduct#basic-achievement-design-guidelines)
-- Added appropriate [protections](#avoiding-bugs)
-- Made a [stable achievement set](#avoiding-bugs)
+- [Creating accurate descriptions for achievements](Developers-Code-of-Conduct#basic-achievement-design-guidelines)
+- Add appropriate [protections](#avoiding-bugs)
+- Make a [stable achievement set](#avoiding-bugs)
+
+**Note**: You do not need mastery of all these concepts to have a set published, but you do need them to have the full Developer role.
+
+
 
 ### Advanced Concepts
+
 Here are some Advanced techniques not required to become a Developer, but if used will increase the chance of promotion.
 - Hit count as [timer](Achievement-Design#speedrun-challenges)
 - [ResetIf Checkpoints](Achievement-Templates#finish-level-n-without-dying-or-getting-hit-using-a-weapon-etc)
@@ -86,14 +90,15 @@ Again, **it's extremely important that you are open to receive constructive crit
 
 ## Am I ready to get the Developer status?
 
-Once the Code Reviewers have inspected your achievement's code and concepts, they and the admin will use the checklist posted above to determine if you're ready. If you're not fully qualified to be a developer but but your set is complete and stable the set will get published. You can then ask which concepts you still need to demonstrate proficiency in to be given developer status.
+Once the Code Reviewers have inspected your achievement's code and concepts, they and the admin will use the ["Required Knowledge" checklist above](#required-knowledge) to determine if you're ready. If you're not fully qualified to be a developer but but your set is complete and stable the set will get published. You can then ask which concepts you still need to demonstrate proficiency in to be given developer status.
 
 The merit of a jr-dev receiving developer status depends on:
+
 - their ability to publish work that meets the standards of the [Developer's Code of Conduct](Developers-Code-of-Conduct);
 - demonstration of [required knowledge](#required-knowledge) and [advanced concepts](#advanced-techniques);
 - the quality and complexity of their work;
 - the time and thought they put into planning and working on achievements;
-- showing the will use the Developer status with care and responsibility;
+- showing the will to use the Developer status with care and responsibility;
 - the extent to which the points above reflect their capabilities as a developer.
 
 
