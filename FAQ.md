@@ -206,7 +206,7 @@ OR
 
 #### In detail how to request a manual unlock
 
-1. Open a ticket describing with details the problem you had with the achievement. **[`Check the previous question/answer to learn how to submit a ticket.`](#this-achievement-wasnt-awarded-or-was-awarded-at-a-wrong-time)**
+1. Open a ticket describing with details the problem you had with the achievement. ([How do I report a broken achievment?](#how-do-i-report-a-broken-achievement))
     1. If the achievement wasn't registered on the site due to a network problem, you don't need to open a ticket.
 2. <a name="qualified-proof"></a>Get a proof/evidence that you completed the achievement. **Acceptable proofs**:
     1. Screenshots that show that one is playing in HARDCORE and have completed the achievement.
@@ -220,7 +220,7 @@ OR
 
 ### What if I got an achievement I didn't earn?
 
-Same with not getting it when you should in most cases you'll want to [create a ticket report](#this-achievement-wasnt-awarded-or-was-awarded-at-a-wrong-time), leaving an explanation of what went wrong. You'll also want to remove these achievements from your account so you can get the satisfaction of truly earning them.
+Same with not getting it when you should in most cases you'll want to [create a ticket report](#how-do-i-report-a-broken-achievement), leaving an explanation of what went wrong. You'll also want to remove these achievements from your account so you can get the satisfaction of truly earning them.
 
 ![Reset Achievement](https://i.imgur.com/zI3VD8w.gif)  
 Resetting unearned achievements
@@ -276,8 +276,8 @@ On Site, front page, while not logged in:
 
 On the website you'll have a badge to mean "I helped fund RA!". On the discord server you'll have access to a dedicated channel. Although **we are all immensely grateful for the contributions of the patrons**, there is no other bonus besides those ones.
 
-Thanks to the [patreon contributions](https://www.patreon.com/bePatron?u=5403777) the RetroAchievements project can pay for a decent server to run the website, run the discord bot and also have periodic backups (to recover data in the event of a disaster), and all this with an ad-free experience. The whole community owe a big thank you to the patrons.
+Thanks to the [Patreon contributions](https://www.patreon.com/bePatron?u=5403777) the RetroAchievements project can pay for a decent server to run the website, run the discord bot and also have periodic backups (to recover data in the event of a disaster), and all this with an ad-free experience. The whole community owe a big thank you to the patrons.
 
 ## Is RetroAchievements profiting off of emulation?
 
-No. RetroAchievments is a community of devoted fans who want to pay tribute to their favorite games by creating and playing achievements! While we do accept donations through [patreon](https://www.patreon.com/bePatron?u=5403777) all of the money donated is given to fund server expenses. All programmers and developers give their time the betterment of the community at their own expense.
+No. RetroAchievments is a community of devoted fans who want to pay tribute to their favorite games by creating and playing achievements! While we do accept donations through [Patreon](https://www.patreon.com/bePatron?u=5403777) all of the money donated is given to fund server expenses. All programmers and developers give their time the betterment of the community at their own expense.
