@@ -151,13 +151,13 @@ There's also a way to report broken cheevos directly via website (useful for Ret
 
 Add details like:
 
-- when it was/wasn't awarded,
-- what game mode (hardcore/softcore),
-- What difficulty level or other settings you've selected  
-- How long you were playing  
-- When you most recently died or continued  
-- If you had reset the game recently,
-- What you think the problem might be or any details you think could be helpful  
+- when it was/wasn't awarded;
+- what game mode (hardcore/softcore);
+- What difficulty level or other settings you've selected;
+- How long you were playing;
+- When you most recently died or continued;
+- If you had reset the game recently;
+- What you think the problem might be or any details you think could be helpful;
 
 This is necessary so the achievement developers know where the problem is.
 
