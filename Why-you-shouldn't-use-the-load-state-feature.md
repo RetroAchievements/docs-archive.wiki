@@ -4,7 +4,7 @@
 
 Some users like to use the save/load state feature to save their progress in a game. As you may know, this feature isn't allowed when playing with hardcore mode. But some users aren't hardcore gamers and prefer to keep hardcore mode disabled (let's call this mode as softcore).
 
-From time to time some users report that an achievement isn't triggering, and when asked they say they were playing in softcore.
+From time to time some users [report](FAQ#how-do-i-report-a-broken-achievement) that an achievement isn't triggering, and when asked they say they were playing in softcore.
 
 One thing you all have to keep in mind is:
 
@@ -81,6 +81,6 @@ The important detail to pay attention here: when you get any damage, the emulato
 
 ## Final Words
 
-When reporting a broken achievement give as many details as possible, **and don't forget to mention if you are playing on hardcore mode or not**.
+When [reporting a broken achievement](FAQ#how-do-i-report-a-broken-achievement) give as many details as possible, **and don't forget to mention if you are playing on hardcore mode or not**.
 
 If you want to request an admin to manually award to you an achievement that didn't triggered, be sure to provide a qualified proof. Specially for achievements like those in the examples above (no damage, no passwords, no death, etc).
