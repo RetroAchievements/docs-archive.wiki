@@ -67,7 +67,7 @@ So, if you want to enjoy the RetroAchievements but not compete in the global lea
 7. [Do not allow other people to access your account and earn achievements for you.](#not-allowed-7)
 8. [Do not be abusive to developers.](#not-allowed-8)
 9. [Do not create or share cheating methods.](#not-allowed-9)
-
+10. [Do not use in-game cheat codes unless it is specified as allowed by the developer.](#not-allowed-10)
 
 ### <a name="not-allowed-1"></a>1. Do not use methods that circumvent achievement code to instantly unlock achievements.
 
@@ -159,7 +159,9 @@ Via forums, PMs, discord, email, etc. You’re allowed to complain, ask for chan
 - Teaching someone how to hide cheating.
 - Creating a non-allowed complex script and sharing it around even if you never use it yourself.
 
+### <a name="not-allowed-10"></a>10. Do not use in-game cheat codes unless it is specified as allowed by the developer.
 
+- The other side of the coin for [allowed 2](#allowed-2). Cheat codes and debug modes are not allowed unless the developer has made note of which and when it is allowed. Even if the achievements are earnable with cheat codes this is usually unintended behavior, considered cheating if done intentionally, and should be reported as a bug via the ticket system.
 
 ## Allowed
 
