@@ -33,7 +33,8 @@ Any aspiring dev must demonstrate understanding of the following concepts:
 
 ### Advanced Concepts
 
-Here are some Advanced techniques not required to become a Developer, but if used will increase the chance of promotion.
+Here is a list of some advanced concepts/techniques. **They are not required to become a Developer**, but are listed here to let the jr-dev know the possibilities of the Achievement's logic.
+
 - Hit count as [timer](Achievement-Design#speedrun-challenges)
 - [ResetIf Checkpoints](Achievement-Templates#finish-level-n-without-dying-or-getting-hit-using-a-weapon-etc)
 - [ResetIf with Hitcount](Achievement-Logic-Features#hit-counts)
