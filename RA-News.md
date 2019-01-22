@@ -13,6 +13,7 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
     - fixed a `[url=][/url]` bug for forum posts, by meleu.
 
 - RAdocs:
+    - revamped the FAQ. kdecks and meleu.
     - the script used to generate the doc pages now adds a changelog with the last 10 commits at the end of each page. By meleu.
     - added a page showing some RABot's commands, by meleu. https://docs.retroachievements.org/RABot,-The-RA-Discord-robot/
     - added a page detailing the hashing methods for each emulated system, by Jamiras. https://docs.retroachievements.org/Game-Identification/
