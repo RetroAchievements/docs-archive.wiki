@@ -11,6 +11,7 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
 - RAWeb:
     - banned users are logged off. By meleu.
     - fixed a `[url=][/url]` bug for forum posts, by meleu.
+    - fixed a bug of some codenotes with 2 chars not being displayed, by luchaos.
 
 - RAdocs:
     - revamped the FAQ. kdecks and meleu.
