@@ -185,7 +185,7 @@ Also add details like:
 - what difficulty level or other settings you've selected;
 - how long you were playing;
 - when you most recently died or continued;
-- what you think the problem might be or any details you think could be helpful;
+- what you think the problem might be or any details you think could be helpful.
 
 This is necessary so the achievement developers know where the problem is.
 
@@ -196,12 +196,18 @@ This is necessary so the achievement developers know where the problem is.
 
 
 #### In short how to request a manual unlock
+- If you use [Discord](https://discord.gg/dq2E4hE)  
+Post in the [#help-me](https://discord.gg/FswPDnu) channel a request that looks similar to one of these:  
 
-Post in the Discord [#help-me](https://discord.gg/FswPDnu) channel a request that looks similar to this:  
-``@manual-unlock http://retroachievements.org/ticketmanager.php?i=9577 HARDCORE Proof: https://youtu.be/uqD-GTkZbLo``  
-OR  
-``@manual-unlock http://retroachievements.org/ticketmanager.php?i=16705 softcore Proof: https://i.imgur.com/83bJE43.png``
+    @manual-unlock http://retroachievements.org/ticketmanager.php?i=9577 HARDCORE Proof: https://youtu.be/uqD-GTkZbLo
 
+    @manual-unlock http://retroachievements.org/ticketmanager.php?i=16705 softcore Proof: https://i.imgur.com/83bJE43.png
+
+- If you don't use [Discord](https://discord.gg/dq2E4hE)   
+While signed into **RetroAchievments.org** [send a private message](https://retroachievements.org/createmessage.php?t=RAdmin) to the [RAdmin](https://retroachievements.org/user/RAdmin) user with the title: **Manual Unlock Request**
+and a description that looks similar to this:
+
+    Hi. I'm requesting a manual unlock. http://retroachievements.org/ticketmanager.php?i=9577 HARDCORE Proof: https://youtu.be/uqD-GTkZbLo
 
 
 #### In detail how to request a manual unlock
@@ -212,7 +218,7 @@ OR
     1. Screenshots that show that one is playing in HARDCORE and have completed the achievement.
     2. **Video of such (even better)** ([perfect example of ideal proof provided by gr1nya](https://youtu.be/uqD-GTkZbLo)).
     3. Examples of achievements you've earned that prove you've earned this achievement. Example: You got the achievement for 10k points but the one for 5k points wasn't awarded to you.
-3. If you're on our discord server, send a message on the [`#help-me` channel](https://discord.gg/FswPDnu) tagging the **@manual-unlock** role; if you're not on discord, send a message to the [RAdmin user](https://retroachievements.org/user/RAdmin). Your message must have:
+3. If you're on our discord server, send a message on the [`#help-me` channel](https://discord.gg/FswPDnu) tagging the **@manual-unlock** role; if you're not on Discord, (send a private message message)[https://retroachievements.org/createmessage.php?t=RAdmin] to the [RAdmin](https://retroachievements.org/user/RAdmin) user. Your message must have:
     1. The link to the ticket url. You can find the ticket here: http://retroachievements.org/ticketmanager.php
     2. What mode you were playing (HARDCORE/softcore)
     3. Link to your [qualified proof](#qualified-proof) of completion. Include proof that the achievement was earned in HARDCORE, if you were playing in HARDCORE.
