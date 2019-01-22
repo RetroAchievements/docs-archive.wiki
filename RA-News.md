@@ -41,7 +41,7 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
 
 - The [Icon Gauntlet](Changing-Game-Icons) is an improved method for community determined game icons getting selected. Basically the standing icon and a challenger are pitted against one another via a popular vote. The winner takes all! (Previously it was a less organized king-of-the-hill system that was influenced by forum debate.)
 
-- Many hashes have been updated, identified and labeled in each game forum topic by caricatur.
+- Many hashes (maybe thousands of them) have been updated, identified and labeled, by caricatur and televandalist.
 
 - A Jr. Devs Discord channel was created to foster better communication between Code Reviewers and Jr. Devs.
 
