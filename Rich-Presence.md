@@ -188,9 +188,13 @@ The conditional phrase supports all of the previously mentioned address accessor
 
     if the 8-bit value at $1234 is 32 _and_ the 8-bit value at $2345 is 0, display `and example`
 
-* `?0xH1234=32_0xH2345=1S0xH2345=2?or example`
+* `?0xH1234=32S0xH2345=1S0xH2345=2?or example`
 
     if the 8-bit value at $1234 is 32 _and_ the 8-bit value at $2345 is 1 _or_ 2, display `or example`
+
+* `?0xH1234=32_0xH5678=33S0xH2345=1S0xH2345=2?and/or example`
+
+    if the 8-bit value at $1234 is 32 _and_ the 8-bit value at $5678 is 33 _and_ the 8-bit value at $2345 is 1 _or_ 2, display `and/or example`
 
 
 ## Binary Coded Decimal (BCD)
