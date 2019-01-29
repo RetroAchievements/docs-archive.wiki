@@ -12,8 +12,8 @@ The document lays out for developers the rights, responsibilities and rules for 
 4. All achievement sets are open for improvement.
 
 ## tl;dr - Developers must do the following to keep in good standing
-- [State your intention](#so-the-game-is-free-for-you-to-work) to work on games on the game page.
-- As soon as you have a [plan for your set](#so-the-game-is-free-for-you-to-work), post it on the forum.
+- [State your intention](#so-the-game-is-free-for-you-to-work) to work on games in the forum.
+- As soon as you have a [basic plan](#so-the-game-is-free-for-you-to-work) for what you want to do, post it on the forum.
 - Keep your work free from [unwelcome concepts](#unwelcome-concepts).
 - Use [protective code](#every-achievement-set-must-have) preventing potential cheating and exploits.
 - For set revisions, follow the [revision policy](Achievement-Set-Revisions).
@@ -52,12 +52,12 @@ First, check the comments on the game. Then the game's official forum topic's re
 
 Before doing any work you must:  
 
-1. Leave a comment on the game's page declaring your plans on a set for it.  
+1. Leave a post in the forum declaring your plans on a set for it.  
 Once you've done this the set is locked down for you to work on it. If the time comes that you're no longer working on a set, please remove your declaration of plans.
 
-As soon as you have a development plan:  
+As soon as you have a basic set plan:  
 
-2. Post it on the official game's forum topic, so the community can leave suggestions and provide feedback. Be open!  
+2. Post it on the official game's forum topic. You do not need to a complete plan to post it, only a simple outline of what your intentions are, which will typically will evolve after the post. Do this so the community can leave suggestions and provide feedback. Be open! 
 If you don't agree with the feedback received, you can go ahead with your concept. But keep the following in mind:
     - You must adhere to the [Basic Achievement Design Guidelines](#basic-achievement-design-guidelines), otherwise your set won't be approved.
     - When you publish your work you are giving it over to the community to be reviewed and reworked over time.
@@ -112,7 +112,7 @@ It is preferable and recommended to work on one set at a time. But if you have m
 
 ## Revisions - Working on Sets with Existing Achievements
 
-Revisions, as in working on a set that has existing achievements typically requires community approval by presenting your ``plan in the forum and in the **#revision-voting** channel in Discord. Not all changes need approval. See [Achievement Set Revisions](Achievement-Set-Revisions) for details.
+Revisions, as in working on a set that has existing achievements typically requires community approval by presenting your plan in the forum and in the **#revision-voting** channel in Discord. Not all changes need approval. See [Achievement Set Revisions](Achievement-Set-Revisions) for details.
 
 
 ## Code Notes
