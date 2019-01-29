@@ -39,6 +39,7 @@ If you find a game you'd like to create achievements for, find out:
 
 **Note:** Only one achievement set is allowed per game per console. This is true in cases of existing official revisions, official and unofficial fix patches, and over language versions. For details see [working with the right ROM](Working-with-the-right-ROM).
 
+
 ### Is another developer working on the game? (And how can you find out?) 
  
 First, check the comments on the game. Then the game's official forum topic's recent posts. (You can find the link on the game's page.) You need to check to so we can avoid conflicts between multiple devs working on the same game at once without knowing about it.
@@ -50,17 +51,20 @@ First, check the comments on the game. Then the game's official forum topic's re
 
 ## So, the game is free for you to work
 
-Before doing any work you must:  
+Before doing any work you must leave a post in the official game's forum topic:
 
-1. Leave a post in the forum declaring your plans on a set for it.  
-Once you've done this the set is locked down for you to work on it. If the time comes that you're no longer working on a set, please remove your declaration of plans.
+1. declaring your interest on the game,
+2. the basic plans on a set for it.
 
-As soon as you have a basic set plan:  
+**There's no need to be a complete and detailed plan**, only a simple outline of what your intentions are (your plans will most likely evolve after researching the game's memory). Do this so the community can leave suggestions and provide feedback.
 
-2. Post it on the official game's forum topic. You do not need to a complete plan to post it, only a simple outline of what your intentions are, which will typically will evolve after the post. Do this so the community can leave suggestions and provide feedback. Be open! 
-If you don't agree with the feedback received, you can go ahead with your concept. But keep the following in mind:
+Try to be open to suggestions. If you don't agree with the feedback received, you can go ahead with your concept. But keep the following in mind:
+
     - You must adhere to the [Basic Achievement Design Guidelines](#basic-achievement-design-guidelines), otherwise your set won't be approved.
     - When you publish your work you are giving it over to the community to be reviewed and reworked over time.
+
+**Once you've done this the game is "locked down" for you to work on it.** If the time comes that you're no longer working on a set, please declare it on the game's topic too.
+
 
 
 ## Basic Achievement Design Guidelines
@@ -131,7 +135,7 @@ While resolving tickets, leave a brief summary of how you resolved the player's 
 
 ## Achievement/Set Ownership
 
-When you publish your work you are giving it over to the community to be reviewed and reworked over time - see [Achievement Set Revisions](Achievement-Set-Revisions). While the original developer does not own published achievements they are still the caretaker in terms of bug fixing and maintenance. If another developer revises the achievement they are the new caretaker of that achievment.
+When you publish your work you are giving it over to the community to be reviewed and reworked over time - see [Achievement Set Revisions](Achievement-Set-Revisions). While the original developer does not own published achievements they are still the caretaker in terms of bug fixing and maintenance. If another developer revises the achievement they are the new caretaker of that achievement.
 
 
 ## Feedback about the Developer's Code of Conduct
