@@ -71,6 +71,7 @@ Try to be open to suggestions. If you don't agree with the feedback received, yo
 5. Only lock down a game when you will start working on it. (This doesn't mean you you need to be working on a set continuously, but is meant to prevent a game from getting locked down and then going fallow.)
 6. If you've not finished your work within two months but you'd like to continue, you'll need to renew your plans in the forum. Don't delete your previous plans or declarations, but instead make a new post explaining that you're still working.
 7. If you can't publish a set within 6 months of locking down a game you'll forfeit working on the game for the next 6 months to let other developers get a chance.
+8. If you've reached beyond 6 months and you'd like to continue working, you'll need to appeal for an extension. Send a message to RAdmin with your plans and how long you think it will take and then they'll discuss on whether to approve it or not.
 9. Do not **EVER** ask, pressure or discourage Developers or Jr Developer in public or in private from working on any game.
 10. Code notes do not lock down a set and should not deter a developer from declaring plans to work on it. If you have added notes but not declared intent to work on the game in the forum any other developer is free work on that game.
 11. You can work on a game including adding notes and creating local achievements without declaring your intent to work but that will leave it open for anyone else to work on it too. 
