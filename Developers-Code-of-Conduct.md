@@ -66,18 +66,18 @@ Try to be open to suggestions. If you don't agree with the feedback received, yo
 ### Rules on locking down sets
 1. Resolves all of your tickets before you declare intent to work on a new game.
 2. The only means to lock down a set is to post your plan in the official forum topic of that game. No other plans or lists are to be considered in this.
-2. If you are a **Junior Developer** limit the games you lock down to **1**.
-3. If you are a **Developer** limit the games you lock down to a max of **4**.
-4. If you are a **Veteran Developer** limit the games lock down to a max of **8**. (A veteran developer has been a Developer for 18 months or longer and has completed achievements or leaderboards for 20 or more games.)
-5. Only lock down a game when you will start working on it. (This doesn't mean you you need to be working on a set continuously, but is meant to prevent a game from getting locked down and then going fallow.)
-6. If you've not finished your work within two months but you'd like to continue, you'll need to renew your plans in the forum. Don't delete your previous plans or declarations, but instead make a new post explaining that you're still working.
-7. If you can't publish a set within 6 months of locking down a game you'll forfeit working on the game for the next 6 months to let other developers get a chance.
-8. If you've reached beyond 6 months and you'd like to continue working, you'll need to appeal for an extension. Send a message to RAdmin with your plans and how long you think it will take and then they'll discuss on whether to approve it or not.
-9. Do not **EVER** ask, pressure or discourage Developers or Jr Developer in public or in private from working on any game.
-10. Code notes do not lock down a set and should not deter a developer from declaring plans to work on it. If you have added notes but not declared intent to work on the game in the forum any other developer is free work on that game.
-11. You can work on a game including adding notes and creating local achievements without declaring your intent to work but that will leave it open for anyone else to work on it too. 
-12. If someone has a set locked down you're free to request collaboration, get permission from them to publish your contributions, or you can wait and go through the revision process.
-13. If you plan to publish achievements to unofficial or official do lock the set down.
+3. If you are a **Junior Developer** limit the games you lock down to **1**.
+4. If you are a **Developer** limit the games you lock down to a max of **4**.
+5. If you are a **Veteran Developer** limit the games lock down to a max of **8**. (A veteran developer has been a Developer for 18 months or longer and has completed achievements or leaderboards for 20 or more games.)
+6. Only lock down a game when you will start working on it. (This doesn't mean you you need to be working on a set continuously, but is meant to prevent a game from getting locked down and then going fallow.)
+7. If you've not finished your work within two months but you'd like to continue, you'll need to renew your plans in the forum. Don't delete your previous plans or declarations, but instead make a new post explaining that you're still working.
+8. If you can't publish a set within 6 months of locking down a game you'll forfeit working on the game for the next 6 months to let other developers get a chance.
+9. If you've reached beyond 6 months and you'd like to continue working, you'll need to appeal for an extension. Send a message to RAdmin with your plans and how long you think it will take and then they'll discuss on whether to approve it or not.
+10. Do not **EVER** ask, pressure or discourage Developers or Jr Developer in public or in private from working on any game.
+11. Code notes do not lock down a set and should not deter a developer from declaring plans to work on it. If you have added notes but not declared intent to work on the game in the forum any other developer is free work on that game.
+12. You can work on a game including adding notes and creating local achievements without declaring your intent to work but that will leave it open for anyone else to work on it too. 
+13. If someone has a set locked down you're free to request collaboration, get permission from them to publish your contributions, or you can wait and go through the revision process.
+14. If you plan to publish achievements to unofficial or official do lock the set down.
 
 The purpose here is to easily know who is working on what, to define what's acceptable, to prevent games from getting stuck in development limbo, and to protect Developers from undue social pressure. Please do not try to subvert or find loopholes in these rules. If we keep to them everyone will get a chance to work on interesting games and we'll all have a smooth ride.
 
