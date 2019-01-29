@@ -65,6 +65,7 @@ Try to be open to suggestions. If you don't agree with the feedback received, yo
 
 ### Rules on locking down sets
 1. Resolves all of your tickets before you declare intent to work on a new game.
+2. The only means to lock down a set is to post your plan in the official forum topic of that game. No other plans or lists are to be considered in this.
 2. If you are a **Junior Developer** limit the games you lock down to **1**.
 3. If you are a **Developer** limit the games you lock down to a max of **4**.
 4. If you are a **Veteran Developer** limit the games lock down to a max of **8**. (A veteran developer has been a Developer for 18 months or longer and has completed achievements or leaderboards for 20 or more games.)
