@@ -44,7 +44,7 @@ If you find a game you'd like to create achievements for, find out:
  
 First, check the comments on the game. Then the game's official forum topic's recent posts. (You can find the link on the game's page.) You need to check to so we can avoid conflicts between multiple devs working on the same game at once without knowing about it.
 
-*If yes*, it may be possible that the set has been abandoned (has been not worked on for ~2 months or more). Or maybe a developer is still at it. Either way, if you are interested in taking it over or joining the team you must post your desire to work on the set in the forum or in the Discord **#dev** channel, and then work it out with the existing developer. If the set is abandoned and dev doesn't answer you within a few days, you can go ahead. **Rule of Thumb**: When in doubt, consult a mod in Discord or send a message to RAdmin.
+*If yes*, it may be possible that developer has stopped working on it. Two months. Look at the time stamps to see when the developer declared plans. If the developer has not stated or renewed their plan to work on the game within the last two months, you can immediately declare your plans to work, and proceed.
 
 *If no*, great! You're free to work!
 
@@ -63,8 +63,21 @@ Try to be open to suggestions. If you don't agree with the feedback received, yo
 - You must adhere to the [Basic Achievement Design Guidelines](#basic-achievement-design-guidelines), otherwise your set won't be approved.
 - When you publish your work you are giving it over to the community to be reviewed and reworked over time.
 
-**Once you've done this the game is "locked down" for you to work on it.** If the time comes that you're no longer working on a set, please declare it on the game's topic too.
+### Rules on locking down sets
+1. Resolves all of your tickets before you declare intent to work on a new game.
+2. If you are a **Junior Developer** limit the games you lock down to **1**.
+3. If you are a **Developer** limit the games you lock down to a max of **4**.
+4. If you are a **Veteran Developer** limit the games lock down to a max of **8**. (A veteran developer has been a Developer for 18 months or longer and has completed achievements or leaderboards for 20 or more games.)
+5. Only lock down a game when you will start working on it. (This doesn't mean you you need to be working on a set continuously, but is meant to prevent a game from getting locked down and then going fallow.)
+6. If you've not finished your work within two months but you'd like to continue, you'll need to renew your plans in the forum. Don't delete your previous plans or declarations, but instead make a new post explaining that you're still working.
+7. If you can't publish a set within 6 months of locking down a game you'll forfeit working on the game for the next 6 months to let other developers get a chance.
+9. Do not **EVER** ask, pressure or discourage Developers or Jr Developer in public or in private from working on any game.
+10. Code notes do not lock down a set and should not deter a developer from declaring plans to work on it. If you have added notes but not declared intent to work on the game in the forum any other developer is free work on that game.
+11. You can work on a game including adding notes and creating local achievements without declaring your intent to work but that will leave it open for anyone else to work on it too. 
+12. If someone has a set locked down you're free to request collaboration, get permission from them to publish your contributions, or you can wait and go through the revision process.
+13. If you plan to publish achievements to unofficial or official do lock the set down.
 
+The purpose here is to easily know who is working on what, to define what's acceptable, to prevent games from getting stuck in development limbo, and to protect Developers from undue social pressure. Please do not try to subvert or find loopholes in these rules. If we keep to them everyone will get a chance to work on interesting games and we'll all have a smooth ride.
 
 
 ## Basic Achievement Design Guidelines
@@ -121,6 +134,8 @@ Revisions, as in working on a set that has existing achievements typically requi
 
 ## Code Notes
 
+When developing leave code notes for each address you use. This helps you and others debug the set in the future.
+
 You're free to add any code notes you discover to any set without declaring intentions to work on the game. Just be careful to not delete previous notes added by someone else.
 
 
@@ -131,6 +146,8 @@ You're free to add any code notes you discover to any set without declaring inte
 You're expected to keep your work bug free by appropriately resolving tickets. Respond to all tickets as soon as possible, ideally within a week. This is important as the problem is fresh in the player's mind and you can use them to help discover and resolve the problem.
 
 While resolving tickets, leave a brief summary of how you resolved the player's report. If you have an indication of false report leave a message showing what conclusions you've made, and then close the ticket. **Closing/Resolving a ticket without leaving any comments is an unwelcome attitude.**
+
+Do not declare your plans to work on a game if you have open tickets.
 
 
 ## Achievement/Set Ownership
