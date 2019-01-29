@@ -60,8 +60,8 @@ Before doing any work you must leave a post in the official game's forum topic:
 
 Try to be open to suggestions. If you don't agree with the feedback received, you can go ahead with your concept. But keep the following in mind:
 
-    - You must adhere to the [Basic Achievement Design Guidelines](#basic-achievement-design-guidelines), otherwise your set won't be approved.
-    - When you publish your work you are giving it over to the community to be reviewed and reworked over time.
+- You must adhere to the [Basic Achievement Design Guidelines](#basic-achievement-design-guidelines), otherwise your set won't be approved.
+- When you publish your work you are giving it over to the community to be reviewed and reworked over time.
 
 **Once you've done this the game is "locked down" for you to work on it.** If the time comes that you're no longer working on a set, please declare it on the game's topic too.
 
