@@ -52,4 +52,4 @@ This prevents players from needing to unnecessarily re-earn achievements, restri
 
 ## Making changes to game icons/trophies
 
-Due to the importance of game icons making changes to these these are handled through a community vote. See [Updating Existing Game Icons](Updating-Existing-Game-Icons).
+Due to the importance of game icons making changes to these these are handled through a community vote. See [Game I con Gauntlet](Badge-and-Icon-Creation#game-icon-gauntlet).
