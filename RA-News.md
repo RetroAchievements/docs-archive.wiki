@@ -22,6 +22,7 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
 - RABot:
     - added `!event-news` command, so users can add/remove the `@event-news` role to/from them. By meleu.
     - new command: `!calculator`, by meleu (request by SporyTike).
+    - new "meme system", where the users can promote funny messages to be a meme by reacting with :robot: (details in the #community-news and in the #meme-board).
 
 - RAIntegration:
     - confirmation dialog to delete note. Jamiras
