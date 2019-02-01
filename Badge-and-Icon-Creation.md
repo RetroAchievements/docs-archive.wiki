@@ -68,7 +68,7 @@ Achievement Developers are allowed to change game Icons freely for entries that 
 To change a game Icon first go to the game page and click on the Dev tools:  
 ![change game icon 1](https://camo.githubusercontent.com/cc05291f1f0da98ef8fd429fbdd6f201735c3edb/68747470733a2f2f692e696d6775722e636f6d2f7371784f6a794c2e706e67)
 
-Then click the choose file button highlighted. Find the file on your PC, and then press the submit button highlighted:
+Then click the choose file button highlighted. Find the file on your PC, and then press the submit button highlighted:  
 ![change game icon 2](https://user-images.githubusercontent.com/32706333/52103542-62438580-25a3-11e9-8ede-ce5857abd7ce.png)
 
 If a game has existing achievements game Icon changes need to go through the [Icon Gauntlet](#game-icon-gauntlet).
