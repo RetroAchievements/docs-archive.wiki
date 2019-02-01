@@ -168,10 +168,10 @@ Badges are the user created images for individual achievements of a game.
 
 If you are creating new achievements you are free to upload badges for them. 
 
-Badges are uploaded from within the emulator developer tools while in the achievement editor:
+Badges are uploaded from within the emulator developer tools while in the achievement editor:  
 ![image](https://user-images.githubusercontent.com/32706333/52097132-c73cb280-2586-11e9-95ec-ea5e4dc8f9cd.png)
 
-Or you can select a prefabricated image or find other images you've uploaded in the drop down box:
+Or you can select a prefabricated image or find other images you've uploaded in the drop down box:  
 ![image](https://user-images.githubusercontent.com/32706333/52097145-d1f74780-2586-11e9-8a22-06ceeeb82fe8.png)
 
 Upload ``.jpg``, ``.jpg`` or ``.gif`` file types. It's not entirely important how the file is formatted before uploading, but it is strongly recommended that it be square.
