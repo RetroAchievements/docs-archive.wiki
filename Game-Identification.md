@@ -58,6 +58,9 @@ The entire file is hashed.
 ### Atari Lynx ###
 If the ROM starts with `LYNX\0`, the first 64 bytes are ignored and the remaining file contents are hashed. If the ROM does not start with `LYNX\0`, the entire file is hashed.
 
+### ColecoVision ###
+The entire file is hashed.
+
 ### NeoGeo Pocket ###
 The entire file is hashed.
 
