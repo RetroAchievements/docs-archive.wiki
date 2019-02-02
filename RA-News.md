@@ -22,7 +22,7 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
 - RABot:
     - added `!event-news` command, so users can add/remove the `@event-news` role to/from them. By meleu.
     - new command: `!calculator`, by meleu (request by SporyTike).
-    - new "meme system", where the users can promote funny messages to be a meme by reacting with :robot: (details in the #community-news and in the #meme-board).
+    - new "meme system", where the users can promote funny messages to be a meme by reacting with :robot: (details in the #community-news).
 
 - RAIntegration:
     - confirmation dialog to delete note. Jamiras
@@ -36,7 +36,7 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
 
 - A [2018 Retrospective](https://retroachievements.org/viewtopic.php?t=8060) was compiled by meleu, with some input from Jamiras and kdecks.
 
-- A [2018 Achievement Year in Review](https://retroachievements.org/viewtopic.php?t=8099&c=40407) was complied by kdecks showing all the sets created in 2018, and some other site stats too.
+- A [2018 Achievement Year in Review](https://retroachievements.org/viewtopic.php?t=8099&c=40407) was compiled by kdecks showing all the sets created in 2018, and some other site stats too.
 
 - The [Achievement of the Week](https://retroachievements.org/viewtopic.php?t=8050) contest has been revamped by Flara and ikki5. A trophy system based on the number of weeks you've completed AotW's and the top three players will be given permanent site awards!
 
@@ -44,12 +44,14 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
 
 - Many hashes (maybe thousands of them) have been updated, identified and labeled, by caricatur and televandalist.
 
-- A Jr. Devs Discord channel was created to foster better communication between Code Reviewers and Jr. Devs.
+- A Jr. Devs Discord channel was created to foster better communication between Code Reviewers and Jr. Devs. Thanks Keltron3030 for taking care of this. :heart:
 
 
 ### Work in Progress
 
 - RAQUASI88, a NEC PC-8000/8800 emulator with RetroAchievements support. Mainly by Euclide, with some support from Jamiras on the RAEmus front and meleu on the RAWeb side.
+
+- RAppleWin (not sure if the name will remain be RAppleWin), an Apple II emulator with RetroAchievements support. Euclide.
 
 - The Discord channel structure was streamlined, merging removing and renaming many channels. It feels great! kdecks
 
