@@ -41,7 +41,8 @@ The Memory Inspector can be used to find addresses in RAM for us to use. Essenti
 
 **NOTE: If you want a step-by-step video explanation on finding memory addresses, [this old video](https://www.youtube.com/watch?v=8nYb_5cgQHY) can be useful**.
 
-See also: [Memory Inspector Overview](Memory-Inspector-Overview).
+**See also**: [Memory Inspector Overview](Memory-Inspector-Overview) and [Memory Digging Tips](Tips-and-Tricks#memory-digging-tips).
+
 
 To start or restart a test, click **New 8-bit Test** near the top middle.
 
