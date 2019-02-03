@@ -123,7 +123,7 @@ With every rule, there's an exception. This is especially true with unwelcome co
 
 - Leaderboards for scores and time challenges.
 - Missable achievements flagged, especially for RPGs. 
-   - A flagged achievement is to have a ``*`` at the end of the title. Do not use ``*`` as a flag for anything else.
+   - A flagged achievement is to have a ``[m]`` at the end of the title. Do not use ``[m]`` as a flag for anything else.
 - An achievement guide. Guides can be created and posted [here](https://github.com/RetroAchievements/guides/wiki). 
 
 ### Tools to Help you Succeed
