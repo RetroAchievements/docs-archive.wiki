@@ -1,5 +1,7 @@
 Here is a short overview of the **Memory Inspector** and its features. This tool can be found on "RetroAachievements" tab on any emulator integrated with RA.
 
+**See also**: [Memory Digging Tips](Tips-and-Tricks#memory-digging-tips).
+
 ## Memory Inspector Dialog
 
 ![memoryinspector-num](https://user-images.githubusercontent.com/8508804/38775140-304dbdf8-4051-11e8-9388-0061222f0bc3.png)
