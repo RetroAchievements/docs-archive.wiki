@@ -119,6 +119,12 @@ With every rule, there's an exception. This is especially true with unwelcome co
 
 **Note**: Rich Presence, Game page information and images, and leaderboards cannot be added until you are a full developer.
 
+### Recommended but not required for any Achievement Set
+
+- Leaderboards for scores and time challenges.
+- Missable achievements flagged, especially for RPGs. 
+   - A flagged achievement is to have a ``*`` at the end of the title. Do not use ``*`` as a flag for anything else.
+- An achievement guide. Guides can be created and posted [here](https://github.com/RetroAchievements/guides/wiki). 
 
 ### Tools to Help you Succeed
 
