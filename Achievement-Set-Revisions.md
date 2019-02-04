@@ -37,17 +37,19 @@ This prevents players from needing to unnecessarily re-earn achievements, restri
 
 ### No need for approval to
 
-- Update badges (But post old badges side-by-side to new in forum.)
+Although the items below are listed as "no need for approval", it's always a good practice to try contact the original dev, specially if they are still active in the community (feel free to contact a @mod on our Discord server).
 
-- Fix bugs
+- Make changes to an achievement where you are the original author and no other developer has revised it.
 
-- Update rich presence (But explain changes or post backup of previous in forum.)
+- Add battery save, cheat code, or password protections to other's work (be sure to properly test your changes)
 
-- Add battery save, cheat code, or password protections to other's work
+- Fix bugs (be sure to properly test your fixes)
 
-- Make changes to game page information and images (But make backup of previous images in forum.)
+- Make changes to game page information and screenshots (but make backup of previous images in forum. Regarding the game icon, check the [Game Icon Gauntlet process](Badge-and-Icon-Creation#game-icon-gauntlet))
 
-- Make changes to an achievement where you are the original author and no other developer has revised it
+- Update badges (keep in mind [the guidelines here](Badge-and-Icon-Creation#uploading-badges-non-developer))
+
+- Update rich presence (but explain changes or post backup of the previous one in forum.)
 
 
 ## Making changes to game icons/trophies
