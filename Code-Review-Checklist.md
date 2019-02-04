@@ -1,5 +1,5 @@
 
-- [ ] Code notes clearly written. [https://i.imgur.com/y6VAiK1.png](Example)
+- [ ] Code notes clearly written. [Example](https://i.imgur.com/y6VAiK1.png)
 
 - [ ] Code notes for all addresses used in logic.
 
