@@ -100,7 +100,7 @@ The game Icon Gauntlet pits a user posted new Icon in a **head-to-head** fight w
 
 ### What happens to the image when you upload a game Icon
 
-When uploaded, your Icon images are reduced to a maximum 96x96 32-bit colour PNG. If you upload an Icon that is smaller than 96x96 the image uploaded will retain it's original size. 
+When uploaded, your Icon images are reduced to a maximum 96x96 32-bit colour PNG. If you upload an Icon that is smaller than 96x96 the image uploaded will retain its original size. 
 
 The same is true for Badges, except Badges maximum size is 64x64. (Profile images maximum is 128x128.)
 
