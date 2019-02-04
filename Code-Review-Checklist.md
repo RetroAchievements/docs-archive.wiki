@@ -17,7 +17,7 @@ This is a list of things that code reviewers usually check when someone submits 
 
 - [ ] Cheat codes protection (when applicable).
 
-- [ ] No redundant logic (like `0xADDRESS1 = 1` and `ResetIf 0xADDRESS != 1`).
+- [ ] No redundant logic (like `0xADDRESS = 1` and `ResetIf 0xADDRESS != 1`).
 
 - [ ] Understanding the difference and the right use of PauseIf and ResetIf.
 
