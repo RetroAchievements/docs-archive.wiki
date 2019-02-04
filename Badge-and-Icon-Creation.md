@@ -53,7 +53,7 @@ The style you choose for your designs is still up to you. You can break these ru
 
 ### Other Icon Design tips
 - Browse the [games list](http://retroachievements.org/gameList.php), to find Icons that speak to you. Mimic and innovate on the style of your favorites.
-- Many of the [Badge create tips](#badge-creation-guidelines-and-tips) apply here as well.
+- Many of the [Badge creation tips](#badge-creation-guidelines-and-tips) apply here as well.
 
 #### Icon file and size - best practices
 - Uploaded Icons should be square (have the same X and Y dimensions), otherwise the resulting image will be distorted and ugly.
