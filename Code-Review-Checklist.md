@@ -1,6 +1,10 @@
 
 - [ ] Code notes clearly written.
 
+- [ ] Code notes for all addresses used in logic.
+
+- [ ] Code notes defining appropriate values used where applicable.
+
 - [ ] No achievements with only one condition.
 
 - [ ] No achievements obtainable with zero to no effort (seems to be common for jr-devs).
