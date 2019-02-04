@@ -30,5 +30,5 @@ This is a list of things that code reviewers usually check when someone submits 
 
 - [ ] Achievements for "Finish level N" rather than "Reach level N+1".
 
-- [ ] No "two for one" achievements (like one achievement for defeating a boss and another one for getting the item dropped by it).
+- [ ] No "two for one" achievements (like one for defeating a boss and another one for getting the dropped item).
 
