@@ -47,7 +47,7 @@ This prevents players from needing to unnecessarily re-earn achievements, restri
 
 - Make changes to game page information and images (But make backup of previous images in forum.)
 
-- Make changes to an achievment where you are the original author and no other developer has revised it
+- Make changes to an achievement where you are the original author and no other developer has revised it
 
 
 ## Making changes to game icons/trophies
