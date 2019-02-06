@@ -2,7 +2,7 @@
 [![ra_logo_large](https://retroachievements.github.io/assets/images/retroachievements-logo-large.png)](https://retroachievements.org)
 ---
 
-Welcome to the [RetroAchievements documentation project](https://docs.retroachievements.org/)!
+Welcome to the [RetroAchievements documentation](https://docs.retroachievements.org/)!
 
 First of all, you must know and adhere the [User's Code of Conduct](Users-Code-of-Conduct).
 
