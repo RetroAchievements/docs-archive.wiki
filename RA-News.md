@@ -4,7 +4,30 @@ The purpose here is just to list what the we are doing that worth to mention to 
 
 I (meleu) plan to post a "RA News" in the forums on a monthly basis.
 
+## February / 2019
+
+### DONE
+
+- Released software (credits to Jamiras, Euclide and SyrianBallaS):
+    - RALibretro 1.0.14
+    - RAQUASI88 1.1 (first official release)
+    - RAIntegration 0.75
+
+- RetroArch:
+    - RetroArch 1.7.6 released (credits to the libretro team)
+    - blueMSX core fix to correctly support cheevos for ColecoVision. By Celeryyy.
+
+
+### Work in Progress
+
+- RAppleWin (not sure if the name will remain be RAppleWin), an Apple II emulator with RetroAchievements support. By Euclide.
+
+- RAOricutron, an Oric computers emulator with RetroAchievements support. By Euclide.
+
+
 ## January / 2019
+
+**already posted on forums: `[put the URL here]`**
 
 ### Done
 
