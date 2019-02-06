@@ -37,7 +37,7 @@ This prevents players from needing to unnecessarily re-earn achievements, restri
 
 ### No need for approval to
 
-Although the items below are listed as "no need for approval", it's always a good practice to try contact the original dev, specially if they are still active in the community (feel free to contact a @mod on our Discord server).
+**Note:** Although the items below are listed as "no need for approval", it's always a good practice to attempt contacting the original dev, especially if they are still active in the community (feel free to contact a @mod on our Discord server).
 
 - Make changes to an achievement where you are the original author and no other developer has revised it.
 
