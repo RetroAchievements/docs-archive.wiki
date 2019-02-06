@@ -24,6 +24,9 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
 
 - RAOricutron, an Oric computers emulator with RetroAchievements support. By Euclide.
 
+- RADocs:
+    - Developer's Code of Conduct: added more clear rules about game claiming. By RA staff.
+
 
 ## January / 2019
 
