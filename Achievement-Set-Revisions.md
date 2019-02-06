@@ -35,21 +35,21 @@ The vote is approved/rejected after 72 hours. It is pass/fail by simple majority
 
 This prevents players from needing to unnecessarily re-earn achievements, restricts needless changes to sets, and preserves good quality developer work and concepts.
 
-### No need for approval to
+### No need for approval
 
-**Note:** Although the items below are listed as "no need for approval", it's always a good practice to attempt contacting the original dev, especially if they are still active in the community (feel free to contact a @mod on our Discord server).
+> Although the items below are listed as "No need for approval", it's always a good practice to attempt contacting the original dev, especially if they are still active in the community (feel free to contact a @mod on our Discord server).
 
-- Make changes to an achievement where you are the original author and no other developer has revised it.
+- Making changes to an achievement where you are the original author and no other developer has revised it.
 
-- Add battery save, cheat code, or password protections to other's work (be sure to properly test your changes)
+- Adding battery save, cheat code, or password protections to other's work (be sure to properly test your changes)
 
-- Fix bugs (be sure to properly test your fixes)
+- Fixing bugs (be sure to properly test your fixes)
 
-- Make changes to game page information and screenshots (but make backup of previous images in forum. Regarding the game icon, check the [Game Icon Gauntlet process](Badge-and-Icon-Creation#game-icon-gauntlet))
+- Making changes to game page information and screenshots (but make backup of previous images in forum. Regarding the game icon, check the [Game Icon Gauntlet process](Badge-and-Icon-Creation#game-icon-gauntlet))
 
-- Update badges (keep in mind [the guidelines here](Badge-and-Icon-Creation#uploading-badges-non-developer))
+- Updating badges (keep in mind [the guidelines here](Badge-and-Icon-Creation#uploading-badges-non-developer))
 
-- Update rich presence (but explain changes or post backup of the previous one in forum.)
+- Updating rich presence (but explain changes or post backup of the previous one in forum.)
 
 
 ## Making changes to game icons/trophies
