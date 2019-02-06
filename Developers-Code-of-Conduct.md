@@ -63,21 +63,28 @@ Try to be open to suggestions. If you don't agree with the feedback received, yo
 - You must adhere to the [Basic Achievement Design Guidelines](#basic-achievement-design-guidelines), otherwise your set won't be approved.
 - When you publish your work you are giving it over to the community to be reviewed and reworked over time.
 
-### Rules on declaring plans to work on sets
-1. Resolves all of your tickets before you declare intent to work on a new game.
-2. The only means to claim a set is to post your plan in the official forum topic of that game. No other plans or lists are to be considered in this.
-3. If you are a **Junior Developer** limit the games you declare intent to work on to **1**.
-4. If you are a **Developer** limit the games you declare intent to work on to a max of **4**.
-5. If you are a **Veteran Developer** limit the games you declare intent to work on to a max of **8**. (A veteran developer has been a Developer for 18 months or longer and has completed achievements or leaderboards for 20 or more games.)
-6. Only declare intent to work on a game when you will start working on it. (This is meant to prevent a game from getting locked down and then going fallow or for devs to claim games just to block others from working on it.)
-7. If you've not finished your work within two months but you'd like to continue, you'll need to renew your plans in the forum. Don't delete your previous plans or declarations, but instead make a new post explaining that you're still working. You'll need to renew your plans every two months (+/- 2 weeks) to stay current with it; re-explain your progress and your intentions.
-8. Do not **EVER** ask, pressure or discourage Developers or Jr Developer in public or in private from working on any game.
-9. Code notes do not lock down a set and should not deter a developer from declaring plans to work on it. If you have added notes but not declared intent to work on the game in the forum any other developer is free work on that game.
-10. You can work on a game including adding notes and creating local achievements without declaring your intent to work but that will leave it open for anyone else to work on it too. 
-11. If someone is working on a game and you're interested in it, you are encouraged to request collaboration. Send them a message or get permission from them to publish your contributions, or you can wait and go through the revision process as soon as the set is published.
-12. If you plan to publish achievements to unofficial or official do lock the set down.
+### Rules on claiming games to work on sets
 
-The purpose here is to easily know who is working on what, to define what's acceptable, to prevent games from getting stuck in development limbo, and to protect Developers from undue social pressure. Please do not try to subvert or find loopholes in these rules. If we keep to them everyone will get a chance to work on interesting games and we'll all have a smooth ride.
+These rules exist to easily know who is working on what, define what's acceptable, prevent games from getting stuck in development, and protect Developers from undue social pressure. If someone picked a game you're interested before you, don't get frustrated. You'll always have a chance to improve the set later by proposing an [Achievement Set Revision](Achievement-Set-Revisions).
+
+1. Resolve all your tickets before declaring intent to work on a new game.
+
+2. **The only way to claim a game is by posting your plan in the official forum topic of the game**.
+    - No other plans or lists are to be considered in this.
+    - Code notes do not lock down a game (if you have added notes but not declared intent to work on the game in the forum, any other developer is free to work on it).
+
+3. Maximum number of claimed games:
+    - Junior Developer: 1.
+    - Developer: 4.
+    - Senior Developer: 8 (a Senior Developer is a dev who published achievement sets for at least 20 games *and* is recognized as such by the staff).
+
+4. Only declare intent to work on a game when you will start working on it. In other words, do not claim games just to block others from working on it.
+
+5. If you've not finished your work within two months but you'd like to continue, renew your plans in the forum. Do not edit your previous plans or declarations, but instead make a new post explaining that you're still working. Renew your plans every two months to keep it locked for you.
+
+6. Do not **EVER** ask, pressure or discourage Developers or Jr Developers in public or in private from working on any game.
+
+7. If someone is working on a game and you're interested in it, you are encouraged to request collaboration. Send them a message or get permission from them to publish your contributions. You can also wait and go through an [Achievement Set Revision](Achievement-Set-Revisions) after the set is published.
 
 
 ## Basic Achievement Design Guidelines
