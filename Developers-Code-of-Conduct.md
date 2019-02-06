@@ -1,4 +1,4 @@
-The document lays out for developers the rights, responsibilities and rules for fairplay.
+This document lays out for developers the rights, responsibilities and rules for fairplay.
 
 **If you are not a dev check [here how to become a developer](How-to-Become-an-Achievement-Developer).**
   
@@ -44,7 +44,7 @@ If you find a game you'd like to create achievements for, find out:
  
 First, check the comments on the game. Then the game's official forum topic's recent posts. (You can find the link on the game's page.) You need to check to so we can avoid conflicts between multiple devs working on the same game at once without knowing about it.
 
-*If yes*, it may be possible that developer has stopped working on it. Developers are expected to renew their plans every two months, +/- 2 weeks. Look at the time stamps to see when the developer declared plans. If the developer has not stated or renewed their plan to work on the game after ten weeks you can assume it has been abandoned and immediately declare your plans to work, and proceed.
+*If yes*, it may be possible that developer has stopped working on it. Developers are expected to renew their plans every two months. Look at the time stamps to see when the developer declared plans. If the developer has not stated or renewed their plan to work on the game after two months you can assume it has been abandoned and declare your plans to work.
 
 *If no*, great! You're free to work!
 
@@ -117,14 +117,16 @@ With every rule, there's an exception. This is especially true with unwelcome co
 - Game Badges for each achievement; 
 - All game page information filled out, and game images uploaded.
 
-**Note**: Rich Presence, Game page information and images, and leaderboards cannot be added until you are a full developer.
+**Note**: Rich Presence, Leaderboards, and game page images/information can only be added by full developers
+
 
 ### Recommended but not required for any Achievement Set
 
 - Leaderboards for scores and time challenges.
-- Missable achievements flagged, especially for RPGs. 
-   - A flagged achievement is to have a ``[m]`` at the end of the title. Do not use ``[m]`` as a flag for anything else.
+- Missable achievements flagged, especially for RPGs and long games. 
+   - Use `[m]` in the end of achievement's title to flag it as missable.
 - An achievement guide. Guides can be created and posted [here](https://github.com/RetroAchievements/guides/wiki). 
+
 
 ### Tools to Help you Succeed
 
@@ -164,3 +166,4 @@ When you publish your work you are giving it over to the community to be reviewe
 ## Feedback about the Developer's Code of Conduct
 
 Although the Developer's Code of Conduct is the result of an intense debate, it's not an immutable document. If you have suggestions for improvements, contact us on our Discord server or send a message to RAdmin.
+
