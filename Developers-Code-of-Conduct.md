@@ -47,24 +47,25 @@ First, check the comments on the game. Then the game's official forum topic's re
 
 *If yes*, it may be possible that developer has stopped working on it. Developers are expected to renew their plans every two months. Look at the time stamps to see when the developer declared plans. If the developer has not stated or renewed their plan to work on the game after two months you can assume it has been abandoned and declare your plans to work.
 
-*If no*, great! You're free to work!
+*If no*, great! You're free to go ahead! The next step is to post your achievement set plans.
 
 
-## So, the game is free for you to work
+## Posting your plans
 
 Before doing any work you must leave a post in the official game's forum topic:
 
 1. declaring your interest on the game,
 2. the basic plans on a set for it.
 
-**There's no need to be a complete and detailed plan**, only a simple outline of what your intentions are (your plans will most likely evolve after researching the game's memory). Do this so the community can leave suggestions and provide feedback.
+**Important note**: No achievement is to be promoted to unofficial or Core until plans have been presented for at least 72 hours.
 
-3. No achievement are to be promoted to unofficial or published until plans have been presented for at least 72 hours.
+**There's no need to be a complete and detailed plan**, only a simple outline of what your intentions are (your plans will most likely evolve after researching the game's memory). Do this so the community can leave suggestions and provide feedback.
 
 Try to be open to suggestions. If you don't agree with the feedback received, you can go ahead with your concept. But keep the following in mind:
 
 - You must adhere to the [Basic Achievement Design Guidelines](#basic-achievement-design-guidelines), otherwise your set won't be approved.
 - When you publish your work you are giving it over to the community to be reviewed and reworked over time.
+
 
 ### Rules on claiming games to work on sets
 
