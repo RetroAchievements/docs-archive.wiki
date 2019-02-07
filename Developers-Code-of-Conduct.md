@@ -14,7 +14,7 @@ This document lays out for developers the rights, responsibilities and rules for
 ## tl;dr - Developers must do the following to keep in good standing
 - [State your intention](#so-the-game-is-free-for-you-to-work) to work on games in the forum.
 - As soon as you have a [basic plan](#so-the-game-is-free-for-you-to-work) for what you want to do, post it on the forum.
-- Wait 72 hours after [your plans](#so-the-game-is-free-for-you-to-work) have been posted to promote achievements to unofficial.
+- Wait 72 hours after [your plans](#so-the-game-is-free-for-you-to-work) have been posted to promote any achievements to unofficial.
 - Keep your work free from [unwelcome concepts](#unwelcome-concepts).
 - Use [protective code](#every-achievement-set-must-have) preventing potential cheating and exploits.
 - For set revisions, follow the [revision policy](Achievement-Set-Revisions).
@@ -80,6 +80,8 @@ These rules exist to easily know who is working on what, define what's acceptabl
     - Junior Developer: 1.
     - Developer: 4.
     - Veteran Developer: 8 (a Veteran Developer is someone who is Developer for at least 18 months *and* has published at least 20 achievement sets).
+
+    **Note:** Working on an approved revision or joining another developer in a cooperative effort does not reduce from this total.
 
 4. Only declare intent to work on a game when you will start working on it. In other words, do not claim games just to block others from working on it.
 
