@@ -14,6 +14,7 @@ This document lays out for developers the rights, responsibilities and rules for
 ## tl;dr - Developers must do the following to keep in good standing
 - [State your intention](#so-the-game-is-free-for-you-to-work) to work on games in the forum.
 - As soon as you have a [basic plan](#so-the-game-is-free-for-you-to-work) for what you want to do, post it on the forum.
+- Wait 72 hours after [your plans](#so-the-game-is-free-for-you-to-work) have been posted to promote achievements to unofficial.
 - Keep your work free from [unwelcome concepts](#unwelcome-concepts).
 - Use [protective code](#every-achievement-set-must-have) preventing potential cheating and exploits.
 - For set revisions, follow the [revision policy](Achievement-Set-Revisions).
@@ -58,6 +59,8 @@ Before doing any work you must leave a post in the official game's forum topic:
 
 **There's no need to be a complete and detailed plan**, only a simple outline of what your intentions are (your plans will most likely evolve after researching the game's memory). Do this so the community can leave suggestions and provide feedback.
 
+3. No achievement are to be promoted to unofficial or published until plans have been presented for at least 72 hours.
+
 Try to be open to suggestions. If you don't agree with the feedback received, you can go ahead with your concept. But keep the following in mind:
 
 - You must adhere to the [Basic Achievement Design Guidelines](#basic-achievement-design-guidelines), otherwise your set won't be approved.
@@ -80,14 +83,14 @@ These rules exist to easily know who is working on what, define what's acceptabl
 
 4. Only declare intent to work on a game when you will start working on it. In other words, do not claim games just to block others from working on it.
 
-5. You can renew your "game claiming" every two months (+/- 2 weeks) if you've not finished your set.
-    - To renew the claiming, post about it on the official game's forum topic.
+5. You can renew your "game claim" every two months (+/- 2 weeks) if you've not finished your set.
+    - To renew the claim, post about it on the official game's forum topic.
     - Do not edit your previous declarations, but make a new post talking about your current progress.
-    - Avoid locking down a set indefinitely. If it appears a developer is continuously preventing development on a set with little progress the staff may intervene.
+    - Avoid locking down a set indefinitely. If it appears a developer continues to delay development on a set with little or no progress the staff may intervene.
 
-6. Do not **EVER** ask, pressure or discourage Developers or Jr Developers from working on any game, in public or in private.
+6. Do not ask, pressure or discourage Developers or Jr Developers from working on any game, in public or in private. This assumes that the developer is already following all other standards of the the Dev. Code of Conduct.
 
-7. If someone is working on a game and you're interested in it, you are encouraged to request collaboration. Send them a message or get permission from them to publish your contributions. You can also wait and go through an [Achievement Set Revision](Achievement-Set-Revisions) after the set is published.
+7. If someone is working on a game and you're interested in it, you are encouraged to request collaboration. Post your desire to collaborate in the forum or send them a message to get permission from them to publish your contributions. You can also wait and go through an [Achievement Set Revision](Achievement-Set-Revisions) after the set is published.
 
 
 ## Basic Achievement Design Guidelines
