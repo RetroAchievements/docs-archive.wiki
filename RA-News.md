@@ -17,6 +17,10 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
     - RetroArch 1.7.6 released (credits to the libretro team)
     - blueMSX core fix to correctly support cheevos for ColecoVision. By Celeryyy.
 
+- RADocs:
+    - Developer's Code of Conduct: added more clear rules about game claiming. By RA staff. http://docs.retroachievements.org/Developers-Code-of-Conduct/
+    - Revamped "Badge-and-Icon-Creation". By kdecks. https://docs.retroachievements.org/Badge-and-Icon-Creation
+
 
 ### Work in Progress
 
@@ -24,10 +28,7 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
 
 - RAOricutron, an Oric computers emulator with RetroAchievements support. By Euclide.
 
-- RADocs:
-    - Developer's Code of Conduct: added more clear rules about game claiming. By RA staff.
-
 
 ## January / 2019
 
-**already posted on forums: `[put the URL here]`**
+**already posted on forums: https://retroachievements.org/viewtopic.php?t=8311**
