@@ -35,6 +35,10 @@ The vote is approved/rejected after 72 hours. It is pass/fail by simple majority
 
 This prevents players from needing to unnecessarily re-earn achievements, restricts needless changes to sets, and preserves good quality developer work and concepts.
 
+### After approval
+
+If producing the revision is taking a longer time, every two months (+/- 2 weeks) make a new post in the official forum topic explaining your current progress and renewing the revision. Not doing so will invalidate the revision; the revision plan will need to get new approval.
+
 ### No need for approval
 
 > Although the items below are listed as "No need for approval", it's always a good practice to attempt contacting the original dev, especially if they are still active in the community (feel free to contact a @mod on our Discord server).
