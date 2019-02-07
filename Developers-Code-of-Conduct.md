@@ -80,9 +80,12 @@ These rules exist to easily know who is working on what, define what's acceptabl
 
 4. Only declare intent to work on a game when you will start working on it. In other words, do not claim games just to block others from working on it.
 
-5. If you've not finished your work within two months but you'd like to continue, renew your plans in the forum. Do not edit your previous plans or declarations, but instead make a new post explaining that you're still working. Renew your plans every two months to keep it locked for you.
+5. You can renew your "game claiming" every two months (+/- 2 weeks) if you've not finished your set.
+    - To renew the claiming, post about it on the official game's forum topic.
+    - Do not edit your previous declarations, but make a new post talking about your current progress.
+    - Avoid locking down a set indefinitely. If it appears a developer is continuously preventing development on a set with little progress the staff may intervene.
 
-6. Do not **EVER** ask, pressure or discourage Developers or Jr Developers in public or in private from working on any game.
+6. Do not **EVER** ask, pressure or discourage Developers or Jr Developers from working on any game, in public or in private.
 
 7. If someone is working on a game and you're interested in it, you are encouraged to request collaboration. Send them a message or get permission from them to publish your contributions. You can also wait and go through an [Achievement Set Revision](Achievement-Set-Revisions) after the set is published.
 
