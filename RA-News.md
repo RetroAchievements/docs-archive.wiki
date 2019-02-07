@@ -19,7 +19,7 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
 
 - RADocs:
     - Developer's Code of Conduct: added more clear rules about game claiming. By RA staff. http://docs.retroachievements.org/Developers-Code-of-Conduct/
-    - Revamped "Badge-and-Icon-Creation". By kdecks. https://docs.retroachievements.org/Badge-and-Icon-Creation
+    - Revamped "Badge and Icon Creation". By kdecks. https://docs.retroachievements.org/Badge-and-Icon-Creation
 
 
 ### Work in Progress
