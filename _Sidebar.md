@@ -20,7 +20,6 @@
 - [RABot, the RA Discord Robot](RABot,-the-RA-Discord-Robot)
 - [Contributing with the docs](Contributing-with-the-docs)
 - [Badge and Icon Creation](Badge-and-Icon-Creation)
-   - [Game Icon Gauntlet](Badge-and-Icon-Creation#game-icon-gauntlet)
 - [RALibretro](RALibretro)
 - [Downloads](Downloads)
 - [Free Games](Free-Games)
