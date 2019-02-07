@@ -140,7 +140,7 @@ With every rule, there's an exception. This is especially true with unwelcome co
 
 - Leaderboards for scores and time challenges.
 - Missable achievements flagged, especially for RPGs and long games. 
-   - Use `[m]` in the end of achievement's title to flag it as missable.
+    - Use `[m]` in the end of achievement's title to flag it as missable.
 - An achievement guide. Guides can be created and posted [here](https://github.com/RetroAchievements/guides/wiki). 
 
 
