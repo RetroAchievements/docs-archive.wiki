@@ -76,7 +76,7 @@ These rules exist to easily know who is working on what, define what's acceptabl
 3. Maximum number of claimed games:
     - Junior Developer: 1.
     - Developer: 4.
-    - Senior Developer: 8 (a Senior Developer is a dev who published achievement sets for at least 20 games *and* is recognized as such by the staff).
+    - Veteran Developer: 8 (a Veteran Developer is someone who is Developer for at least 18 months *and* has published at least 20 achievement sets).
 
 4. Only declare intent to work on a game when you will start working on it. In other words, do not claim games just to block others from working on it.
 
