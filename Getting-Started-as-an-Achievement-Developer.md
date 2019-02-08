@@ -133,7 +133,7 @@ So here are some tips you have to keep in mind when creating your achievements:
 
 - **~~Never~~ Avoid to make achievements with only one condition as much as you can**. Otherwise it will most likely pop at the wrong time. This is the **most common error by a developer**
 
-- [If the game has a **demo mode**](Tips-and-Tricks#finding-the-address-for-demo-mode) (AI plays the game after you wait a while on the title screen), make sure to find the address for it and add a condition so your achievements don't trigger in demo mode. You'll probably need to know how to use [PauseIf](Achievement-Logic-Features#pauseif) and [ResetIf](Achievement-Logic-Features#resetif).
+- If the game has a **demo mode** (AI plays the game after you wait a while on the title screen), make sure to [find the address for it](Tips-and-Tricks#finding-the-address-for-demo-mode) and add a condition so your achievements don't trigger in demo mode. You'll also need to know how to use [PauseIf](Achievement-Logic-Features#pauseif) and [ResetIf](Achievement-Logic-Features#resetif).
 
 - **[PauseIf](Achievement-Logic-Features#pauseif) (usually with a hit count) cheat codes**: If the game has a cheat code to increase lives, select stages, etc. Make sure to find the addresses for it and add some kind of protection in your achievements. OK, maybe it's not a very basic topic, but you have to keep it in mind when creating an official achievement set.
 
