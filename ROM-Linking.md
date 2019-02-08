@@ -12,15 +12,26 @@ It is important to remember that even though the md5 is not recognized by the em
 
 When you want to add a game to the database, it is important to remember that just because you haven't seen a game on the site, it does not mean that it is not there. There are multiple ways to check for a game's presence on the site:
 
-### Try loading the ROM. 
+* Use the site's search function.
+(todo: add info)
+
+* Try loading the ROM. 
 If the prompt shown above pops up, then go through the drop-down list. Be sure to check for alternate titles (For Example: Crusader of Centry (USA) is also known as Soleil in Europe and Shin Sōseiki Ragnacënty in Japan) as well as article placement (For example: if you do not see "The Legend of Zelda", be sure to check for "Legend of Zelda, The".
 (todo: add image examples)
 
-If the game is nowhere to be seen in the drop-down list, the next step is to check and see if there is an available `~Z~` entry. See [Explanation of `~Z~` Entries](https://github.com/RetroAchievements/docs/wiki/ROM-Linking#explanation-of-zentries)
-
-### Use the Achievement Inspector
+* Use the Achievement Inspector
 This is very similar to the method above, except that it is not necessary to run an unknown ROM and you will have access to all known console IDs and all of their linked game entries. [The Achievement Inspector](http://retroachievements.org/achievementinspector.php) is visible on the website for those who have developer status.  
- 
+
+* Ask a Database Manager
+(todo: add info, see if directly listing specific users is allowed)
+
+If the game is nowhere to be seen on the site or drop-down list, the next step is to check and see if there is an available `~Z~` entry. See [Explanation of `~Z~` Entries](https://github.com/RetroAchievements/docs/wiki/ROM-Linking#explanation-of-zentries). 
+
+* If there is a `~Z~` tag available: (todo:add info)
+
+* If there is NOT a `~Z~` tag available: (todo:add info)
+
+
 ### Explanation of `~Z~`Entries
 `Origin, why they're named as such, etc.`
 
@@ -36,4 +47,6 @@ This is very similar to the method above, except that it is not necessary to run
 `"I tried to link the ROM to an existing entry, but it created a new entry instead."`
 
 `"I found a page that shouldn't be there (duplicate, obvious 'troll entry', etc), what should I do?"`
+
+##hash-link-log on Discord
 
