@@ -54,7 +54,7 @@
 - [Bonus Set Guide](Bonus-Sets)
 - [Achievements for ROM hacks](Achievements-for-ROM-hacks)
 - [Console Specific Tips](Console-Specific-Tips)
-- [Healthy Linking Habits](Healthy-Linking-Habits)
+- [ROM Linking](Rom-Linking)
 
 
 ---
