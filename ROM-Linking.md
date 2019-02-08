@@ -8,28 +8,33 @@ When attempting to load a ROM that contains an md5 not present in RA's database,
 
 It is important to remember that even though the md5 is not recognized by the emulator's RA Toolkit, it does not necessarily mean that the associated game is absent from RA's database. This guide will show you how to thoroughly check to see if a game is in the database, how to deal with various issues that may occur, and most of all: help keep the database clean and organized for _everyone_.
 
-# Checking for a Game in the Database
+# Adding a Game to the Database
 
-When you want to add a game to the database, it is important to remember that just because you have not seen a game on the site, it does not mean that it is not there. There are multiple ways to check for a game's presence on the site:
+1. When you want to add a game to the database, it is important to remember that just because you have not seen a game on the site, it does not mean that it is not there. There are multiple ways to check for a game's presence on the site:
 
-* Use the site's search function.
-`(todo: add info)`
+   - **Use the Site Search Function**
+      - `(todo: add info)`
 
-* Try loading the ROM. 
-If the prompt shown above pops up, then go through the drop-down list. Be sure to check for alternate titles (For Example: Crusader of Centry (USA) is also known as Soleil in Europe and Shin Sōseiki Ragnacënty in Japan) as well as article placement (For example: if you do not see "The Legend of Zelda", be sure to check for "Legend of Zelda, The".
-`(todo: add image examples)`
+   - **Try to Load the Rom** 
+      - If the prompt shown above pops up, then go through the drop-down list. 
+         - Be sure to check for alternate titles. _Example: Crusader of Centry (USA) is also known as Soleil in Europe and Shin Sōseiki Ragnacënty in Japan)_ 
+         - Check for article placement. _Example: if you do not see "The Legend of Zelda", be sure to check for "Legend of Zelda, The"_
 
-* Use the Achievement Inspector
-This is very similar to the method above, except that it is not necessary to run an unknown ROM and you will have access to all known console IDs and all of their linked game entries. [The Achievement Inspector](http://retroachievements.org/achievementinspector.php) is visible on the website for those who have developer status.  
 
-* Ask a Database Manager
-`(todo: add info, see if directly listing specific users is allowed)`
+   - **Use the Achievement Inspector** 
+      - This is very similar to the method above, except that it is not necessary to run an unknown ROM and you will have access to all known console IDs and all of their linked game entries. 
+      - [The Achievement Inspector](http://retroachievements.org/achievementinspector.php) is visible on the website for those who have developer status.  
 
-If the game is nowhere to be seen on the site or drop-down list, the next step is to check and see if there is an available `~Z~` entry. See [Explanation of `~Z~` Entries](https://github.com/RetroAchievements/docs/wiki/ROM-Linking#explanation-of-zentries). 
+   - **Ask a Database Manager**
+      - `(todo: add info, see if directly listing specific users is allowed)`
 
-* If there is a `~Z~` tag available: `(todo:add info)`
+2. If the game is nowhere to be seen on the site or drop-down list, the next step is to check and see if there is an available `~Z~` entry. See [Explanation of `~Z~` Entries](https://github.com/RetroAchievements/docs/wiki/ROM-Linking#explanation-of-zentries). 
 
-* If there is NOT a `~Z~` tag available: `(todo:add info)`
+   * If there is a `~Z~` tag available: 
+   - `(todo:add info)`
+
+   * If there is NOT a `~Z~` tag available:
+   - `(todo:add info)`
 
 # Explanation of `~Z~`Entries
 The `~Z~` tag started as an effort to push all of the database's improper game entries to the bottom of the drop-down lists so they would be 'out-of-sight-out-of-mind' for when developers wanted to link a game. However, after discovering just how many of these entries there were, it was decided that it would be much healthier for the site if those entries were reassigned to become legitimate entries.
@@ -38,8 +43,7 @@ The `~Z~` tag started as an effort to push all of the database's improper game e
 The following have been unlinked and renamed with `~Z~` tags:
 * Duplicates - Often they are misspellings, regional variants that do not warrant their own entry (see [ROM Selection](https://github.com/RetroAchievements/docs/wiki/Working-with-the-right-ROM#rom-selection)), and/or have additional characters that seem to only be there because the original entry's name was in use.
 * [Bad Rom], [Wrong Rom], etc. entries - Occasionally, mistakes are made in linking and an additional page is created by mistake. Some developers will mark these as such, but not include a `~Z~` tag.
-
-Examples of Reassignments:
+* Examples of Reassignments:
 ![](https://i.lensdump.com/i/AG7GlF.png)
 
 ## What Do the Different`~Z~` Letter Codes Mean?
@@ -62,11 +66,11 @@ _Notes: These letter codes only apply to `~Z~` entries. Also, higher tiers may i
 5. __Letter Code: UN__ - These entries have unofficial achievements associated with them. There are only a few of these in the database and should be avoided for now. If they are all that is left in a console's `~Z~` list, then it is best to just make a new entry and leave these be. 
 
 # Troubleshooting
-`"The hash is linked to the wrong game on the site."`
-
-`"I tried to link the ROM to an existing entry, but it created a new entry instead."`
-
-`"I found a page that should not be there, what should I do?"`
+- `"The hash is linked to the wrong game on the site."`
+- `"I tried to link the ROM to an existing entry, but it created a new entry instead."`
+- `"I found a page that should not be there, what should I do?"`
 
 # hash-link-log on Discord
-
+- When linking or unlinking a hash from the database, it is very helpful to make note of it in the `#hash-link-log` channel on the Discord server. 
+- How to format a hash addition or removal to the database:
+   - ![](https://i.lensdump.com/i/AGOdzo.png)
