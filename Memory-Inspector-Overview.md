@@ -1,4 +1,4 @@
-Here is a short overview of the **Memory Inspector** and its features. This tool can be found on "RetroAachievements" tab on any emulator integrated with RA.
+Here is an overview of the **Memory Inspector** and its features. This tool can be found on "RetroAchievements" tab on any emulator integrated with RA.
 
 **See also**: [Memory Digging Tips](Tips-and-Tricks#memory-digging-tips).
 
@@ -14,7 +14,7 @@ Click on one of these buttons to start a new test. For most things 8-bit test wo
 
 ### 2. Filter Values
 
-Usually filter for either `==` (equals to) last known value or `!=` (different than) last known value. If you know the exact value you expect something to be, you can use `Given Value`, or if you're convinced that a value should have increased, you could try `>` (greater than) or `<` (less than).
+Usually filter for either `=` (equals to) last known value or `!=` (different than) last known value. If you know the exact value you expect something to be, you can use `Given Value`, or if you're convinced that a value should have increased, you could try `>` (greater than) or `<` (less than).
 
 
 ### 3. Filter!
@@ -36,10 +36,10 @@ After filtering you'll see in the results window exactly what happened, how many
 
 ### 5. Watching
 
-Any properly formed value in this area will be watched in the [watch windows](#6-watch-window) and bound to the [code notes](#7-code-notes) on the right. The addresses must be `0x` (that's zero, then letter x), followed by hexadecimal digits.
+Any properly formed value in this area will be watched in the [Memory Viewer](#6-memory-viewer) and bound to the [code notes](#7-code-notes) on the right. The addresses must be `0x` (that's zero, then letter x), followed by hexadecimal digits.
 
 
-### 6. Watch window
+### 6. Memory Viewer
 
 Any watched variable and the variables around it will be shown in this window. You can see more info below, in the [Reading data in the Memory Viewer](#reading-data-in-the-memory-viewer) section.
 
@@ -69,43 +69,109 @@ Bookmarked addresses will show in the Memory Inspector as green. From here you c
 
 This is helpful for things like health or consumables. Frozen values can be manipulated directly from the inspector. Keep in mind, freezing occurs **1 frame after gameplay.** This means even when frozen, the value will change for atleast one frame before returning to the frozen value. These will always be displayed as yellow.
 
+
 ## Reading data in the Memory Viewer
+ 
+### Decimal, Binary and Hexadecimal notations
 
-The first, and most important thing to know, is that the data shown in the memory viewer is in [hexadecimal](https://en.wikipedia.org/wiki/Hexadecimal). Data is actually stored in binary (everything is either a 1 or 0), but the smallest working unit available to the CPU is a byte (8-bits). 8-bits can represent any value from 0 to 255, but rather than showing three characters per byte in the Memory Viewer, the data is shown in hexadecimal, which only takes two characters per byte. This has been the standard way to view raw computer data for a very long time.
+To work well with the Memory Viewer, it's important to understand at least the basics of binary and hexadecimal numeral notations. Here are good sources of information about this matter without going into extreme details:
 
-- One hexadecimal digit represents a value from 0-15: `0 1 2 3 4 5 6 7 8 9 a b c d e f`. 
-- To indicate a value is written in hexadecimal, the prefix `0x` is used: `10 = 10`, `0x10 = 16`
-- Two hexadecimal digits represent a value from 0-255. 
-    - The first digit is multiplied by 16 and added to the second digit: `0x39 = 3x16 + 9 = 57`, `0xa0 = 10x16 + 0 = 160`.
-- Four hexadecimal digits represent a value from 0-65535.
-    - Each additional digit is multiplied by the next power of 16.
-    - `0x63a7 = 6x16³ + 3x16² + 10x16 + 7 = 25511`
-- Eight hexadecimal digits represent a value from 0-4294967295
-    - `0x3b9d00f3 = 3x16^7 + 11x16^6 + ... + 15x16 + 3 = 1000145139`
-    - `0x00000100 = 1x16² = 256`
+- https://simple.wikipedia.org/wiki/Binary_number
+- https://simple.wikipedia.org/wiki/Hexadecimal_numeral_system
 
-### 8/16/32-bit modes
+The digits used in **binary system** are `0` and `1`. A *binary digit* is also known as **bit**. Eight bits is also known as one **byte**.
 
-By default, the Memory Viewer shows data in 8-bit mode. This displays each byte of memory as a separate two-character hexadecimal value. Sixteen bytes are shown per line. The address of a byte can be determined by adding the column index (displayed above the memory) to the row index (displayed to the left of the memory). Using the image above, the cursor is at `0x002a7` (`0x002a0 + 7`).
+The digits used in **hexadecimal system** are `0`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `A`, `B`, `C`, `D`, `E` and `F`. The *hexadecimal notation* is also known as hex.
 
-Before we talk about 16-bit mode and 32-bit mode, you need to understand a little about [little-endianness](https://en.wikipedia.org/wiki/Endianness#Little-endian). Values larger than 255 have to be stored in multiple bytes. However, for efficiency reasons, multi-byte values are stored in reverse order. For example, the value `0x39ce` (14798) will be stored in memory with `0xce` in the first byte and `0x39` in the second byte. You can see this in the image above at 0x0002c0.
+The main reasons for the existence of these 2 notations, besides the traditional decimal notation, are:
 
-When you switch the viewer to 16-bit mode, it automatically groups every two bytes and displays them as 16-bit hexadecimal values. The `0xce` and `0x39` bytes at 0x0002c0 get displayed as `0x39ce`. The next two bytes are displayed as `0x2529` at address 0x0002c2. 
+- Decimal numbers is what humans understand.
+- Binary numbers is what computers "understand".
+- Hexadecimal numbers is the middle ground between binary and decimal. A single hex digit represents 4 binary digits, then it's a shorter and more understandable way of representing binary numbers.
 
-**NOTE**: While 16-bit values are usually aligned to even addresses, that's not always the case, there's actually a non-displayed 16-bit value at 0x0002c1. Since the byte value at 0x0002c1 is `0x39` and the byte value at 0x0002c2 is `29`, the 16-bit value at 0x0002c1 is `0x2939`.
+The table below shows the different notations for equivalent values.
 
-Similarly, in 32-bit mode, the four bytes from 0x0002c0 to 0x0002c3 are displayed as a single 32-bit `0x252939ce` value at address 0x0002c0, but there are also 32-bit values at 0x0002c1, 0x0002c2, and 0x0002c3.
+Decimal | Hexadecimal | Binary
+--------|-------------|-------
+`0`     | `0x0`       | `0000`
+`1`     | `0x1`       | `0001`
+`2`     | `0x2`       | `0010`
+`3`     | `0x3`       | `0011`
+`4`     | `0x4`       | `0100`
+`5`     | `0x5`       | `0101`
+`6`     | `0x6`       | `0110`
+`7`     | `0x7`       | `0111`
+`8`     | `0x8`       | `1000`
+`9`     | `0x9`       | `1001`
+`10`    | `0xA`       | `1010`
+`11`    | `0xB`       | `1011`
+`12`    | `0xC`       | `1100`
+`13`    | `0xD`       | `1101`
+`14`    | `0xE`       | `1110`
+`15`    | `0xF`       | `1111`
 
-### Sizes smaller than 8-bit
+More facts about the different number notations:
 
-In addition to the 8-bit, 16-bit and 32-bit sizes described above, there are additional sizes that can be used when writing achievements.
+- To indicate a value is written in hexadecimal, the prefix `0x` is used: `0x10 = 16`, `10 = 10`.
+- Two hex digits represent 8 bits and can range from `0` to `255`. 
+- Four hex digits represent 16 bits and can range `0` to `65535`.
+- Eight hex digits represent 32 bits and can range from `0`to `4294967295`.
 
-Given that a byte is two hexadecimal characters that represents 8 binary bits:
-    `0x7a = 0111 1010`
 
-Each hexadecimal character is four bits, the first four bits (repesented by the hex character `7`) is the `Upper4` bits. A condition where "Upper4 = 7" would be true for this byte. The last four bits (represented by the hex character `a` is the `Lower4` bits. A condition where "Lower4 = 10" would be true for this byte.
+### Memory Viewer modes
 
-To take things one step farther, you can write conditions for each individual bit of a byte. When in 8-bit mode, the Viewer automatically shows the bits that go into the currently selected byte just above the viewer. Each bit is labelled. The left-most bit is `Bit7`, and the right-most bit is `Bit0`. 
+The bottom part of the Memory Inspector is what we call the Memory Viewer:
+
+![memviewer](https://user-images.githubusercontent.com/8508804/52494138-59127400-2bb4-11e9-9a1f-6172bba6ee9f.png)
+
+You can see data in Memory Viwer using 8, 16 or 32-bit modes.
+
+#### 8-bit mode
+
+By default, the Memory Viewer shows data in 8-bit mode. This displays each byte of memory as a separate two-character hexadecimal value. And each byte has its own address.
+
+Sixteen bytes are shown per line. The address of a byte can be determined by adding the row index (displayed to the left of the viewer) to the column index (displayed above the viewer). Using the [image above](#memory-viwer-modes) as an example, the cursor is at `0x002a7` (`0x002a0` + `7`).
+
+#### 16/32-bit mode
+
+Before we talk about 16-bit mode and 32-bit mode, you need to understand a little about little-endianness
+
+> #### Little-Endianness
+>
+> Big-endian and Little-endian are terms used to describe the order in which a sequence of bytes are stored in computer memory.
+>
+> Big-endian is an order in which the "big end" (most significant value in the sequence) is stored first, where *first* means *at the lowest storage address*. Little-endian is an order in which the "little end" (least significant value in the sequence) is stored first.
+>
+> **Example**: in a big-endian computer, the two bytes required for the hexadecimal number `39ce` would be stored exactly as `39ce` in storage. So when storing this number at address `0x1000`, the value `39` is stored at address `0x1000` and `ce` is at `0x1001`. In a little-endian system, the same hex number `39ce` would be stored as `ce39`, being `ce` at address `0x1000` and `39` at `0x1001` (in other words, "the little end comes first").
+>
+> See [Endianness at wikipedia](https://en.wikipedia.org/wiki/Endianness#Little-endian) if you want more details.
+
+Values that need more then 8-bits (in other words: larger than 255) have to be stored in multiple bytes. However, the emulated systems we use store multi-byte values in little-endian order.
+
+In the [image of the Memory Viewer above](#memory-viwer-modes) you can see that at address `0x0002c0` we have the hex value `ce` and in `0x0002c1` the value is `39`. When you switch the viewer to 16-bit mode, the `ce` and `39` values are grouped at `0x0002c0` and get displayed as `39ce`. This happens because it automatically groups every two bytes and displays them as 16-bit hex values.
+
+**NOTE**: While 16-bit values are usually aligned to even addresses, that's not always the case. There's actually a non-displayed 16-bit value at `0x0002c1`. Since the value at `0x0002c1` is `39` and the value at `0x0002c2` is `29`, the 16-bit value at `0x0002c1` address is `0x2939`.
+
+Similarly, in 32-bit mode, the four bytes from `0x0002c0` to `0x0002c3` are displayed as a single 32-bit value `0x252939ce` at address `0x0002c0`, but there are also 32-bit values at `0x0002c1`, `0x0002c2`, and `0x0002c3`.
+
+
+### Working with sizes smaller than 8-bit
+
+#### Upper4 and Lower4
+
+In addition to the 8-bit, 16-bit and 32-bit sizes described above, there are additional sizes that can be used when writing achievements (in the Achievement Editor).
+
+A byte in the Memory Viewer is two hexadecimal characters representing 8 bits, like `0x7b = 0111 1010` in the address `0x0002c7` in the [image above](#memory-viewer-modes).
+
+Each hexadecimal character is four bits. The first four bits (repesented by the hex character `7`) is the `Upper4` bits of the address `0x002c7`. Then a condition where `Upper4 0x002c7 = 0x7` would be true. The last four bits (represented by the hex character `a`) is the `Lower4` bits. A condition where `Lower4 0x0002c7 = 0xa` would be true.
+
+
+#### Single bits
+
+When an address is selected, there will be `Bit: 7 6 5 4 3 2 1 0` above the addresses. And below those numbers will be either `0` or `1`, like `0 0 1 0 0 0 1 1` in the [image below](#memory-sizes-diagram). If `bit5` has `1` under it, then `bit5 = 1` for that address. 
+
+You can refer to each one of those bits individually in the Achievement Editor. And many times it's very common to see it being used in games to register items, events, unlocks, etc. Some games, specially those with limited memory space, use bit fields a lot! So it's an important technique to learn.
+
 
 ### Memory Sizes diagram
 
