@@ -1,5 +1,9 @@
 ### This page is very much WIP ###
 
+[//]: # (Hey televandalist, please do not add a page to the _Sidebar if it's yet a work-in-progress. Thanks! )
+
+
+
 # What is ROM Linking?
 
 When attempting to load a ROM that contains an md5 not present in RA's database, users will be presented with the following prompt:
