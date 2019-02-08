@@ -15,12 +15,13 @@ Every developer must know at least the basic concepts and techniques shown in th
 Any aspiring dev must demonstrate understanding of the following concepts:
 
 - Basic RAM digging (be familiar with the [Memory Inspector](Memory-Inspector-Overview))
+- [Hexadecimal notation](Memory-Inspector-Overview#decimal-binary-and-hexadecimal-notations)
 - [Delta values](Achievement-Logic-Features#delta-values)
 - [Hit counts](Achievement-Logic-Features#hit-counts)
 - [Pause If](Achievement-Logic-Features#pauseif)
 - [Reset If](Achievement-Logic-Features#resetif)
 - [Alt Groups](Achievement-Logic-Features#alt-groups)
-- Memory sizes: [8-bit, 16-bit,](Memory-Inspector-Overview#81632-bit-modes) [single bit](Memory-Inspector-Overview#sizes-smaller-than-8-bit)
+- Memory sizes: [8-bit](Memory-Inspector-Overview#8-bit-mode) and [single bit](Memory-Inspector-Overview#single-bits)
 - Achievement logic comparisons besides ``=``, such as ``>``, ``<``, ``!=``
 - [Adding badges to an achievment](How-to-contribute-if-you-are-not-a-developer#make-badges-for-achievements)
 - [Creating accurate descriptions for achievements](Developers-Code-of-Conduct#basic-achievement-design-guidelines)
@@ -43,7 +44,8 @@ Here is a list of some advanced concepts/techniques. **They are not required to 
 - [Add Hits](Achievement-Logic-Features#add-hits) Flag
 - [Mem > Del Counter](Using-Delta-Values-and-ResetIf)
 - [Delta Hit Counter, pause technique](Achievement-Templates/#check-for-a-specific-value-changing-to-another-specific-value-ten-times)
-- Memory size: [Lower4, Upper4,](Memory-Inspector-Overview#sizes-smaller-than-8-bit) [32-bit](Memory-Inspector-Overview#81632-bit-modes)
+- [Little endianness](Memory-Inspector-Overview#little-endianness)
+- Memory size: [Lower4, Upper4](Memory-Inspector-Overview#upper4-and-lower4), and [16-bit, 32-bit](Memory-Inspector-Overview#1632-bit-mode)
 - Dynamic [Rich Presence](Rich-Presence)
 - [Leaderboards](Leaderboards)
 - [Pausable Resets](Achievement-Templates#conditional-resets)
