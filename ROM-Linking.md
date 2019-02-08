@@ -10,7 +10,7 @@ It is important to remember that even though the md5 is not recognized by the em
 
 ## Checking for a Game in the Database
 
-When you want to add a game to the database, it is important to remember that just because you haven't seen a game on the site, it does not mean that it is not there. There are multiple ways to check for a game's presence on the site:
+When you want to add a game to the database, it is important to remember that just because you have not seen a game on the site, it does not mean that it is not there. There are multiple ways to check for a game's presence on the site:
 
 * Use the site's search function.
 `(todo: add info)`
@@ -31,11 +31,10 @@ If the game is nowhere to be seen on the site or drop-down list, the next step i
 
 * If there is NOT a `~Z~` tag available: `(todo:add info)`
 
+## Explanation of `~Z~`Entries
+The `~Z~` tag started as an effort to push all of the database's bad game entries to the bottom of the drop-down lists so they would be 'out-of-sight-out-of-mind' for when developers wanted to link a game. However, after discovering just how many bad entries there were, it was decided that it would be much healthier for the site if those bad entries were reassigned to become good entries. 
 
-### Explanation of `~Z~`Entries
-`Origin, why they're named as such, etc.`
-
-`Define what is considered a "bad" entry.`
+`What constitutes a 'bad entry'?` 
 
 `The different tags (No Hash ###, No Hash UN ###, No Hash CN ###, etc.)`
 
@@ -46,7 +45,7 @@ If the game is nowhere to be seen on the site or drop-down list, the next step i
 
 `"I tried to link the ROM to an existing entry, but it created a new entry instead."`
 
-`"I found a page that shouldn't be there (duplicate, obvious 'troll entry', etc), what should I do?"`
+`"I found a page that should not be there, what should I do?"`
 
 ## hash-link-log on Discord
 
