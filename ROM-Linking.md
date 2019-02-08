@@ -32,7 +32,7 @@ If the game is nowhere to be seen on the site or drop-down list, the next step i
 * If there is NOT a `~Z~` tag available: `(todo:add info)`
 
 ## Explanation of `~Z~`Entries
-The `~Z~` tag started as an effort to push all of the database's bad game entries to the bottom of the drop-down lists so they would be 'out-of-sight-out-of-mind' for when developers wanted to link a game. However, after discovering just how many bad entries there were, it was decided that it would be much healthier for the site if those bad entries were reassigned to become good entries. 
+The `~Z~` tag started as an effort to push all of the database's bad game entries to the bottom of the drop-down lists so they would be 'out-of-sight-out-of-mind' for when developers wanted to link a game. However, after discovering just how many bad entries there were, it was decided that it would be much healthier for the site if those bad entries were reassigned to become good entries. (todo: rewrite this to sound more professional and less dum-dum)
 
 `What constitutes a 'bad entry'?` 
 
