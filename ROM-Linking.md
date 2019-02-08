@@ -36,9 +36,21 @@ The `~Z~` tag started as an effort to push all of the database's bad game entrie
 
 `What constitutes a 'bad entry'?` 
 
-`The different tags (No Hash ###, No Hash UN ###, No Hash CN ###, etc.)`
+## What Do the Different`~Z~` Letter Codes Mean?
+Below is a table that explains what each letter code means and why they are used.
+
+Code            | Example              | Meaning                           | Tier |
+----------------|----------------------|-----------------------------------|------|
+No Letter Code  | `~Z~ No Hash 001`    | Entry is completely blank         | 1    |
+     WC         | `~Z~ No Hash WC 001` | Entry has wall comments           | 2    |
+     FP         | `~Z~ No Hash FP 001` | Entry has a Forum Post            | 3    |
+     CN         | `~Z~ No Hash CN 001` | Entry has Code Notes              | 4    |
+     UN         | `~Z~ No Hash UN 001` | Entry has Unofficial Achievements | 5    | 
 
 `Why there are so many more ~Z~ entries for SNES than other consoles.`
+
+Examples of Reassignments:
+![](https://i.lensdump.com/i/AG7GlF.png)
 
 ## Troubleshooting
 `"The hash is linked to the wrong game on the site."`
