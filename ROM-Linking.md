@@ -1,1 +1,37 @@
-WIP
+## What is ROM Linking?
+
+When attempting to load a ROM that contains an md5 not present in RA's database, users will be presented with the following prompt:
+
+![](https://i.lensdump.com/i/AGKFx2.png)
+
+It is important to remember that even though the md5 is not recognized by the emulator's RA Toolkit, it does not necessarily mean that the associated game is absent from RA's database. This guide will show you how to thoroughly check to see if a game is in the database, how to deal with various issues that may occur, and most of all: help keep the database clean and organized for _everyone_.
+
+## Checking for a Game in the Database
+
+When you want to add a game to the database, it is important to remember that just because you haven't seen a game on the site, it does not mean that it is not there. There are multiple ways to check for a game's presence on the site:
+
+### Try loading the ROM. 
+If the prompt shown above pops up, then go through the drop-down list. Be sure to check for alternate titles (For Example: Crusader of Centry (USA) is also known as Soleil in Europe and Shin Sōseiki Ragnacënty in Japan) as well as article placement (For example: if you do not see "The Legend of Zelda", be sure to check for "Legend of Zelda, The".
+(todo: add image examples)
+
+IF the game is nowhere to be seen in the drop-down list, the next step is to check and see if there is an available `~Z~` entry. See [Explanation of `~Z~` Entries](https://github.com/RetroAchievements/docs/wiki/ROM-Linking/_edit#explanation-of-zentries)
+
+### Use the Achievement Inspector
+This is very similar to the method above, except that it is not necessary to run an unknown ROM and you will have access to all known console IDs and all of their linked game entries. [The Achievement Inspector](http://retroachievements.org/achievementinspector.php) is visible on the website for those who have developer status.  
+ 
+### Explanation of `~Z~`Entries
+`Origin, why they're named as such, etc.`
+
+`Define what is considered a "bad" entry.`
+
+`The different tags (No Hash ###, No Hash UN ###, No Hash CN ###, etc.)`
+
+`Why there are so many more ~Z~ entries for SNES than other consoles.`
+
+## Troubleshooting
+`"The hash is linked to the wrong game on the site."`
+
+`"I tried to link the ROM to an existing entry, but it created a new entry instead."`
+
+`"I found a page that shouldn't be there (duplicate, obvious 'troll entry', etc), what should I do?"`
+
