@@ -111,7 +111,7 @@ Requirements 1-4 are the same as [Finish Level N](#finish-level-n) template.
 
 ## Collect an Item in a specific Level
 
-Here's a way to check if an item is collected in the level/room ID it is supposed to be collected. It avoids awarding an "get item X" by loading a savestate where player already has the item.
+This template is for battery save or password protection for items. It avoids awarding "get item X" by loading to where player already has the item. It checks that an item is collected in the level/room ID it is supposed to be collected, and only allows it be earned at that time.
 
 ID | Special? | Memory   | Cmp | Type  | Mem/Val      | Hits
 ---|----------|----------|-----|-------|--------------|-----
@@ -133,6 +133,21 @@ Even if the player loads a savestate and goes to the required level they will no
 
 It does not necessarily have to be level/Room ID. There are other ways to approach this problem, for example a unique Mem/Val that only occurs on collection. Etc.
 
+## Collected 100% of Something
+
+This is limited battery save /password protection for when a player will collect 100% of something like clearing each stage in Super Mario world, or getting a 100% collection rate in Super Metroid. It's necessary so that a player cannot just load a save at 100% and get the achievement for free. (As usual there are other ways to approach this problem too.)
+
+ID | Special? | Type | Memory   | Cmp | Type  | Mem/Val      | Hits
+---|----------|------|----------|-----|-------|--------------|-----
+ 1 |          | Delta| 0xCollectPercent  | <  | Value | 100% value   |
+ 2 |          | Mem  | 0xCollectPercent  | =  | Value | 100% value   |
+ 3 | PauseIf  | Mem  |0xPlayerState | !=  | Value | Specific mode/point in game where % is increased|
+
+Using the correct address value for condition 3 is especially important. You need to find an address that represents a unique time in the game where this percent increases. You'd not want the achievement to trigger when the player is loading their in game save file, which means this achievment must be paused at that time.
+
+In Super Mario World this change happens while the player sees the world map after completing a stage.
+
+**Note:** This is similar in behavior and result to [Collect an Item in a specific Level](#collected-100-of-something).
 
 ## Check for a specific value changing to another specific value ten times
 
