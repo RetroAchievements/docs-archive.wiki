@@ -176,7 +176,7 @@ Or you can select a prefabricated image or find other images you've uploaded in 
 
 Upload ``.jpg``, ``.jpg`` or ``.gif`` file types. It's not entirely important how the file is formatted before uploading, but it is strongly recommended that it be square.
 
-If the game has existing badges review and follow the procedure for [Uploading Badges (Non-Developer)](uploading-badges-non-developer).
+If the game has existing badges review and follow the procedure for [Uploading Badges (Non-Developer)](#uploading-badges-non-developer).
 
 ### Uploading Badges (Non-Developer)
 
