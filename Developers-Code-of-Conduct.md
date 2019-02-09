@@ -13,6 +13,7 @@ This document lays out for developers the rights, responsibilities and rules for
 
 ## tl;dr - Developers must do the following to keep in good standing
 - [State your intention](#so-the-game-is-free-for-you-to-work) to work on games in the forum.
+- Only post your intentions and plans while you have 0 open tickets, follow other [set claiming rules](#rules-on-claiming-games-to-work-on-sets) too.
 - As soon as you have a [basic plan](#so-the-game-is-free-for-you-to-work) for what you want to do, post it on the forum.
 - Wait 72 hours after [your plans](#so-the-game-is-free-for-you-to-work) have been posted to promote any achievements to unofficial.
 - Keep your work free from [unwelcome concepts](#unwelcome-concepts).
