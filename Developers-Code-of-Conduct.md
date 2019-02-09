@@ -38,7 +38,7 @@ If you find a game you'd like to create achievements for, find out:
 
 *If no*, look deeper. Often there are multiple entries in the database for the same game under different titles. When you know there's no existing set for the game you just need to check if there's another dev working on the game.
 
-**Note:** Only one achievement set is allowed per game per console. This is true in cases of existing official revisions, official and unofficial fix patches, and over language versions. For details see [working with the right ROM](Working-with-the-right-ROM).
+**Note:** Only one achievement set is allowed per game per console. This is true in cases of existing official revisions, official and unofficial fix patches, and over language versions. For details see [working with the right ROM](Working-with-the-Right-ROM).
 
 
 ### Is another developer working on the game? (And how can you find out?) 
