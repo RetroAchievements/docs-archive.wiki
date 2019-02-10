@@ -118,7 +118,7 @@ A exploração de set de conquistas e a alteração ou modificação deliberada 
 
 Todas as trapaças dos jogos não são permitidas a menos que seja especificado na descrição da conquista ou comentários na página da conquista.
 
-Nos vivemos por um código de honra acima de tudo. Se você encontar evidências de um trapaceiro, envie a evidência para o [RAdmin](https://retroachievements.org/User/RAdmin) ou para o email [RAmodmail@gmail.com](RAmodmail@gmail.com).
+Nos vivemos por um código de honra acima de tudo. Se você encontar evidências de um trapaceiro, envie a evidência para o [RAdmin](https://retroachievements.org/User/RAdmin) ou para o email [RAmodmail@gmail.com](mailto:RAmodmail@gmail.com).
 
 
 ## E se eu conseguir uma conquista que eu não ganhei?
