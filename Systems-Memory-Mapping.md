@@ -7,7 +7,7 @@ This page details how the memory of each supported system is mapped.
 
 Memory map obtained from https://wiki.nesdev.com/w/index.php/CPU_memory_map
 
-| Offset | Length   | Description | used in RA
+| Offset | Length   | Description | used by RA
 |--------|----------|-------------|-----------
 | $0000  | $800     | 2KB internal RAM    | ✔
 | $0800  | $800     | Mirror of $000-$7FF | ✔
