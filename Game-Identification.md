@@ -1,79 +1,101 @@
 This page details the hashing method used for each supported system:
 
-### NES ###
+## NES
+
 If the ROM starts with `NES\1a`, the first 16 bytes are ignored and the remaining file contents are hashed. If the ROM does not start with `NES\1a`, the entire file is hashed.
 
-### Famicom Disk System ###
+## Famicom Disk System
+
 The entire file is hashed.
 
 __NOTE__: As saving mutates disk data, local copies of loaded images are required to ensure that their hashes do not change across sessions.
 
-### SNES ###
+## SNES
+
 If the size of the file is 512 bytes more than a multiple of 8K, the first 512 bytes are ignored and the remaining file contents are hashed. If the size of the file is not 512 bytes more than a multiple of 8K, the entire file is hashed.
 
-### N64 ###
+## N64
+
 The entire file is hashed. 
 
 This may result in three unique hashes for each game. The z64 extension is big endian (ABCD). The n64 extension is little endian (DCBA). And the v64 extension is middle endian (BADC).
 
-### GB ###
+## GB
+
 The entire file is hashed.
 
 _NOTE_: RAVBA appears to 0-pad the data if the the size specified by the ROM (address $148) is larger than the file. I have yet to find a case where this occurs.
 
-### GBC ###
+## GBC
+
 The entire file is hashed.
 
 _NOTE_: RAVBA appears to 0-pad the data if the the size specified by the ROM (address $148) is larger than the file. I have yet to find a case where this occurs.
 
-### GBA ###
+## GBA
+
 The entire file is hashed.
 
-### VirtualBoy ###
+## VirtualBoy
+
 The entire file is hashed.
 
-### Master System ###
+## Master System
+
 The entire file is hashed.
 
-### MegaDrive (Genesis) ###
+## MegaDrive (Genesis)
+
 The entire file is hashed.
 
-### Sega 32X ###
+## Sega 32X
+
 The entire file is hashed.
 
-### Sega CD ###
+## Sega CD
+
 _TODO_: Need to investigate this further. Is this system even supported?
 
 A 1KB buffer is hashed. The first 512 bytes of the buffer are the first 512 bytes of track 0. I'm not sure what's in the second 512 bytes.
 
-### GameGear ###
+## GameGear
+
 The entire file is hashed.
 
-### Atari 2600 ###
+## Atari 2600
+
 The entire file is hashed.
 
-### Atari 7800 ###
+## Atari 7800
+
 The entire file is hashed.
 
-### Atari Lynx ###
+## Atari Lynx
+
 If the ROM starts with `LYNX\0`, the first 64 bytes are ignored and the remaining file contents are hashed. If the ROM does not start with `LYNX\0`, the entire file is hashed.
 
-### ColecoVision ###
+## ColecoVision
+
 The entire file is hashed.
 
-### NeoGeo Pocket ###
+## NeoGeo Pocket
+
 The entire file is hashed.
 
-### PCEngine (TurboGrafx16) ###
+## PCEngine (TurboGrafx16)
+
 The entire file is hashed.
 
-### PCEngine CD ###
+## PCEngine CD
+
 _TODO_: I'm not really sure how this works. RAPCE hashes the "Mainboard Main ROM", but I couldn't get it to work. RALibRetro doesn't appear to hash anything, and there's no special code in RetroArch, so it would appear to be hashing the entire file, but which file? The zip is a bin/cue with multiple track files.
 
-### FBA (Arcade) ###
+## FBA (Arcade)
+
 The filename string without the extension (xxx.zip) is hashed. It is case-sensitive.
 
-### PC-8001 / PC-8801 ###
+## PC-8001 / PC-8801
+
 Load tape images and disk images loaded in drive 1 (program disk data) are fully hashed.
 
 __NOTE__: As saving and other manipulations can mutate disk data, local copies of loaded images are required to ensure that their hashes do not change across sessions.
