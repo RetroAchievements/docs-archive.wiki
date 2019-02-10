@@ -75,7 +75,7 @@ Text VRAM is also known as high-speed RAM, and is used as a main RAM area in som
 
 #### PC-8001
 
-The entire memory space<sup>[2](http://www.cyross.com/pc8801wiki/index.php/PC-8001%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%9E%E3%83%83%E3%83%97)</sup> is mapped in the PC-8801 main RAM bank, so most of the mapped space will remain uninitialized.
+The entire memory space<sup>[2](http://www.cyross.com/pc8801wiki/index.php/PC-8001%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%9E%E3%83%83%E3%83%97)</sup> is mapped in the PC-8801 main RAM bank, but only RAM is exposed, so most of the mapped space will remain uninitialized.
 
 | Offset   | Length   | Description |
 | -------- | -------- | ----------- |
