@@ -79,15 +79,15 @@ To work well with the Memory Viewer, it's important to understand at least the b
 - https://simple.wikipedia.org/wiki/Binary_number
 - https://simple.wikipedia.org/wiki/Hexadecimal_numeral_system
 
-The digits used in **binary system** are `0` and `1`. A *binary digit* is also known as **bit**. Eight bits is also known as one **byte**, while four bits in known as a **nibble**.
+The digits used in **binary system** are `0` and `1`. A *binary digit* is also known as **bit**. Eight bits is also known as one **byte**.
 
-The digits used in **hexadecimal system** are `0`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `A`, `B`, `C`, `D`, `E` and `F`. The *hexadecimal notation* is also known as hex.
+The digits used in **hexadecimal system** are `0`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `A`, `B`, `C`, `D`, `E` and `F`. The *hexadecimal notation* is also known as **hex**.
 
 The main reasons for the existence of these 2 notations, besides the traditional decimal notation, are:
 
-- Decimal numbers is what humans understand.
-- Binary numbers is what computers "understand".
-- Hexadecimal numbers can be seen as a middle ground between binary and decimal notation which is easily understandable to humans and can represent 4 bits of information in one digit.
+- Decimal notation is what humans understand.
+- Binary notation is what computers "understand".
+- Hexadecimal notation can be seen as a middle ground between binary and decimal. Because a single hexadecimal digit represents 4 bits, so a shorter and more understandable way for humans to work with the notation that the computer "understands."
 
 The table below shows the different notations for equivalent values.
 
