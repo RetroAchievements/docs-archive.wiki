@@ -22,8 +22,8 @@ Documentation is available in the release archives, or in the [repository](https
 
 | File                 | Description                                                                      |
 | -------------------  | -------------------------------------------------------------------------------- |
+| QUICK-START.EN.TXT   | PC-8801 and QUASI88(kai) general information targeted at first-time users        |
 | RAQUASI88[.EN].TXT   | RetroAchievements and RAQUASI88-specific information                             |
-| QUICK-START.EN.TXT   | PC-8801 and QUASI88(kai) general information targeted at beginners               |
 | QUASI88.TXT          | QUASI88(kai)-specific information, presented in a digestible format              |
 | MANUAL.TXT           | Exhaustive rundown of options and systems for QUASI88(kai), for advanced users   |
 | COMPATIBILITY.TXT    | Game-specific options required to run or function correctly                      |
