@@ -8,7 +8,7 @@ This page details how the memory of each supported system is mapped.
 Memory map obtained from https://wiki.nesdev.com/w/index.php/CPU_memory_map
 
 | Offset | Length   | Description | used by RA
-|--------|----------|-------------|-----------
+|--------|----------|-------------|:-----------:
 | $0000  | $800     | 2KB internal RAM    | ✔
 | $0800  | $800     | Mirror of $000-$7FF | ✔
 | $1000  | $800     | Mirror of $000-$7FF | ✔
@@ -75,12 +75,14 @@ see also Jamiras comment here: https://github.com/RetroAchievements/RALibretro/i
 
 ## Atari 2600
 
-http://www.randomterrain.com/atari-2600-memories-tutorial-andrew-davie-05.html#summary
+Memory map obtained from http://www.randomterrain.com/atari-2600-memories-tutorial-andrew-davie-05.html#summary
 
-| Offset   | Length   | Description |
-| -------- | -------- | ----------- |
-| 0x00080  | 0x00080  | RAM         |
-
+| Address Range | Description | Used by RA
+|---------------|-------------|:----------:
+| $0000 - $007F | TIA registers |
+| $0080 - $00FF | RAM         | ✔
+| $0200 - $02FF | RIOT registers |
+| $1000 - $1FFF | ROM |
 
 
 ## Atari 7800
