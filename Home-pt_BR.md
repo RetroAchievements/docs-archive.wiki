@@ -1,6 +1,5 @@
 # Início
 
-__Link para o texto em inglês:__ [Home](Home)
 ***
 [![ra_logo_large](https://retroachievements.github.io/assets/images/retroachievements-logo-large.png)](http://retroachievements.org)
 ***
