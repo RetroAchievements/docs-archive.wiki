@@ -16,11 +16,13 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
 - RetroArch:
     - RetroArch 1.7.6 released (credits to the libretro team)
     - blueMSX core fix to correctly support cheevos for ColecoVision. By Celeryyy.
+    - Leaderboards cancelled on game reset. By meleu and Jamiras.
 
 - RADocs:
     - Developer's Code of Conduct: added more clear rules about game claiming. By RA staff. http://docs.retroachievements.org/Developers-Code-of-Conduct/
     - Revamped "Badge and Icon Creation". By kdecks. https://docs.retroachievements.org/Badge-and-Icon-Creation
     - Revamped "Tips and Tricks" and added a trick to find address for demo mode. https://docs.retroachievements.org/Tips-and-Tricks
+    - Revamped the "Reading data in the Memory Viewer" part of the "Memory Inspector Overview" doc. Trying to add clearer basic explanations about bits, hex notation, Little endianness, etc. By meleu. https://github.com/RetroAchievements/docs/wiki/Memory-Inspector-Overview#reading-data-in-the-memory-viewer
 
 
 ### Work in Progress
@@ -31,6 +33,7 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
 
 - RALibretro:
     - add blueMSX core for ColecoVision support. By meleu.
+    - fixed Master System and Game Gear games being incorrectly linked as Mega Drive games. By meleu and leiradel.
 
 
 ## January / 2019
