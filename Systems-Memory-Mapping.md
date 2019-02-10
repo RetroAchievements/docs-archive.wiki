@@ -5,22 +5,22 @@ This page details how the memory of each supported system is mapped.
 
 ## NES
 
-From https://en.wikibooks.org/wiki/NES_Programming/Memory_Map
+Memory map obtained from https://wiki.nesdev.com/w/index.php/CPU_memory_map
 
 | Offset | Length   | Description | used in RA
 |--------|----------|-------------|-----------
-| $0000  | $800     | 2KB of work RAM     | ✔
+| $0000  | $800     | 2KB internal RAM    | ✔
 | $0800  | $800     | Mirror of $000-$7FF | ✔
 | $1000  | $800     | Mirror of $000-$7FF | ✔
 | $1800  | $800     | Mirror of $000-$7FF | ✔
-| $2000	 | 8        | PPU Ctrl Registers |
-| $2008  | $1FF8    | *Mirror of $2000-$2007 |
+| $2000	 | 8        | NES PPU registers   |
+| $2008  | $1FF8    | Mirrors of $2000-2007 (repeats every 8 bytes) |
 | $4000  | $20      | Registers (Mostly APU) |
 | $4020  | $1FD     | Cartridge Expansion ROM |
 | $6000  | $200     | SRAM |
 | $8000  | $4000    | PRG-ROM |
 | $C000  | $400     | PRG-ROM |
-* Mirrored 1023 times, not including $2000 - $2007.
+
 
 ## Famicom Disk System
 
