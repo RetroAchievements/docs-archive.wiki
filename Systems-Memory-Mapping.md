@@ -29,6 +29,14 @@ This page details how the memory of each supported system is mapped.
 
 ## Master System
 
+Source: http://www.codeslinger.co.uk/pages/projects/mastersystem/memory.html
+
+*TODO*: find a more reliable source.
+
+| Offset   | Length   | Description |
+| -------- | -------- | ----------- |
+| 0x0C000  | 0x02000  | RAM         |
+
 
 ## MegaDrive (Genesis)
 
