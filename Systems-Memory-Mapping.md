@@ -5,23 +5,34 @@ This page details how the memory of each supported system is mapped.
 
 ## NES
 
+https://en.wikibooks.org/wiki/NES_Programming/Memory_Map
+
 
 ## Famicom Disk System
 
 
+
 ## SNES
+
+https://en.wikibooks.org/wiki/Super_NES_Programming/SNES_memory_map
 
 
 ## N64
 
+https://en.wikibooks.org/wiki/N64_Programming/Memory_mapping
+
 
 ## GB
+
+http://gameboy.mongenel.com/dmg/asmmemmap.html
 
 
 ## GBC
 
 
 ## GBA
+
+https://www.coranac.com/tonc/text/hardware.htm#sec-memory
 
 
 ## VirtualBoy
@@ -40,11 +51,22 @@ Source: http://www.codeslinger.co.uk/pages/projects/mastersystem/memory.html
 
 ## MegaDrive (Genesis)
 
+https://en.wikibooks.org/wiki/Genesis_Programming
+https://wiki.megadrive.org/index.php?title=Main_68k_memory_map
+see also Jamiras comment here: https://github.com/RetroAchievements/RALibretro/issues/47#issuecomment-455374796
+
 
 ## GameGear
 
 
 ## Atari 2600
+
+http://www.randomterrain.com/atari-2600-memories-tutorial-andrew-davie-05.html#summary
+
+| Offset   | Length   | Description |
+| -------- | -------- | ----------- |
+| 0x00080  | 0x00080  | RAM         |
+
 
 
 ## Atari 7800
