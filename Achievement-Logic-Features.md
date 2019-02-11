@@ -47,11 +47,16 @@ In ``Alt 02``: ``0xbc = 2``. This checks that the player is crouching.
 As long as the player is on stage. The core group is true. If the player looks up, Alt 01 is true. If the player crouches, Alt 02 is true. If core + Alt 01 OR Alt 02 are true, the achievement will trigger.
 
 #### Facts about Alt Groups
+
 - To add or remove *Alt groups* click the ``+`` or ``-`` button in the bottom left of the achievement editor.  
 ![image](https://user-images.githubusercontent.com/32706333/48969436-bdf9fd00-efbb-11e8-98ab-2cc730026836.png) 
+
 - If you want to simply test for **this** ``OR`` **that** you can leave the core group blank and add **this** in ``Alt 01``, and **that** in ``Alt 02``.
-- No matter how many ``Alt groups`` an achievement has, only one has to be true for the achievement to trigger.
+
+- No matter how many ``Alt groups`` an achievement has, if the Core group is true, only one Alt has to be true for the achievement to trigger.
+
 - When using [ResetIf](#resetif) and [PauseIf](#pauseif), PauseIf only pauses the group that it's in, but ResetIf resets hit counts in all groups and prevents achievements from triggering so long as the reset is active.
+
 - **Advanced:** An *Alt group* can have conditions that are NEVER true. When using pauses and resets in an *Alt group* it is possible to create a pausable reset. In other words, a reset that will only reset under certain (paused) conditions. Remember: the reset will affect all group, including your core group. This can be applied to multiple *Alt groups* in the same achievement. Just **make sure** that you have at least one *Alt group* that is will be true. One possible always true condition ``Value 1 = Value 1``.
 
 ## Delta Values
