@@ -10,7 +10,7 @@ In the early 2018 Scott opened the source of the back-end/website and it was a t
 
 Later in the same year a [more concise staff](#ra-staff) began to take shape and is now an awesome team. Who keep the ball rolling and make very clear that RA community is alive.
 
-In some areas the project may still look like a beta version, but we are working to make things better.
+In some areas the project may still look like a beta version, but we are working hard to make things better.
 
 ## RA Staff
 
