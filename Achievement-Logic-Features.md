@@ -68,7 +68,10 @@ Examples of how it can be used:
 - Detect if the level has been increased: `level > delta level`. It means "current level  is greater than the previous frame's level".
 - Detect damage: `health < delta health`. It means "current health is smaller than the previous frame's health". Or you can just make the previous frame's value a requirement. `health delta = 1` means "the previous frame's value for health must be 1 when the achievement pops up."
 
-In the [Real Examples](Real-Examples) section you can see one about [using delta and hit counts to detect a status being changed multiple times](Using-Delta-Values-and-ResetIf).
+In the [Real Examples](Real-Examples) section there are two examples good examples:
+
+- [Using Delta Values and ResetIf](Using-Delta-Values-and-ResetIf)
+- [Simple Example of How to Avoid Load State Abusing](Simple-Example-of-How-to-Avoid-Load-State-Abusing)
 
 
 ## Flags
