@@ -32,6 +32,7 @@ Achievements can have groups added to them that allow for alternative requiremen
 When using *Alt groups*, for the achievement to trigger, all the conditions in the *Core group* MUST be true. And then all the conditions of ANY *Alt group* must be true. In other words, each *Alt group* uses ``OR`` logic.
 
 #### Example
+
 In this dummy example for Contra (NES) the achievement requires, "While on stage look up or crouch." Lets look at what's in the *Core group* and in the *Alt groups*: 
 
 ![image](https://user-images.githubusercontent.com/32706333/48969080-7de44b80-efb6-11e8-88f2-92de405fe306.png)  
@@ -67,7 +68,7 @@ Examples of how it can be used:
 - Detect if the level has been increased: `level > delta level`. It means "current level  is greater than the previous frame's level".
 - Detect damage: `health < delta health`. It means "current health is smaller than the previous frame's health". Or you can just make the previous frame's value a requirement. `health delta = 1` means "the previous frame's value for health must be 1 when the achievement pops up."
 
-You can see how it works in the [Real Examples page](Real-Examples).
+In the [Real Examples](Real-Examples) section you can see one about [using delta and hit counts to detect a status being changed multiple times](Using-Delta-Values-and-ResetIf).
 
 
 ## Flags
