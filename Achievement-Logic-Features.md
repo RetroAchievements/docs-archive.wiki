@@ -76,7 +76,8 @@ In the [Real Examples](Real-Examples) section there are two examples good exampl
 
 ## Flags
 
-In the Achievement Editor, it's the field titled as **Flags**
+In the Achievement Editor, it's the field titled as **Flag**
+
 ![image](https://user-images.githubusercontent.com/32706333/48969671-0e268e80-efbf-11e8-9425-2a0b376de490.png)
 
 
