@@ -4,7 +4,7 @@ The RetroAchievements project was created by **[Scott Davies](http://scottdavies
 
 Thanks to the devotion of many passionate achievement creators, website admins and many other valuable community members, the project was kept alive.
 
-In 2017 **[kdecks](https://retroachievements.org/User/kdecks)** started the RetroAchievements Discord server and it made communication across the community very much easier. Since then many knowledgeable members (like programmers, web developers, etc.) joined the scene volunteering to contribute to the project.
+In 2017 **[kdecks](https://retroachievements.org/User/kdecks)** started the **[RetroAchievements Discord server](https://discord.gg/dq2E4hE)** and it made communication across the community very much easier. Since then many knowledgeable members (like programmers, web developers, etc.) joined the scene volunteering to contribute to the project.
 
 In the early 2018 Scott opened the source of the back-end/website and it was a turning point in the history of the development of the RetroAchievements project as a whole.
 
