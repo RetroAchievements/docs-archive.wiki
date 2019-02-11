@@ -87,7 +87,7 @@ The main reasons for the existence of these 2 notations, besides the traditional
 
 - Decimal notation is what humans understand.
 - Binary notation is what computers "understand".
-- Hexadecimal notation can be seen as a middle ground between binary and decimal. Because a single hexadecimal digit represents 4 bits, so a shorter and more understandable way for humans to work with the notation that the computer "understands."
+- Hexadecimal notation can be seen as a middle ground between binary and decimal. Because a single hexadecimal digit represents 4 bits, then a shorter and more understandable notation for humans to work in a way that the computer "understands".
 
 The table below shows the different notations for equivalent values.
 
