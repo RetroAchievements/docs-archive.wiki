@@ -163,12 +163,11 @@ All fields are supported on an `Add Hits` condition. If the condition is met, th
 The `Add Hits` condition does not have to be true for the achievement to trigger. The next non-`Add Hits` condition does, which is affected by the `Add Hits` condition.
 
 
-#### Combining Flags
+### Combining Flags
 
 `ResetIf` and `PauseIf` can be applied to a condition following any number of `Add Hits`, `Add Source`, or `Sub Source` conditions. 
 
 Going back to the [`Add Source` example](#add-source) above, if `ResetIf` were applied to condition 2, the achievement would reset because `1 + 2 > 0`.
-
 
 
 ## Minimum required versions
