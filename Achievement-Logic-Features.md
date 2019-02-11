@@ -87,7 +87,7 @@ If the associated condition is true, **all** [hit counts](#hit-counts) in the ac
 
 The achievement will not trigger if one or more `ResetIf` conditions is true, even if there are no conditions with hit count targets.
 
-You can see how it works in the [Real Examples page](Real-Examples).
+You can see many examples of `ResetIf` in the [Real Examples page](Real-Examples).
 
 #### `ResetIf` with hit counts
 
