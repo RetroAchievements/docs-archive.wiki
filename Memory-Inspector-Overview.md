@@ -79,7 +79,7 @@ To work well with the Memory Viewer, it's important to understand at least the b
 - https://simple.wikipedia.org/wiki/Binary_number
 - https://simple.wikipedia.org/wiki/Hexadecimal_numeral_system
 
-The digits used in **binary system** are `0` and `1`. A *binary digit* is also known as **bit**. Eight bits is also known as one **byte**.
+The digits used in **binary system** are `0` and `1`. A *binary digit* is also known as **bit**. Eight bits is also known as one **byte**. Most commonly a byte is referred to as an 8-bit number, these terms, **byte* and **8-bit number** are interchangeable.
 
 The digits used in **hexadecimal system** are `0`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `A`, `B`, `C`, `D`, `E` and `F`. The *hexadecimal notation* is also known as **hex**.
 
@@ -124,7 +124,7 @@ The bottom part of the Memory Inspector is what we call the Memory Viewer:
 
 ![memviewer](https://user-images.githubusercontent.com/8508804/52494138-59127400-2bb4-11e9-9a1f-6172bba6ee9f.png)
 
-You can see data in Memory Viwer using 8, 16 or 32-bit modes.
+You can see data in Memory Viewer using 8, 16 or 32-bit modes.
 
 #### 8-bit mode
 
@@ -160,21 +160,79 @@ Similarly, in 32-bit mode, the four bytes from `0x0002c0` to `0x0002c3` are disp
 
 ### Working with sizes smaller than 8-bit
 
-#### Upper4 and Lower4
-
 In addition to the 8-bit, 16-bit and 32-bit sizes described above, there are additional sizes that can be used when writing achievements (in the Achievement Editor).
 
-A byte in the Memory Viewer is two hexadecimal characters representing 8 bits, like `0x7b = 0111 1010` in the address `0x0002c7` in the [image above](#memory-viewer-modes).
+#### Upper4 and Lower4
 
-Each hexadecimal character is four bits. The first four bits (repesented by the hex character `7`) is the `Upper4` bits of the address `0x002c7`. Then a condition where `Upper4 0x002c7 = 0x7` would be true. The last four bits (represented by the hex character `a`) is the `Lower4` bits. A condition where `Lower4 0x0002c7 = 0xa` would be true.
+**Upper4** is the upper four bits of a byte (bit: 7, 6, 5, 4), displayed as a single hexadecimal character. **Lower4** is the lower four bits of a byte (bit: 3, 2, 1, 0), displayed as a single hexadecimal character.
 
+Looking at the [memory size diagram](#memory-sizes-diagram) below, a byte at address ``0x00a274`` is selected (the byte in hexadecimal is value 23). The first character, ``2`` is the Upper4 value. The second character ``3`` is the Lower4 value.
+
+But what's the point? As a developer occasionally you will only be interested working with a single hexadecimal digit. Upper4/Lower4, allows you do to this. An achievement condition where ``Upper4 0x00a274 = 0x2`` would be true. A condition where ``Lower4 0x00a274 = 0x3`` would be true.
 
 #### Single bits
 
-When an address is selected, there will be `Bit: 7 6 5 4 3 2 1 0` above the addresses. And below those numbers will be either `0` or `1`, like `0 0 1 0 0 0 1 1` in the [image below](#memory-sizes-diagram). If `bit5` has `1` under it, then `bit5 = 1` for that address. 
+A **Single Bit**, is one of eight binary parts of a byte.
 
-You can refer to each one of those bits individually in the Achievement Editor. And many times it's very common to see it being used in games to register items, events, unlocks, etc. Some games, specially those with limited memory space, use bit fields a lot! So it's an important technique to learn.
+In the memory viewer when an 8-b
+it address is selected you will see:  
+![bits](https://user-images.githubusercontent.com/32706333/52558880-fa661980-2db0-11e9-9e9d-7283f362150c.png)(A byte with the value ``6f`` is selected; the bits are highlighted with an orange circle.)  
 
+**`Bit: 7 6 5 4 3 2 1 0`** - The bit ID displayed in reverse order and starting with 0.  
+**`     0 1 1 0 1 1 1 1`** - The binary values of each bit of the byte that has a hexadecimal value of ``6f``.
+
+##### Bit Switches
+
+Bits are not just parts of a hexadecimal number. It is very common to store important information as a single bit, and not as hexadecimal.
+
+**Important:** You can refer to each one of those bits individually in the Achievement Editor.  Some games, specially those with limited memory space, use bit switches a lot!
+
+>###### Common examples of Bit Switches
+> -``0 = no item``; ``1 = have item``. (Remember that there might be 8 different items in one byte!)  
+> -``0 = button off``; ``1 = button on``. (This is almost always uses for digital input on controllers. Each bit is >assigned its own button.)  
+> -``0 = area unexplored``; ``1 = are explored``  
+> -``0 = in game trigger dormant``; ``1 = in game trigger activated``  
+> -``0 = cheat off``; ``1 = cheat activated``  
+>
+> There are many other similar ways bit switches are used. 
+
+##### Bits as hexadecimal 1
+
+You can examine bits to determine the value of the byte. This is especially useful to understand when inputting values for bit switches.
+
+If a bit = 1, then it's value in hex: 
+
+Bit = 1 | Hex. Value
+--------|------------
+**[Lower4](https://github.com/RetroAchievements/docs/wiki/Memory-Inspector-Overview/_edit#upper4-and-lower4)** |
+`bit0`     | `1`
+`bit1`     | `2`
+`bit2`     | `4`
+`bit3`     | `8`
+**[Upper4](https://github.com/RetroAchievements/docs/wiki/Memory-Inspector-Overview/_edit#upper4-and-lower4)**|
+`bit4`     | `10`
+`bit5`     | `20`
+`bit6`     | `40`
+`bit7`     | `80`
+
+##### Bits as hexadecimal 2
+
+Using some simple addition we can see how combination of bits determine a hexadecimal value, allowing eight bits to store any value between 0 and 255.
+
+Bit | Values added | Hex.
+--------|-------------|-------
+**`7 6 5 4 3 2 1 0`** |← Bit ID| - 
+**`0 0 0 0 0 0 0 0`** | ``0+0+0+0 + 0+0+0+0`` | ``00``  
+**`0 0 0 0 0 0 1 0`** | ``0+0+0+0 + 0+0+2+0`` | ``02``  
+**`0 0 1 0 0 0 0 0`** | ``0+0+20+0 + 0+0+0+0`` | ``20``  
+**`0 0 0 0 0 0 1 1`** | ``0+0+0+0 + 0+0+2+1`` | ``03``  
+**`0 0 1 1 0 0 0 0`** | ``0+0+20+10 + 0+0+0+0`` | ``30``  
+**`0 0 1 1 0 0 1 1`** | ``0+0+20+10 + 0+0+2+1`` | ``33``  
+**`1 0 0 0 1 0 0 1`** | ``80+0+0+0 + 8+0+0+1`` | ``89``  
+**`0 0 0 0 1 0 1 1`** | ``0+0+0+10 + 8+0+2+1`` | ``1a``  
+**`0 0 0 0 1 1 1 1`** | ``0+0+0+0 + 8+4+2+1`` | ``0f``  
+**`1 1 1 0 0 1 0 0`** | ``80+40+20+0 + 0+4+0+0`` | ``e4``  
+**`1 1 1 1 1 1 1 1`** | ``80+40+20+10 + 8+4+2+1`` | ``ff`` 
 
 ### Memory Sizes diagram
 
