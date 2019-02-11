@@ -1,3 +1,4 @@
+In this example you'll see how hit counts can be used as a timer and award an achievement if a condition is true for 10 seconds.
 
 Let's see how [Super Hang-On (Mega Drive)](http://retroachievements.org/Game/16)'s achievement [Speed Freak - Maintain at least 300kph for 10 seconds](http://retroachievements.org/Achievement/71) looks like in Achievement Editor dialog:
 
