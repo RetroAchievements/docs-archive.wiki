@@ -21,9 +21,8 @@ Conditions with [`Reset If`](#ResetIf) and [`PauseIf`](#PauseIf) flags can also 
 
 ### Examples
 
-- [Using hit counts to detect a specific event happening multiple times](Using-Delta-Values-and-ResetIf)
 - [Using hit counts as a timer](Using-Hit-Counts-and-ResetIf)
-- [Using hit counts to detect a status being changed multiple times](Simple-Example-of-How-to-Avoid-Load-State-Abusing)
+- [Using hit counts and delta to detect a status being changed multiple times](Using-Delta-Values-and-ResetIf)
 
 
 ## Alt Groups
