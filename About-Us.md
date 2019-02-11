@@ -1,0 +1,217 @@
+## Short History
+
+The RetroAchievements project was created by **[Scott Davies](http://scottdavies.info/)** in 2012. After a couple of years the real life called him and the project development went into a hiatus with just a few sporadic improvements.
+
+Thanks to the devotion of many passionate achievement creators, website admins and many other valuable community members, the project was kept alive.
+
+In 2017 **[kdecks](https://retroachievements.org/User/kdecks)** started the RetroAchievements Discord server and it made communication across the community very much easier. Since then many knowledgeable members (like programmers, web developers, etc.) joined the scene volunteering to contribute to the project.
+
+In the early 2018 Scott opened the source of the back-end/website and it was a turning point in the history of the development of the RetroAchievements project as a whole.
+
+Later in the same year a [more concise staff](#ra-staff) began to take shape and is now an awesome team. Who keep the ball rolling and make very clear that RA community is alive.
+
+In some areas the project may still look like a beta version, but we are working to make things better.
+
+## RA Staff
+
+Here's a list of the current staff members in alphabetical order.
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://retroachievements.org/User/BenGhazi"><img src="https://retroachievements.org/UserPic/BenGhazi.png"></a>
+    </td>
+    <td>
+<b>BenGhazi</b>: Discord moderator, runs Leaderboard of the Month.
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <a href="https://retroachievements.org/User/caricatur"><img src="https://retroachievements.org/UserPic/caricatur.png"></a>
+    </td>
+    <td>
+<b>caricatur</b>: updates game's forum posts with ROMs checksum info.
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <a href="https://retroachievements.org/User/Dexterspet"><img src="https://retroachievements.org/UserPic/Dexterspet.png"></a>
+    </td>
+    <td>
+<b>Dexterspet</b>: Admin and adviser.
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <a href="https://retroachievements.org/User/DrPixel"><img src="https://retroachievements.org/UserPic/DrPixel.png"></a>
+    </td>
+    <td>
+<b>DrPixel</b>: Discord moderator and Discord's emoji-gauntlet manager.
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <a href="https://retroachievements.org/User/Flara"><img src="https://retroachievements.org/UserPic/Flara.png"></a>
+    </td>
+    <td>
+<b>Flara</b>: New Admin, Discord moderator and Achievement of the Week maintainer.
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <a href="https://retroachievements.org/User/GameDragon"><img src="https://retroachievements.org/UserPic/GameDragon.png"></a>
+    </td>
+    <td>
+<b>GameDragon</b>: RAIntegration/RAEmus developer, former admin (we all hope he'll be able to be back soon).
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <a href="https://retroachievements.org/User/Hotscrock"><img src="https://retroachievements.org/UserPic/Hotscrock.png"></a>
+    </td>
+    <td>
+<b>Hotscrock</b>: Developer Compliance manager. He's helping developers to follow the Developer's Code of Conduct.
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <a href="https://retroachievements.org/User/ikki5"><img src="https://retroachievements.org/UserPic/ikki5.png"></a>
+    </td>
+    <td>
+<b>ikki5</b>: Discord moderator and Achievement of the Week maintainer.
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <a href="https://retroachievements.org/User/jackolantern"><img src="https://retroachievements.org/UserPic/jackolantern.png"></a>
+    </td>
+    <td>
+<b>jackolantern</b>: Adviser, former admin.
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <a href="https://retroachievements.org/User/Jamiras"><img src="https://retroachievements.org/UserPic/Jamiras.png"></a>
+    </td>
+    <td>
+<b>Jamiras</b>: Admin, and main RAIntegration developer.
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <a href="https://retroachievements.org/User/kdecks"><img src="https://retroachievements.org/UserPic/kdecks.png"></a>
+    </td>
+    <td>
+<b>kdecks</b>: Admin, Discord moderator, community manager.
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <a href="https://retroachievements.org/User/Keltron3030"><img src="https://retroachievements.org/UserPic/Keltron3030.png"></a>
+    </td>
+    <td>
+<b>Keltron3030</b>: Lead code reviewer - helping users to become jr. devs and helping them qualify to become full developers
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <a href="https://retroachievements.org/User/KingDice"><img src="https://retroachievements.org/UserPic/KingDice.png"></a>
+    </td>
+    <td>
+<b>KingDice</b>: posts Discord Achievement News
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <a href="https://retroachievements.org/User/leiradel"><img src="https://retroachievements.org/UserPic/leiradel.png"></a>
+    </td>
+    <td>
+<b>leiradel</b>: RALibretro developer/mainteiner. Work he's done was noted earlier in this document.
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <a href="https://retroachievements.org/User/LordShin"><img src="https://retroachievements.org/UserPic/LordShin.png"></a>
+    </td>
+    <td>
+<b>LordShin</b>: Discord moderator, and new achievements site news manager
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <a href="https://retroachievements.org/User/luchaos"><img src="https://retroachievements.org/UserPic/luchaos.png"></a>
+    </td>
+    <td>
+<b>luchaos</b>: New admin and webmaster. Currently working on the version 2.0 of the website.
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <a href="https://retroachievements.org/User/matheus2653"><img src="https://retroachievements.org/UserPic/matheus2653.png"></a>
+    </td>
+    <td>
+<b>matheus2653</b>: Adviser, former admin.
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <a href="https://retroachievements.org/User/meleu"><img src="https://retroachievements.org/UserPic/meleu.png"></a>
+    </td>
+    <td>
+<b>meleu</b>: Admin, Discord moderator, Discord bot developer, site developer, RADocs maintainer, community manager.
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <a href="https://retroachievements.org/User/Salsa"><img src="https://retroachievements.org/UserPic/Salsa.png"></a>
+    </td>
+    <td>
+<b>Salsa</b>: The most prolific achievement developer, Admin, Discord moderator, adviser.
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <a href="https://retroachievements.org/User/Scott"><img src="https://retroachievements.org/UserPic/Scott.png"></a>
+    </td>
+    <td>
+<b>Scott</b>: Creator and owner of the RetroAchievements.org. Admin, webmaster, maintains the site. Father of two and most of the time is very busy being busy.
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <a href="https://retroachievements.org/User/StingX2"><img src="https://retroachievements.org/UserPic/StingX2.png"></a>
+    </td>
+    <td>
+<b>StingX2</b>: Adviser, former admin.
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <a href="https://retroachievements.org/User/televandalist"><img src="https://retroachievements.org/UserPic/televandalist.png"></a>
+    </td>
+    <td>
+<b>televandalist</b>: Entry database manager. Sorting out the database, hiding and renaming bad and false entries, among other things.
+    </td>
+  </tr>
+</table>
