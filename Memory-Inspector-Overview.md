@@ -79,7 +79,7 @@ To work well with the Memory Viewer, it's important to understand at least the b
 - https://simple.wikipedia.org/wiki/Binary_number
 - https://simple.wikipedia.org/wiki/Hexadecimal_numeral_system
 
-The digits used in **binary system** are `0` and `1`. A *binary digit* is also known as **bit**. Eight bits is also known as one **byte**. Most commonly a byte is referred to as an 8-bit number, these terms, **byte* and **8-bit number** are interchangeable.
+The digits used in **binary system** are `0` and `1`. A *binary digit* is also known as **bit**. Eight bits is also known as one **byte**.
 
 The digits used in **hexadecimal system** are `0`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `A`, `B`, `C`, `D`, `E` and `F`. The *hexadecimal notation* is also known as **hex**.
 
