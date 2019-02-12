@@ -1,6 +1,6 @@
 ## Short History
 
-The RetroAchievements project was created by **[Scott Davies](http://scottdavies.info/)** in 2012. After a couple of years the real life called him and the project development went into a hiatus with just a few sporadic improvements.
+The RetroAchievements project was created by **[Scott Davies](http://scottdavies.info/)** in 2012. He hacked some open source emulators to add the RetroAchievements feature and coded all the backend/website mostly alone. After a couple of years the real life called him and the project development went into a hiatus with just a few sporadic improvements.
 
 Thanks to the devotion of many passionate achievement creators, website admins and many other valuable community members, the project was kept alive.
 
