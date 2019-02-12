@@ -36,7 +36,7 @@ Any aspiring dev must demonstrate understanding of the following concepts:
 
 Here is a list of some advanced concepts/techniques. **They are not required to become a Developer**, but are listed here to let the jr-dev know the possibilities of the Achievement's logic.
 
-- Hit count as [timer](Achievement-Design#speedrun-challenges)
+- Hit count as timer (like in [this example](Using-Hit-Counts-and-ResetIf) and [this one](Creating-a-Timer-with-ResetIf-Hits-based-on-the-Speed-of-the-Game))
 - [ResetIf Checkpoints](Achievement-Templates#finish-level-n-without-dying-or-getting-hit-using-a-weapon-etc)
 - [ResetIf with Hitcount](Hit-Counts)
 - [PauseIf with Hitcount](PauseIf)
