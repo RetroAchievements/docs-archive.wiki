@@ -49,7 +49,7 @@ Here is a list of some advanced concepts/techniques. **They are not required to 
 - Dynamic [Rich Presence](Rich-Presence)
 - [Leaderboards](Leaderboards)
 - [Pausable Resets](Achievement-Templates#conditional-resets)
-- [SubSource increment counter](SubSource-Flag)
+- [SubSource increment counter](SubSource-Flag#using-subsource-to-count-increments)
 
 The [Real Examples](Real-Examples) and [Achievement Templates](Achievement-Templates) pages are useful resources to see how those techniques work.
 
