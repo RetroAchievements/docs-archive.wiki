@@ -15,6 +15,7 @@ Some examples of AtariAge Atari 2600 homebrew:
 
 
 ## Game Boy
+
 - [Dangan GB](https://snorpung.itch.io/dangan-gb) - by [snorpung](https://snorpung.itch.io/)
 
 
@@ -48,3 +49,8 @@ Some examples of AtariAge Atari 2600 homebrew:
 ## SNES
 
 - [Super Boss Gaiden](https://superbossgaiden.superfamicom.org/) - by [superfamicom.org (??)](https://superfamicom.org/)
+
+
+## Virtual Boy
+
+- [Mario Kart: Virtual Cup](https://www.planetvb.com/modules/games/?h044d) by [DogP](https://www.planetvb.com/modules/usercenter/index.php?section=projects&uid=10)
