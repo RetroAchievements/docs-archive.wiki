@@ -161,14 +161,6 @@ Similarly, in 32-bit mode, the four bytes from `0x0002c0` to `0x0002c3` are disp
 
 In addition to the 8-bit, 16-bit and 32-bit sizes described above, there are additional sizes that can be used when writing achievements (in the Achievement Editor).
 
-#### Upper4 and Lower4
-
-**Upper4** is the upper four bits of a byte (bit: 7, 6, 5, 4), displayed as a single hexadecimal character. **Lower4** is the lower four bits of a byte (bit: 3, 2, 1, 0), displayed as a single hexadecimal character.
-
-Looking at the [memory size diagram](#memory-sizes-diagram) below, a byte at address `0x00a274` is selected (value `0x23`). The first character, `2` is the Upper4 value. The second character `3` is the Lower4 value.
-
-Occasionally you will only be interested working with a single hexadecimal digit. Using the [memory size diagram](#memory-sizes-diagram) as an example, an achievement condition where `Upper4 0x00a274 = 0x2` would be true. A condition where `Lower4 0x00a274 = 0x3` would be true.
-
 #### Single bits
 
 A **Single Bit**, is one of eight binary parts of a byte.
@@ -232,6 +224,14 @@ Bit | Values added | Hex.
 **`0 0 0 0 1 1 1 1`** | ``0+0+0+0 + 8+4+2+1`` | ``0f``  
 **`1 1 1 0 0 1 0 0`** | ``80+40+20+0 + 0+4+0+0`` | ``e4``  
 **`1 1 1 1 1 1 1 1`** | ``80+40+20+10 + 8+4+2+1`` | ``ff`` 
+
+#### Upper4 and Lower4
+
+**Upper4** is the upper four bits of a byte (bit: 7, 6, 5, 4), displayed as a single hexadecimal character. **Lower4** is the lower four bits of a byte (bit: 3, 2, 1, 0), displayed as a single hexadecimal character.
+
+Looking at the [memory size diagram](#memory-sizes-diagram) below, a byte at address `0x00a274` is selected (value `0x23`). The first character, `2` is the Upper4 value. The second character `3` is the Lower4 value.
+
+Occasionally you will only be interested working with a single hexadecimal digit. Using the [memory size diagram](#memory-sizes-diagram) as an example, an achievement condition where `Upper4 0x00a274 = 0x2` would be true. A condition where `Lower4 0x00a274 = 0x3` would be true.
 
 ### Memory Sizes diagram
 
