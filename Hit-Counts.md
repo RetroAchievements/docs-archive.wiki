@@ -1,0 +1,16 @@
+In the Achievement Editor, the field on the far right side is Hit Count.
+![image](https://user-images.githubusercontent.com/32706333/48969526-38774c80-efbd-11e8-98ec-9d6c16dba022.png)
+
+
+The default is Zero, which means the condition must be true for the achievement to trigger.
+
+If you set a target hit count, like 5, it means the condition must be true for at least that many frames, and once that hit count target is met, it doesn't need to be met again at any other time.
+
+**PLEASE NOTE**: if a condition has a non-zero hit count, and reaches the number required, this condition is no longer tested. It  remains true, **UNLESS** you have a [`ResetIf`](#ResetIf), which we will discuss below.
+
+Conditions with [`Reset If`](#ResetIf) and [`PauseIf`](#PauseIf) flags can also have hits. Follow the links for details.
+
+## Examples
+
+- [Using hit counts as a timer](Using-Hit-Counts-and-ResetIf)
+- [Using hit counts and delta to detect a status being changed multiple times](Using-Delta-Values-and-ResetIf)
