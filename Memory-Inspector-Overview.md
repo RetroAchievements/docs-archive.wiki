@@ -130,7 +130,7 @@ You can see data in Memory Viewer using 8, 16 or 32-bit modes.
 
 By default, the Memory Viewer shows data in 8-bit mode. This displays each byte of memory as a separate two-character hexadecimal value. And each byte has its own address.
 
-Sixteen bytes are shown per line. The address of a byte can be determined by adding the row index (displayed to the left of the viewer) to the column index (displayed above the viewer). Using the [image above](#memory-viwer-modes) as an example, the cursor is at `0x002a7` (`0x002a0` + `7`).
+Sixteen bytes are shown per line. The address of a byte can be determined by adding the row index (displayed to the left of the viewer) to the column index (displayed above the viewer). Using the [image above](#memory-viewer-modes) as an example, the cursor is at `0x002a7` (`0x002a0` + `7`).
 
 #### 16/32-bit mode
 
@@ -150,7 +150,7 @@ Before we talk about 16-bit mode and 32-bit mode, it's important to know about e
 
 Values that need more then 8-bits (in other words: larger than 255) have to be stored in multiple bytes. However, the emulated systems we use store multi-byte values in little-endian order.
 
-In the [image of the Memory Viewer above](#memory-viwer-modes) you can see that at address `0x0002c0` we have the hex value `ce` and in `0x0002c1` the value is `39`. When you switch the viewer to 16-bit mode, the `ce` and `39` values are grouped at `0x0002c0` and get displayed as `39ce`. This happens because it automatically groups every two bytes and displays them as 16-bit hex values.
+In the [image of the Memory Viewer above](#memory-viewer-modes) you can see that at address `0x0002c0` we have the hex value `ce` and in `0x0002c1` the value is `39`. When you switch the viewer to 16-bit mode, the `ce` and `39` values are grouped at `0x0002c0` and get displayed as `39ce`. This happens because it automatically groups every two bytes and displays them as 16-bit hex values.
 
 **NOTE**: While 16-bit values are usually aligned to even addresses, that's not always the case. There's actually a non-displayed 16-bit value at `0x0002c1`. Since the value at `0x0002c1` is `39` and the value at `0x0002c2` is `29`, the 16-bit value at `0x0002c1` address is `0x2939`.
 
