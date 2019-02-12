@@ -12,7 +12,7 @@ Y – Address, X – Value
 5-8 digit value will always be 32 bit – use 0 in front – 02YYYYYY XXXXXXXX
 This will work for Action replay codes.  
 
-For getting addresses out of GameGenie codes use this:
+For getting addresses out of GameGenie codes use this: (**outdated link, getting 404**)
 http://www.d.umn.edu/~bold0070/projects/game_genie_codes/javascript_game_genie_encoders-decoders.html
 
 - https://www.romhacking.net/ - biggest repository of hacked roms.  
