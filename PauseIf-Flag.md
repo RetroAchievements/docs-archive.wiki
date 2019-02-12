@@ -1,6 +1,6 @@
 The `PauseIf` can be chosen in the Flag column of the Achievement Editor
 
-While true, the `PauseIf` pauses activity for all conditions **in the same group**. It *does not* pause conditions in other groups (more about [groups](#groups) below).
+While true, the `PauseIf` pauses activity for all conditions **in the same group**. It *does not* pause conditions in other groups (more about [Alg Groups](Alt-Groups) below).
 
 **Note**: keep in mind that *all conditions* in the sentence above includes `ResetIf` conditions! In other words **`ResetIf` won't work while a `PauseIf` is active**.
 
