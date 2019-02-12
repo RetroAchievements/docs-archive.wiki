@@ -163,67 +163,29 @@ In addition to the 8-bit, 16-bit and 32-bit sizes described above, there are add
 
 #### Single bits
 
-A **Single Bit**, is one of eight binary parts of a byte.
+In the memory viewer when an 8-bit address is selected you will see something like the image below (in the image: a byte with the value `6f` is selected; the bits are highlighted with an orange circle):
 
-In the memory viewer when an 8-b
-it address is selected you will see:  
-![bits](https://user-images.githubusercontent.com/32706333/52558880-fa661980-2db0-11e9-9e9d-7283f362150c.png)(A byte with the value ``6f`` is selected; the bits are highlighted with an orange circle.)  
+![bits](https://user-images.githubusercontent.com/32706333/52558880-fa661980-2db0-11e9-9e9d-7283f362150c.png)
 
-**`Bit: 7 6 5 4 3 2 1 0`** - The bit ID displayed in reverse order and starting with 0.  
-**`     0 1 1 0 1 1 1 1`** - The binary values of each bit of the byte that has a hexadecimal value of ``6f``.
+**`Bit: 7 6 5 4 3 2 1 0`** - The bit ID.<br>
+**`     0 1 1 0 1 1 1 1`** - The binary values of each bit of the value `0x6f`.
 
-##### Bit Switches
+##### Bit Switch
 
-Bits are not just parts of a hexadecimal number. It is very common to store important information as a single bit, and not as hexadecimal.
+It is very common in games to store important information as a single bit. As a bit can only have two possible values (`1` or `0`), sometimes it's used to mean "yes" or "no", "on" or "off", "have item" or "no item", etc. Some games, specially those with limited memory space, use bit switches a lot.
 
-**Important:** You can refer to each one of those bits individually in the Achievement Editor.  Some games, specially those with limited memory space, use bit switches a lot!
+**Important:** You can refer to each one of those bits individually in the Achievement Editor.
 
->###### Common examples of Bit Switches
-> -``0 = no item``; ``1 = have item``. (Remember that there might be 8 different items in one byte!)  
-> -``0 = button off``; ``1 = button on``. (This is almost always uses for digital input on controllers. Each bit is >assigned its own button.)  
-> -``0 = area unexplored``; ``1 = are explored``  
-> -``0 = in game trigger dormant``; ``1 = in game trigger activated``  
-> -``0 = cheat off``; ``1 = cheat activated``  
->
-> There are many other similar ways bit switches are used. 
+Common meaning of bit switches in a game memory:
 
-##### Bits as hexadecimal 1
+- have an item
+- button pressed (very common)
+- area explored
+- in game trigger activated
+- cheat activated
+- in demo mode
 
-You can examine bits to determine the value of the byte. This is especially useful to understand when inputting values for bit switches.
-
-If a bit = 1, then it's value in hex: 
-
-Bit = 1 | Hex. Value
---------|------------
-**[Lower4](https://github.com/RetroAchievements/docs/wiki/Memory-Inspector-Overview/_edit#upper4-and-lower4)** |
-`bit0`     | `1`
-`bit1`     | `2`
-`bit2`     | `4`
-`bit3`     | `8`
-**[Upper4](https://github.com/RetroAchievements/docs/wiki/Memory-Inspector-Overview/_edit#upper4-and-lower4)**|
-`bit4`     | `10`
-`bit5`     | `20`
-`bit6`     | `40`
-`bit7`     | `80`
-
-##### Bits as hexadecimal 2
-
-Using some simple addition we can see how combination of bits determine a hexadecimal value, allowing eight bits to store any value between 0 and 255. Here's a list of illustrative examples:
-
-Bit | Values added | Hex.
---------|-------------|-------
-**`7 6 5 4 3 2 1 0`** |← Bit ID| - 
-**`0 0 0 0 0 0 0 0`** | ``0+0+0+0 + 0+0+0+0`` | ``00``  
-**`0 0 0 0 0 0 1 0`** | ``0+0+0+0 + 0+0+2+0`` | ``02``  
-**`0 0 1 0 0 0 0 0`** | ``0+0+20+0 + 0+0+0+0`` | ``20``  
-**`0 0 0 0 0 0 1 1`** | ``0+0+0+0 + 0+0+2+1`` | ``03``  
-**`0 0 1 1 0 0 0 0`** | ``0+0+20+10 + 0+0+0+0`` | ``30``  
-**`0 0 1 1 0 0 1 1`** | ``0+0+20+10 + 0+0+2+1`` | ``33``  
-**`1 0 0 0 1 0 0 1`** | ``80+0+0+0 + 8+0+0+1`` | ``89``  
-**`0 0 0 0 1 0 1 1`** | ``0+0+0+10 + 8+0+2+1`` | ``1a``  
-**`0 0 0 0 1 1 1 1`** | ``0+0+0+0 + 8+4+2+1`` | ``0f``  
-**`1 1 1 0 0 1 0 0`** | ``80+40+20+0 + 0+4+0+0`` | ``e4``  
-**`1 1 1 1 1 1 1 1`** | ``80+40+20+10 + 8+4+2+1`` | ``ff`` 
+In the memory viewer you can only input hex values, then it's important to know equivalence of values between hex and binary notations. You can see the table in the "[Decimal, Binary and Hexadecimal notations](#decimal-binary-and-hexadecimal-notations)" section, but the usual is to use a calculator (the default calculator on MS Windows on the programmer view can do the job).
 
 #### Upper4 and Lower4
 
