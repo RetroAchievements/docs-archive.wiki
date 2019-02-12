@@ -10,7 +10,7 @@ If you set a target hit count, like 5, it means the condition must be true for a
 
 Conditions with [`Reset If`](#ResetIf) and [`PauseIf`](#PauseIf) flags can also have hits. Follow the links for details.
 
-## Examples
+In the [Real Examples](Real-Examples) section there are two examples good examples:
 
 - [Using hit counts as a timer](Using-Hit-Counts-and-ResetIf)
 - [Using hit counts and delta to detect a status being changed multiple times](Using-Delta-Values-and-ResetIf)
