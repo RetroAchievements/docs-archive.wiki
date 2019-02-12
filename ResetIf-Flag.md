@@ -1,6 +1,6 @@
 The `ResetIf` can be chosen in the Flag column of the Achievement Editor
 
-If the associated condition is true, **all** [hit counts](#hit-counts) in the achievement will be reset to 0. This includes hit counts in other groups (more about [groups](#groups) below).
+If the associated condition is true, **all** [hit counts](Hit-Counts) in the achievement will be reset to 0. This includes hit counts in other groups (more about it in [Alt Groups](Alt-Groups) below).
 
 The achievement will not trigger if one or more `ResetIf` conditions is true, even if there are no conditions with hit count targets.
 
