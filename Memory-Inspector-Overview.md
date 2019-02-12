@@ -165,9 +165,9 @@ In addition to the 8-bit, 16-bit and 32-bit sizes described above, there are add
 
 **Upper4** is the upper four bits of a byte (bit: 7, 6, 5, 4), displayed as a single hexadecimal character. **Lower4** is the lower four bits of a byte (bit: 3, 2, 1, 0), displayed as a single hexadecimal character.
 
-Looking at the [memory size diagram](#memory-sizes-diagram) below, a byte at address ``0x00a274`` is selected (the byte in hexadecimal is value 23). The first character, ``2`` is the Upper4 value. The second character ``3`` is the Lower4 value.
+Looking at the [memory size diagram](#memory-sizes-diagram) below, a byte at address `0x00a274` is selected (value `0x23`). The first character, `2` is the Upper4 value. The second character `3` is the Lower4 value.
 
-But what's the point? As a developer occasionally you will only be interested working with a single hexadecimal digit. Upper4/Lower4, allows you do to this. An achievement condition where ``Upper4 0x00a274 = 0x2`` would be true. A condition where ``Lower4 0x00a274 = 0x3`` would be true.
+Occasionally you will only be interested working with a single hexadecimal digit. Using the [memory size diagram](#memory-sizes-diagram) as an example, an achievement condition where `Upper4 0x00a274 = 0x2` would be true. A condition where `Lower4 0x00a274 = 0x3` would be true.
 
 #### Single bits
 
