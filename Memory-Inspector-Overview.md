@@ -217,7 +217,7 @@ Bit = 1 | Hex. Value
 
 ##### Bits as hexadecimal 2
 
-Using some simple addition we can see how combination of bits determine a hexadecimal value, allowing eight bits to store any value between 0 and 255.
+Using some simple addition we can see how combination of bits determine a hexadecimal value, allowing eight bits to store any value between 0 and 255. Here's a list of illustrative examples:
 
 Bit | Values added | Hex.
 --------|-------------|-------
