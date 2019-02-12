@@ -6,7 +6,7 @@ Thanks to the devotion of many passionate achievement creators, website admins a
 
 As the site slowly grew, so did the bandwidth costs, so in late 2016, Scott reached out to the community and they suggested doing a Patreon to keep the site going. After implementing it, the community response was fantastic, which allowed the site to continue completely ad-free.
 
-In 2017 **[kdecks](https://retroachievements.org/User/kdecks)** started the **[RetroAchievements Discord server](https://discord.gg/dq2E4hE)** and it made communication across the community much easier. Since then, many knowledgeable members (coders, web developers, etc.) joined the scene volunteering to contribute to the project.
+Mid 2017 the **[RetroAchievements Discord server](https://discord.gg/dq2E4hE)** was started and it made communication across the community much easier. Since then, many knowledgeable members (coders, web developers, etc.) joined the scene volunteering to contribute to the project.
 
 In the early 2018 Scott opened the source of the back-end/website, which was a turning point in the history of the development of the whole RetroAchievements project.
 
