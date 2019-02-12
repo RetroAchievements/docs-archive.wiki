@@ -10,6 +10,8 @@ Works similarly to `Add Source`, but the `Sub Source` flag makes the value in th
 
 Using that [`Add Source` usecase example](Add-Source), if we replaced it with the `Sub Source` and with the same values (`value(0x8010) = 1` and `value(0x8020) = 2`), the comparison would be `-1 + 2 > 0`, or `1 > 0`.
 
+## Using SubSource to Count Increments
+
 Sub Source can also be used to track specific increases in addresses. The condition below states that the current value in address `0x00cbd6` less `30` (`0x1e` in hexadecimal) must be equal previous value of that same address. Effectively, this means that the condition is true whenever the value in address `0x00cbd6` increases by exactly 30.
 
 ![Sub Source Real Example](https://user-images.githubusercontent.com/45195781/48763632-b2d16500-ec7b-11e8-9a8e-e200eff50ea9.png)
