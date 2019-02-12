@@ -134,20 +134,19 @@ Sixteen bytes are shown per line. The address of a byte can be determined by add
 
 #### 16/32-bit mode
 
-Before we talk about 16-bit mode and 32-bit mode, you need to understand a little about endianness:
+Before we talk about 16-bit mode and 32-bit mode, it's important to know about endianness:
 
 > #### Endianness
 >
-> Endianness describes the order in which a sequence of bytes are stored in game memory. There are two types: **Big-Endian** (also known as BE) and **Little-Endian** (also known as LE). It's valuable to recognize these patterns as a developer, because one of both orders are always used. Which is used where varies from game to game.
+> Endianness describes the order in which a sequence of bytes are stored in computer systems memory. The two most common types are: **Big-Endian** (also known as BE) and **Little-Endian** (also known as LE).
 >
-> **Big-Endian** is a storing order in which the "big end" (most significant value in the sequence) of the data is placed at the byte with the lowest address. In a 32-bit pattern the rest of the data is placed in order in the next three bytes in memory.
+> In the **Big-Endian** order the "big end" of the number (most significant value in the sequence) is stored first (placed at the lowest address). In the image below you see the number `0x12345678` stored at the address `0x100` in the big-endian order. Notice that the most significant byte `0x12` is at the address `0x100`:
 >
-> ![](https://user-images.githubusercontent.com/32706333/52549417-48b6f080-2d90-11e9-8df4-98c2146a6533.png)
+> ![bigendian](https://user-images.githubusercontent.com/8508804/52626678-db43b680-2e9a-11e9-89e2-19d379359226.png)
 >
->  **Little-Endian** is a storing order in which the "little end" (least significant value in the sequence) is stored first.
-The least significant byte (the "little end") of the data is placed at the byte with the lowest address. In a 32-bit pattern the rest of the data is placed in reverse-order in the next three bytes in memory.
+>  In the **Little-Endian** order the "little end" of the number (least significant value in the sequence) is stored first. In the image below you see the number `0x12345678` stored at the address `0x100` in the little-endian order. Notice that the least significant byte `0x78` is at the address `0x100`:
 >
-> ![](https://user-images.githubusercontent.com/32706333/52549421-4b194a80-2d90-11e9-99e0-3c1aa2f0ec9c.png)
+> ![littleendian](https://user-images.githubusercontent.com/8508804/52626680-db43b680-2e9a-11e9-83f2-432fd46dc608.png)
 
 Values that need more then 8-bits (in other words: larger than 255) have to be stored in multiple bytes. However, the emulated systems we use store multi-byte values in little-endian order.
 
