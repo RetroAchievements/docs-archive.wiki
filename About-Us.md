@@ -1,16 +1,18 @@
 ## Short History
 
-The RetroAchievements project was created by **[Scott Davies](http://scottdavies.info/)** in 2012. He hacked some open source emulators to add the RetroAchievements feature and coded all the backend/website mostly alone. After a couple of years the real life called him and the project development went into a hiatus with just a few sporadic improvements.
+The RetroAchievements project was created by **[Scott Davies](http://scottdavies.info/)** in 2012. He hacked some open source emulators to add the RetroAchievements feature and coded all the backend/website mostly alone. By January 2014, there were 4 RA emulators, over 5000 achievements to earn and over 1000 players registered. After a couple of years the real life called him and the project development went into a period of hiatus with just a few sporadic improvements.
 
-Thanks to the devotion of many passionate achievement creators, website admins and many other valuable community members, the project was kept alive.
+Thanks to the devotion of many passionate achievement creators, website admins and many other valuable community members over the years, the project has been kept alive.
 
-In 2017 **[kdecks](https://retroachievements.org/User/kdecks)** started the **[RetroAchievements Discord server](https://discord.gg/dq2E4hE)** and it made communication across the community very much easier. Since then many knowledgeable members (like programmers, web developers, etc.) joined the scene volunteering to contribute to the project.
+As the site slowly grew, so did the bandwidth costs, so in late 2016, Scott reached out to the community and they suggested doing a Patreon to keep the site going. After implementing it, the community response was fantastic, which allowed the site to continue completely ad-free.
 
-In the early 2018 Scott opened the source of the back-end/website and it was a turning point in the history of the development of the RetroAchievements project as a whole.
+In 2017 **[kdecks](https://retroachievements.org/User/kdecks)** started the **[RetroAchievements Discord server](https://discord.gg/dq2E4hE)** and it made communication across the community much easier. Since then, many knowledgeable members (coders, web developers, etc.) joined the scene volunteering to contribute to the project.
 
-Later in the same year a [more concise staff](#ra-staff) began to take shape and is now an awesome team. Who keep the ball rolling and make very clear that RA community is alive.
+In the early 2018 Scott opened the source of the back-end/website, which was a turning point in the history of the development of the whole RetroAchievements project.
 
-In some areas the project may still look like a beta version, but we are working hard to make things better.
+Later in the same year a [more concise staff](#ra-staff) began to take shape and is now an awesome team. These talented guys keep the ball rolling and make it very clear that the RA community is alive.
+
+In some areas the project may still look like a beta version, but we are continually working hard to make things better.
 
 ## RA Staff
 
