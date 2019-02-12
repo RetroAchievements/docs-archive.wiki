@@ -16,11 +16,11 @@ Any aspiring dev must demonstrate understanding of the following concepts:
 
 - Basic RAM digging (be familiar with the [Memory Inspector](Memory-Inspector-Overview))
 - [Hexadecimal notation](Memory-Inspector-Overview#decimal-binary-and-hexadecimal-notations)
-- [Delta values](Achievement-Logic-Features#delta-values)
-- [Hit counts](Achievement-Logic-Features#hit-counts)
-- [Pause If](Achievement-Logic-Features#pauseif)
-- [Reset If](Achievement-Logic-Features#resetif)
-- [Alt Groups](Achievement-Logic-Features#alt-groups)
+- [Delta values](Delta-Values)
+- [Hit counts](Hit-Counts)
+- [Pause If](PauseIf-Flag)
+- [Reset If](ResetIf-Flag)
+- [Alt Groups](Alt-Groups)
 - Memory sizes: [8-bit](Memory-Inspector-Overview#8-bit-mode) and [single bit](Memory-Inspector-Overview#single-bits)
 - Achievement logic comparisons besides ``=``, such as ``>``, ``<``, ``!=``
 - [Adding badges to an achievment](How-to-contribute-if-you-are-not-a-developer#make-badges-for-achievements)
@@ -38,10 +38,10 @@ Here is a list of some advanced concepts/techniques. **They are not required to 
 
 - Hit count as [timer](Achievement-Design#speedrun-challenges)
 - [ResetIf Checkpoints](Achievement-Templates#finish-level-n-without-dying-or-getting-hit-using-a-weapon-etc)
-- [ResetIf with Hitcount](Achievement-Logic-Features#hit-counts)
-- [PauseIf with Hitcount](Achievement-Logic-Features#pauseif)
-- [AddSource](Achievement-Logic-Features#add-source) and [SubSource](Achievement-Logic-Features#add-source) Flags
-- [Add Hits](Achievement-Logic-Features#add-hits) Flag
+- [ResetIf with Hitcount](Hit-Counts)
+- [PauseIf with Hitcount](PauseIf)
+- [AddSource](AddSource-Flag) and [SubSource](SubSource-Flag) Flags
+- [AddHits Flag](AddHits-Flag)
 - [Mem > Del Counter](Using-Delta-Values-and-ResetIf)
 - [Delta Hit Counter, pause technique](Achievement-Templates/#check-for-a-specific-value-changing-to-another-specific-value-ten-times)
 - [Little endianness](Memory-Inspector-Overview#little-endianness)
@@ -49,7 +49,7 @@ Here is a list of some advanced concepts/techniques. **They are not required to 
 - Dynamic [Rich Presence](Rich-Presence)
 - [Leaderboards](Leaderboards)
 - [Pausable Resets](Achievement-Templates#conditional-resets)
-- [SubSource increment counter](Achievement-Logic-Features#sub-source)
+- [SubSource increment counter](SubSource-Flag)
 
 The [Real Examples](Real-Examples) and [Achievement Templates](Achievement-Templates) pages are useful resources to see how those techniques work.
 
