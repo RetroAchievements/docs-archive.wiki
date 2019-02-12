@@ -8,7 +8,7 @@ Works similarly to `Add Source`, but the `Sub Source` flag makes the value in th
 
 **Note 2**: The final line (without `Add Source` or `Sub Source`) is still **added** for the final comparison. 
 
-Using that [`Add Source` usecase example](#add-source), if we replaced it with the `Sub Source` and with the same values (`value(0x8010) = 1` and `value(0x8020) = 2`), the comparison would be `-1 + 2 > 0`, or `1 > 0`.
+Using that [`Add Source` usecase example](Add-Source), if we replaced it with the `Sub Source` and with the same values (`value(0x8010) = 1` and `value(0x8020) = 2`), the comparison would be `-1 + 2 > 0`, or `1 > 0`.
 
 Sub Source can also be used to track specific increases in addresses. The condition below states that the current value in address `0x00cbd6` less `30` (`0x1e` in hexadecimal) must be equal previous value of that same address. Effectively, this means that the condition is true whenever the value in address `0x00cbd6` increases by exactly 30.
 
