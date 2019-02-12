@@ -14,6 +14,9 @@ Some examples of AtariAge Atari 2600 homebrew:
 - [Zippy the Porcupine](https://atariage.com/forums/topic/269247-zippy-the-porcupine-binary-released/) - by Chris Spry
 
 
+## Game Boy
+- [Dangan GB](https://snorpung.itch.io/dangan-gb) - by [snorpung](https://snorpung.itch.io/)
+
 
 ## Mega Drive/Genesis
 
