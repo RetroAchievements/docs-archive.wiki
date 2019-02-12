@@ -36,6 +36,7 @@ Some examples of AtariAge Atari 2600 homebrew:
 - [Lala The Magical](http://nesdevcompo.nintendoage.com/contest16/)
 - [LAN Master](https://shiru.untergrund.net/files/nes/lan_master.zip) - by [Shiru](https://shiru.untergrund.net/software.shtml)
 - [Lawn Mower](https://shiru.untergrund.net/files/nes/lawn_mower.zip) - by [Shiru](https://shiru.untergrund.net/software.shtml)
+- [Legends of Owlia, The](http://www.gradualgames.com/p/the-legends-of-owlia_1.html) by [Gradual Games](http://www.gradualgames.com/)
 - [Lunar Limit](https://www.romhacking.net/homebrew/100/)
 - [MilioNESy](http://nesdevcompo.nintendoage.com/contest14/)
 - [Nebs 'n Debs](http://nesdevcompo.nintendoage.com/contest16/)
