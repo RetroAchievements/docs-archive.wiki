@@ -4,7 +4,7 @@ Summing up:
 2. Edit a page (or create a new one) on the [RAwiki](https://github.com/RetroAchievements/docs/wiki/). You must use the Markdown markup language (more info below).
 3. Sooner or later a maintainer will generate the pages for [RAdocs](https://docs.retroachievements.org).
 
-The difference between RAwiki and RAdocs is explained on the [About page](About).
+The difference between RAwiki and RAdocs is explained on the [How RA Documentation Works](How-RA-Documentation-Works).
 
 
 ## Markdown
