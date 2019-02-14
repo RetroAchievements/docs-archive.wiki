@@ -142,7 +142,7 @@ Explotación de conjuntos de logros y alteración o modificación deliberada de 
 
 Se prohiben todas las trampas de los juegos, a menos que se especifique en la descripción o los comentarios del logro en la página del logro.
 
-Vivimos por un código de honor más que nada. Si encuentras evidencia de un tramposo, envía la evidencia a [RAdmin](https://retroachievements.org/User/RAdmin), o envía un correo electrónico a [RAmodmail@gmail.com](RAmodmail@gmail.com).
+Vivimos por un código de honor más que nada. Si encuentras evidencia de un tramposo, envía la evidencia a [RAdmin](https://retroachievements.org/User/RAdmin), o envía un correo electrónico a [RAmodmail@gmail.com](mailto:RAmodmail@gmail.com).
 
 
 ## ¿Qué pasa si obtengo un logro que no gané?
