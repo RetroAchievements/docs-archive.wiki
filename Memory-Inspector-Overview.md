@@ -168,7 +168,7 @@ In the memory viewer when an 8-bit address is selected you will see something li
 ![bits](https://user-images.githubusercontent.com/32706333/52558880-fa661980-2db0-11e9-9e9d-7283f362150c.png)
 
 **`Bit: 7 6 5 4 3 2 1 0`** - The bit ID.<br>
-**`.    0 1 1 0 1 1 1 1`** - The binary values of each bit of the value `0x6f`.
+**`.     0 1 1 0 1 1 1 1`** - The binary values of each bit of the value `0x6f`.
 
 It is very common in games to store important information as a single bit. As a bit can only have two possible values (`1` or `0`), sometimes it's used to mean "yes" or "no", "on" or "off", "have item" or "no item", etc. Some games, specially those with limited memory space, use bit switches a lot.
 
