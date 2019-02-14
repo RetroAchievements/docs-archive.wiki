@@ -26,7 +26,7 @@
 - [Downloads](Downloads)
 - [Free Games](Free-Games)
 - [Useful Links](Useful-Links)
-- [About](About)
+- [How RA Docmentation Works](How-RA-Docmentation-Works)
 
 ## Developers
 
