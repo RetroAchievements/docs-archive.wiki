@@ -1,6 +1,6 @@
 ## Short History
 
-The RetroAchievements project was created by **[Scott Davies](http://scottdavies.info/)** in 2012. He hacked some open source emulators to add the RetroAchievements feature and coded all the backend/website mostly alone. By January 2014, there were 4 RA emulators, over 5000 achievements to earn and over 1000 players registered. After a couple of years the real life called him and the project development went into a period of hiatus with just a few sporadic improvements.
+The RetroAchievements project was created by **[Scott Davies](http://scottdavies.info/)** in [2012](https://web.archive.org/web/20121121150009/http://www.retroachievements.org/). He hacked some open source emulators to add the RetroAchievements feature and coded all the backend/website mostly alone. By January 2014, there were 4 RA emulators, over 5000 achievements to earn and over 1000 players registered. After a couple of years the real life called him and the project development went into a period of hiatus with just a few sporadic improvements.
 
 Thanks to the devotion of many passionate achievement creators, website admins and many other valuable community members over the years, the project has been kept alive.
 
