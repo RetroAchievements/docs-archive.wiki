@@ -165,10 +165,7 @@ In addition to the 8-bit, 16-bit and 32-bit sizes described above, there are add
 
 In the memory viewer when an 8-bit address is selected you will see something like the image below (in the image: a byte with the value `6f` is selected; the bits are highlighted with an orange circle):
 
-![bits](https://user-images.githubusercontent.com/32706333/52558880-fa661980-2db0-11e9-9e9d-7283f362150c.png)
-
-**`Bit: 7 6 5 4 3 2 1 0`** - The bit ID.<br>
-**`.     0 1 1 0 1 1 1 1`** - The binary values of each bit of the value `0x6f`.
+![bitfields](https://user-images.githubusercontent.com/8508804/52825269-39db8100-30a3-11e9-85b0-f2a2da109954.png)
 
 It is very common in games to store important information as a single bit. As a bit can only have two possible values (`1` or `0`), sometimes it's used to mean "yes" or "no", "on" or "off", "have item" or "no item", etc. Some games, specially those with limited memory space, use bit switches a lot.
 
