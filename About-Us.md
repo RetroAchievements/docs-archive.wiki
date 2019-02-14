@@ -4,6 +4,8 @@ The RetroAchievements project was created by **[Scott Davies](http://scottdavies
 
 Thanks to the devotion of many passionate achievement creators, website admins and many other valuable community members over the years, the project has been kept alive.
 
+In late 2015 **[leiradel](https://github.com/leiradel)** started to work to integrate the RetroAchievements feature into [RetroArch](https://retroarch.com/). And, as RetroArch is able to runs on a wide variety of platforms (such as Mac and Linux) and devices (such as Android and Raspberry pi), it helped a lot to increase the popularity of the RetroAchievements project.
+
 As the site slowly grew, so did the bandwidth costs, so in late 2016, Scott reached out to the community and they suggested doing a Patreon to keep the site going. After implementing it, the community response was fantastic, which allowed the site to continue completely ad-free.
 
 Mid 2017 the **[RetroAchievements Discord server](https://discord.gg/dq2E4hE)** was started and it made communication across the community much easier. Since then, many knowledgeable members (coders, web developers, etc.) joined the scene volunteering to contribute to the project.
@@ -60,7 +62,7 @@ Here's a list of the current staff members in alphabetical order.
       <a href="https://retroachievements.org/User/Flara"><img src="https://retroachievements.org/UserPic/Flara.png"></a>
     </td>
     <td>
-<b>Flara</b>: New Admin, Discord moderator and Achievement of the Week maintainer.
+<b>Flara</b>: Admin, Discord moderator and Achievement of the Week maintainer.
     </td>
   </tr>
 
@@ -105,7 +107,7 @@ Here's a list of the current staff members in alphabetical order.
       <a href="https://retroachievements.org/User/Jamiras"><img src="https://retroachievements.org/UserPic/Jamiras.png"></a>
     </td>
     <td>
-<b>Jamiras</b>: Admin, and main RAIntegration developer.
+<b>Jamiras</b>: Admin, and main RAIntegration/RAEmus developer.
     </td>
   </tr>
 
@@ -141,7 +143,7 @@ Here's a list of the current staff members in alphabetical order.
       <a href="https://retroachievements.org/User/leiradel"><img src="https://retroachievements.org/UserPic/leiradel.png"></a>
     </td>
     <td>
-<b>leiradel</b>: RALibretro developer/mainteiner. Work he's done was noted earlier in this document.
+<b>leiradel</b>: RALibretro developer/maintainer. And the guy who integrated RetroAchievements feature into RetroArch.
     </td>
   </tr>
 
@@ -159,7 +161,7 @@ Here's a list of the current staff members in alphabetical order.
       <a href="https://retroachievements.org/User/luchaos"><img src="https://retroachievements.org/UserPic/luchaos.png"></a>
     </td>
     <td>
-<b>luchaos</b>: New admin and webmaster. Currently working on the version 2.0 of the website.
+<b>luchaos</b>: Admin and webmaster. Currently working on the version 2.0 of the website.
     </td>
   </tr>
 
@@ -186,7 +188,7 @@ Here's a list of the current staff members in alphabetical order.
       <a href="https://retroachievements.org/User/Salsa"><img src="https://retroachievements.org/UserPic/Salsa.png"></a>
     </td>
     <td>
-<b>Salsa</b>: The most prolific achievement developer, Admin, Discord moderator, adviser.
+<b>Salsa</b>: The most prolific RetroAchievement developer, Admin, Discord moderator, adviser.
     </td>
   </tr>
 
@@ -195,7 +197,7 @@ Here's a list of the current staff members in alphabetical order.
       <a href="https://retroachievements.org/User/Scott"><img src="https://retroachievements.org/UserPic/Scott.png"></a>
     </td>
     <td>
-<b>Scott</b>: Creator and owner of the RetroAchievements.org. Admin, webmaster, maintains the site. Father of two and most of the time is very busy being busy.
+<b>Scott</b>: :crown: **Creator and owner of the RetroAchievements project**. Admin, webmaster, maintains the site. Father of two and most of the time is very busy being busy.
     </td>
   </tr>
 
