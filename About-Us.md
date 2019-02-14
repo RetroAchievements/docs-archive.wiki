@@ -197,7 +197,7 @@ Here's a list of the current staff members in alphabetical order.
       <a href="https://retroachievements.org/User/Scott"><img src="https://retroachievements.org/UserPic/Scott.png"></a>
     </td>
     <td>
-<b>👑 Scott</b>: <b>Creator and owner of the RetroAchievements project</b>. Admin, webmaster, maintains the site. Father of two and most of the time is very busy being busy.
+<b>👑 Scott</b>: Creator and owner of the RetroAchievements project. Admin, webmaster, maintains the site. Father of two and most of the time is very busy being busy.
     </td>
   </tr>
 
