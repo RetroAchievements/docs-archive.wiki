@@ -51,7 +51,7 @@
 - Real Examples
   - [Intro](Real-Examples)
   - [Using Hit Counts and ResetIf](Using-Hit-Counts-and-ResetIf)
-  - [Using Delta Values and ResetIf](Using-Delta-Values-and-ResetIf)
+  - [Using Delta Values and Hit Counts to Detect an Increment](Using-Delta-Values-and-Hit-Counts-to-Detect-an-Increment)
   - [Simple Example of How to Avoid Load State Abusing](Simple-Example-of-How-to-Avoid-Load-State-Abusing)
   - [Creating a Timer with ResetIf Hits based on the Speed of the Game](Creating-a-Timer-with-ResetIf-Hits-based-on-the-Speed-of-the-Game)
 - [Achievement Templates](Achievement-Templates)
