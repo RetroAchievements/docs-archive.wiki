@@ -1,4 +1,8 @@
-In the Game Boy Advance library there's a Christmas platformer game called [Santa Claus Jr. Advance](http://retroachievements.org/Game/7152). There's two things worth noting about this game here:
+In this example you'll see how to circumvent the problem of a counter incrementing twice in the same frame by combining [SubSource](SubSource-Flag) and [AddHits](AddHits-Flag).
+
+In the Game Boy Advance library there's a Christmas platformer game called [Santa Claus Jr. Advance](http://retroachievements.org/Game/7152). There's an achievement
+
+ There's two things worth noting about this game here:
 
 * You can collect candy canes in the stages, and when you collect 100 of these, you earn an extra life.
 * This game is divided into 11 worlds, and each world is divided into 3 stages. In 8 of these 11 worlds there's a bonus stage, where you can access it via a hidden little portal anywhere in that world.
