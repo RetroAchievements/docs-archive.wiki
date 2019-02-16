@@ -23,19 +23,3 @@ So, how could we deal with this exception? Look: before we were only checking if
 And, in practical terms, how we do this? Easy: above the previous code we use the Sub Source flag to check if the current candy canes value **minus** its delta is equal to 2, and, if it is, we add an extra hit to our 99 candy canes hit counter. Code-wise it look like this:
 
 ![](https://i.imgur.com/ufPTDF3.png)
-
-ADD LINK TO THE CHEEVO, CHEEVO NAME, GAME NAME (CONSOLE NAME).
-
-
-**Addresses**
-
-- `0x00`: Code Note 0
-- `0x01`: Code Note 1
-
-
-![](https://link_para_screenshot_do_achievement_editorCore)
-![](https://link_para_screenshot_do_achievement_editorAlt1)
-![](https://link_para_screenshot_do_achievement_editorAlt2)
-![](https://link_para_screenshot_do_achievement_editorAlt3)
-
-A MORE DETAILED EXPLANATION, LIKE THE ONE YOU TOLD ME IN THE #portugues CHANNEL
