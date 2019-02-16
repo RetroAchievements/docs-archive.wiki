@@ -24,15 +24,6 @@ Provide links to RetroAchievements documentation.
 ![docs1](https://user-images.githubusercontent.com/8508804/51226592-1eac1300-1937-11e9-9eca-3939866f58c4.png)
 
 
-### `!faq`
-
-Provide links to the FAQ.
-
-![faq](https://user-images.githubusercontent.com/8508804/51226591-1eac1300-1937-11e9-9485-503e9ba27f92.png)
-
-![faq1](https://user-images.githubusercontent.com/8508804/51226590-1eac1300-1937-11e9-8afe-48708b36add6.png)
-
-
 ### `!rarch`
 
 Provide basic info about RetroArch.
