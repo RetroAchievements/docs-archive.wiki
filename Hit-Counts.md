@@ -12,5 +12,6 @@ Conditions with [`Reset If`](ResetIf-Flag) and [`PauseIf`](PauseIf-Flag) flags c
 
 In the [Real Examples](Real-Examples) section there are two examples good examples:
 
-- [Using hit counts as a timer](Using-Hit-Counts-and-ResetIf)
-- [Using hit counts and delta to detect a status being changed multiple times](Using-Delta-Values-and-ResetIf)
+- [Using Hit Counts as a Timer](Using-Hit-Counts-as-a-Timer)
+- [Using Delta Values and Hit Counts to Detect an Increment](Using-Delta-Values-and-Hit-Counts-to-Detect-an-Increment)
+- [Simple Example of How to Avoid Load State Abusing](Simple-Example-of-How-to-Avoid-Load-State-Abusing)
