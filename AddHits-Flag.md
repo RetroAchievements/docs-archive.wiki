@@ -2,8 +2,8 @@
 
 The `AddHits` can be chosen in the Flag column of the Achievement Editor
 
-Adds the hit count for the current condition to the next achievement condition. The total hit count will be used when determining if the target hit count for the next non-`Add Hits` condition is met. If the next non-`Add Hits` condition does not have a hit target, the `Add Hits` condition has no effect on the achievement.
+When a condition with the `AddHits` flag is true, the hit counter of the next non-`AddHits` condition is incremented.
 
-All fields are supported on an `Add Hits` condition. If the condition is met, the hit count for the condition is incremented (and will stop incrementing if a target hit count is specified). 
+If the next non-`AddHits` condition does not have a hit target, the `AddHits` condition has no effect on the achievement.
 
-The `Add Hits` condition does not have to be true for the achievement to trigger. The next non-`Add Hits` condition does, which is affected by the `Add Hits` condition.
+The `AddHits` condition does not have to be true for the achievement to trigger, but the next non-`AddHits` condition does, which is affected by the `AddHits` condition.
