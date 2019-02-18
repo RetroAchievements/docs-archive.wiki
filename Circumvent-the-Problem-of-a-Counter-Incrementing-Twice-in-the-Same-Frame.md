@@ -1,31 +1,41 @@
 In this example you'll see how to circumvent the problem of a counter incrementing twice in the same frame by combining [SubSource](SubSource-Flag) and [AddHits](AddHits-Flag).
 
-In the Game Boy Advance library there's a Christmas platformer game called [Santa Claus Jr. Advance](http://retroachievements.org/Game/7152). There's an achievement
+In the Game Boy Advance library there's a Christmas platformer game called [Santa Claus Jr. Advance](http://retroachievements.org/Game/7152). There are some achievements for collecting all 99 candy canes in each one of the bonus stages.
 
- There's two things worth noting about this game here:
+These achievements were supposed to be quite simple, like this:
 
-* You can collect candy canes in the stages, and when you collect 100 of these, you earn an extra life.
-* This game is divided into 11 worlds, and each world is divided into 3 stages. In 8 of these 11 worlds there's a bonus stage, where you can access it via a hidden little portal anywhere in that world.
+ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
+---|----------|----------|-----|-------|---------|-----
+ 1 |          | 0xCANDIES| !=  | Delta | 0xCANDIES| (99)
+ 2 | ResetIf  | 0xSTAGE  | !=  | Value | 0xBONUS |
 
-Each of these bonus stages are a short platform section with plenty of candy canes and a strict time constraint. You're only able to collect every candy cane in these bonus stages if you play them very well. It was natural, then, to create achievements to collect every candy cane in these bonus stages.
+Which translates into "check if the candy canes counter changed 99 times in the bonus stage".
 
-These achievements were supposed to be quite simple code-wise. We would only need these two addresses:
+**Note**: we're using `0xCANDIES != Delta 0xCANDIES` (using `!=`, and not `>`) cause when the player has 99 candies and collect one more, the counter goes to zero.
+
+However, there is an aspect in this game (and many others) where the if the player collect 2 candy canes simultaneously the counter is increased by 2 in the same frame. Unfortunately it happens more frequently than expected. When it happens the hit counter is increased by one while the candy counter is increased by two. Which, obviously, ruins the logic used above.
+
+In order to circumvent this issue we have to use the technique about [using SubSource to count specific increments](SubSource-Flag#using-subsource-to-count-specific-increments) combined with the [`AddHits` flag](AddHits-Flag).
+
+Let's take a look at the achievement logic and then we'll see the explanation:
+
+**Addresses**
 
 * `0x80dc`: Candy Canes counter.
 * `0x809c`: Stage ID (any regular or bonus stage have their own unique ID).
 
-So the structure of the achievement was simply supposed to be this:
-
-![](https://i.imgur.com/Ti3Mtkn.png)
-
-Which translates into "check if the candy canes counter changed 99 times in the bonus stage".
-
-There was a problem, though: sometimes the player can collect 2 candy canes in the same frame (which happens quite often). This means in these situations our hit counter would only increase by 1 when in fact 2 candy canes were collected. Unfortunately, this ruins the entire achievement.
-
-So, how could we deal with this exception? Look: before we were only checking if the candy canes counter changed in any way because we thought the only possible change was when it was increased by 1, right? Now, though, we know it can also increase by 2. So, we will keep the code as it is, but we'll add an extra check, and, if it was indeed increased by 2, we will add an extra hit to our 99 candy canes hit counter.
-
-And, in practical terms, how we do this? Easy: directly above the previous requirements we use the Sub Source flag to check if the current candy canes value **minus** its delta is equal to 2, and, if it is, we use the Add Hits flag to add an extra hit to our 99 candy canes hit counter. Code-wise it look like this:
+So the structure of the achievement was simply supposed to be like this:
 
 ![](https://i.imgur.com/ufPTDF3.png)
 
-Aaaanndd... it works!
+**Conditions**
+
+1. Together with condition 2, is a trick used to check if `0xCANDIES - Delta 0xCANDIES = 2`.
+
+2. Used together with condition 1 (as explained above) and 3. As explained in [its respective page](AddHits-Flag), when the `AddHits` condition is true, the hit counter in the next condition is incremented. Therefore, in our example here, when condition 2 is true, the hitcounter in condition 3 is incremented.
+
+3. Count when the candy counter changes.
+
+4. Reset the counter if not in the Bonus stage.
+
+All these conditions could be translated as "while in the bonus stage, trigger the achievement if the candy counter changes 99 times, and if the candy counter is incremented by 2 in the same frame, count an extra change in the candy counter."
