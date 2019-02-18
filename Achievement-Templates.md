@@ -5,10 +5,28 @@ Here you'll see examples of some typical achievements. You can use them as inspi
 **EVERY GAME IS DIFFERENT! The memory has a different behavior from game to game.**
 
 
-So do **NOT** take these examples as a rule. They are here just for educational purposes.
+So do **NOT** take these templates as a rule. They are here just for educational purposes.
 
 
 In these examples we use the following convention **0xLEVEL** is the memory address with the level ID; **0xLIFE** is the address used for the character life; **0xTIME** for time, **0xITEM** for getting an item, etc...
+
+
+## Collecting an Item N times
+
+There are some situations where you want to award an achievement for collecting an item (like a coin or a ring) N times. You'll need to find in the memory the address responsible to count how much of the item you have. Once you have the address, this logic usually does the job:
+
+ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
+---|----------|----------|-----|-------|---------|-----
+ 1 |          | 0xCOUNT  | >   | Delta | 0xCOUNT | (N)
+
+But you most likely will want to be more specific, for example "get item N times without dying". Then you should use another condition with a `ResetIf`, like this:
+
+ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
+---|----------|----------|-----|-------|---------|-----
+ 1 |          | 0xCOUNT  | >   | Delta | 0xCOUNT | (N)
+ 2 | ResetIf  | 0xLIVES  | <   | Delta | 0xLIVES |
+ 
+The `ResetIf` condition could be "while in level X", "without using a bomb", etc.
 
 
 ## Finish Level N
@@ -148,7 +166,29 @@ Using the correct address value for condition 3 is especially important. You nee
 
 **Example**: In Super Mario World this change happens while the player sees the world map after completing a stage.
 
-**Note:** This is similar in behavior and result to [Collect an Item in a specific Level](#collected-100-of-something).
+**Note:** This is similar in behavior and result to [Collect an Item in a specific Level](#collect-an-item-in-a-specific-level).
+
+
+## Circumvent the Problem of a Counter Incrementing Twice in the Same Frame
+
+In the [Collecting an Item N times](#collecting-an-item-n-times) we are counting how many times the counter goes up. But in some games there are situations where the counter goes up twice in the same frame, and the hit counter is incremented only by one. This behavior, obviously, ruins our logic. We're going to see a way to circumvent this issue.
+
+The technique used here relies on two other ones:
+
+- [using `SubSource` to count specific increments](SubSource-Flag#using-subsource-to-count-increments)
+- [`AddHits` Flag](AddHits-Flag)
+
+Here's the trick:
+
+ID | Special? | Type | Memory   | Cmp | Type  | Mem/Val | Hits
+---|----------|------|----------|-----|-------|---------|-----
+ 1 | SubSource| Delta| 0xCOUNT  |     |       |         |
+ 2 | AddHits  | Mem  | 0xCOUNT  | =   | Value | 0x02    |
+ 3 |          | Mem  | 0xCOUNT  | >   | Delta | 0xCOUNT | (N)
+ 4 | ResetIf  | Mem  | 0xLIVES  | <   | Delta | 0xLIVES |
+
+It can looks a bit confusing at a first sight, but maybe using a real example it can be more clear. Check the [Circumvent the Problem of a Counter Incrementing Twice in the Same Frame](Circumvent-the-Problem-of-a-Counter-Incrementing-Twice-in-the-Same-Frame).
+
 
 ## Check for a specific value changing to another specific value ten times
 
@@ -198,4 +238,3 @@ ID | Special? | Type | Memory | Cmp | Type  | Mem/Val
 - Any true condition. (to satisfy alt behavior having an always true alt is needed)
 
 - **Note:** You can use multiple conditional resets, each one in their own alt group to have far greater control of reset behavior.
-
