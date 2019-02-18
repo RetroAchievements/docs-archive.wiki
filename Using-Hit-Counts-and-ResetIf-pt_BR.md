@@ -1,5 +1,5 @@
 # Usando o Contador de Hits e o ResetIf
-__Link para o texto em inglês:__ [Using Hit Counts and ResetIf](Using-Hit-Counts-and-ResetIf)
+__Link para o texto em inglês:__ [Using Hit Counts as a Timer](Using-Hit-Counts-as-a-Timer)
 
 Vamos ver como o achievement [Super Hang-On (Mega Drive)](http://retroachievements.org/Game/16) [Speed Freak - Maintain at least 300kph for 10 seconds](http://retroachievements.org/Achievement/71) aparece no Achievement Editor dialog:
 
