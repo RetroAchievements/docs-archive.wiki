@@ -12,9 +12,9 @@ Using that [`AddSource` usecase example](AddSource-Flag), if we replaced it with
 
 ## Using SubSource to Count Specific Increments
 
-Sub Source can also be used to track specific increases in addresses. The condition below states that the current value in address `0x00cbd6` less `30` (`0x1e` in hexadecimal) must be equal previous value of that same address. Effectively, this means that the condition is true whenever the value in address `0x00cbd6` increases by exactly 30.
+`SubSource` can also be used to track specific increases in addresses. The conditions below states that the current value in address `0x0080dc` less the value in the previous frame in the same address must be equal `2`. Effectively, this means that the condition is true whenever the value in address `0x0080dc` increases by exactly two.
 
-![Sub Source Real Example](https://user-images.githubusercontent.com/45195781/48763632-b2d16500-ec7b-11e8-9a8e-e200eff50ea9.png)
+![subsource](https://user-images.githubusercontent.com/8508804/52924824-29c6da00-330d-11e9-9bf5-8fdcd71aaf9e.png)
 
 
 ## Checking for a negative result
