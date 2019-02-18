@@ -100,3 +100,26 @@ CPS1/2/3*      | * | * | * | * | * | * |    |    | Start | Coin|    |
 - load zipped ROMs
 - input configuration
 - more issues listed here: [https://github.com/RetroAchievements/RALibretro/issues](https://github.com/RetroAchievements/RALibretro/issues)
+
+
+## How to make AES BIOS work in RALibretro or RetroArch
+
+To make AES BIOS emulation mode work in your emulator:
+
+1. Make sure your emulator works correctly.
+
+2. Put `neogeo.zip` to `System` directory (RALibretro), or a folder you keep your NeoGeo ROMs (RetroArch).
+
+3. Make sure the `neogeo.zip` consist of at least files you can see here:
+
+![](https://dl.dropboxusercontent.com/s/68l37qbt8myts82/aesminimum.png)
+
+If you keep only those files, AES mode will be automatically forced for any NeoGeo game (recommended).
+
+**Important!** The files which are highlighted on this picture (`neo-epo.bin` and `neo-po.bin`) are the only one actually related to AES mode, and you probably will need to include them in your archive to make AES mode work for you.
+
+4. Load any FBA compatible neo geo ROM. More complete archive (including files needed to run MVS and UniBIOS modes) might need additional configuration to force AES mode:
+
+In RaLibretro: Settings->Emulation->Force Neo Geo Mode->AES
+
+In RetroArch: Command->Menu Toggle->Options->Force Neo Geo Mode->AES
