@@ -24,7 +24,7 @@ There was a problem, though: sometimes the player can collect 2 candy canes in t
 
 So, how could we deal with this exception? Look: before we were only checking if the candy canes counter changed in any way because we thought the only possible change was when it was increased by 1, right? Now, though, we know it can also increase by 2. So, we will keep the code as it is, but we'll add an extra check, and, if it was indeed increased by 2, we will add an extra hit to our 99 candy canes hit counter.
 
-And, in practical terms, how we do this? Easy: over the previous code we use the Sub Source flag to check if the current candy canes value **minus** its delta is equal to 2, and, if it is, we use the Add Hits flag to add an extra hit to our 99 candy canes hit counter. Code-wise it look like this:
+And, in practical terms, how we do this? Easy: directly above the previous requirements we use the Sub Source flag to check if the current candy canes value **minus** its delta is equal to 2, and, if it is, we use the Add Hits flag to add an extra hit to our 99 candy canes hit counter. Code-wise it look like this:
 
 ![](https://i.imgur.com/ufPTDF3.png)
 
