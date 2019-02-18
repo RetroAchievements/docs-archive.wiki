@@ -40,12 +40,13 @@ Here is a list of the systems supported currently:
 - Gameboy Advance
 - PC Engine (TurboGrafx-16/TurboGrafx-CD)
 - Atari Lynx
-- **Game Gear** - new
-- **Neo Geo Pocket** - new
-- **Atari 2600** - new
-- **Virtual Boy** - new
-- **Neo Geo** (Arcade) - new. **NOTE**: you need to put the `neogeo.zip` BIOS file on the same directory as the ROMs.
-- **Capcom Play System 1, 2 and 3** (Arcade) - new
+- Game Gear
+- Neo Geo Pocket
+- Atari 2600
+- Atari 7800
+- Virtual Boy
+- Neo Geo (Arcade) - new. **NOTE**: you need to put the `neogeo.zip` BIOS file on the same directory as the ROMs.
+- Capcom Play System 1, 2 and 3 (Arcade) - new
 
 **Nintendo 64 is currently unsupported.**
 
