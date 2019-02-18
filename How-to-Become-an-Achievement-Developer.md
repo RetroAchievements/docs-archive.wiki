@@ -36,13 +36,13 @@ Any aspiring dev must demonstrate understanding of the following concepts:
 
 Here is a list of some advanced concepts/techniques. **They are not required to become a Developer**, but are listed here to let the jr-dev know the possibilities of the Achievement's logic.
 
-- Hit count as timer (like in [this example](Using-Hit-Counts-and-ResetIf) and [this one](Creating-a-Timer-with-ResetIf-Hits-based-on-the-Speed-of-the-Game))
+- Hit count as timer (like in [this example](Using-Hit-Counts-as-a-Timer) and [this one](Creating-a-Timer-with-ResetIf-Hits-based-on-the-Speed-of-the-Game))
 - [ResetIf Checkpoints](Achievement-Templates#finish-level-n-without-dying-or-getting-hit-using-a-weapon-etc)
 - [ResetIf with Hitcount](ResetIf-Flag#resetif-with-hit-counts)
 - [PauseIf with Hitcount](PauseIf-Flag#pauseif-with-hit-counts)
 - [AddSource](AddSource-Flag) and [SubSource](SubSource-Flag) Flags
 - [AddHits Flag](AddHits-Flag)
-- [Mem > Del Counter](Using-Delta-Values-and-ResetIf)
+- [Increment counter (`Mem > Delta` Counter)](Using-Delta-Values-and-Hit-Counts-to-Detect-an-Increment)
 - [Delta Hit Counter, pause technique](Achievement-Templates/#check-for-a-specific-value-changing-to-another-specific-value-ten-times)
 - [Little endianness](Memory-Inspector-Overview#endianness)
 - Memory size: [Lower4, Upper4](Memory-Inspector-Overview#upper4-and-lower4), and [16-bit, 32-bit](Memory-Inspector-Overview#1632-bit-mode)
