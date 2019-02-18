@@ -4,7 +4,7 @@ The RetroAchievements project was created by **[Scott Davies](http://scottdavies
 
 By January 2014, there were 4 RA emulators, over 5000 achievements to earn (thanks to the [passionate achievement developers](http://retroachievements.org/developerstats.php)) and over 1000 players registered. After a couple of years Scott was called by the real life the website development went into a period of hiatus with just a few sporadic improvements (the achievement developers were continually working on more and more games, though).
 
-In late 2015 **[leiradel](https://github.com/leiradel)** started to work to integrate the RetroAchievements feature into [RetroArch](https://retroarch.com/). And, as RetroArch is able to run on a wide variety of platforms (such as Mac and Linux) and devices (such as Android and Raspberry pi), it helped a lot to increase the popularity of the RetroAchievements project.
+In late 2015 **[leiradel](https://github.com/leiradel)** started to work to integrate the RetroAchievements feature into [RetroArch](https://retroarch.com/). And, as RetroArch is able to run on a wide variety of platforms (such as Mac and Linux) and devices (such as Android phones and Raspberry pi), it helped a lot to increase the popularity of the RetroAchievements project.
 
 As the site slowly grew, so did the bandwidth costs, so in late 2016, Scott reached out to the community and they suggested doing a Patreon to keep the site going. After implementing it, the community response was fantastic, which allowed the site to continue **completely ad-free**.
 
