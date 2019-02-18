@@ -126,3 +126,14 @@ The entire memory space<sup>[2](http://www.cyross.com/pc8801wiki/index.php/PC-80
 | Offset   | Length   | Description |
 | -------- | -------- | ----------- |
 | 0x08000  | 0x08000  | RAM         |
+
+## Apple II
+
+The memory map consists of both main and auxiliary RAM banks<sup>[3](http://apple2.guidero.us/doku.php/mg_notes/general/mem_map)</sup>. Rather than mapping the CPU-accessible memory space, which can flicker at high frequencies, the RAM banks are mapped consecutively.
+
+Auxiliary RAM is only available on systems with 128KB of RAM (Apple IIe and up), so it will remain uninitialized on 64KB systems or when running titles that are not designed to make use of auxiliary RAM.
+
+| Bank | Offset   | Length   | Description   |
+| ---- | -------- | -------- | ------------- |
+| 0    | 0x00000  | 0x10000  | Main RAM      |
+| 1    | 0x10000  | 0x10000  | Auxiliary RAM |
