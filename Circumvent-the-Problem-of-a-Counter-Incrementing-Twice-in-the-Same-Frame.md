@@ -22,7 +22,7 @@ Let's take a look at the achievement logic and then we'll see the explanation:
 **Addresses**
 
 * `0x80dc`: Candy Canes counter.
-* `0x809c`: Stage ID (any regular or bonus stage have their own unique ID).
+* `0x809c`: Stage ID.
 
 So the structure of the achievement was simply supposed to be like this:
 
@@ -30,7 +30,7 @@ So the structure of the achievement was simply supposed to be like this:
 
 **Conditions**
 
-1. Together with condition 2, is a trick used to check if `0xCANDIES - Delta 0xCANDIES = 2`.
+1. Together with condition 2, is a trick used to check if `0xCANDIES - Delta 0xCANDIES = 2`. In other words, the candy counter was incremented by two.
 
 2. Used together with condition 1 (as explained above) and 3. As explained in [its respective page](AddHits-Flag), when the `AddHits` condition is true, the hit counter in the next condition is incremented. Therefore, in our example here, when condition 2 is true, the hitcounter in condition 3 is incremented.
 
