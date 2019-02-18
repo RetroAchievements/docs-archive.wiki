@@ -99,3 +99,9 @@ The filename string without the extension (xxx.zip) is hashed. It is case-sensit
 Load tape images and disk images loaded in drive 1 (program disk data) are fully hashed.
 
 __NOTE__: As saving and other manipulations can mutate disk data, local copies of loaded images are required to ensure that their hashes do not change across sessions.
+
+## Apple II
+
+Disk images (both floppy and hard disks) loaded in drive 1 are fully hashed.
+
+__NOTE__: As saving and other manipulations can mutate disk data, local copies of loaded images are required to ensure that their hashes do not change across sessions.
