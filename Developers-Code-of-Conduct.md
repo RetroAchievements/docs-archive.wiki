@@ -17,7 +17,7 @@ This document lays out for developers the rights, responsibilities and rules for
 - Wait 3 days after your [plans have been posted](#announcing-your-plans-to-work-on-a-game) to promote any achievements to unofficial.
 - Keep your work free from [unwelcome concepts](#unwelcome-concepts).
 - Use [protective code](#every-achievement-set-must-have) preventing potential cheating and exploits.
-- Leave accurate [code notes](#code-notes) for each achievment condition you've used.
+- Leave accurate [code notes](#code-notes) for each achievement condition you've used.
 - For [set revisions](Achievement-Set-Revisions), follow the [revision policy](Achievement-Set-Revisions).
 - [Resolve tickets](#handling-tickets), and leave notes each time you do.
 - Once you publish a set you are giving it over to the community to be [reviewed and reworked over time](#achievementset-ownership).
@@ -53,7 +53,7 @@ First, check the comments on the game. Then the game's official forum topic's re
 
 ## Announcing your plans to work on a game
 
-Announcing plans is how you officially start working on achievment development for a game. Once you've announced your plans the set is reserved for you and you'll be free to work.
+Announcing plans is how you officially start working on achievement development for a game. Once you've announced your plans the set is reserved for you and you'll be free to work.
 
 Take these steps:
 
@@ -190,4 +190,3 @@ When you publish your work you are giving it over to the community to be reviewe
 ## Feedback about the Developer's Code of Conduct
 
 Although the Developer's Code of Conduct is the result of an intense debate, it's not an immutable document. If you have suggestions for improvements, contact us on our Discord server or send a message to RAdmin.
-
