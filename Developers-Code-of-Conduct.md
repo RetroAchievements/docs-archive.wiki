@@ -102,6 +102,7 @@ These rules below exist to easily know who is working on what, define what's acc
 
 7. If someone is working on a game and you're interested in it, you are encouraged to request collaboration. You can post your desire to collaborate in the forum or send them a message to get permission from them to publish your contributions. You can also wait and go through an [Achievement Set Revision](Achievement-Set-Revisions) after the set is published.
 
+8.  Achievements should only be uploaded to unofficial after you've reserved a set and allowed for [72 hours](#announcing-your-plans-to-work-on-a-game)to pass after posting plans. There's allowed exceptions to this rule. Uploading to unofficial for sake of utility such as collaborative help, creating backups from ticket fixes, making test prototypes, etc; As long as you're not creating achievements intended for getting published.
 
 ## Basic Achievement Design Guidelines
 
