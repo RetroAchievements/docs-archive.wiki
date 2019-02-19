@@ -114,8 +114,7 @@ You can (and should) be as creative as you can, but there are some concepts that
 - Achievements that require perfection all game (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
 - Achievements for dying (simply), or playing bad without any purpose.
 - Achievements with NSFW content in text or image.
-- Achievements popping frequently with little effort from the player.
-- Multiple achievements for essentially doing the same task. Such as beating a boss and then moments later getting an item left by the boss, or finishing a stage and then watching a related cutscene, etc.
+- Achievements popping frequently with little effort from the player (including multiple achievements for doing the same task, such as one for beating a boss and another one for getting the item left by the boss, etc.)
 - Achievements obtainable with zero effort for no meaningful purpose (example: start the game as character X, collect one coin). It's acceptable if there's something fun/historical/interesting you want to address.
 - Achievements that require excessive repetitive grinding, such as reaching level 99 in an RPG, for no meaningful purpose (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
 - Achievements that rely entirely on randomness, especially when there are extremely low odds. However, for games where the randomness is a major aspect, it may be appropriate.
