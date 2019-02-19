@@ -24,6 +24,7 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
     - Revamped "Tips and Tricks" and added a trick to find address for demo mode. https://docs.retroachievements.org/Tips-and-Tricks
     - Revamped the "Reading data in the Memory Viewer" part of the "Memory Inspector Overview" doc. Trying to add clearer basic explanations about bits, hex notation, Little endianness, etc. By meleu. https://github.com/RetroAchievements/docs/wiki/Memory-Inspector-Overview#reading-data-in-the-memory-viewer
     - Added  a real example about how to "Circumvent the Problem of a Counter Incrementing Twice in the Same Frame". Thoreau and Jamiras.
+    - Created the "About Us" page. By meleu and Scott.
 
 
 ### Work in Progress
