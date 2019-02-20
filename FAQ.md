@@ -9,6 +9,7 @@
         - [Which RetroArch core should I use?](#which-retroarch-core-should-i-use)
         - [How can I see the badge when I earn an achievement on RetroArch?](#how-can-i-see-the-badge-when-i-earn-an-achievement-on-retroarch)
 - [What are the white points?](#what-are-the-white-points)
+- [Why can't I see my new profile picture?](#why-cant-i-see-my-new-profile-picture)
 - [My welcome email has gone missing!](#my-welcome-email-has-gone-missing)
 - [Where can I find ROMs?](#where-can-i-find-roms)
 - [Why is my game not loading up achievements?](#why-is-my-game-not-loading-up-achievements)
@@ -115,6 +116,10 @@ White points, known as Retro Ratio points, are secondary points based on how har
 
 Unfortunately sometimes the welcome email has been known to go missing. If this happens, please log in with your username/password you registered with, then visit your settings page. At the top you'll find the option to resend your registration email.
 
+
+## Why can't I see my new profile picture?
+
+Press ``ctrl + f5`` (on Windows browsers). Sometimes after you've changed your profile picture (also known as avatar or user pic) you need to refresh your cache; ``ctrl + f5`` is the quickest way to do it.
 
 
 ## Where can I find ROMs?
