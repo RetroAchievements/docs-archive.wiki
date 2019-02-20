@@ -1,6 +1,6 @@
 ### This page is very much WIP ###
 
-[//]: # (Hey televandalist, please do not add a page to the _Sidebar if it's yet a work-in-progress. Thanks! )
+[//]: # (Hey televandalist, please do not add a page to the `_Sidebar` if it's still a work-in-progress. Thanks! )
 
 
 
