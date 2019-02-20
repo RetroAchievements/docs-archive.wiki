@@ -6,18 +6,19 @@
 
 # What is ROM Linking?
 
-When attempting to load a ROM that contains an md5 not present in RA's database, users will be presented with the following prompt:
+ROM linking is the process of attaching a specific ROM's md5 hash to a game entry in the database. When loading a ROM that is currently in the database, the game will start up and the achievements will load. When attempting to load a ROM that contains an md5 not present in the database, users will be presented with the following prompt:
 
 ![](https://i.lensdump.com/i/AGKFx2.png)
 
-It is important to remember that even though the md5 is not recognized by the emulator's RA Toolkit, it does not necessarily mean that the associated game is absent from RA's database. This guide will show you how to thoroughly check to see if a game is in the database, how to deal with various issues that may occur, and most of all: help keep the database clean and organized for _everyone_.
+It is important to remember that even though the md5 is not recognized by the emulator's RA Toolkit, it does not necessarily mean that the associated game is absent from the database. This guide will show you how to thoroughly check to see if a game is in the database, how to deal with various issues that may occur, and most of all: help keep the database clean and organized for _everyone_.
 
 # Adding a Game to the Database
 
 1. When you want to add a game to the database, it is important to remember that just because you have not seen a game on the site, it does not mean that it is not there. There are multiple ways to check for a game's presence on the site:
 
    - **Use the Site Search Function**
-      - `(todo: add info)`
+      - ![](https://i.lensdump.com/i/W8GLJH.png)
+      - The search function is located in the upper-right section of any given page on the retroachievement website, just below your login status. 
 
    - **Try to Load the Rom** 
       - If the prompt shown above pops up, then go through the drop-down list. 
@@ -39,6 +40,8 @@ It is important to remember that even though the md5 is not recognized by the em
 
    * If there is NOT a `~Z~` tag available:
    - `(todo:add info)`
+
+   * [Example video for seeing if a game is in the database and linking the ROM to a `~Z~` entry](https://youtu.be/Pvvmieg3X2w)
 
 # Explanation of `~Z~`Entries
 The `~Z~` tag started as an effort to push all of the database's improper game entries to the bottom of the drop-down lists so they would be 'out-of-sight-out-of-mind' for when developers wanted to link a game. However, after discovering just how many of these entries there were, it was decided that it would be much healthier for the site if those entries were reassigned to become legitimate entries.
@@ -78,3 +81,5 @@ _Notes: These letter codes only apply to `~Z~` entries. Also, higher tiers may i
 - When linking or unlinking a hash from the database, it is very helpful to make note of it in the `#hash-link-log` channel on the Discord server. 
 - How to format a hash addition or removal to the database:
    - ![](https://i.lensdump.com/i/AGOdzo.png)
+- [Example Video](https://youtu.be/qcPLRZLznE8)
+   
