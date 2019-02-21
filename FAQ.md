@@ -35,7 +35,7 @@
 
 **RetroAchievements.org** is a [zero profit](#is-retroachievements-profiting-off-of-emulation) community who collaborate and compete to earn custom-made achievements in classic games through emulation. Achievements are made by and for the community. We provide various custom-built emulators for you to use which will detect when you have completed various challenges. Once logged in, the emulators will post the achievements you've completed back to the site, so you can check and compare your progress to your friends.
 
-Here's an example of RAGens, playing Streets of Rage 2. You will see two leaderboard attempt counters (bottom-right), one achievement popping and finally the [Achievement Overlay](#what-is-the-achievement-overlay-and-how-do-i-access-it) (press ``ESC``):
+Here's an example of RAGens, playing Streets of Rage 2. You will see two leaderboard attempt counters (bottom-right), one achievement popping and finally the [Achievement Overlay](#what-is-the-achievement-overlay-and-how-do-i-access-it) (press `ESC`):
 
 ![sor2-achievements](https://user-images.githubusercontent.com/8508804/32685494-854ad72a-c679-11e7-9bef-6717a5bad046.gif)
 
@@ -64,7 +64,7 @@ The Achievement Overlay is a built-in RetroAchievements screen that shows the ac
 
 Normally, to access it, this will be set up on ``ESC`` keyboard key, or the pause function in the game. In most emulators, a game must be active for it to be functional.
 
-Some of the emulators should already be setup assigning a controller button to view the achievement overlay. Generally ``ESC`` on the keyboard should activate it, but if you want to assign it to a controller, here are some tricks for some of the official emulators:
+Some of the emulators should already be setup assigning a controller button to view the achievement overlay. Generally `ESC` on the keyboard should activate it, but if you want to assign it to a controller, here are some tricks for some of the official emulators:
 
 - For RAVBA, go to Tools ⇒ Customize and set FilePause to a button.
 
@@ -119,7 +119,7 @@ Unfortunately sometimes the welcome email has been known to go missing. If this 
 
 ## Why can't I see my new profile picture?
 
-Press ``ctrl + f5`` (on Windows browsers). Sometimes after you've changed your profile picture (also known as avatar or user pic) you need to refresh your cache; ``ctrl + f5`` is the quickest way to do it.
+Press `Ctrl + F5` (on most browsers). Sometimes after you've changed your profile picture (also known as avatar or user pic) and you need to refresh your browser cache; in most browsers `Ctrl + F5` is the quickest way to do it.
 
 
 ## Where can I find ROMs?
