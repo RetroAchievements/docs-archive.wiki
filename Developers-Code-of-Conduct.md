@@ -114,17 +114,17 @@ These rules below exist to easily know who is working on what, define what's acc
 
 ### Unwelcome Concepts
 
-You can (and should) be as creative as you can, but there are some concepts that are **NOT** welcome, such as:
+You can (and should) be as creative as you can, but there are some concepts that are **NOT** welcome for achievements, such as:
 
-- Achievements that require glitches (acceptable in [Bonus sets](Bonus-Sets)).
-- Achievements that require two players.
-- Achievements that require perfection all game (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
-- Achievements for dying (simply), or playing bad without any purpose.
-- Achievements with NSFW content in text or image.
+- Require glitches (acceptable in [Bonus sets](Bonus-Sets)).
+- Require two players.
+- Require perfection all game (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
+- Dying (simply), or playing bad without any purpose.
+- NSFW content in text or image.
 - Achievements popping frequently with little effort from the player (including multiple achievements for doing the same task, such as one for beating a boss and another one for getting the item left by the boss, etc.)
 - Achievements obtainable with zero effort for no meaningful purpose (example: start the game as character X, collect one coin). It's acceptable if there's something fun/historical/interesting you want to address.
-- Achievements that require excessive repetitive grinding, such as reaching level 99 in an RPG, for no meaningful purpose (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
-- Achievements that rely entirely on randomness, especially when there are extremely low odds. However, for games where the randomness is a major aspect, it may be appropriate.
+- Require excessive repetitive grinding, such as reaching level 99 in an RPG, for no meaningful purpose (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
+- Rely entirely on randomness, especially when there are extremely low odds. However, for games where the randomness is a major aspect, it may be appropriate.
 - "Secret Achievements", where the players have no indication of what they're going after. If you want to prevent spoilers give at least a clue on the Achievement Title/Description. Otherwise the players will start to search on web or mess with Achievement Editor/Memory Inspector, and in the process they can stumble across even worse spoilers.
 
 With every rule, there's an exception. This is especially true with unwelcome concepts. All unwelcome concepts have some wiggle room. when in doubt consult with the admin team.
