@@ -189,7 +189,11 @@ While resolving tickets, leave a brief summary of what you did. If you have an i
 
 Do not declare your plans to work on a game if you have open tickets.
 
-You can freely resolve tickets or bugs on achievements made by developers who have have **10 or more open tickets that are older than two months** (you can see their open tickets from the Ticket Manager). This developer is considered **inactive** in their tickets. In these cases you're only allowed to fix the achievement to match the description; do not change the intention of the achievement without going through the revision process. If you find a problem with an achievment that has an **active developer** either create a ticket or contact them to assist in resolution.
+If you want to resolve tickets or fix bugs on achievements made by another developer, it's always a good practice to try to contact them before changing their work. If the developer is active, you can assist them in the resolution.
+
+If the developer is inactive you can freely resolve their tickets. **An inactive developers is someone who have have 10 or more open tickets that are older than two months** (you can see their open tickets from the Ticket Manager).
+
+**Note**: When working on achievements created by another dev to fix bugs, you're only allowed to fix the achievement to match the description; **do not change the intention of the achievement without going through the revision process**.
 
 
 ## Achievement Ownership
