@@ -43,7 +43,7 @@ If producing the revision is taking a longer time, every two months (+/- 2 weeks
 
 - Making changes to an achievement where you are the original author and no other developer has revised it.
 
-- You can freely resolve tickets or bugs on achievements made by developers for who have have 10 or more open tickets that are older than two months. This developer is considered **inactive**. In these cases you're only allowed to fix the achievement to match the description; do not change the intention of the achievement without going through the revision process above. If you find a problem with an achievment that has an **active developer** either create a ticket or contact them to assist in resolution.
+- You can freely resolve tickets or bugs on achievements made by developers who have have **10 or more open tickets that are older than two months** (you can see their open tickets from the Ticket Manager). This developer is considered **inactive** in their tickets. In these cases you're only allowed to fix the achievement to match the description; do not change the intention of the achievement without going through the revision process above. If you find a problem with an achievment that has an **active developer** either create a ticket or contact them to assist in resolution.
 
 - Adding battery save, cheat code, or password protections to achievements where the developer is **inactive**. (be sure to properly test your changes). If they are **active**, either create a ticket or contact them to assist applying the improvements.
 
