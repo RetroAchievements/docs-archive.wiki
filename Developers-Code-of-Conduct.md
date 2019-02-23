@@ -39,10 +39,10 @@ Then ask for it to be added on Discord **#help-me** or on our forums and some de
 
 #### Yes
 
-Good! Now check if it already has existing achievements. 
+Good! Go ahead.
 
 
-### Does the game already have an achievements?  
+### Does the game already have an achievement set?  
 
 #### Yes
 
