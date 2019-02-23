@@ -189,7 +189,7 @@ While resolving tickets, leave a brief summary of what you did. If you have an i
 
 Do not declare your plans to work on a game if you have open tickets.
 
-If you want to resolve tickets or fix bugs on achievements made by another developer, it's always a good practice to try to contact them and checking if they are still active before changing their work. **An inactive developers is someone who have have 10 or more open tickets that are older than two months** (you can see their open tickets from the Ticket Manager).
+If you want to resolve tickets or fix bugs on achievements made by another developer, it's always a good practice to try to contact them and check if they are still active before changing their work. **An inactive developers is someone who have have 10 or more open tickets that are older than two months** (you can see their open tickets from the Ticket Manager).
 
 If the developer is active, you can assist them in the resolution.
 
