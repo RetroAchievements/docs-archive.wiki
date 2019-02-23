@@ -41,13 +41,11 @@ If producing the revision is taking a longer time, every two months (+/- 2 weeks
 
 ### No need for approval
 
-> Although the items below are listed as "No need for approval", it's always a good practice to attempt contacting the original dev, especially if they are still active in the community (feel free to contact a @mod on our Discord server).
-
 - Making changes to an achievement where you are the original author and no other developer has revised it.
 
-- Adding battery save, cheat code, or password protections to other's work (be sure to properly test your changes)
+- You can freely resolve tickets or bugs on achievements made by developers for who have have 10 or more open tickets that are older than two months. This developer is considered **inactive**. In these cases you're only allowed to fix the achievement to match the description; do not change the intention of the achievement without going through the revision process above. If you find a problem with an achievment that has an **active developer** either create a ticket or contact them to assist in resolution.
 
-- Fixing bugs (be sure to properly test your fixes)
+- Adding battery save, cheat code, or password protections to achievements where the developer is **inactive**. (be sure to properly test your changes). If they are **active**, either create a ticket or contact them to assist applying the improvements.
 
 - Making changes to game page information and screenshots (but make backup of previous images in forum. Regarding the game icon, check the [Game Icon Gauntlet process](Badge-and-Icon-Creation#game-icon-gauntlet))
 
