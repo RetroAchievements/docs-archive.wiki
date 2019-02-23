@@ -76,7 +76,7 @@ Posting your plans is is how to officially reserve a game for you to work on, ho
 
 ### Important Notes
 
-- **There's no need to leave a complete and detailed plan!**. Only a simple outline of what your intentions are (your plans will most likely evolve after researching the game's memory). Do this so the community can leave suggestions and provide feedback.
+- **There's no need to leave a complete and detailed plan!** Only a simple outline of what your intentions are (your plans will most likely evolve after researching the game's memory). Do this so the community can leave suggestions and provide feedback.
 
 - Try to be open to suggestions. If you don't agree with the feedback received, you can go ahead with your concept. But keep the following in mind:
     - You must adhere to the [Basic Achievement Design Guidelines](#basic-achievement-design-guidelines), otherwise your set won't be approved.
