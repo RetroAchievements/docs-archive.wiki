@@ -181,7 +181,7 @@ You're free to add any code notes you discover to any set without declaring inte
 
 ## Handling Tickets
 
-**After you've published a set or achievements be prepared for bug reports.**
+**After you've published achievements be prepared for bug reports.**
 
 You're expected to keep your work bug free by appropriately resolving tickets. Respond to all tickets as soon as possible. The sooner you respond the better, cause the problem is fresh in the player's mind and you can use them to help you to resolve the problem.
 
