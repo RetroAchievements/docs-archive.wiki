@@ -11,7 +11,9 @@ This document lays out for developers the rights, responsibilities and rules for
 3. Anyone can become a developer if they put in the effort.
 4. All achievement sets are open for improvement.
 
+
 ## tl;dr - Developers must do the following to keep in good standing
+
 - When planning to work on a new game reserve it by [announcing your basic plan in the forum](#announcing-your-plans-to-work-on-a-game).
 - Only announce new plans when you are [free of tickets](#handling-tickets). Follow other set [reservations rules](#rules-on-reserving-games-for-development) too.
 - Wait 3 days after your [plans have been posted](#announcing-your-plans-to-work-on-a-game) to promote any achievements to unofficial.
@@ -20,7 +22,7 @@ This document lays out for developers the rights, responsibilities and rules for
 - Leave accurate [code notes](#code-notes) for each achievement condition you've used.
 - For set revisions, follow the [revision policy](Achievement-Set-Revisions).
 - [Resolve tickets](#handling-tickets), and leave notes each time you do.
-- **Once you publish a set you are giving it over to the community to be [reviewed and reworked over time](#achievementset-ownership).**
+- **Once you publish your work, you are giving it over to the community to be [reviewed and reworked over time](#achievementset-ownership).**
 
 
 ## Before you Begin
@@ -172,7 +174,7 @@ Revisions, as in working on a set that has existing achievements typically requi
 
 ## Code Notes
 
-When developing leave accurate code notes for each address you use for achievement conditions. This helps you and others maintain the set, keeping it free of bugs.
+Leave accurate code notes for each address you use for achievement conditions. This helps you and others maintain the set, keeping it free of bugs.
 
 You're free to add any code notes you discover to any set without declaring intentions to work on the game. Just be careful to not delete previous notes added by someone else.
 
@@ -181,18 +183,20 @@ You're free to add any code notes you discover to any set without declaring inte
 
 **After you've published a set or achievements be prepared for bug reports.**
 
-You're expected to keep your work bug free by appropriately resolving tickets. Respond to all tickets as soon as possible, ideally within a week. This is important as the problem is fresh in the player's mind and you can use them to help discover and resolve the problem.
+You're expected to keep your work bug free by appropriately resolving tickets. Respond to all tickets as soon as possible. The sooner you respond the better, cause the problem is fresh in the player's mind and you can use them to help you to resolve the problem.
 
-While resolving tickets, leave a brief summary of how you resolved the player's report. If you have an indication of false report leave a message showing what conclusions you've made, and then close the ticket. **Closing/Resolving a ticket without leaving any comments is an unwelcome attitude.**
+While resolving tickets, leave a brief summary of what you did. If you have an indication of false report leave a message showing what conclusions you've made, and then close the ticket. **Closing/Resolving a ticket without leaving any comments is an unwelcome attitude.**
 
 Do not declare your plans to work on a game if you have open tickets.
 
 
-## Achievement/Set Ownership
+## Achievement Ownership
 
-When you publish your work you are giving it over to the community to be reviewed and reworked over time - see [Achievement Set Revisions](Achievement-Set-Revisions). While the original developer does not own published achievements they are still the caretaker in terms of bug fixing and maintenance. If another developer revises the achievement they are the new caretaker of that achievement.
+**When you publish your work you are giving it over to the community** to be reviewed and reworked over time - see [Achievement Set Revisions](Achievement-Set-Revisions). 
+
+While the original developer does not own published achievements they are still the caretaker in terms of bug fixing and maintenance. If another developer revises the achievement they are the new caretaker of that achievement.
 
 
 ## Feedback about the Developer's Code of Conduct
 
-Although the Developer's Code of Conduct is the result of an intense debate, it's not an immutable document. If you have suggestions for improvements, contact us on our Discord server or send a message to RAdmin.
+Although the Developer's Code of Conduct is the result of an intense debate, it's not an immutable document. If you have suggestions for improvements, contact us on our Discord server or send a message to [RAdmin](https://retroachievements.org/user/RAdmin).
