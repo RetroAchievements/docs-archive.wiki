@@ -291,4 +291,4 @@ Thanks to the [Patreon contributions](https://www.patreon.com/bePatron?u=5403777
 
 ## Is RetroAchievements profiting off of emulation?
 
-No. RetroAchievements is a community of devoted fans who want to pay tribute to their favorite games by creating and playing achievements! While we do accept donations through [Patreon](https://www.patreon.com/bePatron?u=5403777) all of the money donated is given to fund server expenses. All programmers and developers give their time the betterment of the community at their own expense.
+No. RetroAchievements is a community of devoted fans who want to pay tribute to their favorite games by creating and playing achievements! While we do accept donations through [Patreon](https://www.patreon.com/bePatron?u=5403777) all of the money donated is given to fund server expenses and keeping the website completely ad-free. All programmers and developers give their time the betterment of the community at their own expense.
