@@ -2,7 +2,7 @@ In this example you'll see how to circumvent the problem of a counter incrementi
 
 In the Game Boy Advance library there's a Christmas platformer game called [Santa Claus Jr. Advance](http://retroachievements.org/Game/7152). There are some achievements for collecting all candy canes in each one of the bonus stages.
 
-These achievements were supposed to be quite simple, like this:
+Such achievements were supposed to be quite simple, like this:
 
 ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
 ---|----------|----------|-----|-------|---------|-----
