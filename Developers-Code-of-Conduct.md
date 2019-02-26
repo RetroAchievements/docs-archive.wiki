@@ -108,7 +108,8 @@ These rules below exist to easily know who is working on what, define what's acc
 
 5. Do not ask, pressure or discourage anyone from working on any game, in public or in private (of course, assuming the person is already following all other standards on this Code of Conduct).
 
-7.  Once you posted your plan, **wait at least *72 hours* before uploading any achievement to core**. This gives time for community review and feedback.
+6.  Once you posted your plan, **wait at least *72 hours* before uploading any achievement to core**. This gives time for community review your plan and give feedback.
+    - There are allowed exceptions, like uploading to unofficial for the sake of utility such as collaborative help.
 
 
 ## Basic Achievement Design Guidelines
