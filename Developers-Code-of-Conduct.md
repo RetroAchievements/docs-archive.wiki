@@ -108,7 +108,7 @@ These rules below exist to easily know who is working on what, define what's acc
 
 5. Do not ask, pressure or discourage anyone from working on any game, in public or in private (of course, assuming the person is already following all other standards on this Code of Conduct).
 
-6.  Once you posted your plan, **wait at least *72 hours* before promoting any achievement to Core**. This gives time for community review your plan and give feedback.
+6.  Once you posted your plan, **wait at least *72 hours* before promoting any achievement to Core**. This gives time for community review your plan and give feedback. This waiting period starts after your plan has been presented in their complete (or mostly complete) form.
 
 
 ## Basic Achievement Design Guidelines
