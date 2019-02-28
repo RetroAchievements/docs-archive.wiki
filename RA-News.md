@@ -29,7 +29,12 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
 - RA Game Database:
    - Created a standardized method to account for missables, especially in RPGs. The top post of all RPGs will record whether there are missables, and in some cases missable achievements will be flagged by [m]. See: https://goo.gl/mDLXq9 for the forum topic and: https://goo.gl/CrTMYx for the collaborative spreadsheet. While this is "finished" it is an ongoing project dependent on ongoing contributions from the community. By kdecks, after much feedback from the community and staff.
 
+- Scott reassured that there will be no adverts, no paywall, no monetisation, no profiting, no buying or selling of anything of any kind. RetroAchievements.org will never be monetised. Ever. https://retroachievements.org/viewtopic.php?t=8459
+
+
 ### Work in Progress
+
+- A "VGM Contest" is about to start, it'll be hosted by Rimsala. See: http://retroachievements.org/viewtopic.php?t=8464
 
 - RAppleWin (not sure if the name will remain be RAppleWin), an Apple II emulator with RetroAchievements support. By Euclide.
 
