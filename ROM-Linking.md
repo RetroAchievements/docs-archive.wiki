@@ -83,3 +83,32 @@ _Notes: These letter codes only apply to `~Z~` entries. Also, higher tiers may i
    - ![](https://i.lensdump.com/i/AGOdzo.png)
 - [Example Video](https://youtu.be/qcPLRZLznE8)
    
+
+=== Tables with complex headers ===
+
+Tables with more complex headers than before now sort correctly. For example:
+
+{| class="wikitable sortable"
+|-
+! rowspan=2 | name
+! colspan=2 | data columns
+! rowspan=2 | another column
+|-
+! data
+! more data
+|-
+| cats
+| 273
+| 53
+| 1
+|-
+| dogs
+| 65
+| 8,492
+| 2
+|-
+| mice
+| 1,649
+| 548
+| 3
+|}
