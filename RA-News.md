@@ -39,6 +39,8 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
     - fixed Master System and Game Gear games being incorrectly linked as Mega Drive games. By meleu and leiradel.
     - support for zipped ROMs (for some cores). By Jamiras.
 
+- RAIntegration, several improvements being worked for the next release (0.76). By Jamiras, Euclide and SyrianBallaS.
+
 
 ## January / 2019
 
