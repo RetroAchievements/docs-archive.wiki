@@ -14,7 +14,7 @@ This document lays out for developers the rights, responsibilities and rules for
 
 ## tl;dr - Developers must do the following to keep in good standing
 
-- When planning to work on a new game reserve it by [announcing your basic plan in the forum](#announcing-your-plans-to-work-on-a-game).
+- When planning to work on a new game reserve it by [announcing your basic plan in the forum](#announcing-your-plans-to-work-on-a-game) on a new post.
 - Only announce new plans when you are [free of tickets](#handling-tickets). Follow other set [reservations rules](#rules-on-reserving-games-for-development) too.
 - Wait 3 days after your [plans have been posted](#announcing-your-plans-to-work-on-a-game) to promote any achievements to core.
 - Keep your work free from [unwelcome concepts](#unwelcome-concepts).
@@ -89,7 +89,7 @@ Posting your plans is is how to officially reserve a game for you to work on, ho
 
 These rules below exist to easily know who is working on what, define what's acceptable, prevent games from getting stuck in development, protect Developers from undue social pressure.
 
-1. **The only way to reserve a game is by posting your plan in the official forum topic of the game**.
+1. **The only way to reserve a game is by posting your plan in the official forum topic of the game on a new post**.
     - No other plans or lists posted anywhere else are to be considered in this.
     - Code notes do not reserve a game (if you have added notes but not reserved the game in the forum, any other developer is free to work on it).
 
