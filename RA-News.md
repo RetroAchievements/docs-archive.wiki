@@ -19,13 +19,12 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
     - Leaderboards cancelled on game reset. By meleu and Jamiras.
 
 - RADocs:
-    - Developer's Code of Conduct: added more clear rules about game claiming. By RA staff. http://docs.retroachievements.org/Developers-Code-of-Conduct/
     - Revamped "Badge and Icon Creation". By kdecks. https://docs.retroachievements.org/Badge-and-Icon-Creation
     - Revamped "Tips and Tricks" and added a trick to find address for demo mode. https://docs.retroachievements.org/Tips-and-Tricks
     - Revamped the "Reading data in the Memory Viewer" part of the "Memory Inspector Overview" doc. Trying to add clearer basic explanations about bits, hex notation, Little endianness, etc. By meleu. https://github.com/RetroAchievements/docs/wiki/Memory-Inspector-Overview#reading-data-in-the-memory-viewer
     - Added  a real example about how to "Circumvent the Problem of a Counter Incrementing Twice in the Same Frame". Thoreau and Jamiras.
     - Created the "About Us" page. By meleu and Scott.
-    - Updated the "Developer's Code of Conduct", putting clear rules about reserving a game, reinforcing the need to post the plans before uploading any work, defining what is an "inactive developer", and stating that you're free to fix tickets assigned to other developers only if they are inactive. By kdecks and meleu with contributions from the discussion with the staff members.
+    - Updated the "Developer's Code of Conduct", putting clear rules about reserving a game, reinforcing the need to post the plans before uploading any work, defining what is an "inactive developer", and stating that you're free to fix tickets assigned to other developers only if they are inactive. By kdecks and meleu with contributions from the discussion with the staff members. http://docs.retroachievements.org/Developers-Code-of-Conduct/
 
 
 ### Work in Progress
