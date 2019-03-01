@@ -9,11 +9,11 @@ ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
  1 |          | 0xCANDIES| !=  | Delta |0xCANDIES| (N)
  2 | ResetIf  | 0xSTAGE  | !=  | Value | 0xBONUS |
 
-Which translates into "check if the candy canes counter changed `N` times in the bonus stage".
+This translates into "check if the candy canes counter changed `N` times in the bonus stage".
 
 **Note**: we're using `0xCANDIES != Delta 0xCANDIES` (using `!=`, and not `>`) cause when the player has 99 candies and collect one more, the counter goes to zero.
 
-However, there is an aspect in this game (and many others) where the if the player collect 2 candy canes simultaneously the counter is increased by 2 in the same frame. Unfortunately it happens more frequently than expected. When it happens the hit counter is increased by one while the candy counter is increased by two. Which, obviously, ruins the logic used above.
+However, there is an aspect in this game (and many others) where if the player collect 2 candy canes simultaneously the counter is increased by 2 in the same frame. Unfortunately it happens more frequently than expected. When it happens the hit counter is increased by one while the candy counter is increased by two. This, obviously, ruins the logic used above.
 
 In order to circumvent this issue we have to use that technique of [using `SubSource` to count specific increments](SubSource-Flag#using-subsource-to-count-specific-increments) combined with the [`AddHits` flag](AddHits-Flag).
 
@@ -24,7 +24,7 @@ Let's take a look at the achievement logic and then we'll see the explanation:
 * `0x80dc`: Candy Canes counter.
 * `0x809c`: Stage ID.
 
-So the structure of the achievement was simply supposed to be like this:
+So now the structure of the achievement is going to be like this:
 
 ![](https://i.imgur.com/ufPTDF3.png)
 
