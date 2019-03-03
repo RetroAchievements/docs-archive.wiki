@@ -96,7 +96,7 @@ Las siguientes reglas existen para saber facilmente quien esta trabajando en que
 2. Numero maximo de juegos reservados a la vez:
     - **Desarrollador Junior**: 1.
     - **Desarrollador**: 4.
-    - **Desarrollador Veterano**: 8 (un Desarrollador Veterano es alguien que a sido un desarrollador por minimo 18 meces *y* a publicado un minimo de 20 sets de logros).
+    - **Desarrollador Veterano**: 8 (un Desarrollador Veterano es alguien que a sido un desarrollador por minimo 18 meses *y* a publicado un minimo de 20 sets de logros).
     - *Nota:* Trabajar en una revision aprovada o unirte con otro desarrollador en un esfuerzo cooperativo no cuenta para este total.
 
 3. Solo reserva un juego para desarrollo cuando realmente ya vaz a empezar a trabajar en el. En otras palabras, no reserves juegos simplemenete para blockear otros usuarios en trabajar en ellos.
