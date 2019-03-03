@@ -8,7 +8,7 @@ Este documento expone los derechos, responsabilidades y reglas para desarrollado
 
 1. Respeta a tu compañero desarrollador y comunica cualquier problema que tengas civilmente.
 2. Haz espacio para otros desarrolladores puedan trabajar en juegos que ellos tambien quieren, en su propia manera.
-3. Cualquiera puede convertirse en desarrolador si hace el suficiente esfuerzo.
+3. Cualquiera puede convertirse en desarrollador si hace el suficiente esfuerzo.
 4. Todos los sets de logros estan abiertos para mejoras.
 
 
