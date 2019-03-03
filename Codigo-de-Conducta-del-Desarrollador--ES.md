@@ -12,7 +12,7 @@ Este documento expone los derechos, responsabilidades y reglas para desarrollado
 4. Todos los sets de logros estan abiertos para mejoras.
 
 
-## Resumen - Desarrolladores tienen que seguir lo siguiente para estar en buenos terminos
+## Resumen - Los Desarrolladores tienen que seguir lo siguientes puntos para estar en buenos terminos
 
 - Cuando planees trabajar en un nuevo juego reservalo [anunciando el plan basico en el foro del juego](#announcing-your-plans-to-work-on-a-game) en un nuevo post.
 - Solo anuncia nuevos planes cuando tu estes [libre de tickets](#handling-tickets). Sigue las [reglas de reservacion](#rules-on-reserving-games-for-development) tambien.
