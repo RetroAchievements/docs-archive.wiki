@@ -2,7 +2,7 @@ Este documento expone los derechos, responsabilidades y reglas para desarrollado
 
 **Si tu no eres un desarrollador deberias checar [aqui, como me convierto en un desarrollador](How-to-Become-an-Achievement-Developer).**
   
-**Checa tambien**: [Codigo de conducta del usuario](Users-Code-of-Conduct).
+**Checa tambien**: [Codigo de conducta del usuario](Users-Code-of-Conduct-es).
 
 ## Reglas de Oro
 
