@@ -1,6 +1,6 @@
 Este documento expone los derechos, responsabilidades y reglas para desarrolladores.
 
-**Si tu no eres un desarrollador deberias checar [aqui como me convierto en un desarrollador](How-to-Become-an-Achievement-Developer).**
+**Si tu no eres un desarrollador deberias checar [aqui, como me convierto en un desarrollador](How-to-Become-an-Achievement-Developer).**
   
 **Checa tambien**: [Codigo de conducta del usuario](Users-Code-of-Conduct).
 
@@ -94,7 +94,7 @@ Las siguientes reglas existen para saber facilmente quien esta trabajando en que
     - Notas de codigo no reservan un juego (si agregaste notas pero no reservaste el juego en el foro, cualquier desarrollador es libre de trabajar en el).
 
 2. Numero maximo de juegos reservados a la vez:
-    - **Desarrollador Junior*: 1.
+    - **Desarrollador Junior**: 1.
     - **Desarrollador**: 4.
     - **Desarrollador Veterano**: 8 (un Desarrollador Veterano es alguien que a sido un desarrollador por minimo 18 meces *y* a publicado un minimo de 20 sets de logros).
     - *Nota:* Trabajar en una revision aprovada o unirte con otro desarrollador en un esfuerzo cooperativo no cuenta para este total.
