@@ -18,7 +18,7 @@ This applies to RPS and leaderboards as well.
 
 Certain ranges of values mean different things in the context of the Game Boy hardware, so having a map of what's where can help you with eliminating useless addresses. Here's the lowdown:
 
-* ❌ **0x0000 - 0x7FFF: ROM Data** (Typically no reason to use. If you're a super-dedicated developer you could use the 16-bit value at 0x14E along with alt groups to support multiple ROM versions/regions)
+* ❌ **0x0000 - 0x7FFF: ROM Data** (No reason to use. This area contains header information that's only read on certain emulators.)
 * ❌ **0x8000 - 0x9FFF: Graphics Data** (Some things here might correlate with what you're looking for if you're trying to find a map ID or animation, but there will always be a better way of going about what you're doing than using any of these)
 * ✔️ **0xA000 - 0xBFFF: Cartridge RAM** (IE. save data. Sometimes using these addresses will be unavoidable but then your set could be prone to cheating by loading 100% save files. More info on protecting against save files to come)
 * ✔️ **0xC000 - 0xDFFF: Work RAM** (The good stuff; almost everything you should use will fall inside this range)
