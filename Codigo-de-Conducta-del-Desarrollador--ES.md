@@ -203,4 +203,4 @@ Aunque los logros publicados por un desarrollador no son propiedad de el, el aun
 
 ## Retroalimentacion sobre el Codigo de Conducta del Desarrollador
 
-A pesar de que el Codigo de Conducta del Desarrollador es el resultado de un intenso debate, no es un documento absoluto. Si tiene sugerencias para nuevas mejoras, contactanos en nuestro servidor de Discor o manda un mensaje a [RAdmin](https://retroachievements.org/user/RAdmin).
+A pesar de que el Codigo de Conducta del Desarrollador es el resultado de un intenso debate, no es un documento absoluto. Si tiene sugerencias para nuevas mejoras, contactanos en nuestro servidor de Discord o manda un mensaje a [RAdmin](https://retroachievements.org/user/RAdmin).
