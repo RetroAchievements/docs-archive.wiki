@@ -196,7 +196,7 @@ Si el desarrollador esta inactivo puedes libremente resolverle sus tickets. Sin 
 
 ## Propiedad de los logros
 
-**Cuando tu publicas tu trabajo tu estas se lo estas dando a la comunidad** para que sea reseñado y re-trabajado con el paso del tiempo - mira [Revisiones en un Set](Achievement-Set-Revisions). 
+**Cuando tu publicas tu trabajo tu se lo estas dando a la comunidad** para que sea reseñado y re-trabajado con el paso del tiempo - mira [Revisiones en un Set](Achievement-Set-Revisions). 
 
 Aunque los logros publicados por un desarrollador no son propiedad de el, el aun es el encargado en terminos de arreglar y dar mantenimiento. Si otro jugador corrige el logro el es el nuevo encargado de ese logro.
 
