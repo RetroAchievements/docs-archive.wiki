@@ -34,6 +34,7 @@
 - [Intro](Developer-docs)
   - [Spanish version](Documentos-para-Desarrolladores-pt_ES)
 - [Developer's Code of Conduct](Developers-Code-of-Conduct)
+  - [Spanish version](Codigo-de-Conducta-del-Desarrollador--ES)
 - [How to Become an Achievement Developer](How-to-Become-an-Achievement-Developer)
 - [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
 - [Memory Inspector Overview](Memory-Inspector-Overview)
