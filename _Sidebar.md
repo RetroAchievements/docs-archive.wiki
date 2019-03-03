@@ -36,6 +36,7 @@
 - [Developer's Code of Conduct](Developers-Code-of-Conduct)
   - [Spanish version](Codigo-de-Conducta-del-Desarrollador--ES)
 - [How to Become an Achievement Developer](How-to-Become-an-Achievement-Developer)
+  - [Spanish version](How-to-Become-an-Achievement-Developer-ES)
 - [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
 - [Memory Inspector Overview](Memory-Inspector-Overview)
 - Achievement Logic Features
