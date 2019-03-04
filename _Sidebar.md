@@ -38,6 +38,7 @@
 - [How to Become an Achievement Developer](How-to-Become-an-Achievement-Developer)
   - [Spanish version](How-to-Become-an-Achievement-Developer-ES)
 - [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
+  - [Spanish version](Getting-Started-as-an-Achievement-Developer-ES)
 - [Memory Inspector Overview](Memory-Inspector-Overview)
 - Achievement Logic Features
   - [Intro](Achievement-Logic-Features)
