@@ -32,9 +32,9 @@
 ## Developers
 
 - [Intro](Developer-docs)
-  - [Spanish version](Documentos-para-Desarrolladores-pt_ES)
+  - [Spanish version](Developer-docs-pt_ES)
 - [Developer's Code of Conduct](Developers-Code-of-Conduct)
-  - [Spanish version](Codigo-de-Conducta-del-Desarrollador--ES)
+  - [Spanish version](Developers-Code-of-Conduct-ES)
 - [How to Become an Achievement Developer](How-to-Become-an-Achievement-Developer)
   - [Spanish version](How-to-Become-an-Achievement-Developer-ES)
 - [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
