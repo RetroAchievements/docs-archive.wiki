@@ -40,6 +40,7 @@
 - [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
   - [Spanish version](Getting-Started-as-an-Achievement-Developer-ES)
 - [Memory Inspector Overview](Memory-Inspector-Overview)
+  - [Spanish version](Memory-Inspector-Overview-ES)
 - Achievement Logic Features
   - [Intro](Achievement-Logic-Features)
   - [Hit Counts](Hit-Counts)
