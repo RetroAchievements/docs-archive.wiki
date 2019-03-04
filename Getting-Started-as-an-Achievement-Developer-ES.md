@@ -7,9 +7,9 @@ Tecnicamente **un logro es un grupo de condiciones que tienen que ser cumplidas 
 
 Cuando abres un juego en un emulador con las funciones de RetroAchievements, el emulador esta siempre checando si esas condiciones se cumplen en el punto exacto. Cuando todas las condiciones de un logro en particular son cumplidas, se dispara el logro y el emulador deja de checar las condiciones para ese logro.
 
-El proceso de crear un logro basicamente se divide en 3 pasos:
+El proceso de creación de un logro basicamente se divide en 3 pasos:
 
-1. Encuntar un lugar en la Memoria RAM del juego donde se almacene la informacion que buscas (ejemplos: nivel, barra de vida, tiempo, monedas, sacar un arma, obtener un item, etc.).
+1. Encontar un lugar en la Memoria RAM del juego donde se almacene la informacion que buscas (ejemplos: nivel, barra de vida, tiempo, monedas, sacar un arma, obtener un item, etc.).
 
 2. Crear las condiciones que tienen que ser cumplidas para que se dispare el logro.
 
@@ -28,7 +28,7 @@ Antes que nada necesitas estar seguro que tienes un emulador de RA de la [pagina
 
 En esta guia vamos a utilizar RAGens como demostracion, y el juego [Sonic the Hedgehog](http://retroachievements.org/Game/1). Estamos utilizando RAGens pero lo mismo aplica para cualquier otro emulador.
 
-Para empezar abre el ejecutable de RAGens, e inicia seccion cuando salga la venta de inicio. Siguiente, ve a File -> Open y selecciona el ROM del que quieres trabajar logros.
+Para empezar abre el ejecutable de RAGens, e inicia seccion cuando salga la venta de inicio. Siguiente, ve a File -> Open y selecciona el ROM del que quieres trabajar los logros.
 
 
 ## Inspector de Memoria
@@ -46,7 +46,7 @@ El inspector de memoria se puede utilizar para encontrar variables en la RAM que
 
 Para empezar o reiniciar una prueba, haz click en **New 8-bit Test** en la parte casi superior del medio.
 
-Para manter las cosas simple, vamos a empezar a buscar el valor en memoria que guarda el numero de anillis que hemos recolectado. Nuestros pasos son los siguientes:
+Para manter las cosas simple, vamos a empezar a buscar el valor en memoria que guarda el numero de anillos que hemos recolectado. Nuestros pasos son los siguientes:
 
 1. Carga el ROM y empieza una nueva partida.
 
@@ -122,7 +122,7 @@ Si presionamos `Esc` mientras jugamos, vas a ver como se miraria el logro desde 
 
 ![testing_achievements2](https://user-images.githubusercontent.com/8508804/32601363-83fced8c-c529-11e7-885f-97d64b0384e5.png)
 
-A pesar de que el logro funciono bien en nuestras pruebas, un logro con una logica como esa no esta listo para ser oficialmente lanzado. Primero que nada: tiene una sola condicion: "anillos coleccionados >= 15". El problema es que ese mismo valor es el mismo que se utilizar para almacenar el numero de anillos cuando el juego corre en "modo demo" (Cuando la computadora juega el juego automaticamente cuando duras mucho tiempo en la pantalla de titulo). A si que, si Sonic colecciona 15 anillos en modo demo el logro tambien saldria, que es algo que no queremos.
+A pesar de que el logro funciono bien en nuestras pruebas, un logro con una logica como esa no esta listo para ser oficialmente lanzado. Primero que nada: tiene una sola condicion: "anillos coleccionados >= 15". El problema es que ese mismo valor es el mismo que se utiliza para almacenar el numero de anillos cuando el juego corre en "modo demo" (Cuando la computadora juega el juego automaticamente cuando duras mucho tiempo en la pantalla de titulo). A si que, si Sonic colecciona 15 anillos en modo demo el logro tambien saldria, que es algo que no queremos.
 
 Checa los tips en la siguiente seccion de abajo para conocer como mejorar la logica de tu logro y hacerlo aceptable para que sea oficialmente lanzado.
 
@@ -133,11 +133,11 @@ Aqui estan algunos tips que tienes que tener en mente cuando te encuentres crean
 
 - **~~Nunca~~ Evade hacer logros con una sola condicion lo mas que puedas**. De otra manera es muy probable que el logro se dispare en una parte no deseada. Este es el **error mas comun por un desarrollador**
 
-- Si el juego tiene un **modo demo** (El CPU juega despues que esperas un tiempo en la pantalla de titulo), percatate de [encontrar el valor para eso](Tips-and-Tricks-ES#finding-the-address-for-demo-mode) y agrega una condicion para que tus logros no se disparen en modo demo. Tambien necesitas como utilizar [PauseIf](Achievement-Logic-Features-ES#pauseif) y [ResetIf](Achievement-Logic-Features-ES#resetif).
+- Si el juego tiene un **modo demo** (El CPU juega despues que esperas un tiempo en la pantalla de titulo), percatate de [encontrar el valor para eso](Tips-and-Tricks-ES#finding-the-address-for-demo-mode) y agrega una condicion para que tus logros no se disparen en modo demo. Tambien necesitas saber como utilizar [PauseIf](Achievement-Logic-Features-ES#pauseif) y [ResetIf](Achievement-Logic-Features-ES#resetif).
 
-- **[PauseIf](Achievement-Logic-Features-ES#pauseif) cheat codes**: Si el juego tiene un cheat para aumentar vidas, seleccionar niveles, etc. Percatate de encontrar el valor para eso y agregar algo de proteccion en tus logros. OK, talvez no es un tema muy basico, pero tienes que tener en cuenta que cuando estes creando un set oficial de logros.
+- **[PauseIf](Achievement-Logic-Features-ES#pauseif) cheat codes**: Si el juego tiene un cheat para aumentar vidas, seleccionar niveles, etc. Percatate de encontrar el valor para eso y agregar algo de proteccion en tus logros. OK, talvez no es un tema muy sencillo, pero es algo que tienes que tener en cuenta cuando estes creando un set oficial de logros.
 
-- **Evita crear logros de simplemente a un nivel.** Porque puede ser conseguido por medio de un password o un cheat. Mejor haz logros por terminar un nivel, [como en la plantilla de aqui](Achievement-Templates-ES#finish-level-n). Tambie, **no hagas logros por simplemente empezar un juego o "empieza el juego con X personaje"**.
+- **Evita crear logros de simplemente llegar a un nivel.** Esto puede ser conseguido por medio de un password o un cheat. Mejor haz logros por terminar un nivel, [como en la plantilla de aqui](Achievement-Templates-ES#finish-level-n). Tambie, **no hagas logros por simplemente empezar un juego o "empieza el juego con X personaje"**.
 
 - Si quieres crear un logro por conseguir un item especifico y unico, agrega algunas condiciones para estar seguro que el jugador obtuvo el item donde se suponia que se tenga que obtener, [como en esta plantilla de aqui](Achievement-Templates-ES#collect-an-item-in-a-specific-level). De otra manera el logro podra ser conseguible utilizando un codigo o cargando una partida de cargado.
 
@@ -147,7 +147,7 @@ Aqui estan algunos tips que tienes que tener en mente cuando te encuentres crean
 
 - **Se creativo con tus logros**. Esos que abarcan caracteristicas y detalles unicos son los mas bienvenidos. Los jugadores aman cuando un pequeño detalle de un juego que aman es apoyado por un logro. Leer un Walkthrough en [GameFAQs](https://gamefaqs.gamespot.com/) te puede dar un poco de inspiracion tambien.
 
-- Intentar pasar la mayor cantidad de tiempo posible con el juego, especialmente si es la primera vez que desarrollas logros. Toma mas tiempo conocer el juego por dentro, y como la memoria funciona ya que es la mejor fuente de idea para logros unicos.
+- Intentar pasar la mayor cantidad de tiempo posible con el juego, especialmente si es la primera vez que desarrollas logros. Toma mas tiempo conocer el juego por dentro, trabajar con la memoria funciona ya que es la mejor fuente de ideas para logros unicos.
 
 
 Puedes encontrar mas en la [pagina de Tips y Trucos](Tips-and-Tricks-ES).
