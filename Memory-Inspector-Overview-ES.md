@@ -1,4 +1,4 @@
-Aqui un vistaso del **Inspector de Memoria** y sus caracteristicas. Esta herramienta se puede encontrar en la pestaña de "RetroAchievements" en cualquier emulador integrado con RA.
+Aqui un vistazo del **Inspector de Memoria** y sus caracteristicas. Esta herramienta se puede encontrar en la pestaña de "RetroAchievements" en cualquier emulador integrado con RA.
 
 **Tambien mira**: [Tips en la Busqueda de Memoria](Tips-and-Tricks#memory-digging-tips).
 
@@ -9,12 +9,12 @@ Aqui un vistaso del **Inspector de Memoria** y sus caracteristicas. Esta herrami
 
 ### 1. Reset to (Resetear en)
 
-Haz click en uno de los botones para empezar una nueva pruba. Por lo general pruebas en 8-bits es el mas apropiado. 
+Haz click en uno de los botones para empezar una nueva pruba. Por lo general pruebas en 8-bit es lo mas apropiado. 
 
 
 ### 2. Filter Values (Filtrar Valores)
 
-Usualmente vas a filtrar ya sea en `=` (igual a) el ultimo valor conseguido (Given Value) o `!=` (diferente que) el ultimo valor conseguido (Given Value). Si conoces el valor exacto que deseas buscar, puedes utilizar `Given Value`(Valor entregado), o si estas convencido que el valor tuvo que haber incrementado, puedes intentar `>` (mayor que) o `<` (menor que).
+Usualmente vas a filtrar ya sea en `=` (igual a) el ultimo valor conseguido o `!=` (diferente que) el ultimo valor conseguido. Si conoces el valor exacto que deseas buscar, puedes utilizar `Given Value`(Valor entregado), o si estas convencido que el valor tuvo que haber incrementado, puedes intentar `>` (mayor que) o `<` (menor que).
 
 
 ### 3. Filter! (Filtrar)
@@ -29,9 +29,9 @@ Cada vez que presiones este boton, estas filtrando los valores que no concuerdan
 Despues de haber filtrado los resultados miraras en la ventana exactamente que es lo que paso, cuantos valores has conseguido y cuantos estan fuera. Algunos puntos a tener en cuenta:
 
 - Los resultados muestran cambios en los valores en tiempo real, asi puedes identificar mas facilmente las variables utiles.
-- Los resultados en la busqueda estan resaltados dependiendo el criterio. Para valores que no cumplen el filtro de busqueda, van a estar resaltados en rojo. Puedes desactivar esto la casilla de `Highlights` , si asi lo prefieres.
+- Los resultados en la busqueda estan resaltados dependiendo el criterio. Para valores que no cumplen el filtro de busqueda, van a estar resaltados en rojo. Puedes desactivar esto en la casilla de `Highlights` , si asi lo prefieres.
 - Tambien puedes manualmente excluir cualquier variable seleccionada de la busqueda. Utiliza la tecla Ctrl o Shift para seleccionar multiples a la vez.
-- **Historial de Resultados**: Te puedes mover hacia atras (`<<`) o hacia adelante (`>>`) por medio de las busquedas anteriores. Ten en cuenta que si empiezas una nueva busqueda (asi como una `New 8-bit Test`), tu historial va a ser borrado.
+- **Historial de Resultados**: Te puedes mover hacia atras (`<<`) o hacia adelante (`>>`) por medio de las busquedas anteriores. Ten en cuenta que si empiezas una nueva busqueda (una `New 8-bit Test`), tu historial va a ser borrado.
 
 
 ### 5. Watching (Observando)
@@ -48,7 +48,7 @@ Cualquier variable que se este observando y las variables que tiene alrededor se
 
 Una vez que hubieras encontrado un valor en memoria del que quieras hacer una nota, serciorate que el valor este introducido en la caja que dice 'Watching' (Observando). Ahora puedes escribir una pequeña descripcion en la caja de texto, y hacer click en `Save Note` (Salvar Nota). Esto va a mandar el valor en memoria y su descripcion a la base de datos, para que puede ser compartida con todos los desarrolladores que trabajen con este juego.
 
-Haz click en la fleca hacia abajo para ver cuales valores en memoria an sizo encontrados hasta ahora, junto con su descripcion, la cual te dice para que sirve esa variable.
+Haz click en la fleca hacia abajo para ver cuales valores en memoria han sido encontrados hasta ahora, junto con su descripcion, la cual te dice para que sirve esa variable.
 
 Intenta mantener tus descripciones limpias y simples, para que sean facil de entender. Para re-escribir una nota, seleccionala en la lista desglozable, actualiza la descripcion, y haz click en `Save Note` (Salvar Nota). Una ventana va a salir confirmando sobre-escribir la nota existente - checa si esta bien el cambio, y haz click en OK.
 
@@ -74,7 +74,7 @@ Esto es util para cosas como vida o consumibles. Congelar variables puede ser ma
  
 ### Notaciones Decimales, Binarias y Hexadecimales
 
-Para trabajar bien con el Visor de Memoria, es importante entender minimo lo basico de los numeros binarios y hexadecimal. Aqui hay algunos recursos de informacion sobre este tema sin ir nos muy a detalles muy extremos:
+Para trabajar bien con el Visor de Memoria, es importante entender minimo lo basico de los numeros binarios y hexadecimal. Aqui hay algunos recursos de informacion sobre este tema sin irnos a detalles muy extremos:
 
 - https://es.wikipedia.org/wiki/Sistema_binario
 - https://es.wikipedia.org/wiki/Sistema_hexadecimal
@@ -110,7 +110,7 @@ Decimal | Hexadecimal | Binario
 `14`    | `0xE`       | `1110`
 `15`    | `0xF`       | `1111`
 
-Mas datos sobre las direntes notaciones:
+Mas datos sobre las diferentes notaciones:
 
 - Para indicar que un valor esta escrito en hexadecimal, se utiliza el prefijo `0x`: `0x10 = 16`, `10 = 10`.
 - Dos digitos hex representan 8 bits y tienen un rango entre `0` y `255`. 
