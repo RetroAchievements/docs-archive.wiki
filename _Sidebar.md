@@ -32,15 +32,10 @@
 ## Developers
 
 - [Intro](Developer-docs)
-  - [Spanish version](Developer-docs-pt_ES)
 - [Developer's Code of Conduct](Developers-Code-of-Conduct)
-  - [Spanish version](Developers-Code-of-Conduct-ES)
 - [How to Become an Achievement Developer](How-to-Become-an-Achievement-Developer)
-  - [Spanish version](How-to-Become-an-Achievement-Developer-ES)
 - [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
-  - [Spanish version](Getting-Started-as-an-Achievement-Developer-ES)
 - [Memory Inspector Overview](Memory-Inspector-Overview)
-  - [Spanish version](Memory-Inspector-Overview-ES)
 - Achievement Logic Features
   - [Intro](Achievement-Logic-Features)
   - [Hit Counts](Hit-Counts)
@@ -110,3 +105,31 @@
   - [Leaderboards](Leaderboards-pt_BR)
   - [Rich Presence](Rich-Presence-pt_BR)
   - [Design de Conquistas](Achievement-Design-pt_BR)
+
+
+---
+
+
+## Español
+
+### General
+
+  - [Código de Conducta del Usuario](Users-Code-of-Conduct-es)
+  - [FAQ - Preguntas Frecuentes](FAQ-es)
+
+### Desarrolladores
+
+  - [Intro](Developer-docs-pt_ES)
+  - [Codigo de Conducta del Desarrollador](Developers-Code-of-Conduct-es)
+  - [Como convertirme en un Desarrollador de Logros](How-to-Become-an-Achievement-Developer-ES)
+  - [Primeros pasos como un Desarrollador de Logros](Getting-Started-as-an-Achievement-Developer-ES)
+  - [Un vistazo al Inspector de Memoria](Memory-Inspector-Overview-ES)
+- Caracteristicas en la Logica de un Logro
+  - [Intro](Achievement-Logic-Features-ES)
+  - [Contador de Golpes (Hit Counts)](Hit-Counts-ES)
+  - [Valores Delta](Delta-Values-ES)
+  - [Bandera ResetIf](ResetIf-Flag-ES)
+  - [Bandera PauseIf](PauseIf-Flag-es)
+  - [Bandera AddSource](AddSource-Flag-es)
+  - [Bandera SubSource](SubSource-Flag-es)
+  - [Bandera AddHits](AddHits-Flag-es)
