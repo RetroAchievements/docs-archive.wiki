@@ -1,8 +1,8 @@
-**Note**: most likely this technique is not needed for simple games. So, it's not mandatory for jr-devs.
+**Nota**: es mas comun que esta tecnica no sea requerida para juegos mas simples. A si que, no es obligatoria para desarrolladores jr. (jr-devs).
 
-The `AddSource` can be chosen in the Flag column of the Achievement Editor
+Un `AddSource` puede ser seleccionado en la columna de Bandera (Flag) en el Editor de Logros (Achievement Editor)
 
-When a condition has the `Add Source` flag, the value on that memory address is added to the value of the address on the condition right below, and the comparison is made on the condition below the one with the `Add Source` flag. It may sound a bit confusing, but the example below will clarify how this works:
+Cuando una condicion tiene la bandera de `Add Source`, el valor de esa variable es añadido al valor de la variable de la condicion de abajo, y la comparacion es hecha en la condicion que se encuentra abajo de la que si tiene la bandera de  `Add Source`. Puede sonar un poco confuso, pero el ejemplo de aqui abajo va a aclarar como funciona:
 
 ![Add Source Example](https://user-images.githubusercontent.com/8508804/42702176-169aaf44-869f-11e8-979c-487a040e0145.png)
 
