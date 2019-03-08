@@ -1,34 +1,75 @@
-// No need to sign your changes. We can see them in the draft history. Just change the document as you see fit. Add cases, examples, exceptions and proposed solutions, or whatever you think is needed. Ideally at the end we will have a strong policy that most everyone can support as the best long term solution (including things only possible in v2)
+RetroAchievements is constructed in English and is designed for a western audience. Because of that we prefer and build achievements firstly for **No-Intro US ROMs for non-handheld** consoles and **European ROMs firstly for handheld** consoles. While this is the case we welcome and would like to continue improving our support for all regions, especially Japan (because a major percent of our library was created in Japan). Simply some users prefer a specific regional version of a game and it is better to include broad support to serve the broadest audience.
 
-See: https://docs.retroachievements.org/Working-with-the-Right-ROM/
+The preferred standard is one entry per game per console, but sometimes it is better for the library and our players to split entries. If there are significant enough differences between versions that are irreconcilable in achievement coding it may be allowed after and developer team review and approval.
+
+### About Localization
+
+The types changes made during localization (most commonly from Japanese to English) vary wildly. Any of the following changes might take place in after a localization:
+- Little or no change at all;
+- Passwords replace battery saves;
+- Bugs fixed;
+- Light or extensive translations;
+- Light or extensive cosmetic changes including elements considered offensive censored, sfx changes, or licenced assets being made generic, or unknown characters becoming Nintendoed (e.g. Tetris Attack);
+- Stages added, modified or removed;
+- Game physics and game mechanics are modified;
+- Game modes, difficulty levels and game options added or removed;
+- Cheat codes or debug modes added or removed;
+- The game is rebalanced making it harder or easier, sometimes significantly;
+- Two games are combined into one;
+- And more.
+
+Because of this variance and the goal to keep the number of split sets to a minimum we take great care to determine when to approve splitting a set into a new entry.
 
 
-## Points for upholding the old policy:
-- Each set for a licenced game is "official". One set per game means each set is more meaningful; overtime through revisions that one set will be higher quality:  
-   - that prevents a watering down of our database:  
-      - Some devs might take this as a way to make sets that are not in the best interest of the community. Rather than improving the existing set they will make a new set for their own self-interest as because it might be fun to dev a fresh set or they don't want to bother improving the existing one.
-- Many localization are identical. Often localization or originals are exactly the same in gameplay with minor cosmetic changes, sometimes there balance changes, but they are often minor.
-- Having multiple sets per game could be a slippery slope. Even bonus sets might be part of this "slippery slope" towards endless duplication or a sloppy database, or devs making alt sets for games rather for their own entertainment rather than trying to improve the existing set.
+### Splitting out a regional entry
 
-## Points for updating the policy
-- We already have different sets for ports of games when they are cross console. Arguably Famcom isn't NES even if they are mostly the same hardware.
-- Many devs have expressed that they feel we should allow sets for both the localization and the original.
-- Many localisations vs originals have different content and difficulties.
-- It's great to have content that matches the game more closely. 
-- Some people prefer the J version of a ROM to the U.
+1. Getting approval through **#revision-voting** is required.  
+   Approval follows the same flow as revision votes, such as posting your plan in the forum and **#revision-voting** channel in Discord; allowing time for discussion and waiting 72 hours for majority approval is necessary.
+
+   Remember the goal to reduce duplication in the library; only allowing set to be split when it is strongly preferred.
+
+   The developer who intends to split a set should make a strong case for why the set deserves a new entry and why it's not possible to create the intended experience within a single entry.
+
+   Developers wanting to split sets are expected to act in good faith. Sets should be split for the betterment of our game library and the community and not as self-indulging way to remake a set or chase easy dev points.
 
 
-## If we did make a change here's my current best vision:
-Localization sets we could go through revision voting. With the following flexible standards below:
+2. It **might** be acceptable to split a set if:
 
-**Localization sets would not be allowed:**
-- If the game is exactly the same.
-- For revisions/various versions within the same region.
-- If the gameplay has only minor cosmetic cosmetic changes. (Such as light censorship)
+      A. There are **major aesthetic changes** to the point where it could be mistaken to be an entirely new game.  
+      B. There are **major balance changes** such a huge changes in difficulty.  
+      C. There are **major content changes** such as new game modes, heavily edited stages, new abilities, etc.  
+      D. There are **major mechanical changes**.  
 
-**Localization set might be allowed:**
-- If there is major cosmetic changes; fully reskinned games.
-- If there is heavy use of language (Japanese), especially when there is no translation available.
-- If there is a notable change in difficulty.
-- If there are new or heavily edited stages or game modes.
-- If the (J) version really deserves a set (yea.. it's subjective)
+
+3. It's **probably not acceptable** to split a set for when:
+  
+      A. The gameplay, balance, game content or mechanics are mostly unchanged.  
+      B. The various versions examined (such as Rev A) are within the same region.  
+      C. One region is slightly easier/harder than the other.  
+      D. The only change is a translation or name change.  
+      E. Minor or moderate cosmetic changes.  
+      F. Cheat codes or debug modes are added or removed.  
+
+Considering all this, it should still be up to the collective judgement of the developers.
+
+### After a set is approved to be split:
+
+It is not acceptable to duplicate sets into split off entries. Split off sets should be treated as a new entry and not a sub-set (where Bonus sets are sub-sets). They should have a different feel, pacing and challenges that speak to the unique features of the game that caused it to be split off in the first place.
+
+
+### Consider the future:
+
+It may be possible at a future time to serve unique assets under the same entry to specific md5s, this would include both internal and external. Although there is not yet support of this kind it's worth factoring in when deciding if it is necessary to split a game into a new entry.
+
+Support such as:
+- Hash specific badges, game icons, game titles achievement titles, descriptions.
+- Hash specific achievement code for broader support.
+- Hash specific achievements. These achievements would be part of a bonus group that would be non-required for mastery.
+- Selectable regional translations for titles/descriptions such as Japanese, Portugese, etc.
+
+
+Also it may be possible also that once we have these abilities, or something similar that split sets could be merged once again.
+
+### Final Note
+
+This is all subject to further consideration and change. See something that doesn't sound right? Say something.
