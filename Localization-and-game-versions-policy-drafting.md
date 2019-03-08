@@ -4,7 +4,7 @@ The preferred standard is one entry per game per console, but sometimes it is be
 
 ### About Localization
 
-The types changes made during localization (most commonly from Japanese to English) vary wildly. Any of the following changes might take place in after a localization:
+The types of changes made during localization (most commonly from Japanese to English) can vary wildly. Any of the following changes may result from a localization:
 - Little or no change at all;
 - Passwords replace battery saves;
 - Bugs fixed;
@@ -18,7 +18,7 @@ The types changes made during localization (most commonly from Japanese to Engli
 - Two games are combined into one;
 - And more.
 
-Because of this variance and the goal to keep the number of split sets to a minimum we take great care to determine when to approve splitting a set into a new entry.
+Because of this variance and the goal to keep the number of split sets to a minimum; we take great care to determine when to approve splitting a set into a new entry.
 
 
 ### Splitting out a regional entry
@@ -26,7 +26,7 @@ Because of this variance and the goal to keep the number of split sets to a mini
 1. Getting approval through **#revision-voting** is required.  
    Approval follows the same flow as revision votes, such as posting your plan in the forum and **#revision-voting** channel in Discord; allowing time for discussion and waiting 72 hours for majority approval is necessary.
 
-   Remember the goal to reduce duplication in the library; only allowing set to be split when it is strongly preferred.
+   Remember the goal to reduce duplication in the library; only allowing a set to be split when it is strongly preferred.
 
    The developer who intends to split a set should make a strong case for why the set deserves a new entry and why it's not possible to create the intended experience within a single entry.
 
@@ -36,12 +36,12 @@ Because of this variance and the goal to keep the number of split sets to a mini
 2. It **might** be acceptable to split a set if:
 
       A. There are **major aesthetic changes** to the point where it could be mistaken to be an entirely new game.  
-      B. There are **major balance changes** such a huge changes in difficulty.  
+      B. There are **major balance changes** such as significant changes in difficulty.  
       C. There are **major content changes** such as new game modes, heavily edited stages, new abilities, etc.  
       D. There are **major mechanical changes**.  
 
 
-3. It's **probably not acceptable** to split a set for when:
+3. It's **probably not acceptable** to split a set when:
   
       A. The gameplay, balance, game content or mechanics are mostly unchanged.  
       B. The various versions examined (such as Rev A) are within the same region.  
@@ -68,7 +68,7 @@ Support such as:
 - Selectable regional translations for titles/descriptions such as Japanese, Portugese, etc.
 
 
-Also it may be possible also that once we have these abilities, or something similar that split sets could be merged once again.
+Also it may be possible that once we have these abilities, or something similar, that split sets could be merged once again.
 
 ### Final Note
 
