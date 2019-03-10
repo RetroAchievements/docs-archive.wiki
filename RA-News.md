@@ -6,6 +6,22 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
 
 ## February / 2019
 
+### DONE
+
+- RAWeb:
+    - Only devs can create "official forum topics" for a game. By meleu.
+
+- RAEmus:
+    - RASnes9x 0.26 released. By Jamiras. https://github.com/RetroAchievements/RAEmus/releases/tag/RASnes9x.0.26
+    - RAP64 0.60 released. By Jamiras. https://github.com/RetroAchievements/RAEmus/releases/tag/RAProject64.0.60
+
+- Events:
+    - Leapfrog. Hosted by televandalist. [link to the event's forum topic]
+    - Retro Clean-Up 2019. Hosted by SporyTike. https://retroachievements.org/viewtopic.php?t=8480
+    - VGM Contest. Hosted by Rimsala. https://retroachievements.org/viewtopic.php?t=8464
+
+## February / 2019
+
 **already posted on forums: https://retroachievements.org/viewtopic.php?t=8466**
 
 ## January / 2019
