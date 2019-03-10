@@ -16,7 +16,7 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
     - RAP64 0.60 released. By Jamiras. https://github.com/RetroAchievements/RAEmus/releases/tag/RAProject64.0.60
 
 - Events:
-    - Leapfrog. Hosted by televandalist. [link to the event's forum topic]
+    - Leapfrog. Hosted by televandalist. https://retroachievements.org/viewtopic.php?t=8191
     - Retro Clean-Up 2019. Hosted by SporyTike. https://retroachievements.org/viewtopic.php?t=8480
     - VGM Contest. Hosted by Rimsala. https://retroachievements.org/viewtopic.php?t=8464
 
