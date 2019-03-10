@@ -10,6 +10,7 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
 
 - RAWeb:
     - Only devs can create "official forum topics" for a game. By meleu.
+    - Supporting SG-1000 games.
 
 - RAEmus:
     - RASnes9x 0.26 released. By Jamiras. https://github.com/RetroAchievements/RAEmus/releases/tag/RASnes9x.0.26
