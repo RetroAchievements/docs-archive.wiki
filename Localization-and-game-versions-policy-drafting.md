@@ -34,21 +34,19 @@ Because of this variance and the goal to keep the number of split sets to a mini
 
 
 2. It **might** be acceptable to split a set if:
-
-      A. There are **major aesthetic changes** to the point where it could be mistaken to be an entirely new game.  
-      B. There are **major balance changes** such as significant changes in difficulty.  
-      C. There are **major content changes** such as new game modes, heavily edited stages, new abilities, etc.  
-      D. There are **major mechanical changes**.  
+    1. There are **major aesthetic changes** to the point where it could be mistaken to be an entirely new game.  
+    2. There are **major balance changes** such as significant changes in difficulty.  
+    3. There are **major content changes** such as new game modes, heavily edited stages, new abilities, etc.  
+    4. There are **major mechanical changes**.  
 
 
 3. It's **probably not acceptable** to split a set when:
-  
-      A. The gameplay, balance, game content or mechanics are mostly unchanged.  
-      B. The various versions examined (such as Rev A) are within the same region.  
-      C. One region is slightly easier/harder than the other.  
-      D. The only change is a translation or name change.  
-      E. Minor or moderate cosmetic changes.  
-      F. Cheat codes or debug modes are added or removed.  
+    1. The gameplay, balance, game content or mechanics are mostly unchanged.  
+    2. The various versions examined (such as Rev A) are within the same region.  
+    3. One region is slightly easier/harder than the other.  
+    4. The only change is a translation or name change.  
+    5. Minor or moderate cosmetic changes.  
+    6. Cheat codes or debug modes are added or removed.  
 
 Considering all this, it should still be up to the collective judgement of the developers.
 
