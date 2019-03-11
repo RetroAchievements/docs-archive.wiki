@@ -16,6 +16,11 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
     - RASnes9x 0.26 released. By Jamiras. https://github.com/RetroAchievements/RAEmus/releases/tag/RASnes9x.0.26
     - RAP64 0.60 released. By Jamiras. https://github.com/RetroAchievements/RAEmus/releases/tag/RAProject64.0.60
 
+### WORK IN PROGRESS
+
+- RADocs:
+    - Translation of achievement creation documents to spanish. By eldexter.
+
 - Events:
     - Leapfrog. Hosted by televandalist. https://retroachievements.org/viewtopic.php?t=8191
     - Retro Clean-Up 2019. Hosted by SporyTike. https://retroachievements.org/viewtopic.php?t=8480
