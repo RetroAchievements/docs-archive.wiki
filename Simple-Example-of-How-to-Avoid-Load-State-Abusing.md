@@ -1,4 +1,4 @@
-
+(Edit as of dll version 0.73 this is usually inaccurate)
 
 In this example the game is [Zooming Secretary (NES)](http://retroachievements.org/Game/4650), and the Achievement is [Great Job! - Now you can take a rest](http://retroachievements.org/Achievement/55102), for beating the game.
 
