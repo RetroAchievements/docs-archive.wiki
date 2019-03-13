@@ -1,3 +1,5 @@
+(Edit as of dll version 0.73 this is usually inaccurate)
+
 *This text was previously entitled: "**Issues when NOT playing in hardcore mode**"*
 
 ## Hardcore/Softcore
