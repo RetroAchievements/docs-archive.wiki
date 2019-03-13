@@ -15,7 +15,6 @@
   - [English version](My-game-is-not-loading-achievements)
   - [Spanish version](My-game-is-not-loading-achievements-es)
 - [How to contribute if you are not a developer](How-to-contribute-if-you-are-not-a-developer)
-- [Why you shouldn't use the load state feature](Why-you-shouldn't-use-the-load-state-feature)
 - [A message for Achievement Hunters and Completionists about revisions](A-message-for-Achievement-Hunters-and-Completionists-about-revisions)
 - [RABot, the RA Discord Robot](RABot,-the-RA-Discord-Robot)
 - [Contributing with the docs](Contributing-with-the-docs)
