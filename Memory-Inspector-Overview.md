@@ -36,12 +36,12 @@ After filtering you'll see in the results window exactly what happened, how many
 
 ### 5. Watching
 
-Any properly formed value in this area will be watched in the [Memory Viewer](#6-memory-viewer) and bound to the [code notes](#7-code-notes) on the right. The addresses must be `0x` (that's zero, then letter x), followed by hexadecimal digits.
+Any properly formed value in this area will be watched in the [Memory Viewer](#6-memory-viewer) and bound to the [code notes](#7-code-notes) on the right. The addresses must be `0x` (that's zero, then letter x), followed by hexadecimal digits.  You can highlight and then arrow up and down here to quickly cycle through noted addresses.
 
 
 ### 6. Memory Viewer
 
-Any watched variable and the variables around it will be shown in this window. You can see more info below, in the [Reading data in the Memory Viewer](#reading-data-in-the-memory-viewer) section.
+Any watched variable and the variables around it will be shown in this window. You can manually arrow up and down in the viewer to advance the address pane or expand the viewer field by dragging the window vertically to view more addresses at once.  Additional info can be found below, in the [Reading data in the Memory Viewer](#reading-data-in-the-memory-viewer) section. 
 
 
 ### 7. Code Notes
