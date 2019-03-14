@@ -36,7 +36,7 @@ After filtering you'll see in the results window exactly what happened, how many
 
 ### 5. Watching
 
-Any properly formed value in this area will be watched in the [Memory Viewer](#6-memory-viewer) and bound to the [code notes](#7-code-notes) on the right. The addresses must be `0x` (that's zero, then letter x), followed by hexadecimal digits.  You can highlight and then arrow up and down here to quickly cycle through noted addresses.
+Any properly formed value in this area will be watched in the [Memory Viewer](#6-memory-viewer) and bound to the [code notes](#7-code-notes) on the right.  You can highlight and then arrow up and down here to quickly cycle through noted addresses.  The addresses must be `0x` (that's zero, then letter x), followed by hexadecimal digits.
 
 
 ### 6. Memory Viewer
