@@ -105,3 +105,32 @@
   - [Leaderboards](Leaderboards-pt_BR)
   - [Rich Presence](Rich-Presence-pt_BR)
   - [Design de Conquistas](Achievement-Design-pt_BR)
+
+
+---
+
+
+## Español
+
+### General
+
+  - [Código de Conducta del Usuario](Users-Code-of-Conduct-es)
+  - [FAQ - Preguntas Frecuentes](FAQ-es)
+  - [Mi juego no esta cargando los logros](My-game-is-not-loading-achievements-es)
+
+### Desarrolladores
+
+  - [Intro](Developer-docs-es)
+  - [Codigo de Conducta del Desarrollador](Developers-Code-of-Conduct-es)
+  - [Como convertirme en un Desarrollador de Logros](How-to-Become-an-Achievement-Developer-es)
+  - [Primeros pasos como un Desarrollador de Logros](Getting-Started-as-an-Achievement-Developer-es)
+  - [Un vistazo al Inspector de Memoria](Memory-Inspector-Overview-es)
+- Caracteristicas en la Logica de un Logro
+  - [Intro](Achievement-Logic-Features-es)
+  - [Contador de Golpes (Hit Counts)](Hit-Counts-es)
+  - [Valores Delta](Delta-Values-es)
+  - [Bandera ResetIf](ResetIf-Flag-es)
+  - [Bandera PauseIf](PauseIf-Flag-es)
+  - [Bandera AddSource](AddSource-Flag-es)
+  - [Bandera SubSource](SubSource-Flag-es)
+  - [Bandera AddHits](AddHits-Flag-es)
