@@ -13,7 +13,7 @@ This translates into "check if the candy canes counter changed `N` times in the 
 
 **Note**: we're using `0xCANDIES != Delta 0xCANDIES` (using `!=`, and not `>`) cause when the player has 99 candies and collect one more, the counter goes to zero.
 
-However, there is an aspect in this game (and many others) where if the player collect 2 candy canes simultaneously the counter is increased by 2 in the same frame. Unfortunately it happens more frequently than expected. When it happens the hit counter is increased by one while the candy counter is increased by two. This, obviously, ruins the logic used above.
+However, there is an aspect in this game (and many others) where if the player collect 2 candy canes simultaneously the counter is increased by 2 in the same frame. When it happens the hit counter is increased by one while the candy counter is increased by two. This, obviously, ruins the logic used above.
 
 In order to circumvent this issue we have to use that technique of [using `SubSource` to count specific increments](SubSource-Flag#using-subsource-to-count-specific-increments) combined with the [`AddHits` flag](AddHits-Flag).
 
