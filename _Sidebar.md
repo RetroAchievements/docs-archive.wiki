@@ -125,7 +125,7 @@
   - [Como convertirme en un Desarrollador de Logros](How-to-Become-an-Achievement-Developer-es)
   - [Primeros pasos como un Desarrollador de Logros](Getting-Started-as-an-Achievement-Developer-es)
   - [Un vistazo al Inspector de Memoria](Memory-Inspector-Overview-es)
-- Caracteristicas en la Logica de un Logro
+- Características en la Logica de un Logro
   - [Intro](Achievement-Logic-Features-es)
   - [Contador de Golpes (Hit Counts)](Hit-Counts-es)
   - [Valores Delta](Delta-Values-es)
@@ -134,3 +134,13 @@
   - [Bandera AddSource](AddSource-Flag-es)
   - [Bandera SubSource](SubSource-Flag-es)
   - [Bandera AddHits](AddHits-Flag-es)
+  - [Combinando Banderas](Combining-Flags-es)
+  - [Alt Groups](Alt-Groups-es)
+  - [Versiones Mínimas Requeridas para Funciones en la Lógica](Minimum-Required-Versions-for-Logic-Features-es)
+- Ejemplos Reales
+  - [Intro](Real-Examples-es)
+  - [Utilizando Hit Counts como un Temporizador](Using-Hit-Counts-as-a-Timer-es)
+  - [Utilizando Valores Delta y Hit Counts para Detectar un Incremento](Using-Delta-Values-and-Hit-Counts-to-Detect-an-Increment-es)
+  - [Un Ejemplo Simple en como evitar el Abuso de Estados de Guardado](Simple-Example-of-How-to-Avoid-Load-State-Abusing-es)
+  - [Evitar el Problema de que un Contador se Incremente Dos Veces en el Mismo Frame](Circumvent-the-Problem-of-a-Counter-Incrementing-Twice-in-the-Same-Frame-es)
+  - [Creando un Temporizador con un ResetIf Hits basandote en la Velocidad de un Juego](Creating-a-Timer-with-ResetIf-Hits-based-on-the-Speed-of-the-Game-es)
