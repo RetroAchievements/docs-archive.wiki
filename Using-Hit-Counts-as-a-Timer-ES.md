@@ -1,6 +1,6 @@
 En este ejemplo vas a ver como los hit counts pueden ser utilizados como temporizador y recompensar un logro si la condición es verdadera por 10 segundos.
 
-Veamos como [Super Hang-On (Mega Drive)](http://retroachievements.org/Game/16)'s achievement [Speed Freak - Manten un minimo de 300kph por 10 segundos](http://retroachievements.org/Achievement/71) se ve en la ventana del Editor de Logros (Achievement Editor):
+Veamos como en [Super Hang-On (Mega Drive)](http://retroachievements.org/Game/16) el logro [Speed Freak - Manten un minimo de 300kph por 10 segundos](http://retroachievements.org/Achievement/71) se ve en la ventana del Editor de Logros (Achievement Editor):
 
 **Variables (Addresses)**
 
