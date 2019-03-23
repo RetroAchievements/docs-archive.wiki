@@ -17,6 +17,7 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
     - RASnes9x 0.26 released. By Jamiras. https://github.com/RetroAchievements/RAEmus/releases/tag/RASnes9x.0.26
     - RAP64 0.60 released. By Jamiras. https://github.com/RetroAchievements/RAEmus/releases/tag/RAProject64.0.60
     - RAppleWin 1.0 approved, but not yet released (it'll be released later with RAIntegration 0.76). By Euclide and Jamiras.
+    - RAVBA 0.57 released. By Jamiras. https://github.com/RetroAchievements/RAEmus/releases/tag/RAVBA-M.0.57
 
 - Events:
     - Achievement of the Week. Hosted by ikki5 and Flara. ADD LINK TO THE AOTW TOPIC
@@ -34,7 +35,7 @@ I (meleu) plan to post a "RA News" in the forums on a monthly basis.
     - RAOricutron and RASCV. By Euclide.
 
 - RetroArch:
-    - One more step towards integrating rcheevos into RetroArch. By meleu. ADD LINK TO THE PULL REQUEST.
+    - One more step towards integrating rcheevos into RetroArch. By meleu. https://github.com/libretro/RetroArch/pull/8501
 
 
 
