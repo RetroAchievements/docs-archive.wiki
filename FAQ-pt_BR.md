@@ -81,11 +81,6 @@ Para mais detalhes leia esta página: [Meu jogo não está carregando conquistas
 Se você é um usuário Linux, você pode usar essa ferramenta para checar se sua ROM está OK para o RetroAchievements: [https://github.com/meleu/hascheevos](https://github.com/meleu/hascheevos)
 
 
-## O que é o Hardcore Mode?
-
-O Hardcore Mode é uma função adicional para separa os jogadores bons dos jogadores ótimos: Hardcore Mode desativa **todo e qualquer** savestate do emulador: você não seria capaz de salvar e recarregar a todo tempo. Você teria que completar o jogo e conseguir as conquistas pela primeira vez, como se estivesse no console original. Em recompensa por isso, você ganhará a conquista padrão e hardcore, em efeito, ganhando pontos em dobro! Um jogo normal vale 400 pontos, agora vale 800 se você completar inteiramente no hardcore! Por exemplo: se você completar o jogo inteiro por 400 pontos, você tem a oportunidade de ganhar outros 400 no hardcore.
-
-
 ## Esta conquista não ativou! (ou ativou em um momento errado)
 
 Esta é uma função contruida para **apenas emuladores oficiais** (não no RetroArch) que permique que você reporte conquistas quebradas que ocorram no momento errado, ou nem ativar. Vá em RetroAchievements -> Report Broken Achievements.
