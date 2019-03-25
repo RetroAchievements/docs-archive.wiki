@@ -3,7 +3,7 @@ __Link para o texto em inglês:__ [FAQ](FAQ)
 
 ## O que é o RetroAchievements.org?
 
-**RetroAchievements.org** é uma comunidade **sem fins lucrativos** cujos membros colaboram para a sua manutenção e aperfeiçoamento enquanto  competem entre si para ganhar conquistas personalizadas em jogos clássicos por meio da emulação. Todas as conquistas são criadas e mantidas pela própria comunidade e são presenteadas para os usuários através de emuladores especialmente customizados e disponibilizados em nossa página. Uma vez logado em nossos emuladores, os programas irão informar à central todas as conquistas que você conquistou para que você possa checar e comparar o seu progresso com o de seus amigos através do site.
+**RetroAchievements.org** é uma comunidade [sem fins lucrativos](#retroachievements-tem-alguma-finalidade-lucrativa) cujos membros colaboram para a sua manutenção e aperfeiçoamento enquanto  competem entre si para ganhar conquistas personalizadas em jogos clássicos por meio da emulação. Todas as conquistas são criadas e mantidas pela própria comunidade e são presenteadas para os usuários através de emuladores especialmente customizados e disponibilizados em nossa página. Uma vez logado em nossos emuladores, os programas irão informar à central todas as conquistas que você conquistou para que você possa checar e comparar o seu progresso com o de seus amigos através do site.
 
 No exemplo a seguir, **RAGens** (nossa versão personalizada do emulador Gens do Mega Drive) está emulando o jogo **Streets of Rage 2**. Dois **leaderboards** especiais podem ser notados no canto inferior direito da tela (eles irão coletar informações especiais como a pontuação, por exemplo). Ao completar uma série de requisitos, uma conquista é desbloqueada pelo jogador que é informado sobre o evento através de um "pop-up" especial. Ao final do exemplo, um menu especial com várias informações sobre o jogo (que pode ser ativado ao pressionar a tecla ESC) aparece na tela.
 
@@ -139,3 +139,7 @@ No site, na pagina frontal, enquanto não estiver logado
 ## Porque meu jogo não está carregando as conquistas?
 
 Veja: [Porque meu jogo nao está carregando as conquistas](https://github.com/RetroAchievements/docs/wiki/Why-is-my-game-not-loading-achievements)
+
+## RetroAchievements tem alguma finalidade lucrativa?
+
+Não. RetroAchievments é uma comunidade de fãs devotados que dedicam tributos aos seus jogos favoritos criando conquistas e competindo entre si. Embora aceitemos doações através do [Patreon](https://www.patreon.com/bePatron?u=5403777), todo o dinheiro arrecadado é destinado à manutenção do servidor e às despesas originadas pelo nosso site que se mantém inteiramente livre de propagandas. Todos os programadores e desenvolvedores dedicam o seu tempo à melhora da comunidade sem nenhum retorno financeiro.
