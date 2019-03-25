@@ -3,9 +3,9 @@ __Link para o texto em inglês:__ [FAQ](FAQ)
 
 ## O que é o RetroAchievements.org?
 
-**RetroAchievements.org** é uma comunidade que colabora e compete para ganhar conquistas personalizadas em jogos clássicos através de emulação. Conquistas são feitas por e pela comunidade. Nós providenciamos vários emuladores customizados para você usar que irá detectar quando você completou várias conquistas. Uma vez logado, o emulador irá postar a conquistas que você completou de volta para o site, então você pode checar e comparar seu progresso com os seus amigos.
+**RetroAchievements.org** é uma comunidade **sem fins lucrativos** cujos membros colaboram para a sua manutenção e aperfeiçoamento enquanto  competem entre si para ganhar conquistas personalizadas em jogos clássicos por meio da emulação. Todas as conquistas são criadas e mantidas pela própria comunidade e são presenteadas para os usuários através de emuladores especialmente customizados e disponibilizados em nossa página. Uma vez logado em nossos emuladores, os programas irão informar à central todas as conquistas que você conquistou para que você possa checar e comparar o seu progresso com o de seus amigos através do site.
 
-Aqui está um exemplo de RAGens, jogando Streets of Rage 2. Você irá ver 2 leaderboard de tentativas (canto inferior direito), uma conquista aparecendo e aparece finalmente no overlay (pressione ESC).
+No exemplo a seguir, **RAGens**(nossa versão personalizada do emulador Gens do Mega Drive) está emulando o jogo **Streets of Rage 2**. Dois **leaderboards** especiais podem ser notados no canto inferior direito da tela (eles irão coletar informações especiais como a pontuação, por exemplo). Ao completar uma série de requisitos, uma conquista é desbloqueada pelo jogador que é informado sobre o evento através de um "pop-up" especial. Ao final do exemplo, um menu especial com várias informações sobre o jogo (que pode ser ativado ao pressionar a tecla ESC) aparece na tela.
 
 ![sor2-cheevos](https://user-images.githubusercontent.com/8508804/32685494-854ad72a-c679-11e7-9bef-6717a5bad046.gif)
 
