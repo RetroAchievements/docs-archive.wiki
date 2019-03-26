@@ -17,10 +17,6 @@ Offset | Length   | Description
 0x1800 | 0x800    | Mirror of $000-$7FF
 
 
-## Famicom Disk System
-
-
-
 ## SNES
 
 https://en.wikibooks.org/wiki/Super_NES_Programming/SNES_memory_map
