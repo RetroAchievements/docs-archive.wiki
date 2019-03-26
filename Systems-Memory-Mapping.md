@@ -31,7 +31,7 @@ https://en.wikibooks.org/wiki/Super_NES_Programming/SNES_memory_map
 
 ## N64
 
-https://en.wikibooks.org/wiki/N64_Programming/Memory_mapping
+https://raw.githubusercontent.com/mikeryan/n64dev/master/docs/n64ops/n64ops%23h.txt
 
 
 ## GB
