@@ -9,12 +9,19 @@ Memory banks as registered in the RA emulators are defined [here](https://github
 
 Reference: https://wiki.nesdev.com/w/index.php/CPU_memory_map
 
-Offset | Length   | Description
--------|----------|------------
-0x0000 | 0x800    | 2KB internal RAM
-0x0800 | 0x800    | Mirror of $000-$7FF
-0x1000 | 0x800    | Mirror of $000-$7FF
-0x1800 | 0x800    | Mirror of $000-$7FF
+Bank | Offset   | Length   | Description
+---- | -------- | -------- | -----------
+0    | 0x0000   | 0x0800   | 2KB internal RAM
+1    | 0x0800   | 0x0800   | Mirror of $0000-$07FF
+2    | 0x1000   | 0x0800   | Mirror of $0000-$07FF
+3    | 0x1800   | 0x0800   | Mirror of $0000-$07FF
+4    | 0x2000   | 0x0008   | PPU registers
+5    | 0x2008   | 0x1FF8   | Mirrors of $2000-$2008
+6    | 0x4000   | 0x0018   | APU and I/O registers
+7    | 0x4018   | 0x0008   | APU and I/O test registers
+8    | 0x4020   | 0x1FE0   | Cartridge data
+9    | 0x6000   | 0x2000   | Cartridge RAM
+10   | 0x8000   | 0x8000   | Cartridge ROM
 
 
 ## SNES
