@@ -144,3 +144,4 @@
   - [Un Ejemplo Simple en como evitar el Abuso de Estados de Guardado](Simple-Example-of-How-to-Avoid-Load-State-Abusing-es)
   - [Evitar el Problema de que un Contador se Incremente Dos Veces en el Mismo Frame](Circumvent-the-Problem-of-a-Counter-Incrementing-Twice-in-the-Same-Frame-es)
   - [Creando un Temporizador con un ResetIf Hits basandote en la Velocidad de un Juego](Creating-a-Timer-with-ResetIf-Hits-based-on-the-Speed-of-the-Game-es)
+- [Plantillas para Logros](Achievement-Templates-es)
