@@ -38,8 +38,12 @@ https://raw.githubusercontent.com/mikeryan/n64dev/master/docs/n64ops/n64ops%23h.
 
 http://gameboy.mongenel.com/dmg/asmmemmap.html
 
+In addition, the working RAM bank is appended and occupies the 0x10000-0x10FFF region.
+
 
 ## GBC
+
+The memory map is equivalent to the Game Boy's, but working RAM banks 1-7 are mapped to the 0x10000-0x16FFF region.
 
 
 ## GBA
