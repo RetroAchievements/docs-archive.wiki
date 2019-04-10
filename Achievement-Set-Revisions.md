@@ -6,19 +6,18 @@ Revisions, as in working on a set that has existing achievements typically requi
 
 Any developer wanting to revise a set need to:
 
-1. Prepare a plan for each
+1. Prepare a plan for each (where you're not the original author)
    - Addition
    - Demotion
    - Achievement rework
    - Change to leaderboards
+   - Update in rich presence
 
 2. Resolve the open tickets for all achievements that will be kept in the set.
 
 3. Present the plan
    - In the game page forum thread in full
    - In #revision-voting post a link to it
-   - Notify the original developer(s), (no response is needed)
-
 
 ### Getting Community Approval
 
@@ -41,18 +40,17 @@ If producing the revision is taking a longer time, every two months (+/- 2 weeks
 
 ### No need for approval
 
+- Adding rich presence to an entry that doesn't have rich presence.
+
 - Making changes to an achievement where you are the original author and no other developer has revised it.
 
-- You can freely resolve tickets or bugs on achievements made by developers who have have **10 or more open tickets that are older than two months** (you can see their open tickets from the Ticket Manager). This developer is considered **inactive** in their tickets. In these cases you're only allowed to fix the achievement to match the description; do not change the intention of the achievement without going through the revision process above. If you find a problem with an achievment that has an **active developer** either create a ticket or contact them to assist in resolution.
+- Resolving tickets or bugs on achievements made by developers who have have **10 or more open tickets that are older than two months** (you can see their open tickets from the Ticket Manager). This developer is considered **inactive** in their tickets. In these cases you're only allowed to fix the achievement to match the description; do not change the intention of the achievement without going through the revision process above. If you find a problem with an achievment that has an **active developer** either create a ticket or contact them to assist in resolution.
 
 - Adding battery save, cheat code, or password protections to achievements where the developer is **inactive**. (be sure to properly test your changes). If they are **active**, either create a ticket or contact them to assist applying the improvements.
 
 - Making changes to game page information and screenshots (but make backup of previous images in forum. Regarding the game icon, check the [Game Icon Gauntlet process](Badge-and-Icon-Creation#game-icon-gauntlet))
 
 - Updating badges (keep in mind [the guidelines here](Badge-and-Icon-Creation#uploading-badges-non-developer))
-
-- Updating rich presence (but explain changes or post backup of the previous one in forum.)
-
 
 ## Making changes to game icons/trophies
 
