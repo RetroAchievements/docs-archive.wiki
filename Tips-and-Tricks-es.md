@@ -41,43 +41,43 @@ También mira: [Conceptos No-Bievenidos](Developers-Code-of-Conduct-es#conceptos
 
 - **Glitchless, por favor!**: No hagas logros donde requieras el uso de glitches. Glitches, en la mayoría de los casos, corrompen y destabilizan la RAM y memoria del juego. Para agregar básicamente rompen todo el set de logros. Por eso es, sabio agregar protección a esto para así detener a los jugadores de utilizarlos y conseguir los logros fácilmente.
 
-- **Evita utilizar solamente texto y gráficas**: La mayoría de las veces, un logro que requiere que pase cierto evento especial puede estar atado a una event flag (usualmente un single bit or byte), or to an item received by the player. It is better practice to use these values than to check the ID of text being displayed in a text box, or, even worse, video RAM (memory tied to the actual graphics displaying on the screen) as they are often less stable. Especially between different versions of a single game, and they are more difficult to debug.
+- **Evita utilizar solamente texto y gráficas**: La mayoría de las veces, un logro que requiere que pase cierto evento especial puede estar atado a una event flag (usualmente un single bit or byte), o a un objeto recibido por el jugador. Es mucho mejor utilizar estos valores que utilizar el ID de texto que se muestra en la caja de texto, o, mucho peor, RAM de vídeo (memoria atada a los gráficos que se muestran en pantalla) ya que muchas veces son menos estables. Especialmente en versiones diferentes del juego, y son mas difíciles de trabajar.
 
-- **We love Art**:  Pretty badges are rewarding badges! It should visually represent the achievement itself, or hint at the location in the game for secrets.  Matching to the game's art style works well.  Google Image searches for "Sprite Sheets" is an useful tip to include some game art. If you're a good graphics artist, updating badges is your time to shine! More info can be found at the [Badge and Icon Creation page](Badge-and-Icon-Creation).
-
-
-## Naming Convention Tips
-
-- **No Symbols**: Do not use accented/special characters like the `é` in Pokemon, as they currently break a few things (like feed). They are also not visible in search without the special character. Same for UTF-8 Universal Emoji codes. **Allowed exception**: [Rich Presence Scripts](Rich-Presence).
-
-- **Mind your English**: avoid grammar mistakes. As RetroAchievements is an international community, using English for Code Notes is a good practice, as another developer can use your notes in the future.
+- **Amamos el Arte**:  Badges bonitos son badges que dan gusto conseguir! Tiene que representar visualmente el logro en si, o una pista de acuerdo a la ubicación en el juego para evadir secretos.  Que estén a la par con el estilo de arte del juego funciona muy bien.  Buscar en Google Imágenes "Sprite Sheets" es un tip muy útil para incluir arte del juego. Si eres un buen artista gráfico, sera tu tiempo de brillar actualizando badges! Puedes encontrar mas información en la [Pagina de Creación de Badges e Iconos](Badge-and-Icon-Creation-es).
 
 
-## Tricks
+## Tips en tu estructura gramatical
 
-### Finding the address for Demo Mode
+- **No Símbolos**: No utilizas caracteres de acentos/especiales como la `é` en Pokemon, ya que actualmente rompen algunas cosas (como el feed). Cambien no son visibles en la búsqueda si no se introduce el carácter especial. Lo mismo para códigos universales de Emoji UTF-8. **Excepción Permitida**: [Scripts de Rich Presence](Rich-Presence-es).
 
-An usual trick to start filtering addresses to find the Demo Mode is to let the demo begin and then start to filter `=` "Last Known Value" and press "Filter" many times, stopping right before the demo ends (be careful to not filter after the demo ends).
-
-Now start the game normally and when you're able to control the character change the filter to `!=` and then filter *one single time*. The filtered addresses are the ones that has changed since the demo mode.
-
-Now change the filtering back to `=` and then start a sequence of play-and-filter. Which means play a bit, move around then scenario, defeat some enemies, and then filter.
-
-**Pro tip**: It is very very very useful to have savestates in different levels of the game, so you can do the play-and-filter in different scenarios and make the filtering more effective.
-
-After getting a few addresses as result, quite often the demo value will be `1` (sometimes it's also `ff`). If you find a potential address edit it to `0` and check if you become able to control the character. If yes, BINGO!, that's the address you're looking for.
+- **Cuida tu Ingles**: evita errores ortográficos. Como RetroAchievements es una comunidad internacional, utilizar el Ingles para las Notas de Código es una buena practica, ya que otro desarrollador puede utilizar tus notas en un futuro.
 
 
-### Address Watcher
+## Trucos
 
-Here's an easy trick using a dummy achievement to watch an address for any changes, which is something you'll quite often want to know.
+### Encontrando la variable para el Modo Demo
+
+Un truco usual para empezar a filtrar valores para encontrar el Modo Demo es dejar que empieze y asi empezar a filtrar con `=` "Last Known Value" y presionar "Filter" suficiente veces, deteniéndote una vez que el demo hubiera terminado (ten cuidado de no filtrar después que se hubiera terminado el demo).
+
+Ahora empieza el juego de manera normal y cuando tengas control del personaje cambie el filtro a `!=` y filtra *solo una vez*. Los valores que se filtraron son los que cambiaron desde el modo demo.
+
+Ahora cambien el filtro de regreso a `=` y entonces inicia una secuencia de jugar-y-filtrar. Que significa juega un poco, muévete por el escenario, derrota algunos enemigos, y entonces filtra.
+
+**Pro tip**: Es muy muy muy útil tener estados de guardado (savestates) en diferentes niveles del juego, ya que puedes hacer lo de jugar-y-filtrar en diferentes escenarios y hacer el filtrado mas efectivo.
+
+Después de conseguir algunas variables como resultado, por lo general el valor de demo es igual a `1` (algunas veces también es `ff`). Si encuentras una dirección potencial editala a `0` y checa si eres capaz de mover al personaje. Si sí, BINGO!, esa es la variable que estabas buscando.
+
+
+### Observador de Variables (Address Watcher)
+
+Aquí un truco fácil utilizando un logro de prueba para observar si una variable tiene cambios, que es algo que tu vas a querer saber comúnmente.
 
 ![](https://user-images.githubusercontent.com/32706333/51081767-dbdb0880-16b4-11e9-9672-4b39721accd3.png)
 
-**Conditions Explained**  
+**Condiciones Explicadas**  
 
-1. ``Value 1 = Value 0``; This is to prevent the achievement from ever being true, as the value 0 never equals 1.
-2. ``Value 1 = Value 1``; For this trick to work the achievement needs hits to reset. When 1 = 1 hits will be added to this condition.
-3. ``ResetIf Mem 0x10 != Delta 0x10``; This is the address you want to watch. Any time there is a change the achievement will reset.
+1. ``Valor 1 = Valor 0``; Esto es para prevenir que el logros jamas sea verdadero, ya que el valor 0 nunca va a ser igual a 1.
+2. ``Valor 1 = Valor 1``; Para que funcione este truco el logro necesita hits para que se resetee. Cuando 1 = 1 hits serán agregados a la condición.
+3. ``ResetIf Mem 0x10 != Delta 0x10``; Esta es la variable que quieres observar. Cada vez que hay un cambio el logro se va a reiniciar.
 
-- Last of all make sure that ``Pause on Reset`` and ``Active`` are both checked. Now you will get a pop-up and emulation will pause each time this address changes.
+- Por ultimo checa que las casillas de ``Pause on Reset`` y ``Active`` estén marcadas. Ahora vas a conseguir un pop-up y la emulación se va a pausar cada vez que la variable cambie.
