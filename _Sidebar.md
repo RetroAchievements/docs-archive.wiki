@@ -146,3 +146,16 @@
   - [Evitar el Problema de que un Contador se Incremente Dos Veces en el Mismo Frame](Circumvent-the-Problem-of-a-Counter-Incrementing-Twice-in-the-Same-Frame-es)
   - [Creando un Temporizador con un ResetIf Hits basandote en la Velocidad de un Juego](Creating-a-Timer-with-ResetIf-Hits-based-on-the-Speed-of-the-Game-es)
 - [Plantillas para Logros](Achievement-Templates-es)
+- [Tips y Trucos](Tips-and-Tricks-es)
+- [Escala de Dificultad y Balance](Difficulty-Scale-and-Balance-es)
+- [Diseño de Logros]
+- [Mapa de Desarrollo de Logros]
+- [Revisiones en el Set de Logros]
+- [Creación de Badges e Iconos]
+- [Tablas de Clasificación]
+- [Rich Presence]
+- [Trabajando con el ROM adecuado]
+- [Identificación del Juego]
+- [Guía de Sets Bonus]
+- [Logros para hacks de ROM]
+- [Tips Específicos de Consolas]
