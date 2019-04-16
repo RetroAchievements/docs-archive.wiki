@@ -1,10 +1,10 @@
 Un `ResetIf` (ResetearSi) puede ser elegido en la columna de Bandera (Flag) en el Editor de Logros (Achievement Editor)
 
-Si la condicion asociada es verdad, **todos los** [hit counts](Hit-Counts-ES) en el logro se van a resetear a 0. Esto incluye hit counts en otros grupos (mas sobre eso en [Alt Groups (Grupos Alternos)](Alt-Groups-ES) mas abajo).
+Si la condicion asociada es verdad, **todos los** [hit counts](Hit-Counts-es) en el logro se van a resetear a 0. Esto incluye hit counts en otros grupos (mas sobre eso en [Alt Groups (Grupos Alternos)](Alt-Groups-es) mas abajo).
 
 El logro no se va a disparar si uno o mas condiciones `ResetIf` son verdaderas, incluse si no hay condiciones que necesitan hit counts (contadores de golpes).
 
-Puedes encontrar muchos ejemplos de `ResetIf` en la [pagina de Ejemplos Reales](Real-Examples-ES).
+Puedes encontrar muchos ejemplos de `ResetIf` en la [pagina de Ejemplos Reales](Real-Examples-es).
 
 ## `ResetIf` con hit counts
 
