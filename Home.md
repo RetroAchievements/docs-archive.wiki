@@ -33,3 +33,4 @@ You can help to improve these docs editing/creating the pages at [RetroAchieveme
 ## Translations
 
 - [Portuguese](Home-pt_BR)
+- [Spanish](Home-es)
