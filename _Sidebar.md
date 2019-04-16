@@ -148,14 +148,5 @@
 - [Plantillas para Logros](Achievement-Templates-es)
 - [Tips y Trucos](Tips-and-Tricks-es)
 - [Escala de Dificultad y Balance](Difficulty-Scale-and-Balance-es)
-- [Diseño de Logros]
-- [Mapa de Desarrollo de Logros]
-- [Revisiones en el Set de Logros]
-- [Creación de Badges e Iconos]
-- [Tablas de Clasificación]
-- [Rich Presence]
-- [Trabajando con el ROM adecuado]
-- [Identificación del Juego]
-- [Guía de Sets Bonus]
-- [Logros para hacks de ROM]
-- [Tips Específicos de Consolas]
+
+[//]: # (Hey, eldexter! Please do not add stuff that are not links to valid pages here. Thanks! )
