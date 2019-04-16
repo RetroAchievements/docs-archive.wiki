@@ -8,7 +8,7 @@ Funciona similarmente a `Add Source`, pero una bandera `Sub Source` convierte el
 
 **Nota 2**: La ultima linea (sin el `Add Source` o `Sub Source`) aun se **agrega** a la comparativa final (Es una condicion que se tiene que cumplir). 
 
-Utlizando este [ejemplo de uso de un `AddSource`](AddSource-Flag-ES), si lo remplazamos con un `Sub Source` y con los mismos valores (`valor(0x8010) = 1` and `valor(0x8020) = 2`), la comparacion seria `-1 + 2 > 0`, o `1 > 0`.
+Utlizando este [ejemplo de uso de un `AddSource`](AddSource-Flag-es), si lo remplazamos con un `Sub Source` y con los mismos valores (`valor(0x8010) = 1` and `valor(0x8020) = 2`), la comparacion seria `-1 + 2 > 0`, o `1 > 0`.
 
 ## Utilizando SubSource para Contar Incrementos Especificos
 
