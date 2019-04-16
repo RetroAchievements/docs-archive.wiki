@@ -41,6 +41,7 @@ Para obtener más información sobre el "checksum" y los hashes, puedes leer est
 ## Listas completas de la mayoría de los juegos en la base de datos de RetroAchievements
 
 El usuario [caricatur](https://retroachievements.org/User/caricatur) hizo un gran trabajo al compilar algunas listas de ROM vinculadas a los juegos que tenemos en la base de datos en RetroAchievements. Aquí están los enlaces a las publicaciones del foro respectivas:
+
 - [Mega Drive/Genesis](https://retroachievements.org/viewtopic.php?t=6413)
 - [Master System](https://retroachievements.org/viewtopic.php?t=6436)
 - [PC Engine](https://retroachievements.org/viewtopic.php?t=6409)
