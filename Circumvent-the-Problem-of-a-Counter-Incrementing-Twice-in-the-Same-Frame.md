@@ -26,7 +26,7 @@ Let's take a look at the achievement logic and then we'll see the explanation:
 
 So now the structure of the achievement is going to be like this:
 
-![](https://i.imgur.com/ufPTDF3.png)
+![](https://i.imgur.com/sDtPpX9.png)
 
 **Conditions**
 
@@ -39,3 +39,15 @@ So now the structure of the achievement is going to be like this:
 4. Reset the counter if not in the Bonus stage.
 
 All these conditions could be translated as "while in the bonus stage, trigger the achievement if the candy counter changes 99 times, and if the candy counter is incremented by 2 in the same frame, count an extra change in the candy counter."
+
+So, now it is 100% solved, right? Well, actually, almost. There is still a very minor exception. Remember it was said before that `!=` was being used instead of `>` because `when the player has 99 candies and collect one more, the counter goes to zero`?
+
+This means that, if we get two canes in the same frame (which is already rare), there's a very small possibility that this change will be from `98 -> 00` or from `99 -> 01`. In these only two cases our code won't work, because `00 - 98` is not 2, it is `-98`. Same thing for `01 - 99`, it is not 2, it is also `-98`.
+
+Despite being a very unlikely possibility, we should treat this case too. So we're gonna add two more requirements to the code, and it will end up looking like this:
+
+![](https://i.imgur.com/6wePK8N.png)
+
+It is the same as before, with the only changes being lines 3 and 4, which represents an extra `SubSource + Add Hits` to check if `0xCANDIES - Delta 0xCANDIES = -98`, only to take care of this very minor exception just mentioned.
+
+And now it is solved!
