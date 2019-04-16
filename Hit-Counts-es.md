@@ -8,10 +8,10 @@ Si agregas un contador de golpes (hit count), por ejemplo 5, significa que la co
 
 **PORFAVOR, NOTA**: si una condicion tiene cero hit count, y llega al numero requirido, esta condicion ya no esta siendo buscada. Sigue permaneciendo como verdadera, **ALMENOS** que tengas un [`ResetIf`](ResetIf-Flag), que discutiremos mas abajo.
 
-Condiciones con [`Reset If`](ResetIf-Flag-ES) y [`PauseIf`](PauseIf-Flag-ES) tambien pueden tener hits. Sigue los links para mas informacion.
+Condiciones con [`Reset If`](ResetIf-Flag-es) y [`PauseIf`](PauseIf-Flag-es) tambien pueden tener hits. Sigue los links para mas informacion.
 
-En la seccion de [Ejemplos de Verdad](Real-Examples-ES) hay dos buenos ejemplos:
+En la seccion de [Ejemplos de Verdad](Real-Examples-es) hay dos buenos ejemplos:
 
-- [Utilizando Hit Counts como un Contador](Using-Hit-Counts-as-a-Timer-ES)
-- [Utilizando Valores Delta y Hit Counts para detectar un Incremento](Using-Delta-Values-and-Hit-Counts-to-Detect-an-Increment-ES)
-- [Simple ejemplo de como evadir el abuso en Estados de Guardado (Load States)](Simple-Example-of-How-to-Avoid-Load-State-Abusing-ES)
+- [Utilizando Hit Counts como un Contador](Using-Hit-Counts-as-a-Timer-es)
+- [Utilizando Valores Delta y Hit Counts para detectar un Incremento](Using-Delta-Values-and-Hit-Counts-to-Detect-an-Increment-es)
+- [Simple ejemplo de como evadir el abuso en Estados de Guardado (Load States)](Simple-Example-of-How-to-Avoid-Load-State-Abusing-es)
