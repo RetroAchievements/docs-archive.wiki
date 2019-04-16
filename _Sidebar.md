@@ -113,6 +113,8 @@
 
 ## Español
 
+- [Introdução](Home-es)
+
 ### General
 
   - [Código de Conducta del Usuario](Users-Code-of-Conduct-es)
@@ -121,11 +123,11 @@
 
 ### Desarrolladores
 
-  - [Intro](Developer-docs-es)
-  - [Codigo de Conducta del Desarrollador](Developers-Code-of-Conduct-es)
-  - [Como convertirme en un Desarrollador de Logros](How-to-Become-an-Achievement-Developer-es)
-  - [Primeros pasos como un Desarrollador de Logros](Getting-Started-as-an-Achievement-Developer-es)
-  - [Un vistazo al Inspector de Memoria](Memory-Inspector-Overview-es)
+- [Intro](Developer-docs-es)
+- [Codigo de Conducta del Desarrollador](Developers-Code-of-Conduct-es)
+- [Como convertirme en un Desarrollador de Logros](How-to-Become-an-Achievement-Developer-es)
+- [Primeros pasos como un Desarrollador de Logros](Getting-Started-as-an-Achievement-Developer-es)
+- [Un vistazo al Inspector de Memoria](Memory-Inspector-Overview-es)
 - Características en la Logica de un Logro
   - [Intro](Achievement-Logic-Features-es)
   - [Contador de Golpes (Hit Counts)](Hit-Counts-es)
