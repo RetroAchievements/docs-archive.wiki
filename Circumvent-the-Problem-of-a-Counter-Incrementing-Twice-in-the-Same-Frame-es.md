@@ -1,4 +1,4 @@
-En este ejemplo veras como evitar el problema de que un contador se incremente dos veces en el mismo frame combinando un [SubSource](SubSource-Flag-ES) y [AddHits](AddHits-Flag-ES).
+En este ejemplo veras como evitar el problema de que un contador se incremente dos veces en el mismo frame combinando un [SubSource](SubSource-Flag-es) y [AddHits](AddHits-Flag-es).
 
 En la libreria del Game Boy Advance hay un plataformero Navideño conocido como [Santa Claus Jr. Advance](http://retroachievements.org/Game/7152). Hay algunos logros de coleccionar varios dulces en cada uno de los Stages Bonus.
 
