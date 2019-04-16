@@ -1,3 +1,5 @@
+# Como convertirme en un Desarrollador de Logros
+
 Este documento describe todos los pasos que cualquier aspirante a desarrollador de logros tiene que seguir antes de conseguir estatus de Desarrollador. Estos requisitos también son una lista de requisitos para los Reseñadores de Código (desarrolladores que inspeccionan el código de nuevos desarrolladores).
 
 **Cualquiera puede convertirse en un desarrollador en RetroAchievements si pone el suficiente esfuerzo.**
