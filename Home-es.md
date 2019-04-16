@@ -2,35 +2,35 @@
 [![ra_logo_large](https://retroachievements.github.io/assets/images/retroachievements-logo-large.png)](https://retroachievements.org)
 ---
 
-Welcome to the [RetroAchievements documentation](https://docs.retroachievements.org/)!
+Bienvenido a la [Documentacion de RetroAchievements](https://docs.retroachievements.org/)!
 
-First of all, you must know and adhere the [User's Code of Conduct](Users-Code-of-Conduct).
+Primero que nada, tienes que seguir y conocer [Codigo de Conducta del Usuario](Users-Code-of-Conduct-es).
 
-If you're looking for docs about creating achievements, check our [Developer docs](Developer-docs) section.
+Si estas buscando documentos sobre creacion de logros, checa nuestra seccion de [documentos para Desarrolladores](Developer-docs-es).
 
-We encourage all community members to join our [Discord Server](https://discord.gg/dq2E4hE), we use this for most communication.
+Animamos a todos los miembros de la comunidad unirse a nuestro [servidor de Discord](https://discord.gg/dq2E4hE), lo usamos para la mayoría de las comunicaciones.
 
-The complete list of pages is on the sidebar, but here's a brief description of some of them:
+La lista completa de paginas se encuentran en la barra de alado, pero aqui una breve descripcion de algunos de ellos:
 
-- [FAQ](FAQ): the Frequently Asked Questions (like [which RetroArch core should I use?](http://docs.retroachievements.org/FAQ/#which-retroarch-core-should-i-use)).
+- [FAQ](FAQ-es): las Preguntas Frecuentes (como [cual núcleo (Core) RetroArch debería usar?](https://github.com/RetroAchievements/docs/wiki/FAQ-es#qu%C3%A9-n%C3%BAcleos-core-retroarch-deber%C3%ADa-usar)).
 
-- [Global Leaderboard and Achievement Hunting Rules](Global-Leaderboard-and-Achievement-Hunting-Rules): explains the rules for the Global Leaderboard, what's the Untracked status, what can be considered cheating, etc.
+- [Tablas de Clasificacion Globales y Reglas para Cazar Logros](Global-Leaderboard-and-Achievement-Hunting-Rules-es): explica las reglas para las tablas globales, que es el estatus No Rastreado (Untracked), que puede ser considerado como hacer trampa, etc.
 
-- [Downloads](Downloads): our alternative downloads page.
+- [Descargas](Downloads-es): nuestra pagina de descargas alternativa.
 
-- [Free Games](Free-Games): games that are completely and legally free download and play on your emulators.
+- [Juegos Gratuitos](Free-Games): juegos que son completamente legales descargar y jugar en emuladores.
 
-- [My game is not loading achievements](My-game-is-not-loading-achievements): what you have to do when your game isn't loading achievements.
+- [Mi juego no esta cargando logros](My-game-is-not-loading-achievements-es): que hacer cuando tu juego no esta cargando logros.
 
-- [Why you shouldn't use the load state feature](Why-you-shouldn't-use-the-load-state-feature): why you should expect to have issues if you use save/load state while playing.
+- [Porque no deberias de utilizar la opcion de salvar estados (load state)](Why-you-shouldn't-use-the-load-state-feature): porque deberias de esperar tener problemas si salvas/cargas estados mientras juegas.
 
-- [A message for Achievement Hunters and Completionists about revisions](A-message-for-Achievement-Hunters-and-Completionists-about-revisions): why you shouldn't be frustrated when a revision on an achievement set is made.
+- [Un mensaje para los Cazadores de Logros y Complecionistas sobre las revisiones](A-message-for-Achievement-Hunters-and-Completionists-about-revisions): porque no deberias de frustrarte cuando una revision en un set de logros es publicada.
 
-- [How to contribute if you are not a developer](How-to-contribute-if-you-are-not-a-developer): if you don't know how to develop achievements, there are many other ways to contribute with the community.
+- [Como contribuir si no eres un desarrollador](How-to-contribute-if-you-are-not-a-developer): si tu no sabes como crear logros, hay muchas otras maneras para contribuir en la comunidad.
 
-You can help to improve these docs editing/creating the pages at [RetroAchievements wiki](https://github.com/RetroAchievements/docs/wiki).
+Puedes ayudar a mejorar los documentos editando/creando paginas en la [Wiki de RetroAchievements](https://github.com/RetroAchievements/docs/wiki).
 
-## Translations
+## Traducciones
 
 - [English (original)](Home)
 - [Portuguese](Home-pt_BR)
