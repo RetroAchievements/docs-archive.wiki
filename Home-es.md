@@ -16,7 +16,7 @@ La lista completa de páginas se encuentran en la barra lateral, pero aquí una 
 
 - [Tablas de Clasificación Globales y Reglas para Obtener Logros](Global-Leaderboard-and-Achievement-Hunting-Rules-es): explica las reglas para las tablas globales, que es el estado No Rastreado (Untracked), que puede ser considerado como hacer trampa, etc.
 
-- [Descargas](https://github.com/RetroAchievements/docs/wiki/Downloads-es): nuestra página de descargas alternativa.
+- [Descargas](Downloads-es): nuestra página de descargas alternativa.
 
 - [Juegos Gratuitos](Free-Games): juegos que son completamente legales descargar y jugar en emuladores.
 
