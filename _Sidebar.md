@@ -120,6 +120,7 @@
   - [Código de Conducta del Usuario](Users-Code-of-Conduct-es)
   - [FAQ - Preguntas Frecuentes](FAQ-es)
   - [Mi juego no esta cargando los logros](My-game-is-not-loading-achievements-es)
+  - [Descargas](Downloads-es)
 
 ### Desarrolladores
 
