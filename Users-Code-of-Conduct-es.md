@@ -24,12 +24,12 @@ Ejemplos de comportamientos inaceptables de parte de los participantes incluyen:
 
 ## Responsabilidades de los Administradores
 
-Los Admins tienen el derecho y la responsabilidad de remover, editar, o denegar comentarios, Logros, Medallas, posteos en el foro, y otras contribuciones que no están alineadas a este Código de Conducta, o el banear temporal o permanentemente a cualquier participante por otros comportamientos que ellos consideren inapropiados, amenazantes, ofensivos, o dañinos. Cuándo el comportamiento inapropiado no es muy claro, los Admins discutirán entre ellos que acción deberá ser tomada. 
+Los administradores tienen el derecho y la responsabilidad de remover, editar, o denegar comentarios, Logros, Medallas, posteos en el foro, y otras contribuciones que no están alineadas a este Código de Conducta, o el banear temporal o permanentemente a cualquier participante por otros comportamientos que ellos consideren inapropiados, amenazantes, ofensivos, o dañinos. Cuándo el comportamiento inapropiado no es muy claro, los administradores discutirán entre ellos que acción deberá ser tomada. 
 
-Los Admins que no sigan o impongan el Código de Conducta en buena fe pueden enfrentar repercusiones temporales o permanentes como lo sera determinado por otros miembros lideres del proyecto. 
+Los administradores que no sigan o impongan el Código de Conducta en buena fe pueden enfrentar repercusiones temporales o permanentes como lo sera determinado por otros miembros lideres del proyecto. 
 
 ## Reportando 
 
-Instancias de abuso, acoso, trampa o de otro modo comportamientos inaceptables deberán ser reportados contactando al equipo de Admins de RetroAchievements en el [Servidor de Discord](https://discord.gg/dq2E4hE) enviando un mensaje directo a uno de los Admins activos (usuarios con nombres en rojo). También puedes contactar a todos los Admins activos enviando un Mensaje Privado al [usuario RAdmin en el sitio oficial](https://retroachievements.org/user/RAdmin). 
+Instancias de abuso, acoso, trampa o de otro modo comportamientos inaceptables deberán ser reportados contactando al equipo de moderadores de RetroAchievements en el [Servidor de Discord](https://discord.gg/dq2E4hE) (usuarios con nombres en azul). También puedes contactar a todos los administradores/moderadores activos enviando un Mensaje Privado al [usuario RAdmin en el sitio oficial](https://retroachievements.org/user/RAdmin). 
 
 Las quejas serán evaluadas, investigadas y respondidas cuando la circunstancia lo amerite.
