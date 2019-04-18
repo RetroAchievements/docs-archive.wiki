@@ -1,6 +1,6 @@
 # Como convertirme en un Desarrollador de Logros
 
-Este documento describe todos los pasos que cualquier aspirante a desarrollador de logros tiene que seguir antes de conseguir estatus de Desarrollador. Estos requisitos también son una lista de requisitos para los Reseñadores de Código (desarrolladores que inspeccionan el código de nuevos desarrolladores).
+Este documento describe todos los pasos que cualquier aspirante a desarrollador de logros tiene que seguir antes de conseguir estatus de Desarrollador. Estos requisitos también son una lista para los Reseñadores de Código (desarrolladores que inspeccionan el código de nuevos desarrolladores).
 
 **Cualquiera puede convertirse en un desarrollador en RetroAchievements si pone el suficiente esfuerzo.**
 
@@ -14,7 +14,7 @@ Cada desarrollador tiene que mínimo conocer los conceptos básicos y técnicas 
 1. [Empezando como un desarrollador de logros](Getting-Started-as-an-Achievement-Developer-es)
 2. [Caracteristicas en la lógica de un logro](Achievement-Logic-Features-es)
 
-Cualquier aspirante a desarrollador tiene que demostrar entender y seguir los siguientes conceptos:
+Cualquier aspirante a desarrollador tiene que demostrar seguir y entender los siguientes conceptos:
 
 - Búsqueda Básica en la RAM (que se te familiarice el [Inspector de Memoria](Memory-Inspector-Overview-es))
 - [Notaciones Hexadecimales](Memory-Inspector-Overview-es#decimal-binary-and-hexadecimal-notations)
@@ -26,11 +26,11 @@ Cualquier aspirante a desarrollador tiene que demostrar entender y seguir los si
 - Tamaño de la Memoria: [8-bit](Memory-Inspector-Overview-es#8-bit-mode) y [single bit](Memory-Inspector-Overview-es#single-bits)
 - Comparadores en la logica de los Logros mas allá de ``=``, por ejemplo ``>``, ``<``, ``!=``
 - [Añadir badges/medallas a un logro](How-to-contribute-if-you-are-not-a-developer-es#make-badges-for-achievements)
-- [Crear descripciones certeras para logros](Developers-Code-of-Conduct-es#Reglamento-de-Diseño-Basico-de-Logros)
+- [Crear descripciones certeras en los logros](Developers-Code-of-Conduct-es#Reglamento-de-Diseño-Basico-de-Logros)
 - Añadir las [protecciones](Getting-Started-as-an-Achievement-Developer-es/#important-tips) adecuadas
 - Hacer un [set de logros estable](Getting-Started-as-an-Achievement-Developer-es/#important-tips)
 
-**Nota**: Tu no necesitas el dominio total de todos estos conceptos para tener un set publicado, pero si los necesitas para tener para obtener un rol como desarrollador completo.
+**Nota**: Tu no necesitas el dominio total de todos estos conceptos para tener un set publicado, pero si los necesitas para obtener un rol como desarrollador completo.
 
 
 
