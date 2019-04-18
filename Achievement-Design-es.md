@@ -2,9 +2,9 @@ Esta es una guía en como pensar en un buen diseño de logros. No el lado técni
 
 Este contenido es un resumen de lo que [originalmente escribió el usuario de RA cirellio en un tema del foro](http://retroachievements.org/viewtopic.php?t=1235).
 
-## Logros basados en Progresion
+## Logros basados en Progresión
 
-Hay 3 tipos de logros basados en progresión: progresion simple, progresión basada en historia, y logros de progresión/colección.
+Hay 3 tipos de logros basados en progresión: progresión simple, progresión basada en historia, y logros de progresión/colección.
 
 ### Progresion Simple
 
@@ -18,12 +18,12 @@ Toma ligeramente mas trabajo programar un logro donde el jugador necesita comple
 - Bueno: Completa el juego. 
 - Malo: Empieza el juego. 
 
-Es cierto que los logros basados en progresión son usualmente logros regalados, pero generalmente todos estamos de acuerdo en que un logro sobre empezar el juego es demasiado fácil, y no del todo memorable para el jugador. Es simplemente una formalidad, sin embargo, is often the most memorable part of a game for a player, and completing a game is definitely an achievement in itself. It's a good practice to make such achievement work like "Beat last stage and beat the game".
+Es cierto que los logros basados en progresión son usualmente logros regalados, pero generalmente todos estamos de acuerdo en que un logro sobre empezar el juego es demasiado fácil, y no del todo memorable para el jugador. Es simplemente es una norma, sin embargo es muchas veces la parte mas memorable de un juego para el jugador, y completar un juego es definitivamente un logro en si. Es correcto hacer un logro que funcione de la siguiente manera "Completa el ultimo mundo y completa el juego".
 
-- Good: Cleared the ice theme stages, or Cleared the first five stages, or Cleared the first ten stages. 
-- Bad: Complete Stage 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11-200 (all separate achievements) 
+- Bueno: Completa los stages con temática de nieve, Completa los primeros cinco stages, o Completa los primeros diez stages. 
+- Malo: Completa el Stage 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11-200 (todos los logros por separado) 
 
-One of the worst things you can do is create achievement spam. Puzzle games are notorious for these kinds of problems, because the stages are short and often, there are one-hundred of them or more. As a result, the main page feed ends up with a lot of micro-updates, which spams other folks' achievements down and off the front page quickly. The way to come off as more professional in this matter is to space out the achievements a bit more, into groups of stages. For instance, if stages 1-10 are all fire themed, and stages 11-20 are all outer-space themed, you can create achievements around these themes. Be creative. 
+Una de las peores cosas que puedes hacer es spammear logros. Juegos de Puzzle son notorios por tener ese tipo de problemas, porque los stages son cortos y por lo regular, hay cientos o hasta mas. Como resultado, el feed de la pagina principal termina con un montón de micro-actualizaciones, y sacan a los logros de otros usuarios rápidamente del feed. La manera de corregir esto de la manera mas profesional es espaciar los logros un poco mas, into groups of stages. For instance, if stages 1-10 are all fire themed, and stages 11-20 are all outer-space themed, you can create achievements around these themes. Be creative. 
 
 
 ### Story Based Progression: 
