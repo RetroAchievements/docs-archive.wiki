@@ -133,15 +133,6 @@ Here's a list of the current staff members in alphabetical order.
 
   <tr>
     <td align="center">
-      <a href="https://retroachievements.org/User/KingDice"><img src="https://retroachievements.org/UserPic/KingDice.png"></a>
-    </td>
-    <td>
-<b>KingDice</b>: posts Discord Achievement News
-    </td>
-  </tr>
-
-  <tr>
-    <td align="center">
       <a href="https://retroachievements.org/User/leiradel"><img src="https://retroachievements.org/UserPic/leiradel.png"></a>
     </td>
     <td>
