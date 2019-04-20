@@ -109,7 +109,7 @@ También hay una forma de informar sobre logros rotos directamente a través del
 
 Agrega detalles del estado de tu juego, cuándo se activó/no se activó el logro, en qué modo de juego ocurrió, dónde estabas cuando sucedió/no sucedió, si reseteaste el juego recientemente, o cualquier otra cosa que creas que pueda ser relevante para el logro. Esto es necesario para nuestro sistema, para que los desarrolladores sepan dónde esta el problema.
 
-### Completé un logro difícil pero no se activó, ¿se me puede otorgar manualmente?
+### Completé un logro difícil pero no se activó, ¿se me puede desbloquear manualmente?
 
 Sí. Pero debes seguir los siguientes pasos:
 
