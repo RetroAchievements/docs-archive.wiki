@@ -266,9 +266,9 @@ You can without doubt use these symbols in rich presence.
 💰=Money  
 🚩=Level/Stage   
 
-For custom unicode [ShapeCatcher](http://shapecatcher.com/) is an excellent resource, you can draw what you're looking for and an AI will find similar matches. Just be careful to not use unicode that *too obscure*. They don't all display on all systems.
-
 While making Rich Presence devs need to be careful that they are communicating clearly. If you are using non-standard symbols they will make sense to you but could be entirely confusing to others. **When using non-standard symbols, check them with someone else** or a few people to see if the symbols you use make sense. If they don't, use better symbols, use text or use symbols alongside of text.
+
+For custom unicode/emoji [ShapeCatcher](http://shapecatcher.com/) is an excellent resource, you can draw what you're looking for and an AI will find similar matches. Just be careful to not use unicode that *too obscure*, as they don't all display on all systems.
 
 Take note of community display preference:
 ![image](https://user-images.githubusercontent.com/32706333/56547116-a65a7c80-6539-11e9-951c-83b4f9930b3e.png)
