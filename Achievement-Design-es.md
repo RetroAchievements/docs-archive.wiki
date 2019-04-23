@@ -23,49 +23,49 @@ Es cierto que los logros basados en progresión son usualmente logros regalados,
 - Bueno: Completa los stages con temática de nieve, Completa los primeros cinco stages, o Completa los primeros diez stages. 
 - Malo: Completa el Stage 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11-200 (todos los logros por separado) 
 
-Una de las peores cosas que puedes hacer es spammear logros. Juegos de Puzzle son notorios por tener ese tipo de problemas, porque los stages son cortos y por lo regular, hay cientos o hasta mas. Como resultado, el feed de la pagina principal termina con un montón de micro-actualizaciones, y sacan a los logros de otros usuarios rápidamente del feed. La manera de corregir esto de la manera mas profesional es espaciar los logros un poco mas, into groups of stages. For instance, if stages 1-10 are all fire themed, and stages 11-20 are all outer-space themed, you can create achievements around these themes. Be creative. 
+Una de las peores cosas que puedes hacer es spammear logros. Juegos de Puzzle son notorios por tener ese tipo de problemas, porque los stages son cortos y por lo regular, hay cientos o hasta mas. Como resultado, el feed de la pagina principal termina con un montón de micro-actualizaciones, y sacan a los logros de otros usuarios rápidamente del feed. La manera de corregir esto de la manera mas profesional posible es espaciar los logros un poco mas, en grupos de stages. Por ejemplo, si los stages 1-10 todos tienen temática de fuego, y los stages 11-20 todos tienen temática del espacio, puedes crear logros basados en esas temáticas. Se creativo. 
 
 
-### Story Based Progression: 
+### Progresion Basada en Historia: 
 
-The most memorable moments in gaming history are often not related to item collection or sidequests, but to specific scenes relating to the story. 
+Los momentos mas memorables en la historia de los videojuegos usualmente no están relacionados a coleccionar un ítem o a misiones secundarias, sino a escenas especificas relacionadas con la historia. 
 
-**Examples:**
+**Ejemplos:**
 
-- First encounter with Pyramid Head in the Silent Hill series. 
-- Finding out the truth about Darth Revan in Knights of the Old Republic. 
-- Finding out what will happen in the future in Chrono Trigger. 
-- Launching the Cow in Earthworm Jim. 
-- Pretty much any character death. 
+- Primer encuentro con Pyramid Head en la serie de Silent Hill. 
+- Encontrando la verdad sobre Darth Revan en Knights of the Old Republic. 
+- Encontrando que es lo que va a pasar en el futuro en Chrono Trigger. 
+- Lanzando la Vaca en Earthworm Jim. 
+- Casi cualquier muerte de algún personaje. 
 
-The thing you have to be extra-careful with here is spoilers. If you catch a progression-based achievement that has a spoiler in it, by all means contact the dev about it. And devs, please be receptive when it comes to constructive criticism! Also, the number and even percentage of these will vary from game to game--The dependance lies heavily upon how story-driven the game is. 
+La cosa es de ser extremadamente cuidados con los spoilers. Si encuentras algún logro relacionado con historia y cuenta con un spoiler, contacta al desarrollador responsable. Y a los desarrolladores, por favor sean comprensivos cuando se trate de critica constructiva, el numero y el porcentaje de este tipo de logros varia de juego en juego--Esto realmente se vasa en que tan fuertemente el juego esta enfocado en su historia. 
 
 
-### Progression/Collection
+### Progresión/Colección
 
-Progression/Collection is a common hybrid. Not only are you collecting an item, but it also launches into a memorable (and mandatory) scene. 
+Progresión/Colección es comúnmente un híbrido. No solo estas coleccionando un ítem, sino también sale una memorable (y mandataria) escena.
 
-**Examples:**
+**Ejemplos:**
 
-- Obtaining the Master Sword in Link to the Past, which lifts the curse in the Lost Woods. 
-- Finding the sword on the beach in Link's Awakening, which launches into the first scene where the wise owl speaks to you. 
-- Picking your starter Pokemon, which happens during a beginning scene, but is a 'rite of passage' for most gamers. 
+- Obtener la Master Sword en A Link to the Past, que levanta la maldición en Lost Woods. 
+- Encontrar la espada en la playa en Link's Awakening, y sale la primer escena en el que el sabio búho habla contigo. 
+- Escoger tu Pokemon, el cual sucede en escena del principio, pero básicamente es 'un ritual' para la mayoría de jugadores.
 
-Achievements in this hybrid category are often more satisfying because they are pulling double-duty. The player is not only obtaining an item, but watching a memorable scene and nabbing an achievement all at once. Quite the rush of endorphins! 
+Logros en esta categoría híbrida tipicamente mas satisfactorios ya que hacen doble-trabajo. El jugador no esta solamente obteniendo un ítem, sino también viendo una escena memorable y obteniendo un logro a la vez. Bastante dosis de endorfinas! 
 
-### Progression Pros and Cons 
+### Progresion Pros y Contras
 
-Progression Achievements are guaranteed to the player on a normal play-through. So why even have them? 
+Logros basados en progresión son garantizados que le van a salir al jugador en un play-through normal. Entonces para que tenerlos en primer lugar? 
 
 #### Pros
 
-- A player deserves points for playing through a game! They do! Remember, a lot of folks are playing through these games for the very first time, and most games are quite hard to beat. Why shouldn't we reward players for a good ol' normal play-through? 
+- Un jugador merece puntos por jugar un jugar! A si lo es! Recuerda, bastantes usuarios estan jugando estos juegos por primera vez, y la mayoría de los juegos son algo difíciles de pasar. Porque no deberíamos de recompensarlos por un buen y clásico play-through? 
 
-- Periodic progression awards go a long way to encourage players to complete a game. 
+- Logros de progresión constantes a largo plazo motivan a los jugadores a completar el juego. 
 
-- Some players are more casual and don't intend to do much more than beat games on this website. Not everyone feels the need to Master every game in Hardcore mode. Many are perfectly happy grabbing whatever convenient side-achievements they can during a normal play-through, and there's nothing wrong with that. 
+- Algunos jugadores en este sitio web son mas casuales y no intentan hacer muchos mas que pasar juegos. No todos sienten la necesidad de Masterizar cada juego en Hardcore mode. Muchos son perfectamente felices agarrando uno que otro logro aparte durante su play-through normal, y no hay nada malo con eso. 
 
-- Some scenes are so memorable, they deserve achievements all their own! People who grew up with these games and love them look for these scenes in achievement lists, and it might just warm their heart when they see it was acknowledged. 
+- Algunas escenas son memorables, y merecen sus propio logros! Gente que creció con estos juegos mueren por ver esas escenas en la lista de logros, y tal vez les llegue un poco al corazón cuando vean que ya consiguieron ese logro. 
 
 - Progression Achievements help other people on the website gauge how far along a player is in a game, a bit like Rich Presence. We can drop a line to the player and say, "Good luck!" because we know the next section is pretty tricky. It encourages the community to interact. 
 
