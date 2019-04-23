@@ -255,22 +255,23 @@ This means use the Lookup or Format `Score`, and give it the sum of:
 - You can also add addresses together to give you lookups based on the sums of various addresses. This is used in the example in @Star. It's looking up sum the 6 lowest bits of the address 0xh79f. The way this address works is that so long as there is a value there Mario is invincible star mario and it counts down from hex value 0x23 (35 decimal) to 0. 23 in binary is 0010 0011 meaning the max sum of these bits could 5 during 0001 1111 when the count down reaches hex value 0x1f (31 decimal).
 
 ## Unicode Standard Symbols
+You can without doubt use these symbols in rich presence.
 
 ▌▌=Paused  
-🔁=Loop number  
-🚶=Lives. Other symbols that represent the game clearly are also suitable. 🐰=in a Bugs bunny Game, 🐵=in a Donkey Kong Country game, ✈=In a jet plane game,  
-💞=Continues  
-💯=Points  
+🔁=Continues  
 ⏰=In Game Time/Game Clock  
 🔑=Keys  
 💣=Bombs  
 ❤️ or ❤=In a game with hearts (e.g. Zelda)   
 💰=Money  
-⚖=Difficulty  
-🚩=Level/Stage  
- 
+🚩=Level/Stage   
 
 For custom unicode [ShapeCatcher](http://shapecatcher.com/) is an excellent resource, you can draw what you're looking for and an AI will find similar matches. Just be careful to not use unicode that *too obscure*. They don't all display on all systems.
+
+While making Rich Presence devs need to be careful that they are communicating clearly. If you are using non-standard symbols they will make sense to you but could be entirely confusing to others. **When using non-standard symbols, check them with someone else** or a few people to see if the symbols you use make sense. If they don't, use better symbols, use text or use symbols alongside of text.
+
+Take note of community display preference:
+![image](https://user-images.githubusercontent.com/32706333/56547116-a65a7c80-6539-11e9-951c-83b4f9930b3e.png)
 
 ## Developing Rich Presence
 
