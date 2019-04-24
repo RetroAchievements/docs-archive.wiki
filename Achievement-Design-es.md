@@ -82,42 +82,42 @@ Logros basados en progresión son garantizados que le van a salir al jugador en 
 
 ## Logros de Sidequest/Opcionales
 
-Vintage games, on their own, offer little-to-no incentive to beat a bonus mode, other than that it's something to do on a rainy day after you've beaten the game. Old games didn't have internet connectivity. And they had no social aspects other than 2-player mode, and maybe telling your friends at school that you beat something. But now, with RetroAchievements.org, we can display our vintage trophies (even though it requires us to redo what we've probably already done many years ago). These trophies are badges of honor. You can look at another member's Challenge Achievements and begin to understand how far they went, how skilled they are. Along with that comes respect from the other members. We socialize, we congratulate each other on a job well done. We feel like we belong, and we are in good company.
+Los juegos de antaño, por lo general, ofrecen de muy poco a nada por vencer un modo extra, mas allá de simplemente hacerlo en un día lluvioso después de pasar el juego. Los juegos viejos no contaban con una conexión a Internet. Y no contaban con aspectos sociales mas allá del modo de 2-jugadores, y tal vez decirle a tus amigos que pasaste algo. Pero ahora, con RetroAchievements.org, podemos mostrar nuestros logros de antaño (incluso si implica volver a hacer lo que hicimos hace años atrás). Estos Trofeos son medallas de honor. Puedes observar con ver los logros de otro compañero y empezar a entender que tan lejos a llegado, que tanta habilidad tiene. Junto con eso también viene el respeto hacia otros compañeros. Socializamos, felicitamos a cualquiera que hubiera hecho un buen trabajo. Sentimos como si perteneciéramos, y estuviéramos en buena compañía.
 
-### Sidequests
+### Misiones Secundarias
 
-There are often things the player can do that are confined to the rules of the game, but aren't necessary to complete it. In other words, a challenge built into the game by the original game developers. Usually they are fun, or sometimes not so fun, but deserve an award because they require hard work and persistence to achieve. You have to walk a fine tightrope between if dedicated players are likely to do something, vs. if the goal is stupid. People will have differing views over this, so steel yourself.
+A menudo hay cosas que el jugador puede hacer, pero no son necesarias de completar. En otras palabras, un reto hecho por los desarrolladores. Usualmente son divertidas, o algunas veces no tanto, pero merecen un precio porque requieren de trabajo duro y persistencia para lograrlos. Tienes que caminar por una cuerda floja entre si los jugadores dedicados harán algo al respecto, vs. si la meta es algo estúpido. La gente simplemente le va a dar la vuelta, así que ten eso en mente.
 
-Often times, these types of achievements are even Easter Eggs or things the player never knew existed in their entire lives! Many players adore these types of achievements. I think it's because they learn something new about a game they grew up with, or feel like maybe they were the only ones who knew about a given secret and were excited to see it supported here. **It's important for us developers to REALLY know a game inside-and-out before creating an achievement set.**
+Algunas veces, este tipo de logros son incluso Easter Eggs o cosas que el jugador en toda su vida jamás supo que existían! Muchos jugadores adoran este tipo de logros. Yo pienso porque aprenden algo nuevo de un juego con el que crecieron, o pensaban que eran los únicos que saben sobre ello y se emocionan al verlo como un logro aquí. **Es realmente importante para nosotros los desarrolladores REALMENTE conocer el juego por dentro y por fuera antes de crear un set de logros.**
 
-**Examples of Sidequests:**
+**Ejemplos de Misiones Secundarias:**
 
-- Delivering tails to the Tail Collector in Final Fantasy IV. 
-- Finding the owner of the Insignificant Item in Earthbound. 
-- Giving the Jerky to the King in Guardia Castle. 
-- Anju sidequest in Majora's Mask. 
-- Learning about Wrex's past in Mass Effect. 
-- Diplomat/VIP escort missions in Flashback: The Quest for Identity. 
-- Discovering a secret room. 
+- Entregar colas al Colector de Colar en Final Fantasy IV. 
+- Encontrar el dueño del Ítem Insignificante en Earthbound. 
+- Entregar el Jerky a el Rey en el Castillo de Guardia. 
+- La misión de Anju en Majora's Mask. 
+- Saber mas del pasado de Wrex en Mass Effect. 
+- Las misiones de escolta de Diplomacia/VIP en Flashback: The Quest for Identity. 
+- Descubrir un cuarto secreto. 
 
-Sidequests are most often found in RPGs, but especially these days, sidequests are finding their way into just about every genre. Keep your eyes peeled - Even the unsuspecting platformer may have a sidequest or three. The Kirby series, for instance, has many hidden rooms and areas. Often times, sidequests end up awarding an item, which falls under a hybrid: Sidequest/Collection.
+Las misiones secundarias son mas comúnmente encontradas en RPGs, pero especialmente en estos días, las sidequests se encuentra prácticamente en cualquier genero. Manten los ojos bien abiertos - Incluso el plataformero que menos piensas podría tener una o dos sidequests. La serie de Kirby, en algunos casos, cuenta con áreas y cuartos escondidos. Algunas veces, las sidequests terminan otorgando un ítem, que cae en un hibrido de: Misiones Secundarias/Colleccionables.
 
 
-### Optional Achievements
+### Logros Opcionales
 
-**Examples of Optional Achievements:**
+**Ejemplos de Logros Opcionales:**
 
-- Optional bosses. 
-- Clearing a challenge dungeon (which is a hybrid of Sidequest). 
-- Completing Expert Mode (which is a hybrid of Progression). 
-- Completing a secret challenge level. 
-- Getting an exceptionally rare drop off of a monster. 
-- Clearing the game with an optional character. 
-- Getting a high score. 
-- Completing features only unlocked on a second playthrough. 
-- Game modes that are only unlocked on multiple playthroughs. 
-- Optional game endings. 
-- Codes you can enter during the title screen to make the game harder. 
+- Jefes opcionales. 
+- Completar un calabozo de reto (que es un híbrido de una Sidequest). 
+- Completar el Modo Experto (que es un híbrido de Progresion). 
+- Completar un nivel de reto secreto. 
+- Conseguir un ítem bastante raro de un monstruo. 
+- Completar el juego con un personaje opcional. 
+- Obtener alguna puntuación. 
+- Completar características que solo se desbloquean en la segunda pasada. 
+- Modos de juego que solo se desbloquean en múltiples pasadas. 
+- Finales del juego opcionales. 
+- Códigos que puedes introducir en la pantalla de título para hacer el juego mas dificil. 
 
 This is the game makers hoping you'll like their game enough to keep coming back for more, even after those ending credits scroll by. They are trying to reward the player for completing their game, and create some form of satisfying re-playability. If the game makers went to the trouble making things like this an integral part of the game, we as achievement developers should recognize these challenges and create appropriate achievements for at least a few of them.
 
