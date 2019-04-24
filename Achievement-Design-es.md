@@ -67,20 +67,20 @@ Logros basados en progresión son garantizados que le van a salir al jugador en 
 
 - Algunas escenas son memorables, y merecen sus propio logros! Gente que creció con estos juegos mueren por ver esas escenas en la lista de logros, y tal vez les llegue un poco al corazón cuando vean que ya consiguieron ese logro. 
 
-- Progression Achievements help other people on the website gauge how far along a player is in a game, a bit like Rich Presence. We can drop a line to the player and say, "Good luck!" because we know the next section is pretty tricky. It encourages the community to interact. 
+- Los Logros basados en progresión ayudan a otros usuarios a medir que tan lejos esta un jugador en el juego, un poco como  Rich Presence. Podemos decirle algo al jugador como, "Buena suerte!" porque sabemos que la siguiente sección sera bastante complicada. Motiva a la comunidad a interactuar. 
 
-- Order matters! Progression Achievements can tell us a lot about a play-through just by the order they occurred. If you pop that optional boss achievement and saved up a million dollars AFTER you've already done all the sidequests, that's much less impressive than if you manage to pull it off well before the mid-point of the game. In other words, Progression Achievements allow us to show-off a bit! We can show the world that we can beat that final boss before we've reached level 10, or that we can beat Expert mode on our first go before Easy and Normal. **It can even reveal if we've used glitches or cheats to skip certain portions of the game**. So, as you can see, Progression Achievements have great SYNERGY with other kinds of achievements.
+- El orden importa! Logros de Progresion nos pueden decir sobre un play-through simplemente con el orden en el que salieron. Si sacaste un logro por ese jefe opcional y te ahorraste un millón de dolares DESPUÉS de a ver hecho todas las  sidequests, ese es mucho meno impresionante si conseguiste hacerlo antes de la mitad del juego. En otras palabras, Logros de Progresion nos dan la oportunidad de mostrar un poco como jugamos! Podemos mostrarle al mundo que vencimos al ultimo jefe antes de llegar al nivel 10, o que pudimos vence el modo experto en nuestra primera pasada sin a ver intentado anteriormente Fácil o Normal. **Incluso puede revelar si utilizamos glitches o trucos para saltarnos cierta parte del juego**. Así que, como puedes ver, Logros de Progresion tienen una gran SINERGIA con otros tipos de logros.
 
-- These kinds of achievements are the easiest to code and are generally error-free. 
+- Este tipo de logros son los mas fáciles de programar y están generalmente libre de errores. 
 
-#### Cons
+#### Contras
 
-- Too many Progression Achievements can over-saturate a game with 'freebies', and that's a Very Bad Thing. 
+- Demasiados logros de progresión pueden sobre-saturar un juego con logros 'regalados', y eso es algo Muy Malo. 
 
-- If your entire game has nothing but these kinds of achievements, it's just another boring run through the game for players. Reach stage 2, Reach stage 3, Reach stage 4, Complete the Game. This is a great 'base' for you to start adding achievements from the other categories, but **don't leave your list at just Progression Achievements** if you can help it. Otherwise you're just rewarding players full points for going through the motions like they've done a million times before. 
+- Si tu juego tiene nada mas que este tipo de logros, es simplemente otro play-through aburrido para los jugadores. Llega al stage 2, Llega al stage 3, Llega al stage 4, Completa el Juego. Esta es una buena 'base' para agregar logros de otras categorías, pero **no dejes tu lista en solamente logros de Progresion**. De otra manera simplemente estas regalando puntos por algo que los jugadores han hecho un millón de veces anteriormente. 
 
 
-## Sidequest/Optional Achievements
+## Logros de Sidequest/Opcionales
 
 Vintage games, on their own, offer little-to-no incentive to beat a bonus mode, other than that it's something to do on a rainy day after you've beaten the game. Old games didn't have internet connectivity. And they had no social aspects other than 2-player mode, and maybe telling your friends at school that you beat something. But now, with RetroAchievements.org, we can display our vintage trophies (even though it requires us to redo what we've probably already done many years ago). These trophies are badges of honor. You can look at another member's Challenge Achievements and begin to understand how far they went, how skilled they are. Along with that comes respect from the other members. We socialize, we congratulate each other on a job well done. We feel like we belong, and we are in good company.
 
