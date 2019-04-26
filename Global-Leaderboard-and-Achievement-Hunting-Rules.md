@@ -68,6 +68,7 @@ So, if you want to enjoy the RetroAchievements but not compete in the global lea
 8. [Do not be abusive to developers.](#not-allowed-8)
 9. [Do not create or share cheating methods.](#not-allowed-9)
 10. [Do not use in-game cheat codes unless it is specified as allowed by the developer.](#not-allowed-10)
+11. [Do not use a game save created in Softcore in Hardcore play.](#not-allowed-11)
 
 ### <a name="not-allowed-1"></a>1. Do not use methods that circumvent achievement code to instantly unlock achievements.
 
@@ -153,15 +154,19 @@ Via forums, PMs, discord, email, etc. You’re allowed to complain, ask for chan
 
 **Examples**:
 
-- Teaching someone how to use Cheat Engine.
+- Teaching someone how to use memory hacking tools.
 - Posting on the forums to promote an egregious game file edit method.
-- Sending someone a link to Cheat Engine or a trainer.
+- Sending someone a link to memory hacking tools or a trainer programs.
 - Teaching someone how to hide cheating.
 - Creating a non-allowed complex script and sharing it around even if you never use it yourself.
 
 ### <a name="not-allowed-10"></a>10. Do not use in-game cheat codes unless it is specified as allowed by the developer.
 
-- The other side of the coin for [allowed 2](#allowed-2). Cheat codes and debug modes are not allowed unless the developer has made note of which and when it is allowed. Even if the achievements are earnable with cheat codes this is usually unintended behavior, considered cheating if done intentionally, and should be reported as a bug via the ticket system.
+The other side of the coin for [allowed 2](#allowed-2). Cheat codes and debug modes are not allowed unless the developer has made note of which and when it is allowed. Even if the achievements are earnable with cheat codes this is usually unintended behavior, considered cheating if done intentionally, and should be reported as a bug via the ticket system.
+
+### <a name="not-allowed-11"></a>11. Do not use a game save created in Softcore in Hardcore play.
+
+Hardcore saves (games with battery saves, like Zelda, Super Mario World, Sonic 3) should be played with saves played on Hardcore, Softcore with softcore.
 
 ## Allowed
 
