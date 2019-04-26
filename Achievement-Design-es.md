@@ -80,7 +80,7 @@ Logros basados en progresión son garantizados que le van a salir al jugador en 
 - Si tu juego tiene nada mas que este tipo de logros, es simplemente otro play-through aburrido para los jugadores. Llega al stage 2, Llega al stage 3, Llega al stage 4, Completa el Juego. Esta es una buena 'base' para agregar logros de otras categorías, pero **no dejes tu lista en solamente logros de Progresion**. De otra manera simplemente estas regalando puntos por algo que los jugadores han hecho un millón de veces anteriormente. 
 
 
-## Logros de Sidequest/Opcionales
+## Logros de Sidequests/Opcionales
 
 Los juegos de antaño, por lo general, ofrecen de muy poco a nada por vencer un modo extra, mas allá de simplemente hacerlo en un día lluvioso después de pasar el juego. Los juegos viejos no contaban con una conexión a Internet. Y no contaban con aspectos sociales mas allá del modo de 2-jugadores, y tal vez decirle a tus amigos que pasaste algo. Pero ahora, con RetroAchievements.org, podemos mostrar nuestros logros de antaño (incluso si implica volver a hacer lo que hicimos hace años atrás). Estos Trofeos son medallas de honor. Puedes observar con ver los logros de otro compañero y empezar a entender que tan lejos a llegado, que tanta habilidad tiene. Junto con eso también viene el respeto hacia otros compañeros. Socializamos, felicitamos a cualquiera que hubiera hecho un buen trabajo. Sentimos como si perteneciéramos, y estuviéramos en buena compañía.
 
@@ -119,33 +119,33 @@ Las misiones secundarias son mas comúnmente encontradas en RPGs, pero especialm
 - Finales del juego opcionales. 
 - Códigos que puedes introducir en la pantalla de título para hacer el juego mas dificil. 
 
-This is the game makers hoping you'll like their game enough to keep coming back for more, even after those ending credits scroll by. They are trying to reward the player for completing their game, and create some form of satisfying re-playability. If the game makers went to the trouble making things like this an integral part of the game, we as achievement developers should recognize these challenges and create appropriate achievements for at least a few of them.
+Estos son los desarrolladores del juego esperando a que te guste su juego lo suficiente para que vuelvas a el aun mas, incluso después que hubieran rodado los créditos. Ellos intentan recompensar al jugador por completar su juego, y crear un poco mas de re-jugabilidad. Si los desarrolladores del juego se dieron la molestia de hacer cosas como estas una parte integral del juego, nosotros como desarrolladores de logros deberíamos de reconocer estos retos y crear los logros adecuados tan siquiera para algunos de ellos.
 
-Chrono Trigger, Chrono Cross, and Star Ocean: The Second Story are famous for this. The Game Boy Advance Castlevania entries also do this. In fact, many games do this. If you aren't sure if your game has any extra modes or challenges, be sure to do some research and check out some FAQs. Or ask the community here, many of us are experts on the games supported here. 
+Chrono Trigger, Chrono Cross, y Star Ocean: The Second Story son famosos por hacer esto. Las entregas para el Game Boy Advance de Castlevania también hacen esto. En efecto, muchos juegos lo hacen. Si no estas completamente seguro de que tu juego cuente con modos extras o retos, procura hacer un poco de research y checar algunos FAQs. O también puedes pregúntale a la comunidad de aquí, varios de nosotros somo expertos en varios juegos de aquí. 
 
 
-### Sidequest/Optional Pros and Cons 
+### Sidequests/Opcionales Pros y Contras 
 
-Sidequest/Optional Achievements make fantastic supplements to Progression Achievements. 
+Los logros de Sidequests/Opcionales son fantásticos suplementos para los logros de Progresion. 
 
 #### Pros
 
-- This is the bread-and-butter of achievement making. Chances are, a good deal of your achievements will come from this category. All games have optional things to do. Collect all the coins in a stage! Gain 9 lives! Creating achievements for this stuff is easy, and it rewards the player for their dedication. 
+- Esta es el pan-y-mantequilla de los logros. Chances hay de que, una buena cantidad de tus logros vengan de esta categoría. Todos los juegos tienen cosas opcionales que hacer. Colecciona todas las monedas en un nivel! Consigue 9 vidas! Crear logros de este tipo es fácil, y recompensa al jugador por su dedicación. 
 
-- Game makers love appreciative players. They like it when players bother to dig deeper into their games, appreciating their hard work, otherwise we wouldn't see hidden 'fun' things in games like Easter Eggs, bonus scenes, etc. If game makers reward the players for doing it, why shouldn't we? Us devs should also recognize that the player has gone the extra mile.
+- Los desarrolladores de juegos aman a los jugadores que aprecian las cosas. Les gusta cuando los jugadores se toman la molestia de adentrarse profundamente en sus juegos, apreciando su trabajo duro, de otra manera no miraríamos  cosas 'divertidas' escondidas en juegos como Easter Eggs, escenas bonus, etc. Si los desarrolladores de juegos recompensan al jugador por hacerlo, porque nosotros no? Nosotros desarrolladores también tenemos que reconocer cuando el jugador a recorrido una milla extra.
 
-- Game players love telling their friends when they find something unusual and off the beaten path in a game. With this site, they can show their friends that they did indeed slay the elusive 'yellow frog' rarely seen in the marsh, or found the warp to the 'mystery dimension'. If we include these curiosities in our achievement lists, we show the players that we are 'in the know', which builds confidence that we can competently guide them through the game. 
+- Los jugadores aman decirle a sus amigos cuando encuentran algo inusual y fuera de lo común en un juego. Con este sitio, ellos pueden mostrarle a sus amigos que si mataron a la 'rana amarilla' que rara vez se ve en el pantano, o encontraron el transportador a la 'dimensión desconocida'. Si incluimos estas curiosidades en nuestras listas de logros, le estamos demostrando a los jugadores que 'estamos informados', que crea confianza en que podemos guiarlos completamente por el juego. 
 
-- Sidequest/Optional Achievements give players something to strive for after they've beaten the game.
+- Logros de Sidequests/Opcionales le dan a los jugadores algo por lo que esforzarse después de haber pasado el juego.
 
-- These kinds of achievements can often be earned at any time and are not on a predictable schedule. Players feel an extra rush of endorphins when an achievement pops that they weren't expecting, but it was earned. 
+- Estos tipos de logros pueden ser comúnmente conseguidos en cualquier momento. Los jugadores sienten un llegue mas fuerte de endorfinas cuando un logro sale cuando ellos no esperaban conseguirlo, pero se le fue premiado. 
 
-- These kinds of achievements are usually easy to code, second only to progression-style achievements. 
+- Estos tipos de logros son por lo general fáciles de programar, después de los logros tipo progresión. 
 
 
-#### Cons
+#### Contras
 
-- Some players don't care to explore beyond what a typical play-through has to offer, so a high percentage of these types of achievements in a game can leave a player under-rewarded. (Granted, this type of gamer is a bit of a rare bird on a website centered around achievements.) 
+- A algunos jugadores no les interesa explorar mas allá de lo que ofrece el típico play-through, así que un set con un gran porcentaje de este tipo de logros pueden sentir al jugador como si no se le hubiera premiado lo suficiente. (Por supuesto, este tipo de jugador es un poco raro en un sitio web centrado en logros.) 
 
 - Some people may feel a specific challenge is too hard, even if it's something the original game developers included in-game for players to achieve. 
 
