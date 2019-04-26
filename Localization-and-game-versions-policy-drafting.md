@@ -36,7 +36,7 @@ The developer who intends to split a set should make a strong case for why the s
 Developers wanting to split sets are expected to act in good faith. Sets should be split for the betterment of our game library and the community and not as self-indulging way to remake a set or chase easy dev points.
 
 
-### 2. It *might* be acceptable to split a set if:
+### 2. It *might* be acceptable to split a set if
 
 1. There are **major aesthetic changes** to the point where it could be mistaken to be an entirely new game.  
 2. There are **major balance changes** such as significant changes in difficulty.  
@@ -44,7 +44,7 @@ Developers wanting to split sets are expected to act in good faith. Sets should 
 4. There are **major mechanical changes**.  
 
 
-### 3. It's *probably not acceptable* to split a set when:
+### 3. It's *probably not acceptable* to split a set when
 
 1. The gameplay, balance, game content or mechanics are mostly unchanged.  
 2. The various versions examined (such as Rev A) are within the same region.  
@@ -55,19 +55,6 @@ Developers wanting to split sets are expected to act in good faith. Sets should 
 
 Considering all this, it is still be up to the collective judgement of the developers.
 
-### 4. After a set is approved to be split:
+### 4. After a set is approved to be split
 
-It is not acceptable to duplicate sets into split off entries. Split off sets should be treated as a new entry and not a sub-set (where Bonus sets are sub-sets). They should have a different feel, pacing and challenges that speak to the unique features of the game that caused it to be split off in the first place.
-
-
-## Consider the future:
-
-It may be possible at a future time to serve unique assets under the same entry to specific md5s, this would include both internal and external. Although there is not yet support of this kind it's worth factoring in when deciding if it is necessary to split a game into a new entry.
-
-Support such as:
-- Hash specific badges, game icons, game titles achievement titles, descriptions.
-- Hash specific achievement code for broader support.
-- Hash specific achievements. These achievements would be part of a bonus group that would be non-required for mastery.
-- Selectable regional translations for titles/descriptions such as Japanese, Portugese, etc.
-
-Also it may be possible that once we have these abilities, or something similar, that split sets could be merged once again.
+It is not acceptable to simply duplicate sets into split off entries. Split off sets should be treated as a new entry and not a sub-set (where Bonus sets are sub-sets). They should have a different feel, pacing and challenges that speak to the unique features of the game that caused it to be split off in the first place.
