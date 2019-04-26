@@ -1,8 +1,10 @@
-As an international community, the RetroAchievements is constructed in English. Because of that we prefer and build achievements firstly for **No-Intro US ROMs for non-handheld** consoles and **European ROMs firstly for handheld** consoles(due to multi-language support). While this is the case we welcome and would like to continue improving our support for all regions, especially Japan (because a major percent of our library was created in Japan). Some users simply prefer a specific regional version of a game and it is better to include broad support to serve the broadest audience.
+RetroAchievements is an international community constructed in English. As English is the primary language of the community, English roms are preferred. When choosing which rom to build achievements out of various regional versions we give priority to **No-Intro US ROMs for non-handheld consoles** and **European ROMs for handheld consoles**. 
 
-The preferred standard is one entry per game per console, but there are some unique situations where it is better for the library and our players to split entries. If there are significant enough differences between versions that are irreconcilable in achievement coding it may be allowed after developers community review and approval.
+We welcome and would like to continue improving our support for all regional versions, especially Japanese (as the majority of our game library was created in Japan). Also, some users simply prefer a specific regional version of a game and it is better to include broad support so that any good rom can link to a good entry and give appropriate achievements.
 
-## About Localization
+When looking at how games with regional versions are handled our standard is **one entry per game per console**. It is ideal that if one loads up the US or Japanese version of Donkey Kong, Pac-Man or Contra, they will earn the same achievements from the same entry. But there are some situations where it is better for our library and players to split off regional versions into their own unique entry. If the community has reason to believe that it's better for an entry to be split it can be reviewed and approved by the developer team after a discussion and vote.
+
+## Localization Differences
 
 The types of changes made during localization (most commonly from Japanese to English) can vary wildly. Any of the following changes may result from a localization:
 - Little or no change at all;
@@ -18,7 +20,7 @@ The types of changes made during localization (most commonly from Japanese to En
 - Two games are combined into one;
 - And more.
 
-Because of this variance and the goal to keep the number of split sets to a minimum; we take great care to determine when to approve splitting a set into a new entry.
+Because of this variance and to avoid filling the database with unnecessary duplicates in the goal is to the number of split sets to a minimum. For a set to be split it needs compelling reasons; we take great care to determine when to approve these splits.
 
 
 ## Splitting out a regional entry
@@ -51,7 +53,7 @@ Developers wanting to split sets are expected to act in good faith. Sets should 
 5. Minor or moderate cosmetic changes.  
 6. Cheat codes or debug modes are added or removed.  
 
-Considering all this, it should still be up to the collective judgement of the developers.
+Considering all this, it is still be up to the collective judgement of the developers.
 
 ### 4. After a set is approved to be split:
 
@@ -68,9 +70,4 @@ Support such as:
 - Hash specific achievements. These achievements would be part of a bonus group that would be non-required for mastery.
 - Selectable regional translations for titles/descriptions such as Japanese, Portugese, etc.
 
-
 Also it may be possible that once we have these abilities, or something similar, that split sets could be merged once again.
-
-## Final Note
-
-This is all subject to further consideration and change. See something that doesn't sound right? Say something.
