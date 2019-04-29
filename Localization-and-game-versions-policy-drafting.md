@@ -11,9 +11,9 @@ The types of changes made during localization (most commonly from Japanese to En
 - Passwords replace battery saves;
 - Bugs fixed;
 - Light or extensive translations;
-- Light or extensive cosmetic changes including elements considered offensive censored, sfx changes, or licenced assets being made generic, or unknown characters becoming Nintendoed (e.g. Tetris Attack);
+- Light or extensive cosmetic changes including elements considered offensive censored, sfx changes, or licenced assets being made generic, or unknown characters becoming Nintendoed (e.g. Tetris Attack, Super Mario Bros. 2);
 - Stages added, modified or removed;
-- Game physics and game mechanics are modified;
+- Game physics and game mechanics modified;
 - Game modes, difficulty levels and game options added or removed;
 - Cheat codes or debug modes added or removed;
 - The game is rebalanced making it harder or easier, sometimes significantly;
@@ -27,13 +27,13 @@ Because of this variance and to avoid filling the database with unnecessary dupl
 
 ### 1. Getting approval through **#revision-voting** is required.  
 
-Approval follows the same flow as revision votes, such as posting your plan in the forum and **#revision-voting** channel in Discord; allowing time for discussion and waiting 72 hours for majority approval is necessary.
+Approval follows the same flow as revision votes, such as posting your plan in the forum and the **#revision-voting** channel in Discord; allowing time for discussion and waiting 72 hours for majority approval is necessary.
 
-Remember the goal to reduce duplication in the library; only allowing a set to be split when it is strongly preferred.
+Remember the goal to reduce duplication in the library; only allow a set to be split when it is strongly preferred.
 
 The developer who intends to split a set should make a strong case for why the set deserves a new entry and why it's not possible to create the intended experience within a single entry.
 
-Developers wanting to split sets are expected to act in good faith. Sets should be split for the betterment of our game library and the community and not as self-indulging way to remake a set or chase easy dev points.
+Developers wanting to split sets are expected to act in good faith. Sets should be split for the betterment of our game library and the community and not as self-indulging way to remake a set or chase freebie dev points.
 
 
 ### 2. It *might* be acceptable to split a set if
@@ -42,6 +42,9 @@ Developers wanting to split sets are expected to act in good faith. Sets should 
 2. There are **major balance changes** such as significant changes in difficulty.  
 3. There are **major content changes** such as new game modes, heavily edited stages, new abilities, etc.  
 4. There are **major mechanical changes**.  
+
+Examples of games that qualify:
+- **Awaiting examples of precedent** 
 
 
 ### 3. It's *probably not acceptable* to split a set when
@@ -54,6 +57,12 @@ Developers wanting to split sets are expected to act in good faith. Sets should 
 6. Cheat codes or debug modes are added or removed.  
 
 Considering all this, it is still be up to the collective judgement of the developers.
+
+Examples of games that (probably) don't qualify
+- Super Mario Bros. (NES); the J and US release is the same file.
+- Earthbound, Chrono Trigger, Bionic Commando (NES); the (main) differences here are light cosmetic, translations and censorship.
+- Rockman/Mega Man (NES); the main difference being a few sfx changes and a new title and title screen.
+- The Legend of Zelda (NES), A Link to the Past (SNES); besides translation, the main difference are in the US release a number of bugs were fixed.
 
 ### 4. After a set is approved to be split
 
