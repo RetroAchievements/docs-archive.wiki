@@ -60,7 +60,7 @@ So, if you want to enjoy the RetroAchievements but not compete in the global lea
 
 1. [Do not use methods that circumvent achievement code to instantly unlock achievements.](#not-allowed-1)
 2. [Do not earn achievements in a way that is unintended by the achievement developer.](#not-allowed-2)
-3. [Do not use save files that are not your own.](#not-allowed-3)
+3. [Do not use save files that are not your own or were made by under other conditions of play.](#not-allowed-3)
 4. [Do not modify the game's file(s) or memory by any means.](#not-allowed-4)
 5. [Do not use game files or programs known as "trainers".](#not-allowed-5)
 6. [Do not use TAS (tool-assisted speedrunning), bots, or complex scripting to gain achievements.](#not-allowed-6)
@@ -68,7 +68,6 @@ So, if you want to enjoy the RetroAchievements but not compete in the global lea
 8. [Do not be abusive to developers.](#not-allowed-8)
 9. [Do not create or share cheating methods.](#not-allowed-9)
 10. [Do not use in-game cheat codes unless it is specified as allowed by the developer.](#not-allowed-10)
-11. [Do not use a game save created in Softcore in Hardcore play.](#not-allowed-11)
 
 ### <a name="not-allowed-1"></a>1. Do not use methods that circumvent achievement code to instantly unlock achievements.
 
@@ -91,7 +90,7 @@ See also the [allowed rule 2](#allowed-2).
 - You've found a method of earning a damageless boss achievements while taking damage during the fights.
 
 
-### <a name="not-allowed-3"></a>3. Do not use save files that are not your own.
+### <a name="not-allowed-3"></a>3. Do not use save files that are not your own or were made by under other conditions of play.
 
 Even if your save got lost/corrupted or you need a save from earlier in the game because you missed something.
 
@@ -99,7 +98,7 @@ Even if your save got lost/corrupted or you need a save from earlier in the game
 
 - Downloading a clicker game save online.
 - Begging a friend to send you his save file because your house burned down and you lost all your PC files.
-
+- Loading a save file for Hardcore you created in a while playing on a non-RA emulator.
 
 ### <a name="not-allowed-4"></a>4. Do not modify the game's file(s) or memory by any means.
 
@@ -163,10 +162,6 @@ Via forums, PMs, discord, email, etc. You’re allowed to complain, ask for chan
 ### <a name="not-allowed-10"></a>10. Do not use in-game cheat codes unless it is specified as allowed by the developer.
 
 The other side of the coin for [allowed 2](#allowed-2). Cheat codes and debug modes are not allowed unless the developer has made note of which and when it is allowed. Even if the achievements are earnable with cheat codes this is usually unintended behavior, considered cheating if done intentionally, and should be reported as a bug via the ticket system.
-
-### <a name="not-allowed-11"></a>11. Do not use a game save created in Softcore in Hardcore play.
-
-Hardcore saves (games with battery saves, like Zelda, Super Mario World, Sonic 3) should be played with saves played on Hardcore, Softcore with softcore.
 
 ## Allowed
 
