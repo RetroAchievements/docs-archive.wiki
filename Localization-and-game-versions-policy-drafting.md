@@ -20,7 +20,7 @@ The types of changes made during localization (most commonly from Japanese to En
 - Two games are combined into one;
 - And more.
 
-Because of this variance and to avoid filling the database with unnecessary duplicates in the goal is to the number of split sets to a minimum. For a set to be split it needs compelling reasons; we take great care to determine when to approve these splits.
+Because of this variance and to avoid filling the database with unnecessary duplicates our goal is to minimize the number of split sets. For a set to be split it needs compelling reasons; we take great care to determine when to approve these splits.
 
 
 ## Splitting out a regional entry
