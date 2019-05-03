@@ -59,7 +59,6 @@
 - [Working with the Right ROM](Working-with-the-Right-ROM)
 - [Game Identification](Game-Identification)
 - [Bonus Set Guide](Bonus-Sets)
-- [ROM Localization policy](ROM-Localization-policy)
 - [Achievements for ROM hacks](Achievements-for-ROM-hacks)
 - [Console Specific Tips](Console-Specific-Tips)
 
