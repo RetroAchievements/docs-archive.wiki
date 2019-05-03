@@ -45,6 +45,7 @@ Developers wanting to split sets are expected to act in good faith. Sets should 
 4. There are **major mechanical changes**.  
 
 Examples of games that qualify:
+
 - **Awaiting examples of precedent** 
 
 
@@ -59,7 +60,8 @@ Examples of games that qualify:
 
 Considering all this, it is still be up to the collective judgement of the developers.
 
-Examples of games that (probably) don't qualify
+Examples of games that (probably) don't qualify:
+
 - Super Mario Bros. (NES); the J and US release is the same file.
 - Earthbound, Chrono Trigger, Bionic Commando (NES); the (main) differences here are light cosmetic, translations and censorship.
 - Rockman/Mega Man (NES); the main difference being a few sfx changes and a new title and title screen.
