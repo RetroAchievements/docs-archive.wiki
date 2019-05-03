@@ -2,18 +2,10 @@
 
 ## General
 
-- Users Code of Conduct
-  - [English version](Users-Code-of-Conduct)
-  - [Portuguese version](Users-Code-of-Conduct-pt_BR)
-  - [Spanish version](Users-Code-of-Conduct-es)
-- FAQ
-  - [English version](FAQ)
-  - [Portuguese version](FAQ-pt_BR)
-  - [Spanish version](FAQ-es)
+- [Users Code of Conduct](Users-Code-of-Conduct)
+- [FAQ](FAQ)
 - [Global Leaderboard and Achievement Hunting Rules](Global-Leaderboard-and-Achievement-Hunting-Rules)
-- My game is not loading achievements
-  - [English version](My-game-is-not-loading-achievements)
-  - [Spanish version](My-game-is-not-loading-achievements-es)
+- [My game is not loading achievements](My-game-is-not-loading-achievements)
 - [How to contribute if you are not a developer](How-to-contribute-if-you-are-not-a-developer)
 - [Why you shouldn't use the load state feature](Why-you-shouldn't-use-the-load-state-feature)
 - [A message for Achievement Hunters and Completionists about revisions](A-message-for-Achievement-Hunters-and-Completionists-about-revisions)
