@@ -34,4 +34,4 @@ You can help to improve these docs editing/creating the pages at [RetroAchieveme
 
 - [Portuguese](Home-pt_BR)
 - [Spanish](Home-es)
-- [Turkish](Home-tr_TR)
+
