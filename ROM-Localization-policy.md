@@ -7,6 +7,7 @@ When looking at how games with regional versions are handled our standard is **o
 ## Localization Differences
 
 The types of changes made during localization (most commonly from Japanese to English) can vary wildly. Any of the following changes may result from a localization:
+
 - Little or no change at all;
 - Passwords replace battery saves;
 - Bugs fixed;
