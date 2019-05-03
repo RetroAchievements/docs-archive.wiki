@@ -103,7 +103,7 @@ Examples of games that (probably) don't qualify:
 - Earthbound, Chrono Trigger, Bionic Commando (NES); the (main) differences here are light cosmetic, translations and censorship.
 - Rockman/Mega Man (NES); the main difference being a few sfx changes and a new title and title screen.
 - The Legend of Zelda (NES), A Link to the Past (SNES); besides translation, the main difference are in the US release a number of bugs were fixed.
-- Contra (NES); the famcom version has animated backgrounds, more images, a stage select mode, etc. The E version has a new name Probotector and characters and enemies are sprite swapped with robots.
+- Contra (NES); the Famicom version has animated backgrounds, more images, a stage select mode, etc. The E version has a new name Probotector and characters and enemies are sprite swapped with robots.
 
 #### 4. After a set is approved to be split
 
