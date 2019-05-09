@@ -147,28 +147,28 @@ Los logros de Sidequests/Opcionales son fantásticos suplementos para los logros
 
 - A algunos jugadores no les interesa explorar mas allá de lo que ofrece el típico play-through, así que un set con un gran porcentaje de este tipo de logros pueden sentir al jugador como si no se le hubiera premiado lo suficiente. (Por supuesto, este tipo de jugador es un poco raro en un sitio web centrado en logros.) 
 
-- Some people may feel a specific challenge is too hard, even if it's something the original game developers included in-game for players to achieve. 
+- Alguna gente podría sentir que un reto en especifico es muy complicado, incluso si es algo que originalmente los desarrolladores incluyeron para que los jugadores lo consigan. 
 
-- When you create a Sidequest/Optional Achievement for, say, running away from 999 battles (or other stat-maxing achievements), you risk that the people on this website may not feel this particular achievement offers a challenge and is just a 'grind-fest'. Achievements like this may very well end up getting demoted unless they serve a second purpose, like in Final Fantasy V where running away from battles actually powers up a weapon called the 'Chicken Knife'. This has SYNERGY with the game, as opposed to creating an achievement based upon raising a stat that has no other use.
+- Cuando creas un logro de Sidequests/Opcional digamos, por ejemplo, escapa de 999 batallas (u otro logro de llegar a un  nivel-máximo), te arriesgas a que la gente del sitio tal vez sientan que el logro no ofrece realmente un reto sino que  simplemente es un 'grind-fest'. Logros de este tipo son muy probables que sean dados de baja al menos que tenga un segundo propósito, como en Final Fantasy V donde el hecho escapar de batallas le da energía a un arma que se llama 'Chicken Knife'. Esto tiene una SINERGIA con el juego, en comparación a crear un logro en el que se basa solamente en llegar al x nivel mas alto sin ningún otro propósito.
 
 
-## Collection Based Achievements
+## Logros Basados en Coleccionables
 
-Most collection-based achievements are optional, unless the items themselves are MacGuffins, which in that case they would fall squarely under Progression/Collection.
+La mayoría de los logros basados en coleccionables son opcionales, al menos que los items sean MacGuffins, que en ese caso ya cae en Progresión/Colección.
 
-**Examples:**
+**Ejemplos:**
 
-- Finding the Mickey hats hidden in the background to obtain 1-ups in Genesis Aladdin. 
-- Finding exceptionally well-hidden items. 
-- Bestiaries. 
-- Unlocking an optional character. 
-- Maxing out Money/kills/stats. 
-- Finding all the different ways to die in games like Prince of Persia or Shadowgate. 
-- Opening every treasure chest in a game/finding every powerup. 
-- All items/Collecting 99 or 255 (etc.) of an item. 
-- Catching them all in Pokemon (any monster collection, really.) 
+- Encontrar los sombreros de Mickey escondidos para conseguir 1-ups en Aladdin de Genesis. 
+- Encontrar items excepcionalmente escondidos. 
+- Bestiarios. 
+- Desbloquear un personaje opcional. 
+- Llegar al Máximo de Dinero/Bajas/Habilidades. 
+- Encontrar todas las diferentes maneras de morir en juegos como Prince of Persia o Shadowgate. 
+- Abrir todos los cofres en un juego/encontrar cada powerup. 
+- Todos los items/Coleccionar 99 o 255 (etc.) un ítem en particular. 
+- Atrapar todos los Pokemon (cualquier colección de monstruos, en general.) 
 
-If the game keeps track of a stat, the game developer is practically daring you to max it out. Now you might be that kind of player, and you might not. You have to ask yourself, as a dev, whether or not other players are likely to get 9999 vampire bat kills, even if you wouldn't. The advantages to this are that people who wouldn't normally do this always have something to come back and work for when they feel like playing the game again. The disadvantage is that other players who wouldn't normally go that far and never would, but also feel like they have to MASTER every game quickly (a rare breed), will complain. If you get enough complaints, you might want to bring down that 9999 to something more reasonable, like 500. If no one's having fun with an achievement, it's not in the spirit of playing games or making achievements. 
+Si el juego almacena cierta stat/habilidad, los desarrolladores prácticamente te están motivando a que lo maximices. Ahora, podrías ser ese tipo de jugador, o tal vez no. Eso tienes que preguntártelo a ti mismo, como un desarrollador, como quieras o no, otros jugadores si podrían ser capaz de conseguir esas 9999 bajas de murciélagos vampiro por ejemplo, incluso si tu no lo hicieras. Las ventajas de esto es que la gente que no lo haria normalmente ahora tiene algo por lo que volver cuando tengan ganas de volver a jugar el juego. La desventaja es que hay otros jugadores que no llegarian tan lejos como para hacerlo, pero también sienten que tienen que MASTERIZAR cada juego rápidamente (algo un poco raro), al final se van a quejar. Y si consigues bastantes quejas, tal vez quieras dar de baja ese logro de haz 9999 o a algo un poco mas razonable, como 500. Si nadie se divierte haciendo algún logro, ese simplemente no es el espíritu de jugar juegos y de hacer logros. 
 
 You have to use your better judgment here and think of what the player would enjoy the most. As a rule of thumb, it's better to have a few Sidequest/Optional Achievements than none at all. But with a little extra effort, these achievements can make your list very memorable. 
 
