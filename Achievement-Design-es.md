@@ -170,62 +170,62 @@ La mayoría de los logros basados en coleccionables son opcionales, al menos que
 
 Si el juego almacena cierta stat/habilidad, los desarrolladores prácticamente te están motivando a que lo maximices. Ahora, podrías ser ese tipo de jugador, o tal vez no. Eso tienes que preguntártelo a ti mismo, como un desarrollador, como quieras o no, otros jugadores si podrían ser capaz de conseguir esas 9999 bajas de murciélagos vampiro por ejemplo, incluso si tu no lo hicieras. Las ventajas de esto es que la gente que no lo haria normalmente ahora tiene algo por lo que volver cuando tengan ganas de volver a jugar el juego. La desventaja es que hay otros jugadores que no llegarian tan lejos como para hacerlo, pero también sienten que tienen que MASTERIZAR cada juego rápidamente (algo un poco raro), al final se van a quejar. Y si consigues bastantes quejas, tal vez quieras dar de baja ese logro de haz 9999 o a algo un poco mas razonable, como 500. Si nadie se divierte haciendo algún logro, ese simplemente no es el espíritu de jugar juegos y de hacer logros. 
 
-You have to use your better judgment here and think of what the player would enjoy the most. As a rule of thumb, it's better to have a few Sidequest/Optional Achievements than none at all. But with a little extra effort, these achievements can make your list very memorable. 
+Tienes que utilizar tu criterio y pensar que es lo que el jugador disfrutaría mas. Como una regla de oro, es mejor tener algunos logros sobre Sidequests/Opcionales que ni siquiera ninguno. Pero con un poco de empeño extra, estos logros pueden hacer tu lista mucho mas memorable. 
 
-Next, it's time to roll up our sleeves as devs and get REALLY creative when the devs themselves challenge the player beyond the rules of the game.
-
-
-## For-Fun achievements
-
-This kind of achievements usually worths just a few points, but they are still fun
-
-**Examples of For Fun:**
-
-- Letting the clock hit 99:59 in Valkyrie Profile. 
-- Interactive backgrounds, such as poking the hanging dead body in stage 1 of Castlevania: Bloodlines. 
-- Cooking the hamster in the microwave in Maniac Mansion. 
-- Watching the apocalypse in Majora's Mask. 
-- Finding John Romero in Doom 2. 
-
-Sometimes, game makers add fun easter eggs. They went the extra mile to entertain the player with 'what if's'. Again, it is our job as devs to recognize and support these as much as we can.
+Siguiente, a llegado el momento de que nos subamos nuestras mangas como desarrolladores y nos pongamos MUY creativos, hemos llegado cuando el desarrollador reta al jugador a retos que van mucho mas allá de las reglas del juego.
 
 
+## Logros por Diversión
 
-## Challenges
+Este tipo de logros usualmente otorgan solamente algunos puntos, pero siguen siendo divertidos
 
-One thing that you have to remember about retro gamers - and the games they play - is that most of us have played these games a million times before. This is the same old song and dance for most of us, and we often need motivation to do it again. Some of us can clear Contra without losing a single life. Well, now is our chance to prove it! 
+**Ejemplos de Por Diversión:**
 
-I mean, think about it: Before this website, about the only way to prove you can do a flawless run of Contra was to invite a friend over, sit him down, and show him, or figure out recording software and make a YouTube video. But even then, a lot of those videos are doctored to look like flawless playthroughs. This site, however, has Hardcore mode, which help to indicate no one is cheating. 
+- Deja que el reloj llega a las 99:59 en Valkyrie Profile. 
+- Fondos Interactivos, así como el cadáver colgando en el stage 1 de Castlevania: Bloodlines. 
+- Cocinar el hamster en el micro-ondas en Maniac Mansion. 
+- Ver el apocalípsis en Majora's Mask. 
+- Encontrar a John Romero en Doom 2. 
 
-You may have Progression Achievements and Sidequest/Optional Achievements, but if you want to create an achievement list that's truly great, you need at least a few Challenge Achievements. Try to think back to all the games you've played here at this website. What are some of the most memorable achievements? I can almost guarantee you that they were Challenge Achievements. There are exceptions to the rule, of course, but the typical player isn't going to fondly recall, 'Cleared Stage 2-6', or 'Reached Level 30'. They are more likely to fondly remember achievements that made their play-throughs a unique experience, such as...
-
-- get through the entire game without ever picking up a powerup or coin
-- defeat a boss without getting hit
-- finish a stage without losing a life
-
-That is what makes this website so special, and what makes achievements something more than just beating a game. 
-
-Even the most vocal critics who hate the idea of Achievements may say, "Well, except for THIS one. This one was okay." And I guarantee you that ONE example they're talking about is a Challenge Achievement, something that challenged the player beyond the game itself. 
-
-A good achievement developer will keep their eyes peeled, their wits about them, and their senses sharp when developing a game, looking for good, unusual challenges. They may notice something in the game that's a difficult feat.
+Algunas veces, los desarrolladores dejan divertidos easter eggs. Ellos se van la milla extra para entrener al jugador con ¨que pasaría si...¨. De nuevo, es nuestro trabajo identificar este tipo de casos y así darles soporte como desarrolladores.
 
 
-### Speedrun Challenges
 
-Timers introduce an added pressure players may have never felt before while playing their favorite games. Few things get the heart pumping more than an imposing ticking clock. Add a timer element, and a game that was previously so easy they could beat it blindfolded could suddenly be transformed into the ultimate gaming challenge of their lives. 
+## Retos
 
-**Examples of Speedrun Challenges:**
+Una cosa que tienes que recordar sobre jugadores retro - y los juegos que juegan - es que la mayoría de las veces nosotros hemos jugado estos juegos un millón de veces anteriormente. Esta es la misma vieja canción y baile para la mayoría de nosotros, e inclusive a veces necesitamos algo de motivación para hacerlo de nuevo. Algunos de nosotros hemos terminado Contra sin perder una sola vida. Bueno, a llegado la hora que lo demostremos! 
 
-- Completing a game in under one hour. 
-- Clearing a specific stage in under three minutes. 
-- Undercut the timer by a certain number of seconds. 
-- Kill 30 vampire bats during the escape sequence. 
-- Collect 99 bonus coins before the bonus screen fades away. 
-- Go from point A to point B before day changes to night. 
-- Leaderboard - Complete the game with the fastest time possible. 
-- Leaderboard - Complete a given stage with the fastest time possible. 
+A lo que me refiero es que, piénsalo: Antes de este sitio web, la única manera de demostrarle a alguien que te pasaste Contra perfectamente era invitar a un amigo para que lo viera, o moverle a un software de grabación de vídeo y subir un a YouTube. Pero incluso hay, muchos de esos vídeos están modificados para que se vean que fue un playthrough perfectos. En cambio, este sitio, cuenta con Hardcore mode, que te ayuda a indicar que nadie esta haciendo trampa. 
 
-A dev may want to head out to YouTube or Twitch and see how fast people are finishing a game (And please ignore TAS - "Tool Assisted Speedruns"). Some pro speed-runners are so fast, the typical player here won't stand a chance at the times being posted, but you should be able to find a happy medium. And if you can't figure out a good time to challenge the players here, that's what Leaderboards are for - Turn it into a competition! In fact, some of your favorite celebrity speed-runners may come to this very site and submit a time or two. 
+Tal vez ya cuentes con logros de progresión y logros sobre Sidequests/Opcionales, pero si tu quieres crear una lista de logros que sea realmente grandiosa, necesitas al menos algunos logros sobre Retos. Intenta pensar atrás a cerca de todos los juegos que haz jugado en este sitio web. Cuales son algunos de los logros mas memorables? Te puedo garantizar que son Logros sobre Retos. Hay excepciones en la regla, claro, pero el jugador tipico no va a realmente recordar un logro sobre, 'Completa el Stage 2-6', o 'Llega al Nivel 30'. Es mas probable que recuerden logros que convirtieron a su playthrough en una experiencia única, así como...
+
+- completa todo el juego sin nunca haber recogido un power-up o moneda
+- derrota a un jefe sin nunca haber recibido un golpe
+- completa un stage sin perder una sola vida
+
+Esto es lo que hace a este sitio tan especial, y lo que hace a los logros algo mucho mas de simplemente completar el juego. 
+
+Incluso los jugadores que odian la simple idea de los Logros podrían decir, "Bueno, excepto por ESTE. Este si estaba bien." y te puedo garantizar que el ejemplo del que ESE ejemplo del que estaban hablando fue un logro sobre un reto, algo que reta al jugador mas allá del juego en si. 
+
+Un buen desarrollador de logros va a mantener sus ojos bien abiertos, y sus sentidos al máximo cuando se trate de desarrollar un juego, buscando buenos e inusuales retos. Tal vez notes algo en el juego que seria una hazaña bastante complicada y que vale la pena.
+
+
+### Retos de Speedruns
+
+Los Timers introducen una presión a los jugadores en sus juegos favoritos que tal vez jamas hubieran sentido. Muy pocas cosas hacen que el corazón se acelere tanto que un reloj haciendo tik-tok. Añade un timer, y un juego que era anteriormente tan fácil que se poda completar con los ojos cerrados se va a convertir transformar de repente en la prueba jugabilista definitiva de sus vidas. 
+
+**Ejemplos de Retos de Speedruns:**
+
+- Completa un juego en menos de una hora. 
+- Completa un nivel en especifico en menos de tres minutos. 
+- Completa un nivel antes de que el contador llega a ciertos segundos. 
+- Derrota a 30 murciélagos vampiro durante la secuencia de escape. 
+- Colecciona 99 monedas bonus antes que termine la secuencia bonus. 
+- Llega al punto A a el punto B antes de que el día cambie a noche. 
+- Tabla de Clasificación - Completa el juego en el tiempo mas rápido posible. 
+- Tabla de Clasificación - Completa un Stage en el tiempo mas rápido posible. 
+
+Un desarrollador tal vez quiera ir a YouTube o Twitch y ver que tan rápido la gente esta terminando un juego (Y por favor ignora vídeos que utilicen TAS - "Tool Assisted Speedruns"). Algunos pro speed-runners son muy rápidos que el jugador típico no tendría la posibilidad de lograrlo en ese tiempo establecido, tienes que encontrar una manera que sea un buen balance. Y si no puedes encontrar un buen tiempo el cual retar a los jugadores, para eso están las tablas de clasificación - Conviértelo en una competición! De hecho, algunos de tus celebridades favoritas del mundo del speedrun podrían venir a este sitio y meter uno que otro tiempo. 
 
 You'll know when you're facing a pressure achievement when your palms are sweating and you find yourself nervously glancing at the timer. Like I said before, nothing screams, "Wake up!" louder than a timer, especially when developers start weaving this kind of achievement with OTHER kinds of achievements (and even leaderboards) during a timed portion of a game. Timer Challenges have an insane amount of synergy with other types of achievements. 
 
