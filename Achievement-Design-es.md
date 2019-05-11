@@ -227,48 +227,47 @@ Los Timers introducen una presión a los jugadores en sus juegos favoritos que t
 
 Un desarrollador tal vez quiera ir a YouTube o Twitch y ver que tan rápido la gente esta terminando un juego (Y por favor ignora vídeos que utilicen TAS - "Tool Assisted Speedruns"). Algunos pro speed-runners son muy rápidos que el jugador típico no tendría la posibilidad de lograrlo en ese tiempo establecido, tienes que encontrar una manera que sea un buen balance. Y si no puedes encontrar un buen tiempo el cual retar a los jugadores, para eso están las tablas de clasificación - Conviértelo en una competición! De hecho, algunos de tus celebridades favoritas del mundo del speedrun podrían venir a este sitio y meter uno que otro tiempo. 
 
-You'll know when you're facing a pressure achievement when your palms are sweating and you find yourself nervously glancing at the timer. Like I said before, nothing screams, "Wake up!" louder than a timer, especially when developers start weaving this kind of achievement with OTHER kinds of achievements (and even leaderboards) during a timed portion of a game. Timer Challenges have an insane amount of synergy with other types of achievements. 
+Tu sabes cuando un logro te esta metiendo presión cuando te empiezan a sudar las manos y te encuentras nervioso mientras observas y observas el reloj. Como dije anteriormente, nada grita mas fuerte, "Despierta!" que un timer, especialmente cuando los desarrolladores empiezan añadir este tipo de logros con OTROS tipos de logros (e incluso tablas de clasificación) durante una sección contrarreloj del juego. Los Retos de Tiempo tienen una sinergia muy grande con otros tipos de logros. 
 
 
-### Limitation Challenges
+### Retos de Limitaciones
 
-**Examples of Limitation Challenges:**
+**Ejemplos de Retos con Limitaciones:**
 
-- Clear a battle or even an entire game with all characters of a specific job class. (One famous example of this is clearing the original Final Fantasy with a group of White Mages.) 
-- Beat a final boss with no equipment on. 
-- Clear a stage without ever jumping. 
-- Solve a puzzle in only two moves. 
+- Completa un combate o inclusive el juego completo solamente con los personajes de cierta clase en especifico. (Un famoso ejemplo es completar Final Fantasy con un grupo de Magos Blancos.) 
+- Vence al jefe final sin equipo puesto. 
+- Completa un stage sin brincar. 
+- Completa un puzzle con solo dos movimientos. 
 - One-hit KOs. 
 - Low level games (LLGs). 
-- No hit achievements. 
-- Never hit certain button(s) during a challenge. 
-- Never lose invincibility through an entire Mario 3 stage by finding enough Starmen. 
-- Defeat a certain enemy without using a certain move. 
-- Reaching Ganon in Legend of Zelda, sword-less. 
-- Defeat a certain enemy ONLY using a certain move. 
-- Stumble your way through a maze while drunk/confused. 
-- Clear the game with a status ailment. 
+- Logros sin que te peguen. 
+- Nunca presiones cierto botón(es) durante un reto. 
+- Nunca pierdas invisibilidad en un nivel completo de Mario 3, encontrando los suficientes Starmen. 
+- Derrota a cierto enemigo sin utilizar cierto movimiento. 
+- Llega con Ganon en The Legend of Zelda, sin espada. 
+- Derreto a cierto enemigo utilizando SOLAMENTE cierto movimiento. 
+- Completa un laberinto mientras estas ebrio/confundido. 
+- Completa el juego mientra te encuentras en un estado alterado. 
 
-Community websites built around certain games are a fantastic resource for these kinds of achievements They'll have a good idea about what's possible and impossible, and have likely written up FAQs discussing alternative and challenging ways to play the entire game. 
+Sitios web basados en juegos en especifico son un recurso fantástico para encontrar estos tipos de logros ellos tienen una muy buena idea de que es posible y que es imposible, e inclusive han asta escrito FAQs discutiendo retos alternos y maneras diferente de jugar el juego. 
 
-Often times, though, there will be no community. No FAQs. No Message Board. And maybe even no useful videos. In these cases, you'll need to be an idea person to come up with new and interesting ways to challenge the player. Be aware that these kinds of achievements take a lot of practice, time, and experience to create. 
+Algunas veces, pasara de que no hay en si una comunidad. No FAQs. No tablas de mensajes. E inclusive tal vez no allá vídeos útiles. En esos casos, tu necesitas ser una persona con la idea de crear nuevos e interesantes retos para el jugador. Ten en cuenta que ese tipo de logros toman mucha practica, tiempo, y experiencia para ser creados. 
 
-The takeaway here is to BE CREATIVE! And remember to keep it FUN! 
-
-
-### Score Challenges
-
-**Examples of Score Challenges:**
-
-- Completing a game or level with the lowest possible score. 
-- Complete a minigame with a perfect score (not just topping the CPU leaderboard). 
-- Leaderboard - Complete the game with the highest score/most money/best kill count/etc. possible. 
-- Leaderboard - Complete a given stage with the highest score/most money/best kill count/etc. possible. 
+La clave de esto es que SEAS CREATIVO! Y recuerda mantenerlo DIVERTIDO! 
 
 
-### Challenge Pros and Cons 
+### Retos de Puntuación
 
-Challenge Achievements are your chance to show players how to play their favorite games in different, unique, and even mind-bending ways. While these achievements can breathe life into an otherwise dull achievement set, you generally only want a small handful of these to be in your final list. 
+**Ejemplos de Retos de Puntuación:**
+
+- Completa un juego o un nivel con la puntuación mas baja posible. 
+- Completa un minijuego con la puntuación perfecta (no simplemente le ganas al CPU en las tablas de clasificación). 
+- Tablas de Clasificación - Completa el juego con la puntuación mas alta/mas dinero/mejor cantidad de bajas/etc. posible. 
+- Tablas de Clasificación - Completa un nivel en especifico con la puntuación mas alta/mas dinero/mejor cantidad de bajas/etc. posible.
+
+### Retos Pros y Contras
+
+Logros sobre retos son tu oportunidad para mostrarle a los jugadores como jugar sus juegos favoritos de una manera diferente, única, y inclusive en maneras alucinantes. A pesar de que este tipo de logros le dan un respiro de vida a un set aburrido, tu generalmente solo quieres que una pequeña parte de este tipo de logros estén en tu lista final. 
 
 #### Pros
 
