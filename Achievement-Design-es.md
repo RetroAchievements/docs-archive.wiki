@@ -271,23 +271,23 @@ Logros sobre retos son tu oportunidad para mostrarle a los jugadores como jugar 
 
 #### Pros
 
-- Hardcore players love sinking their teeth into these kinds of achievements. 
+- A los jugadores Hardcore les encantan esforzarse en este tipo de logros. 
 
-- If some players are too hardcore, you can find a happy medium by implementing Leaderboards, which satisfies both the casual achievement hunters and the hardcore players all at once. 
+- Si algunos jugadores son bastante hardcore, puedes encontrar un buen punto medio implementando tablas de clasificación, que satisface a los dos a la vez al cazador de logros casual y los jugadores hardcore. 
 
-- This is your chance to be very creative and come up with new challenges for players they never expected. This can be a pleasant surprise and really make your lists memorable. 
+- Esta es tu oportunidad para ponerte bastante creativo y venir con nuevos retos que los jugadores jamas se esperarían. Esta puede ser una grata sorpresa y podría hacer tus listas verdaderamente memorables. 
 
-#### Cons
+#### Contras
 
-- These types of achievements require a fair amount of creativity to dream up, though there are many ways to research unusual ways to play games by watching things like speed runs. 
+- Estos tipos de logros requiere una cantidad justa de creatividad, aunque hay muchas maneras de encontrar maneras inusuales de completar juegos como por ejemplo viendo cosas como speed runs. 
 
-- May require a deep research. 
+- Podría requerir bastante búsqueda previa. 
 
-- These can be notoriously difficult to code. They require you to make a lot of code notes, make tons of game mechanic observations, and often times they require bug testing before they even work. In fact, you may not even be ready to tackle achievements like this until you've had a few games under your belt with a set of baseline achievements. Fortunately, Challenge Achievements can always be added later. 
+- Estos logros son notoriamente complicados de codificar. Estos requieren que hagas bastantes notas de código, hacer bastante observaciones en las mecánicas del juego, e inclusive a veces requieren testear bugs incluso antes que funcionen correctamente. De hecho, tal vez no te encuentres listo para hacer este tipo de logros asta que cuentes con bastantes bastantes sets de logros hechos. Afortunadamente, Logros sobre Retos siempre pueden ser agregados después. 
 
 
-## External Resources
+## Recursos Externos
 
-- [Best practices achievement creation guide](http://www.voidcn.com/article/p-gmokauqn-bgh.html) written by Jeff Sullivan, Developer Account Manager of XNA Developer Connection (XDC) regarding XBox 360 Achievements.
+- [Guía en las Mejores practicas para creación de logros](http://www.voidcn.com/article/p-gmokauqn-bgh.html) escrito por  Jeff Sullivan, Developer Account Manager de XNA Developer Connection (XDC) regarding XBox 360 Achievements.
 - [Make them Work for it](https://gamedevelopment.tutsplus.com/articles/make-them-work-for-it-designing-achievements-for-your-games--gamedev-3371) an achievement design guide written by by Darran Jamieson on 1 Jan 2013.
-- [The Achievement Machine: Understanding Xbox 360 Achievements in Gaming Practices](http://gamestudies.org/1101/articles/jakobsson) - by Mikael Jakobsson
+- [La Maquina de Logros: Entendiendo los Logros de Xbox 360 en practicas videojugables](http://gamestudies.org/1101/articles/jakobsson) - by Mikael Jakobsson
