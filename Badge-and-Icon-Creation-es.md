@@ -12,12 +12,12 @@ Tabla de Contenidos
       - [Votaciones en Icon Gauntlet](#votaciones-en-icon-gauntlet)
    - [Que pasa con la imagen cuando subes el icono de un juego](#que-pasa-con-la-imagen-cuando-subes-el-icono-de-un-juego)
    - [Servidor de archivos de iconos](#servidor-de-archivos-de-iconos)
-- [Medallas de Logros](#medallas-de-logros)
-   - [Guía y tips para la creación de Medallas](#guía-y-tips-para-la-creación-de-medallas)
-      - [Tamaño y archivo de la medalla - mejores métodos](#tamaño-y-archivo-de-la-medalla---mejores-métodos)
-   - [Subiendo una Medalla (Desarrollador)](#subiendo-una-medalla-desarrollador)
-   - [Subiendo una Medalla (No-Desarrollador)](#subiendo-una-medalla-no-desarrollador)
-   - [Que pasa con la imagen cuando subes una Medalla](#que-pasa-con-la-imagen-cuando-subes-una-medalla)
+- [Badges de Logros](#badges-de-logros)
+   - [Guía y tips para la creación de Badges](#guía-y-tips-para-la-creación-de-Badges)
+      - [Tamaño y archivo del badge - mejores métodos](#tamaño-y-archivo-del-badge---mejores-métodos)
+   - [Subiendo un Badge (Desarrollador)](#subiendo-un-badge-desarrollador)
+   - [Subiendo un Badge (No-Desarrollador)](#subiendo-un-badge-no-desarrollador)
+   - [Que pasa con la imagen cuando subes un Badge](#que-pasa-con-la-imagen-cuando-subes-un-badge)
    - [Servidor de archivos de iconos](#servidor-de-archivos-de-iconos)
 - [Where you'll see Badges and Icons are displayed](#where-youll-see-badges-and-icons-are-displayed)
 
@@ -55,73 +55,75 @@ El estilo que escoges para tus diseños ya depende de ti. Puedes romper estas re
 - Checa la [lista de juegos](http://retroachievements.org/gameList.php), para encontrar iconos que resuenen contigo. Simulalos e innova los estilos de tus favoritos.
 - Mucho de los [tips de creación de Medallas](#guía-y-tips-para-la-creación-de-medallas) aplican aquí también.
 
-#### Icon file and size - best practices
-- Uploaded Icons should be square (have the same X and Y dimensions), otherwise the resulting image will be distorted and ugly.
-- Upload using non-interlaced PNG format; avoid using a transparency layer as it will come out in the end with a flat white box.
-- Design images at 96x96 (preferred), 64x64, 48x48 or 32x32 for sharpest clarity. Icons and badges should be made in a way that the subject is clear even when sized at 32x32 as they are often reduced to this size, like on the global feed.
+#### Archivo y Tamaño del Icono - mejores practicas
+- Los logros que se suban tienen que ser cuadrados (tener las misma dimensiones X y Y), de otra manera la imagen resultaría distorsionada y fea.
+- Sube imágenes en formato PNG que no estén entrelazadas; evita utilizar capaz de transparencia ya que al final va a salir con un fondo blanco.
+- Diseña imágenes en 96x96 (preferido), 64x64, 48x48 o 32x32 para una calidad mas marcada. Iconos y badges tienen que ser hechos de una manera que sean claros en 32x32 ya que son normalmente reducidas a este tamaño, como en el feed global de notificaciones.
 
 
-### Uploading game Icons (Developer)
+### Subiendo Iconos de Juegos (Desarrollador)
 
-Achievement Developers are allowed to change game Icons freely for entries that do not have achievements. As a Developer if you'd like to post a backup of the previous image there, if there is one, or backup yours in the forum you're free to but not required. As you create a new set of achievement you are free to create or choose the image you'd like to use as the game Icon.
+Los desarrolladores de logros tienen permitido cambiar iconos de juegos en entradas que no cuenten con logros. Como desarrollador si tu quieres postear un respaldo de la antigua imagen eres libre de hacerlo pero no es realmente un requisito. Mientras creas un nuevo set de logros tu eres libre de crear o escoger que icono quieres para el juego.
 
-To change a game Icon first go to the game page and click on the Dev tools:  
+Para cambiar el Icono de un juego primero ve a la pagina del juego y haz click en Dev tools:  
 ![change game icon 1](https://camo.githubusercontent.com/cc05291f1f0da98ef8fd429fbdd6f201735c3edb/68747470733a2f2f692e696d6775722e636f6d2f7371784f6a794c2e706e67)
 
-Then click the choose file button highlighted. Find the file on your PC, and then press the submit button highlighted:  
+Luego haz click en el botón de choose file que se encuentra resaltado. Encuentra el archivo en tu PC, y luego presiona el botón resaltado de submit:  
 ![change game icon 2](https://user-images.githubusercontent.com/32706333/52103542-62438580-25a3-11e9-8ede-ce5857abd7ce.png)
 
-If a game has existing achievements game Icon changes need to go through the [Icon Gauntlet](#game-icon-gauntlet).
+Si un juego que ya cuenta con logros el cambio de Icono tiene que pasar por medio de [Icon Gauntlet](#game-icon-gauntlet).
 
 
-### Uploading game Icons (non-Developer)
+### Subiendo Iconos de Juegos (no-Desarrollador)
 
-Yes you absolutely can, but read the rules for the [Icon Gauntlet](#game-icon-gauntlet). It will also be good to review the guidelines for [designing new game Icons](#designing-new-game-icons---styling-guide).
+Si, absolutamente puedes, pero recuerda leer las regla de [Icon Gauntlet](#game-icon-gauntlet). Tambien seria bueno darle un vistazo a las reglas de [diseño para nuevos iconos de juegos](#diseñando-mis-nuevos-iconos---guía-estética).
 
 
 ### Game Icon Gauntlet
 
-The game Icon Gauntlet pits a user posted new Icon in a **head-to-head** fight with the standing Icon. The **popular vote** which will take place in the [#Icon-Gauntlet](https://discordapp.com/channels/310192285306454017/527943666812321795) Discord channel and will determine which stays and which goes. All verified Discord users are eligible to cast their deciding vote. [Spawncalibur](http://retroachievements.org/User/Spawncalibur) is the manager of all aspects of this on ongoing contest.
+El game Icon Gauntlet enfrenta un icono posteado por un usuario en una pelea **cara-a-cara** con el icono actual. El **voto popular** es lo que toma lugar en [#Icon-Gauntlet](https://discordapp.com/channels/310192285306454017/527943666812321795) este canal de Discord es lo que determina que se queda y que se va. Todos los usuarios verificados de Discord son elegibles de ingresar su voto. [Spawncalibur](http://retroachievements.org/User/Spawncalibur) es el administrador en todos los aspectos de esta dinámica.
 
-#### Rules for Submitting a new game Icon
-- Any verified RetroAchievments user can submit a new game Icon.
-- Only submit Icons for games that have existing achievements.
-- Icon submissions must be related to the game, no lewd graphics.
-- *Recommended:* Icons are best created at 96x96, 64x64 or 32x32. Create PNG image files for best quality.
-- Post them in [this forum topic](http://retroachievements.org/viewtopic.php?t=8064&o=0).
-   - To properly display the image post it using the image forum tag ``[img=http://YourImageURL.png]``
-   - State the game that your Icon is intended to replace. (Even better use the ``[game=GameID]`` forum tag. You can see the game id by looking at the url of the game page)
+#### Reglas para proponer un nuevo icono de juego
+- Cualquier usuario verificado de RetroAchievments puede subir un nuevo icono de juego.
+- Solo proponer iconos para juegos que ya cuentan con logros.
+- Propuestas de iconos tienen que estar relacionadas con el juego, no gráficos nuevos.
+- *Recomendado:* Iconos se ven mejor creados en 96x96, 64x64 o 32x32. Crea una imagen PNG en formato para mejores resultados.
+- Posteala en [este tema del foro](http://retroachievements.org/viewtopic.php?t=8064&o=0).
+   - Para mostrar la imagen apropiadamente posteala utilizando el tag de foro ``[img=http://YourImageURL.png]``
+   - Deja en claro cual es el juego el cual quieres que tu icono quiere remplazar. (Incluso mejor si utilizas el tag del foro de ``[game=GameID]``. Puedes encontrar el ID del juego viendo el URL de la pagina de este)
 
-#### The Icon Gauntlet Vote
-- The vote takes place in the [#Icon-Gauntlet](https://discordapp.com/channels/310192285306454017/527943666812321795) Discord channel and open is to all Verified _(green name)_ Discord users.
-- New votes are posted weekly and the vote lasts for the week.
-- Majority wins.
-- If tie happens there will be a revote.
+#### La votación en Icon Gauntlet
 
-### What happens to the image when you upload a game Icon
+- El voto toma lugar en el canal de Discord de [#Icon-Gauntlet](https://discordapp.com/channels/310192285306454017/527943666812321795) y esta abierto a todos los usuarios de Discord Verificados (usuarios de Discord con _(nombre verde)_)
+- Nuevas votaciones son posteadas semanalmente y duran una semana.
+- Se gana por mayoría de votos.
+- Si pasa un empate van a suceder unas re-votaciones.
 
-When uploaded, your Icon images are reduced to a maximum 96x96 32-bit colour PNG. If you upload an Icon that is smaller than 96x96 the image uploaded will retain its original size. 
+### Que pasa con la imagen cuando subes el icono de un juego
 
-The same is true for Badges, except Badges maximum size is 64x64. (Profile images maximum is 128x128.)
+Cuando se sube, tu imagen es reducida a un PNG de 32-bits colores y a un tamaño de 96x96. Si subes un icono que sea mas pequeño que 96x96 la imagen va a retener su tamaño original. 
 
-
-### Icon server files
-
-Icons are stored on the site in the following manner and place: `i.retroachievements.org/Images/000705.png`. They are stored in the same server folder as other game images such as the game box and game screenshots. 
-
-## Achievement Badges
+Lo mismo pasa para los Badges, excepto que el tamaño maximo para los badges es de 64x64. (El de Imagenes de Perfil es de 
+ 128x128.)
 
 
-Badges are the user created images for individual achievements of a game.
+### Servidores de los Archivos de Iconos
 
-* _Sonic the Hedgehog's first Badge - #00199)_  
+Los Iconos son almacenados en el sitio de la siguiente manera y lugar: `i.retroachievements.org/Images/000705.png`. Ellos son almacenados en el mismo folder donde se almacén todas las demás imágenes como las caratulas y las screenshots por ejemplo. 
+
+## Badges de Logros
+
+
+Los Badges (Emblemas) son las imagenes creadas por el usuario para cada logro en individuo de un juego.
+
+* _Sonic the Hedgehog's primer Badge - #00199)_  
   ## ![newbie collector Badge](http://i.retroachievements.org/Badge/00199.png)
 
 
-### Badge creation guidelines and tips
+### Guías y Tips en la Creación de Badges
 
-- Badges should refer in some way to what the achievement is about - i.e. a picture of the boss, level or collectible that the achievement requires the player to get to. 
-- Check out the designs of some of your favorite games. Some users go to great effort to make visually appealing badges:
+- Los Badges tienen que estar relacionados con lo que se trate el logro - por ejemplo: la foto de un jefe, nivel o coleccionable que requiere que el jugador consiga. 
+- Checa diseños de varios de tus juegos favoritos. Algunos usuarios ponen un gran esfuerzo en crear badges realmente atractivos:
 
 ![Mega Man 64, 1](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/59919.png)
 ![Mega Man 64, 3](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/59912.png)
@@ -131,8 +133,8 @@ Badges are the user created images for individual achievements of a game.
 ![Metal Slug 3, 2](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/69837.png)
 ![Legend of Zelda, 1](http://retroachievements.org/badge/62755.png)
 ![Legend of Zelda, 2](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/62775.png)
-![Banjo Kazooie, 1](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/71126.png)
-![Banjo Kazooie, 2](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/71179.png)
+![Banjo Tooie, 1](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/71126.png)
+![Banjo Tooie, 2](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/71179.png)
 ![Pokemon Pinball, 1](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/58812.png)
 ![Pokemon Pinball, 2](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/58803.png)
 ![ToeJam and Earl, 1](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/76075.png)
@@ -152,16 +154,16 @@ Badges are the user created images for individual achievements of a game.
 ![Kirby's Dream Land 3, 1](http://i.retroachievements.org/Badge/60799.png)
 ![Kirby's Dream Land 3, 2](http://i.retroachievements.org/Badge/60800.png)
 
-- Here's a [forum topic](http://retroachievements.org/viewtopic.php?t=4282&o=5) full of great tips. 
-- In the cases of low-resolution games' achievements, it can be hard to get a Badge looking good without it looking _blocky_ or _blurry_, in these cases the _blocky_ look is often preferable, so that the images have a _retro_ feel to them.
-- You can make each Badge have little rounded borders like an actual Badge or some extra spiky corners for emphasis or a king's crown for difficult ones.  Its your design.  It should visually represent the achievement itself, or hint at the location in the game for secrets.
-- Matching to the game's art style works well. Google Image searches for "Sprite Sheets" is another useful tip to include some game art.
+- Aquí esta un [tema del foro](http://retroachievements.org/viewtopic.php?t=4282&o=5) lleno de grandes tips. 
+- En el caso de logros de juegos de muy baja-resolución, puede ser dificil conseguir que un badge que se mire bien y que este no se mira _tosco_ o _borroso_, en estos casos un look mas _tosco_ es mucho mas preferible, ya que las imágenes tiene esa sensación _retro_ en ellas.
+- Puedes hacer que cada Badge tengan un pequeños bordes pandeados como un Badge/Emblema actual o algunos bordes extras punteados para mas énfasis o una corona de rey para los mas difíciles.  Es tu diseño.  Debería de presentar el logro de una manera visual, o que sea una pista para evadir secretos del juego.
+- Estar a la par con el estilo de arte del juego también funciona bien. Buscar en Google Image "Sprite Sheets" es también otro útil tip para incluir algún arte del juego.
 
-#### Badge file and size - best practices
+#### Tamaño y Archivo del Badge - mejores practicas
 
-- Uploaded Badges should be square (have the same X and Y dimensions), otherwise the resulting image will be distorted and ugly.
-- Upload using non-interlaced PNG format; avoid using a transparency layer as it will come out in the end with a flat white box.
-- Design images at 64x64, 48x48 or 32x32 for sharpest clarity. Badges should be made in a way that the subject is clear even when sized at 32x32, as they are often reduced to this size, like on the global feed.
+- Los badges que se suban tienen que ser cuadrados (tener las misma dimensión X y Y), de otra manera la imagen resultaría distorsionada y fea.
+- Subir imágenes PNG en formato no-entrelazado; evita utilizar una capa de transparencia ya que va a salir un fondo blanco en el.
+- Diseña imágenes en 64x64, 48x48 o 32x32 por la mejor calidad. Los logros se tienen que hacer de una manera que la temática se sea clara incluso en 32x32, ya que son reducidas a este tamaño comúnmente en el sitio, como en el feed global de notificaciones.
 
 
 ### Uploading a Badge (Developer)
