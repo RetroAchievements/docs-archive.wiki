@@ -143,6 +143,7 @@
   - [Tips y Trucos](Tips-and-Tricks-es)
   - [Escala de Dificultad y Balance](Difficulty-Scale-and-Balance-es)
   - [Diseño de Logros](Achievement-Design-es)
+  - [Mapa de Desarrollo de Set](Set-Development-Roadmap-es)
 
 [//]: # (Hey, eldexter! Please do not add stuff that are not links to valid pages here. Thanks! )
 [//]: # (Entendido joms, atte.eldexter)
