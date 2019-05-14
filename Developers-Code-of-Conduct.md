@@ -89,26 +89,27 @@ Posting your plans is is how to officially reserve a game for you to work on, ho
 
 These rules below exist to easily know who is working on what, define what's acceptable, prevent games from getting stuck in development, protect Developers from undue social pressure.
 
-1. **The only way to reserve a game is by posting your plan in the official forum topic of the game on a new post**.
-    - No other plans or lists posted anywhere else are to be considered in this.
-    - Code notes do not reserve a game (if you have added notes but not reserved the game in the forum, any other developer is free to work on it).
+#### 1. **The only way to reserve a game is by posting your plan in the official forum topic of the game on a new post**.
+   
+- No other plans or lists posted anywhere else are to be considered in this.
+- Code notes do not reserve a game (if you have added notes but not reserved the game in the forum, any other developer is free to work on it).
 
-2. Maximum number of concurrent reserved games:
-    - **Junior Developer**: 1.
-    - **Developer**: 4.
-    - **Veteran Developer**: 8 (a Veteran Developer is someone who is Developer for at least 18 months *and* has published at least 20 achievement sets).
-    - *Note:* Working on an approved revision or joining another developer in a cooperative effort does not reduce from this total.
+#### 2. Maximum number of concurrent reserved games:
+- **Junior Developer**: 1.
+- **Developer**: 4.
+- **Veteran Developer**: 8 (a Veteran Developer is someone who is Developer for at least 18 months *and* has published at least 20 achievement sets).
+- *Note:* Working on an approved revision or joining another developer in a cooperative effort does not reduce from this total.
 
-3. Only reserve a game for development when you're really going to start working on it. In other words, do not reserve games just to block others from working on it.
+#### 3. Only reserve a game for development when you're really going to start working on it. In other words, do not reserve games just to block others from working on it.
 
-4. You can renew your reservation every two months (+/- 2 weeks) if you've not finished your set.
-    - To renew the reservation, post about it on the official game's forum topic.
-    - Do not edit your previous declarations, but make a new post talking about your current progress.
-    - Avoid locking down a set indefinitely. If it appears a developer continues to delay development on a set with little or no progress the staff may intervene.
+#### 4. You can renew your reservation every two months (+/- 2 weeks) if you've not finished your set.
+- To renew the reservation, post about it on the official game's forum topic.
+- Do not edit your previous declarations, but make a new post talking about your current progress.
+- Avoid locking down a set indefinitely. If it appears a developer continues to delay development on a set with little or no progress the staff may intervene.
 
-5. Do not ask, pressure or discourage anyone from working on any game, in public or in private (of course, assuming the person is already following all other standards on this Code of Conduct).
+#### 5. Do not ask, pressure or discourage anyone from working on any game, in public or in private (of course, assuming the person is already following all other standards on this Code of Conduct).
 
-6.  Once you posted your plan, **wait at least *72 hours* before promoting any achievement to Core**. This gives time for community review your plan and give feedback. This waiting period starts after your plan has been presented in its complete (or mostly complete) form.
+#### 6.  Once you posted your plan, **wait at least *72 hours* before promoting any achievement to Core**. This gives time for community review your plan and give feedback. This waiting period starts after your plan has been presented in its complete (or mostly complete) form.
 
 
 ## Basic Achievement Design Guidelines
@@ -117,16 +118,16 @@ These rules below exist to easily know who is working on what, define what's acc
 
 You can (and should) be as creative as you can, but there are some concepts that are **NOT** welcome for achievements, such as:
 
-- Require glitches (acceptable in [Bonus sets](Bonus-Sets)).
-- Require two players.
-- Require perfection all game (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
-- Dying (simply), or playing bad without any purpose.
-- NSFW content in text or image.
-- Achievements popping frequently with little effort from the player (including multiple achievements for doing the same task, such as one for beating a boss and another one for getting the item left by the boss, etc.)
-- Achievements obtainable with zero effort for no meaningful purpose (example: start the game as character X, collect one coin). It's acceptable if there's something fun/historical/interesting you want to address.
-- Require excessive repetitive grinding, such as reaching level 99 in an RPG, for no meaningful purpose (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
-- Rely entirely on randomness, especially when there are extremely low odds. However, for games where the randomness is a major aspect, it may be appropriate.
-- "Secret Achievements", where the players have no indication of what they're going after. If you want to prevent spoilers give at least a clue on the Achievement Title/Description. Otherwise the players will start to search on web or mess with Achievement Editor/Memory Inspector, and in the process they can stumble across even worse spoilers.
+##### - Require glitches (acceptable in [Bonus sets](Bonus-Sets)).
+##### - Require two players.
+##### - Require perfection all game (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
+##### - Dying (simply), or playing bad without any purpose.
+##### - NSFW content in text or image.
+##### - Achievements popping frequently with little effort from the player (including multiple achievements for doing the same task, such as one for beating a boss and another one for getting the item left by the boss, etc.)
+##### - Achievements obtainable with zero effort for no meaningful purpose (example: start the game as character X, collect one coin). It's acceptable if there's something fun/historical/interesting you want to address.
+##### - Require excessive repetitive grinding, such as reaching level 99 in an RPG, for no meaningful purpose (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
+##### - Rely entirely on randomness, especially when there are extremely low odds. However, for games where the randomness is a major aspect, it may be appropriate.
+##### - "Secret Achievements", where the players have no indication of what they're going after. If you want to prevent spoilers give at least a clue on the Achievement Title/Description. Otherwise the players will start to search on web or mess with Achievement Editor/Memory Inspector, and in the process they can stumble across even worse spoilers.
 
 With every rule, there's an exception. This is especially true with unwelcome concepts. All unwelcome concepts have some wiggle room. when in doubt consult with the admin team.
 
