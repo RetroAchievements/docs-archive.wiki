@@ -43,20 +43,24 @@ Bank switching (changing the value of 0xFF70) causes the memory in the 0xD000-0x
 
 It is not advisable to use these addresses for achievements if there is any alternative to doing so. As of January 2018, RALibretro will only display bank 0x00 at 0xFF70. RetroArch has fluctuating memory banks, but the various addresses do not function in the same manner as RAVisualBoyAdvance. At least until RetroArch receives a memory inspector, achievements using addresses from 0xD000-0xDFFF will only work within RAVisualBoyAdvance.
 
-### GBC BIOS
+### GB/GBC BIOS
 
-RALibRetro and RetroArch support the GBC BIOS, which shows the "GameBoy" logo before starting the game. This provides approximately four seconds where the main memory ($C000-$DFFF) hasn't been initialized and can't be trusted, and may cause achievements to trigger while loading the game for a subset of users who have the BIOS enabled.
+RALibRetro and RetroArch support the GB/GBC BIOS, which shows the "Nintendo" and "GameBoy" logo before starting the game. This provides approximately four seconds where the main memory ($C000-$DFFF) hasn't been initialized and can't be trusted, and may cause achievements to trigger while loading the game for a subset of users who have the BIOS enabled.
 
-To enable this feature, put the bios file (named gbc_bios.bin) into the system directory of either RALibRetro or RetroArch. When you start the game, you will see the "Nintendo" and "GameBoy" logos before proceeding into the actual game.
+To enable this feature, put the bios file (named `gb_bios.bin` or `gbc_bios.bin`) into the system directory of either RALibRetro or RetroArch. When you start the game, you will see the "Nintendo" and "GameBoy" logos before proceeding into the actual game.
 
 If this is causing you problems, you may need to add logic to prevent the achievements from triggering while the BIOS is executing, but it would be preferable to use in-game logic if possible (i.e. a specific screen is being displayed).
 
-The BIOS code is loaded from $0000-$00FF, so identify some chunk of that memory that's unique while the BIOS is running and ignore it. For example, the last four bytes of the BIOS block are `3E 11 E0 50`, so you could add this condition to the achievement to prevent it from triggering while the BIOS is running.
+The BIOS code is loaded from $0000-$00FF, so identify some chunk of that memory that's unique while the BIOS is running and ignore it. For example, the last four bytes of the GBC BIOS block are `3E 11 E0 50`, so you could add this condition to the achievement to prevent it from triggering while the BIOS is running.
 ```
 32-bit 0x00FC != 0x50E0113E
 ```
 After the BIOS completes, the block is blanked out with FF's, and repurposed for interrupt vectors. For more detail, see [A Look at the GameBoy bootstrap](https://realboyemulator.wordpress.com/2013/01/03/a-look-at-the-game-boy-bootstrap-let-the-fun-begin/).
 
+**NOTE**: The last four bytes of the GB BIOS are `3E 01 E0 50`. So the GB condition would be:
+```
+32-bit 0x00FC != 0x50E0013E
+```
 
 ## Nintendo 64 (RAP64)
 
