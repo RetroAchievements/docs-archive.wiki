@@ -145,6 +145,4 @@
   - [Diseño de Logros](Achievement-Design-es)
   - [Mapa de Desarrollo de Set](Set-Development-Roadmap-es)
   - [Revisiones en Set de Logros](Achievement-Set-Revisions-es)
-
-[//]: # (Hey, eldexter! Please do not add stuff that are not links to valid pages here. Thanks! )
-[//]: # (Entendido joms, atte.eldexter)
+  - [Creación de Iconos y Badges](Badge-and-Icon-Creation-es)
