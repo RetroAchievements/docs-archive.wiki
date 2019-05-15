@@ -19,7 +19,7 @@ Tabla de Contenidos
    - [Subiendo un Badge (No-Desarrollador)](#subiendo-un-badge-no-desarrollador)
    - [Que pasa con la imagen cuando subes un Badge](#que-pasa-con-la-imagen-cuando-subes-un-badge)
    - [Servidor de archivos de iconos](#servidor-de-archivos-de-iconos)
-- [Where you'll see Badges and Icons are displayed](#where-youll-see-badges-and-icons-are-displayed)
+- [Donde se muestran los Badges e Iconos](#donde-se-muestran-los-badges-e-iconos)
 
 
 ## Iconos de Juegos
@@ -166,57 +166,57 @@ Los Badges (Emblemas) son las imagenes creadas por el usuario para cada logro en
 - Diseña imágenes en 64x64, 48x48 o 32x32 por la mejor calidad. Los logros se tienen que hacer de una manera que la temática se sea clara incluso en 32x32, ya que son reducidas a este tamaño comúnmente en el sitio, como en el feed global de notificaciones.
 
 
-### Uploading a Badge (Developer)
+### Subiendo un Badge (Desarrollador)
 
-If you are creating new achievements you are free to upload badges for them. 
+Si te encuentras creando logros eres libre de subir badges para ellos. 
 
-Badges are uploaded from within the emulator developer tools while in the achievement editor:  
+Los Badges se suben con las herramientas de desarrollador del emulador por medio del editor de logros:  
 ![image](https://user-images.githubusercontent.com/32706333/52097132-c73cb280-2586-11e9-95ec-ea5e4dc8f9cd.png)
 
-Or you can select a prefabricated image or find other images you've uploaded in the drop down box:  
+O también puedes seleccionar una imagen prefabricada o encontrar otras imágenes que haz subido por medio de la lista desglosable:  
 ![image](https://user-images.githubusercontent.com/32706333/52097145-d1f74780-2586-11e9-8a22-06ceeeb82fe8.png)
 
-Upload ``.jpg``, ``.jpg`` or ``.gif`` file types. It's not entirely important how the file is formatted before uploading, but it is strongly recommended that it be square.
+Subir archivos ``.jpg``, ``.jpg`` o ``.gif``. No es completamente importante el formato, pero si es completamente recomendable que la imagen sea cuadrada.
 
-If the game has existing badges review and follow the procedure for [Uploading Badges (Non-Developer)](#uploading-badges-non-developer).
+Si el juego ya cuenta con badges existentes échale una checada y sigue el procedimiento para [Subiendo Badges (No-Desarrollador)](#subiendo-badges-no-desarrollador).
 
-### Uploading Badges (Non-Developer)
+### Subiendo Badges (No-Desarrollador)
 
-Post all the new images you'd like to replace current ones in the forum topic for that game. Also list which Badges they meant to replace. A developer or mod will review your work and decide if they are to be replaced. If so they will post a backup of the current Icons in the forum game topic, and replace the existing ones.
+Postea todas las imágenes nuevas que quieres remplazar en el foro oficial del juego. También enlista cuales badges quieres remplazar. Un desarrollador o un moderador va a evaluar tu trabajo y decidir si, sí serán remplazados. Si así lo deciden se posteara un respaldo de los iconos actuales en el foro, y también se remplazaran por los nuevos.
 
-This backup is necessary in cases where there are disagreements about the new Badges. In some cases some or all of the new Badges will be reverted to the old.
+Este respaldo es necesario si llega a existir el caso en el que hay desacuerdos con los nuevos badges. En estos casos algunos o todos los badges podrían ser revertidos a los anteriores.
 
-It's easiest to just reference the old and new Badges as `img` links:
-- example: `[img=https://retroachievements.org/Badge/01234.png] -> [img=https://retroachievements.org/badge/56789.png]`
-- (Dev) make sure to capture the old Badge ID from the Achievement Editor before uploading the new Badge
-- the new Badge ID will appear in the Achievement Editor after uploading it.
-- both values can also be captured from the web site, but you have to copy the image links as the hover link is for the achievement.
+Es mas fácil hacer una referencia a los viejos y nuevos badges como links de `img`:
+- ejemplo: `[img=https://retroachievements.org/Badge/01234.png] -> [img=https://retroachievements.org/badge/56789.png]`
+- (Dev) percatate de capturar los antiguos ID de los badges del Editor de Logros antes de subir los nuevos
+- El ID de los nuevos badges aparecerán en el Editor de Logros después de que sean subidos.
+- ambos valores también pueden ser capturados desde el sitio web, pero tienes que copiar el link de la imagen como el hover link del logro.
 
-Here is a perfect example of [how to properly back up changed Badges](https://retroachievements.org/viewtopic.php?t=612&o=17).
+Aquí hay un ejemplo perfecto de [como hacer un respaldo apropiado de Badges recién cambiados](https://retroachievements.org/viewtopic.php?t=612&o=17).
 
-### What happens to the image when you upload a Badge
+### Que pasa con la imagen cuando subes un Badge
 
-When uploaded, your file is converted into the following:
-- 64x64 32-bit colour PNG. Example:
+Cuando se sube, tu archivo es convertido a lo siguiente:
+- 64x64 PNG de 32-bit de color. Ejemplo:
 
     ![00136](https://user-images.githubusercontent.com/8508804/37221161-b9b0bb02-23a7-11e8-81b2-3d09fa7456af.png)
-- 64x64 greyscale and blurred PNG. Example:
+- 64x64 PNG borroso y con escala de grises. Ejemplo:
 
     ![00136_lock](https://user-images.githubusercontent.com/8508804/37221162-b9d7a802-23a7-11e8-9b69-3e91594c1ba4.png)
 
-### Badge Server Files
+### Servidor de los Archivos de Badges
 
-They are stored on site in the following manner and place: `i.retroachievements.org/Badge/00136.png`; the number coincidences with the badge ID found in the Achievement.
+Estos se almacenan en el sitio de la siguiente manera y lugar: `i.retroachievements.org/Badge/00136.png`; el numero coincide con el ID de Badges que se encuentra con el Editor de Logros.
 
 
-## Where you'll see Badges and Icons are displayed
+## Donde se muestran los Badges e Iconos
 
-- On leaderboards: 96x96 (Icon only)
-- In RA Emulators 64x64
-- Game Pages: 64x64
-- User Pages: 48x48
-- Currently Playing and Global Feed: 32x32
+- En tablas de Clasificacion: 96x96 (Solamente Iconos)
+- En emuladores de RA: 64x64
+- Paginas de Juego: 64x64
+- Paginas de Usuarios: 48x48
+- Actualmente jugando/Rich Presence y en el Feed Global: 32x32
 
-The actual images are not being resized. The image is scaled by the browser to the display size. Some browsers such as Android's browser will display larger images more clearly. You can also increase your browser zoom to see them more clearly.
+La imágenes actuales no se les cambia el tamaño. La imagen es escalada por el navegador al tamaño correspondiente. Algunos navegadores como el de Android muestran de una manera mas clara las imágenes mas grandes. También puedes aumentar el zoom de tu navegador para ver aun mas claro.
 
-It's anticipated that in a future website version, Icons and Badges will be displayed at full size in other places.
+Se espera que en la versión futura del sitio, los Iconos y Badges se muestren en tamaño completo en otros lugares.
