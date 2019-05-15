@@ -4,21 +4,21 @@ Tabla de Contenidos
       - [Flexibilidad para la guía estética](#flexibilidad-para-la-guía-estética)
       - [Tengo que seguir esta guía de estética?](#tengo-que-seguir-esta-guía-de-estética)
    - [Otros Tips de Diseño de Iconos](#otros-tips-de-diseño-de-iconos)
-      - [Tamaño y Archivo del Icono - mejores practicas](#tamaño-y-archivo-del-icono---mejores-practicas)
+      - [Archivo y Tamaño del Icono - mejores practicas](#archivo-y-tamaño-del-icono---mejores-practicas)
    - [Subiendo Iconos de juegos (Desarrollador)](#subiendo-iconos-de-juegos-desarrollador)
    - [Subiendo Iconos de Juegos (no-Desarrollador)](#subiendo-iconos-de-juegos-no-desarrollador)
    - [Game Icon Gauntlet](#game-icon-gauntlet)
-      - [Reglas para Proponer un nuevo icono en un juego](#reglas-para-proponer-un-nuevo-icono-en-un-juego)
-      - [Votaciones en Icon Gauntlet](#votaciones-en-icon-gauntlet)
+      - [Reglas para proponer un nuevo icono de juego](#reglas-para-proponer-un-nuevo-icono-de-juego)
+      - [La votación en Icon Gauntlet](#la-votacion-en-icon-gauntlet)
    - [Que pasa con la imagen cuando subes el icono de un juego](#que-pasa-con-la-imagen-cuando-subes-el-icono-de-un-juego)
-   - [Servidor de archivos de iconos](#servidor-de-archivos-de-iconos)
+   - [Servidores de los Archivos de Iconos](#servidor-de-los-archivos-de-iconos)
 - [Badges de Logros](#badges-de-logros)
-   - [Guía y tips para la creación de Badges](#guía-y-tips-para-la-creación-de-Badges)
-      - [Tamaño y archivo del badge - mejores métodos](#tamaño-y-archivo-del-badge---mejores-métodos)
-   - [Subiendo un Badge (Desarrollador)](#subiendo-un-badge-desarrollador)
-   - [Subiendo un Badge (No-Desarrollador)](#subiendo-un-badge-no-desarrollador)
+   - [Guías y Tips en la Creación de Badges](#guía-y-tips-en-la-creación-de-Badges)
+      - [Tamaño y Archivo del Badge - mejores practicas](#tamaño-y-archivo-del-badge---mejores-practicas)
+   - [Subiendo un Badge (Desarrollador)](#subiendo-badges-desarrollador)
+   - [Subiendo un Badge (No-Desarrollador)](#subiendo-badges-no-desarrollador)
    - [Que pasa con la imagen cuando subes un Badge](#que-pasa-con-la-imagen-cuando-subes-un-badge)
-   - [Servidor de archivos de iconos](#servidor-de-archivos-de-iconos)
+   - [Servidor de los archivos de Badges](#servidor-de-los-archivos-de-badges)
 - [Donde se muestran los Badges e Iconos](#donde-se-muestran-los-badges-e-iconos)
 
 
@@ -166,7 +166,7 @@ Los Badges (Emblemas) son las imagenes creadas por el usuario para cada logro en
 - Diseña imágenes en 64x64, 48x48 o 32x32 por la mejor calidad. Los logros se tienen que hacer de una manera que la temática se sea clara incluso en 32x32, ya que son reducidas a este tamaño comúnmente en el sitio, como en el feed global de notificaciones.
 
 
-### Subiendo un Badge (Desarrollador)
+### Subiendo Badges (Desarrollador)
 
 Si te encuentras creando logros eres libre de subir badges para ellos. 
 
