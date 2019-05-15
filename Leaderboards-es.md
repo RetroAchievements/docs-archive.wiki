@@ -1,6 +1,6 @@
-Currently Leaderboards can be edited by developers on the website. It's a pretty hefty interface and a difficult job to get a leaderboard working just right. It genuinely takes some care and attention to get a good leaderboard working, so in this doc we'll try to understand how it works.
+Actualmente las Tablas de Clasificación pueden ser editadas por desarrolladores desde el sitio web. Es una interfaz bastante tosca y un trabajo algo complicado hacer que una tabla funcione de manera correcta. Genuinamente toma algo de cuidado y atención hacer que una tabla funcione bien, así que en este documento vamos a intentar a entender como funciona.
 
-## Overview
+## Visiones Generales
 
 This is how a game's Leaderboard List looks like on the website:
 
