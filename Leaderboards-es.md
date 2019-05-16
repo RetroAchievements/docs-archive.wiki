@@ -103,19 +103,19 @@ La condición de cancelación checa si el contador de VIDAS alguna vez se decrem
 
 - 0xf7cc es la bandera para terminar el nivel, esta no es interactiva.
 
-La sección de submit checa si en el frame actual se encuentra la bandera de 'endlevel' como verdadera (o `!=0`, 'no es un cero'), y el frame anterior (delta) lo tiene como falso (o `=0`, 'cero'). Esto sugiere que el jugador a llegado al final del nivel, and has proven to be a fairly sturdy benchmark.
+La sección de submit checa si en el frame actual se encuentra la bandera de 'endlevel' como verdadera (o `!=0`, 'no es un cero'), y el frame anterior (delta) lo tiene como falso (o `=0`, 'cero'). Esto sugiere que el jugador a llegado al final del nivel.
 
-**Tip**: it can be useful to watch these values in memory to see how they perform, and what sort of values they end up at in different circumstances.
+**Tip**: puede llegar a ser útil observar como trabajan estos valores en memoria, y conocer que tipo de valor se utilizan en diferente circunstancias.
 
-### Value Interpreter
+### Interpretador de Valores
 
-See also: [Binary Coded Decimal](Rich-Presence/#binary-coded-decimal-bcd)
+También mira: [Código Binario Formateado en Decimal](Rich-Presence-es/#codigo-binario-formateado-en-decimal)
 
 **VAL**: `0xhfe24*1_0xhfe25*60_0xhfe22*3600`
 
-Finally, value. Once the player has reached the start condition, they will be shown a popup which remains on-screen, showing their progress so far. If it's a time leaderboard, it will be a clock, and if it's a score, it will just be the value. If they fulfill the cancel condition, they will be told that they have failed, and the popup will be removed. If they successfully reach the submit condition, the current value will be taken and submitted as their score, and on successful submission, an ingame popup will inform the player of the leaderboard so far, and their position in the leaderboard.
+Finalmente, valor. Una vez que el jugador a llegado a la condición de inicio, se mostrara una notificación en pantalla, mostrando el progreso del jugador en tiempo real. Si es una una tabla sobre tiempo, va a ver un reloj, y si es una puntuación se mostrara simplemente el valor. Si ellos llegan a cumplir la condición de cancelación, se mostrara un mensaje diciendo que fallaron, y la notificación sera removida. Si ellos cumplen la condición de submit exitosamente, el valor actual se va a tomar y se va a subir una entrada, aparecerá una notificación informando al jugador sobre su posición en las tablas.
 
-The value condition is special in a few ways. It is evaluated constantly and shown on-screen all the time when the leaderboard is active. It doesn't work like the other conditions, it expects addresses in the following way:
+La condiciones en value son especiales en cierto aspectos. Es evaluada constantemente y se muestra en pantalla en tiempo real cuando una tabla esta activada. It doesn't work like the other conditions, it expects addresses in the following way:
 
 `address*modifier` (address times modifier)
 
