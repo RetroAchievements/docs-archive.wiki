@@ -1,43 +1,43 @@
-Actualmente las Tablas de Clasificación pueden ser editadas por desarrolladores desde el sitio web. Es una interfaz bastante tosca y un trabajo algo complicado hacer que una tabla funcione de manera correcta. Genuinamente toma algo de cuidado y atención hacer que una tabla funcione bien, así que en este documento vamos a intentar a entender como funciona.
+Actualmente las Tablas de Clasificación pueden ser editadas por desarrolladores desde el sitio web. Es una interfaz bastante tosca y un trabajo algo complicado hacer que una tabla funcione de manera correcta. Así que en este documento vamos a intentar a entender como funciona.
 
 ## Visiones Generales
 
-This is how a game's Leaderboard List looks like on the website:
+Asi es como se ve una lista de Tablas de Clasificación de un juego en el sitio web:
 
 ![leaderboard_list](https://user-images.githubusercontent.com/8508804/33172797-ad9b2f22-d038-11e7-97fe-09116181ddfa.png)
 
-In the center you can see every already made Leaderboard, and in the right column you can see the **Code Notes** for the game. The Code Notes are here to help with some conditions we'll see below.
+En el centro puedes llegar a ver cada Tabla que a sido creada, y en la columna de la derecha puedes llegar a ver las **Notas de Código** del Juego. Las Notas están allí para ayudar en algunas de las condiciones que se encuentran aquí abajo.
 
-Here's a brief explanation of each field of a single Leaderboard:
+Aquí hay una breve explicación de cada campo que se encuentra en una Tabla de Clasificacion:
 
-- **Title**: the leaderboard's title.
-- **Description**: the leaderboard's description.
-- **Format**: it can be `Score`, `Time (Frames)`, `Time (Milliseconds)` or `Value`. It's used to distinguish what sort of leaderboard this is (we'll go into this below).
-- **"LowerIsBetter" checkbox**: when checked, it means that a lower value is a better thing. It's usually the case for time based leaderboards, whereas a larger score generally is better.
-- **Start**: start conditions, aka **STA**.
-- **Cancel**: cancel conditions, aka **CAN**.
-- **Submit**: submit conditions, aka **SUB**.
-- **Value**: a value interpreter, aka **VAL**.
+- **Titulo**: El titulo de la tabla.
+- **Descripción**: La descripción de la tabla.
+- **Formato**: Puede llegar a ser `Puntuación`, `Tiempo (Frames)`, `Tiempo (Milisegundos)` o `Valor`. Se utiliza para distinguir que tipo de tabla es (vamos a ver mas sobre esto mas abajo).
+- **"LowerIsBetter" checkbox**: cuando se encuentra activada, significa que el valor mas bajo es mejor. Es usualmente el caso para logros basados en tiempo.
+- **Start**: condiciones para empezar la tabla, aka **STA**.
+- **Cancel**: condiciones para cancelar la tabla, aka **CAN**.
+- **Submit**: condiciones para subir una entrada a la tabla, aka **SUB**.
+- **Value**: valor que quieres que se suba a la tabla, aka **VAL**.
 
-**Note**: A valid leaderboard MUST have all four of these conditions.
+**Nota**: Una tabla valida TIENE que tener todas estas cuatro condiciones.
 
-Those last 4 fields are really important and *LOTS* of care must be taken over the entry of any characters into these strings. That's why they deserve a further explanation:
+Esos últimos 4 campos son realmente importantes y se tiene que tomar *MUCHO* cuidado de acuerdo a los datos que vas a introducir en ellas. Es por eso que requieren una explicación a continuación:
 
-The **STA** or **Start** condition is a series of values, like an achievement, that must be true in order to start looking for a leaderboard submission. Once the **STA** is true, the game will activate the other three, and will keep processing them constantly.
+La condición **STA** o **Start** son una serie de valores, como un logro, que tienen que llegar a ser verdad en orden para que la tabla empieza a buscar una entrada para la tabla. Una vez que **STA** es verdadero, el juego va a activar las otras tres constantemente.
 
-If a **Cancel** (**CAN**) condition is true, then it will cancel the leaderboard and no score will be submitted. 
+Si la condición **Cancel** (**CAN**) es verdadera, entonces esta va a cancelar la tabla y no se va a subir la entrada a la misma. 
 
-If the **Submit** (**SUB**) condition is true, then the leaderboard score will be submitted. NOTE: Cancel is given priority over Submit. If both become true in the same frame, the score will not be submitted.
+Si la condición **Submit** (**SUB**) es verdadera, entonces la puntuación entrara en las tablas. NOTA: Cancel tiene mas prioridad que Submit. Si las dos se convierten verdaderas en el mismo frame, la puntuación no sera ingresada.
 
-Finally, the **Value** (**VAL**) is a special case, and will be taken from memory using the formula stated in the memory box. This is the score that gets displayed while the leaderboard is active, and the value that's submitted if **SUB** is true.
+Finalmente, **Value** (**VAL**) es un caso especial, y va a ser tomado de la memoria utilizando la formula que se ingreso en la entrada de Value. Esta es la puntuación que se muestra cuando la Tabla esta activa, y el valor que es ingresado en las tablas si **SUB** es verdadero.
 
-NOTE: Once an active leaderboard is cancelled or submitted, it cannot be reactivated until the **Start** condition becomes false, then true again. This prevents the leaderboard from immediately reactivating after submission/cancel.
+NOTA: Una vez que una tabla activa es cancelada o ingresada, esta no puede ser re-activada asta que la condición **Start** se convierta en falsa, y verdadera de nuevo. Esto previene a la tabla de ser re-activada inmediatamente que se ingreso un valor o se cancelo.
 
-## Address Format
+## Formato de Direcciones
 
-The memory addresses for STA/CAN/SUB/VAL have the following format:
+Las direcciones de memoria para STA/CAN/SUB/VAL tienen el siguiente formato:
 
-location/size | prefix (the letters can be in lower case) | example
+localización/tamaño | prefijo (las letras pueden ser en minúsculas) | ejemplo
 :------------:|:-----------------------------------------:|:---------:
 bit0          | `0xM`  | `0xM01234`
 bit1          | `0xN`  | `0xN01234`
@@ -53,57 +53,57 @@ Upper4        | `0xU`  | `0xU01234`
 16bit         | `0x`   | `0x01234`
 32bit         | `0xX`  | `0xX01234`
 
-## Example
+## Ejemplo
 
-The best place to start is to look at one of the existing leaderboards [https://retroachievements.org/leaderboardList.php](https://retroachievements.org/leaderboardList.php) and break it down to see how it works. We're going to use the [Green Hill Act 1 (Sonic the Hedgehog) Leaderboard](https://retroachievements.org/leaderboardinfo.php?i=2) for this purpose. Then let's see how it looks:
+La mejor manera de empezar es hecharle un vistazo a una de las tablas ya existentes [https://retroachievements.org/leaderboardList.php](https://retroachievements.org/leaderboardList.php) y abrirla para ver como funciona. Vamos a utilizar la tabla de [Green Hill Act 1 (Sonic the Hedgehog)](https://retroachievements.org/leaderboardinfo.php?i=2) para este ejemplo. Entonces veamos como funciona:
 
 ![new_leaderboard2](https://user-images.githubusercontent.com/8508804/33169120-90ddd7b2-d02a-11e7-8667-a659c980e7e5.png)
 
-The **Title/Description** fields are quite obvious.
+El **Titulo/Descripción** son algo obios.
 
-The **Type** is "Time (Frames)". In Sonic every 60 frames is 1 second, then we'll monitor the time using the frames.
+El **Type** es "Time (Frames)". En Sonic cada 60 frames es un 1 segundo, entonces vamos a monitoriar los segundo utilizando frames.
 
-The **Lower Is Better** flag is checked, then the one who makes the shortest time will be the #1.
+La caja de **Lower Is Better** esta marcada, entonces aquel que consiga el tiempo mas corto sera el #1.
 
-Now we're going to break down the most important parts.
+Ahora vamos a desglosar las partes mas importantes.
 
-### Start Conditions
+### Condiciones de Start
 
 **STA**: `0xfe10=h0000_0xhf601=h0c_d0xhf601!=h0c_0xfff0=0`
 
-- `0xfe10=h0000`: If 16-bit RAM address 0xfe10 is equivalent to hex 0000,
-- `_`: AND,
-- `0xhf601=h0c`: If 8-bit RAM address 0xf601 is equivalent to hex 0c,
-- `_`: AND,
-- `d0xhf601!=h0c`: If the previous 8-bit RAM address 0xf601 is NOT equivalent to hex 0c,
-- `_`: AND,
-- `0xfff0=0` If 16-bit RAM address 0xfff0 is equivalent to 0.
+- `0xfe10=h0000`: Si la dirección de 16-bit 0xfe10 en la RAM es equivalente a 0000 en hex,
+- `_`: Y,
+- `0xhf601=h0c`: Si la dirección de 8-bit 0xf601 en la RAM es equivalente a 0c en hex,
+- `_`: Y,
+- `d0xhf601!=h0c`: Si la misma dirección anterior (0xf601) NO es equivalente a 0c en hex,
+- `_`: Y,
+- `0xfff0=0` Si la dirección de 16-bit 0xfff0 en la RAM es equivalente a 0.
 
-This might seem daunting, because we don't know what these addresses mean. That's why the **Code Notes** in the right column are pretty handy! You can see how these addresses are labelled in memory. In our example we have:
+Esto puede parecer desalentador, porque no sabes que significan esta direcciones. Es por eso que las **Notas de Código** en la columna de la derecha son bastante útiles! Tu puedes llegar a ver como estas direcciones son mostradas en memoria. En nuestro ejemplo tenemos:
 
-- `0xfe10` is the level, and is expected to be `0` (the first level).
-- `0xf601` is an 8-bit memory address, and we use the prefix `0xh` instead of `0x` to signify this. The `0xf601` is the screen mode. The second and third parts of the start statement are saying "the current mode should be *ingame* (`0c`), and the mode on the previous frame should NOT be *ingame*". **Note**: that `d` prefix on the address represents delta, or "the previous frame's value". **Summing up:** trigger this if we've JUST arrived in a level (the start of the level, when we want to start testing their time).
-- Finally we also expect `0xfff0` to be equivalent to `0`, because this address is used for demo mode, and we don't want to award a leaderboard entry when the demo is active!
+- `0xfe10` es el nivel, y se espera que sea `0` (el primer nivel).
+- `0xf601` es una direccion en memoria de 8-bit, y utilizamos el prefijo `0xh` en vez de `0x`. `0xf601` es el modo de la pantalla. La segunda y terceras partes de las condiciones para empezar estan diciendo "el modo actual tiene que ser  *ingame* (`0c`), y el modo en el frame anterior NO tiene que ser *ingame*". **Nota**: ese prefijo `d` en la dirección representa delta, o "el valor en el frame anterior". **Sumándole a esto:** ejecuta STA si ACABAMOS de llegar a un nivel, (para empezar a checar el tiempo).
+- Finalmente también esperamos que `0xfff0` sea equivalente a `0`, ya que esta dirección se utiliza para demo mode, y no queremos que la tabla se active cuando esta el modo demo activado!
 
-**Tip**: the most common mistake when creating leaderboards is forgetting the `h` when trying to reference an 8-bit memory address.
+**Tip**: el error mas común cuando creamos tablas de clasificación es olvidarnos de la `h` cuando tratamos de hacer referencia a un valor en memoria de 8-bit.
 
-**Pro-tip:** **STA**, **CAN**, and **SUB** support all logic available in the [achievement editor](Achievement-Logic-Features). The easiest way to make sure you get them written correctly is to create local achievements that capture the events, then extract the serialized values from the "XXX-User.txt" file associated to the game you're working on.
+**Pro-tip:** **STA**, **CAN**, y **SUB** soportan toda la logica que se encuentra disponible en el [editor de logros](Achievement-Logic-Features-es). La manera mas facil es asegurarte que escribiste todo correctamente es crear logros locales que capturen estos eventos, y entonces extraer los valores ingresados en el archivo "XXX-User.txt" asociado al juego en el cual te encuentras trabajando.
 
-### Cancel Conditions
+### Condiciones para Cancelar
 
 **CAN**: `0xhfe13<d0xhfe13`
 
-- 0xfe13 is the number of lives.
+- 0xfe13 es el numero de vidas.
 
-The cancel section checks if the player's LIVES counter ever becomes lower. Literally, it says "Cancel if the CURRENT value at 0xfe13 is less than the PREVIOUS value at 0xfe13". We want to do this because you could reach the final checkpoint and run out of time, resetting your timer to 0:00. We don't want to allow this, because it's not the correct way of completing the level. So if the player dies, we reset their leaderboard progress. Finally, if you connect two cancel conditions with `s`, the leaderboard will cancel when either one of them are true.
+La condición de cancelación checa si el contador de VIDAS alguna vez se decrementa. Literalmente dice "Cancela si el valor ACTUAL en 0xfe13 es menor al valor ANTERIOR en 0xfe13". Queremos hacer esto porque puedes llegar al ultimo checkpoint, morir y resetear tu tiempo a 0:00. Y no queremos que se pueda hacer esto, ya que no es la manera correcta de completar el nivel. Así que si el jugador muere, se va a resetear el progreso de la tabla. Finalmente, si conectas dos condiciones de cancelación con una `s`, la tabla se va a cancelar si cualquiera de las condiciones es verdadera.
 
-### Submit Conditions
+### Condiciones para Ingresar Entradas
 
 **SUB**: `0xf7cc!=0_d0xf7cc=0`
 
-- 0xf7cc is the endlevel flag, non-interactive.
+- 0xf7cc es la bandera para terminar el nivel, esta no es interactiva.
 
-The submit section checks if the current frame has the 'endlevel' flag set to true (or `!=0`, 'nonzero'), and the previous frame (delta) has it set to false (or `=0`, 'zero'). This suggests that the player has reached the end of the level, and has proven to be a fairly sturdy benchmark.
+La sección de submit checa si en el frame actual se encuentra la bandera de 'endlevel' como verdadera (o `!=0`, 'no es un cero'), y el frame anterior (delta) lo tiene como falso (o `=0`, 'cero'). Esto sugiere que el jugador a llegado al final del nivel, and has proven to be a fairly sturdy benchmark.
 
 **Tip**: it can be useful to watch these values in memory to see how they perform, and what sort of values they end up at in different circumstances.
 
