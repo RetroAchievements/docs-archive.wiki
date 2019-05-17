@@ -115,34 +115,34 @@ También mira: [Código Binario Formateado en Decimal](Rich-Presence-es/#codigo-
 
 Finalmente, valor. Una vez que el jugador a llegado a la condición de inicio, se mostrara una notificación en pantalla, mostrando el progreso del jugador en tiempo real. Si es una una tabla sobre tiempo, va a ver un reloj, y si es una puntuación se mostrara simplemente el valor. Si ellos llegan a cumplir la condición de cancelación, se mostrara un mensaje diciendo que fallaron, y la notificación sera removida. Si ellos cumplen la condición de submit exitosamente, el valor actual se va a tomar y se va a subir una entrada, aparecerá una notificación informando al jugador sobre su posición en las tablas.
 
-La condiciones en value son especiales en cierto aspectos. Es evaluada constantemente y se muestra en pantalla en tiempo real cuando una tabla esta activada. It doesn't work like the other conditions, it expects addresses in the following way:
+La condiciones en value son especiales en cierto aspectos. Es evaluada constantemente y se muestra en pantalla en tiempo real cuando una tabla esta activada. No trabaja como otras condiciones, interpreta las direcciones de la siguiente manera:
 
-`address*modifier` (address times modifier)
+`dirección*modificador` (dirección veces modificador)
 
-and it uses the `_` underscore operator as a 'plus'. The `*` asterisk signifies 'multiply', so in the value
+y usa al `_` operador guion bajo como 'mas'. El asterisco `*` significa 'multiplicar', entonces en el valor
 
 `0xhfe24*1_0xhfe25*60_0xhfe22*3600`
 
-represents:
+representa:
 
-8-bit 0xfe24 times 1, PLUS
-8-bit 0xfe25 times 60, PLUS
-8-bit 0xfe22 times 3600
+8-bit 0xfe24 1 vez, MAS
+8-bit 0xfe25 60 veces, MAS
+8-bit 0xfe22 3600 veces
 
-The reason for this is that the values in each of these addresses signifies frames, seconds, and minutes respectively. When we add these values together, we get a grand total in frames that we submit to the database.
+La razón de esto es que los valores de cada una de estas direcciones significan frames, segundos, y minutos respectivamente. Cuando agregamos estos valor juntos, obtenemos un total de frames que ingresamos a la base de datos.
 
-Remember that 'Format' field that can be either **Score**, **Time (Frames)**, **Time (Milliseconds)** or **Value**? **Time (Frames)** is the most common one, and represents 'frames'. **Time (Milliseconds)** expects a value that we can convert directly into millisecs (Super Mario Kart uses this). However to convert a value in frames into a human-readible format, we should divide the value by 60 to get an accurate representation of seconds, and a value in millisecs should be divided by 100 to get the number of seconds. This is used both on the website and in the app to display the value properly, and is important to distinguish so we can be sure we get the most accurate value out of the emulator, by using whatever format they use to record time.
+Recuerdas que el campo de 'Formato' podía ya ser **Puntuación**, **Tiempo (Frames)**, **Tiempo (Milisegundos)** o **Valor**? **Tiempo (Frames)** es el mas común de todos, y representa 'frames'. **Time (Milisegundos)** espera un valor que pueda convertir en milisegundos (Super Mario Kart utiliza esto). Sin embargo para convertir un valor en frames a un formato que sea humanamente entendible tenemos que dividir el valor por 60 para conseguir una interpretación certera de los segundos, y un valor en milisegundos debería estar dividido por 100 para conseguir el numero de milisegundos. Esto se utiliza ya sea en el sitio web y en los programas para mostrar el valor apropiadamente, y es importante que se distinga ya que podemos estar seguros que estamos consiguiendo el valor mas acertado del emulador, utilizando el formato que sea necesario para capturar el tiempo.
 
-There is also a symbol which only works in this field. Connecting two value conditions with `$` will cause only the one with the highest value to be used.
+También hay un símbolo que solamente funciona en este campo. Conecta dos valores condicionales con un `$` y esto va a provocar que solamente se utilice el valor con tenga el valor mas alto.
 
-**NOTE**: **Time (Milliseconds)** is actually hundredths of a second, not thousandths of a second. i.e. a Value of 6234 would be 62.34 seconds, not 6.234 seconds.
+**NOTA**: **Tiempo (Milisegundos)** son actualmente centenas de segundo, no milésimas de segundo. por ejemplo: un valor de  6234 debería de ser 62.34 segundos, no 6.234 segundos.
 
-**Tip**: modifier is a decimal value, so if you need to divide by two, you can multiply by 0.5: `0xhfe24*0.5`
+**Tip**: el modificador usa valores decimales, entonces si por ejemplo quieres divir entre dos, puedes multiplicar por  0.5: `0xhfe24*0.5`
 
-## Further help
+## Ayuda Futura
 
-There are unfortunately *MANY* ways to get this process wrong, so if you are having any trouble feel free to ask for help in our [Discord server](https://discord.gg/dq2E4hE).
+Desafortunadamente hay *MUCHAS* maneras de llegar a hacer este proceso de la manera equivocada, entonces si llegas a tener algún problema siéntete libre de pedir ayuda en nuestro [Servidor de Discord](https://discord.gg/dq2E4hE).
 
-If you want to practice, it's highly recommended to create your own leaderboard and attempting something on a new game, rather than using an existing leaderboard.
+Si quieres practicar, es bastante recomendable que crees tu tabla e intentes algo en un juego nuevo, en vez de utilizar una tabla ya existente.
 
-Please remember that these files are pulled directly into someone's game if they decide to play it, and a badly formed memory address or string could cause their emulator to crash, so please test your leaderboard code!
+Por favor ten en cuenta que estos archivos son arrastrados directamente a la partida de alguien cuando abra el juego, y un valor de memoria mal ingresado o un comando puede causar que el emulador se crashee, así que por favor testea el código de tu tabla!
