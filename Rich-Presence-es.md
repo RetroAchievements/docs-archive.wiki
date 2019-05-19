@@ -257,13 +257,13 @@ Esto significa utiliza el lookup o Format `Puntuación`, y entrega la suma de:
 ## Símbolos Estándar Unicode
 Sin ninguna duda puedes utilizar estos símbolos en rich presence.
 
-▌▌=Pausado
+▌▌=Pausa  
 🔁=Continues  
-⏰=Tiempo de la partida/Reloj del Juego
-🔑=Llaves
-💣=Bombas
+⏰=Tiempo de la Partida/Reloj del Juego  
+🔑=Llaves  
+💣=Bombas  
 ❤️ o ❤=En un juego con corazones (ej. Zelda)   
-💰=Dinero
+💰=Dinero  
 🚩=Nivel/Stage   
 
 Cuando te encuentres desarrollando Rich Presence tienes que hacegurarte que te estas comunicando de una manera completamente clara. Si no estas utilizando símbolos estandarizados tal vez tengan sentido para ti pero tal vez sea completamente confusos para otros. **Cuando utilices símbolos no estandarizados, checalo con otro usuario** o con alguna otra gente para ver si los símbolos que estas utilizando tienen sentido. Si no lo tienen, utiliza mejores símbolos, o  utiliza texto o símbolos junto con texto.
