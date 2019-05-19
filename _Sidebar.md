@@ -147,3 +147,4 @@
   - [Revisiones en Set de Logros](Achievement-Set-Revisions-es)
   - [Creación de Iconos y Badges](Badge-and-Icon-Creation-es)
   - [Tablas de Clasificación](Leaderboards-es)
+  - [Rich Presence](Rich-Presence-es)
