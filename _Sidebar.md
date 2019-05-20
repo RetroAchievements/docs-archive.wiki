@@ -148,3 +148,4 @@
   - [Creación de Iconos y Badges](Badge-and-Icon-Creation-es)
   - [Tablas de Clasificación](Leaderboards-es)
   - [Rich Presence](Rich-Presence-es)
+  - [Identificación del Juego](Game-Identification-es)
