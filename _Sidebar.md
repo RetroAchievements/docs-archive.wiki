@@ -150,3 +150,4 @@
   - [Rich Presence](Rich-Presence-es)
   - [Identificación del Juego](Game-Identification-es)
   - [Guia para Sets Bonus](Bonus-Sets-es)
+  - [Logros para ROM hacks](Achievements-for-ROM-hacks-es)
