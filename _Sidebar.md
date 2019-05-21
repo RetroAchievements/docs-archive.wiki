@@ -149,3 +149,4 @@
   - [Tablas de Clasificación](Leaderboards-es)
   - [Rich Presence](Rich-Presence-es)
   - [Identificación del Juego](Game-Identification-es)
+  - [Guia para Sets Bonus](Bonus-Sets-es)
