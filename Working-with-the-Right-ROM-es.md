@@ -4,7 +4,7 @@ Solamente un set es permitido por juego y por consola. Esto es aplica en casos d
 
 [Sets Bonus](Bonus-Sets-es) son una excepción de esta esta regla, pero son considerado como una extensión del set estándar y estos siguen reglas diferentes sobre el tipo de logros que son permitidos.
 
-## Selección del ROM
+## Selección de ROM
 
 Casi cualquier juego cuenta con múltiples versiones del ROM , algunas veces asta docenas. Y algunas veces hay diferencias bastante mayores hasta el punto en el que, un ROM ni siquiera es compatible con los logros de otro ROM del mismo juego. Entonces, encontrar el mejor ROM para desarrollar logros es importante y tiene que hacerse cuidadosamente.
 
@@ -38,74 +38,74 @@ Algunas veces los parches de traducción pueden llegar a diferir críticamente d
 
 Como Ingles es el lenguaje principal de la comunidad, ROMs en Ingles son preferidos. Cuando escojas que ROM deseas para construir logros entre todas las versiones regionales disponibles tu tienes que darle prioridad a los **ROMs No-Intro Americanos para consolas que no son portátiles** y **ROMs Europeos para consolas portátiles**. 
 
-We welcome and would like to continue improving our support for all regional versions, especially Japanese (as the majority of our game library was created in Japan). Also, some users simply prefer a specific regional version of a game and it is better to include broad support so that any good ROM can link to a good entry and give appropriate achievements.
+Damos la bienvenida y nos gustaría seguir mejorando nuestro soporte para todas las versiones regionales, especialmente Japones (ya que la mayoría de nuestra librería de juegos fueron creados en Japón). Aparte, algunos usuarios simplemente prefieren versión regional en especifico de un juego y es al final de cuentas es mucho mejor incluir un soporte amplio para que cada buen ROM este linkeado a una buena entrada y así se le den los logros apropiados.
 
-When looking at how games with regional versions are handled our standard is **one entry per game per console**. It is ideal that if one loads up the US or Japanese version of Donkey Kong, Pac-Man or Contra, they will earn the same achievements from the same entry. But there are some situations where it is better for our library and players to split off regional versions into their own unique entry. If the community has reason to believe that it's better for an entry to be split it can be reviewed and approved by the developer team after a discussion and vote.
+Cuando miramos en como juegos con diferentes versiones regionales son manejados nuestro estándar es **una entrada por juego y por consola**. Lo ideal seria que si alguien carga la versión Americana o Japonesa de Donkey Kong, Pac-Man o Contra, la gente consiga los mismos logros para la misma entrada. Pero hay algunas situaciones donde es mejor para nuestra librería y jugadores separar las versiones regionales en sus propia entradas únicas. Si la comunidad tiene la razón en creer que es mejor que una entrada se parta en dos, esto puede ser revisado y aprobado por el equipo de desarrolladores después de un votación y discusión.
 
-### Localization Differences
+### Diferencias de Localización
 
-The types of changes made during localization (most commonly from Japanese to English) can vary wildly. Any of the following changes may result from a localization:
+El tipo de cambios hechos durante una localización (mas comúnmente de Japones a Ingles) pueden varear bruscamente. Cualquiera de los siguientes cambios pueden ser resultados de una localización:
 
-- Little or no change at all;
-- Passwords replace battery saves;
-- Bugs fixed;
-- Light or extensive translations;
-- Light or extensive cosmetic changes including elements considered offensive censored, sfx changes, or licenced assets being made generic, or unknown characters becoming Nintendoed (e.g. Tetris Attack, Super Mario Bros. 2);
-- Stages added, modified or removed;
-- Game physics and game mechanics modified;
-- Game modes, difficulty levels and game options added or removed;
-- Cheat codes or debug modes added or removed;
-- The game is rebalanced making it harder or easier, sometimes significantly;
-- Two games are combined into one;
-- And more.
+- Poquito o realmente ningún gran cambio;
+- Passwords remplazan el sistema de guardado;
+- Corrección de Bugs;
+- Ligeras o traducciones extensas;
+- Ligeros o cambios cosméticos extensivos incluyendo estos, elementos considerados como ofensivos censurados, cambios en sfx, o assets licenciados cambiados a genéricos, o personajes desconocidos convertidos en personajes de Nintendo (ej. Tetris Attack, Super Mario Bros. 2);
+- Stages agregados, modificados o removidos;
+- Físicas y mecánicas del juego modificadas;
+- Modos de Juego, niveles de dificultad y opciones del juego modificadas o removidas;
+- Cheats o modo debug agregado o removido;
+- El juego fue rebalanceado haciéndolo mas fácil o mas dificil, algunas veces significativamente;
+- Dos juegos fueron combinados en uno;
+- y mucho mas.
 
-Because of this variance and to avoid filling the database with unnecessary duplicates our goal is to minimize the number of split sets. For a set to be split it needs compelling reasons; we take great care to determine when to approve these splits.
-
-
-### Splitting out a regional entry
-
-#### 1. Getting approval through **#revision-voting** is required.  
-
-Approval follows the same flow as revision votes, such as posting your plan in the forum and the **#revision-voting** channel in Discord; allowing time for discussion and waiting 72 hours for majority approval is necessary.
-
-Remember the goal to reduce duplication in the library; only allow a set to be split when it is strongly preferred.
-
-The developer who intends to split a set should make a strong case for why the set deserves a new entry and why it's not possible to create the intended experience within a single entry.
-
-Developers wanting to split sets are expected to act in good faith. Sets should be split for the betterment of our game library and the community and not as self-indulging way to remake a set or chase freebie dev points.
+Debido a estas variantes y para evitar llenar la base de datos de entradas duplicadas innecesarias nuestra meta es minimizar el numero de sets separados. Para que un set sea separado necesita razones suficientes; nos tomamos bastante cuidado cuando tenemos que aprobar este tipo de casos.
 
 
-#### 2. It *might* be acceptable to split a set if
+### Separando una entrada regional
 
-1. There are **major aesthetic changes** to the point where it could be mistaken to be an entirely new game.  
-2. There are **major balance changes** such as significant changes in difficulty.  
-3. There are **major content changes** such as new game modes, heavily edited stages, new abilities, etc.  
-4. There are **major mechanical changes**.  
+#### 1. Obtener aprobación por medio del canal de Discord **#revision-voting** es requerido.  
 
-Examples of games that qualify:
+La aprobación sigue el mismo método de votaciones como cuando se va a trabajar una revisión, como postear tu plan en el foro del juego y en el canal de Discord de **#revision-voting**; permitiendo tiempo para discutirlo y esperar las 72 horas para que la mayoría pueda votar en las votaciones.
 
-- **Awaiting examples of precedent** 
+Recuerda que la meta de reducir la duplicación de entradas; solo se permite que un set se separe cuando es realmente comprensible.
+
+El desarrollador que intente separar un set tiene que tener un fuerte motivo por el que el set merezca una nueva entrada y porque no es posible crear la experiencia que se desea con solamente una entrada.
+
+Los Desarrolladores que busquen partir un set tienen que venir con el acto de buena fe. Los Sets tienen que ser partidos por el bien de nuestra librería de juegos y la comunidad y no por una manera egoísta de re-hacer un set o buscar puntos de desarrollador gratis.
 
 
-#### 3. It's *probably not acceptable* to split a set when
+#### 2. Tal vez *podría* ser aceptable separar un set si
 
-1. The gameplay, balance, game content or mechanics are mostly unchanged.  
-2. The various versions examined (such as Rev A) are within the same region.  
-3. One region is slightly easier/harder than the other.  
-4. The only change is a translation or name change.  
-5. Minor or moderate cosmetic changes.  
-6. Cheat codes or debug modes are added or removed.  
+1. Cuenta con **grandes cambios estéticos** a el punto donde puede ser confundido como un juego completamente nuevo.  
+2. Cuenta con **grandes cambios de balance** como cambios significativos en la dificultad.  
+3. Cuenta con **grandes cambios de contenido** como nuevos modos de juego, stages bastante modificados, nuevas abilidades, etc.  
+4. Cuenta con **grandes cambios en las mecánicas**.  
 
-Considering all this, it is still be up to the collective judgement of the developers.
+Ejemplos de juegos que califican:
 
-Examples of games that (probably) don't qualify:
+- **Esperando ejemplos de precedentes** 
 
-- Super Mario Bros. (NES); the J and US release is the same file.
-- Earthbound, Chrono Trigger, Bionic Commando (NES); the (main) differences here are light cosmetic, translations and censorship.
-- Rockman/Mega Man (NES); the main difference being a few sfx changes and a new title and title screen.
-- The Legend of Zelda (NES), A Link to the Past (SNES); besides translation, the main difference are in the US release a number of bugs were fixed.
-- Contra (NES); the Famicom version has animated backgrounds, more images, a stage select mode, etc. The E version has a new name Probotector and characters and enemies are sprite swapped with robots.
 
-#### 4. After a set is approved to be split
+#### 3. Es *probablemente no aceptable* partir un set cuando
 
-It is not acceptable to simply duplicate sets into split off entries. Split off sets should be treated as a new entry and not a sub-set (where Bonus sets are sub-sets). They should have a different feel, pacing and challenges that speak to the unique features of the game that caused it to be split off in the first place.
+1. El gameplay, balance, contenido del juego o mecánicas están mayormente intactas.  
+2. Varias de las versiones examinadas (como Rev A) son de la misma region.  
+3. Una versión es ligeramente mas fácil/dificil que la otra.  
+4. El único cambio es una traducción o cambio un nombre.  
+5. Cambios cosméticos menores o moderados.  
+6. Cheats o modo debug fueron agregados o removidos.  
+
+Considerando todo esto, aun depende de la consideración de los desarrolladores.
+
+Ejemplos de juegos que (probablemente) no califican:
+
+- Super Mario Bros. (NES); el lanzamiento J y US es el mismo archivo.
+- Earthbound, Chrono Trigger, Bionic Commando (NES); las (principales) diferencias son ligeramente cosméticas, traducciones y censura.
+- Rockman/Mega Man (NES); la diferencia principal siendo algunos cambios en los sfx y un nuevo titulo y pantalla de titulo.
+- The Legend of Zelda (NES), A Link to the Past (SNES); mas alla de la traduccion, la diferencia principal en la versión Americana es de que varios bugs fueron corregidos.
+- Contra (NES); la version de Famicom tiene fondos animados, mas imágenes, modo de selección de stages, etc. La versión E (Europea) tiene un nuevo nombre Probotector y los sprites de personajes y enemigos fueron cambiados por robots.
+
+#### 4. Después de que un set fue aprobado para ser partido
+
+No es aceptable simplemente duplicar los sets en dos entradas diferentes. Sets separados tienen que tratarse como una nueva entrada y no un un sub-set (donde los sets Bonus son sub-sets). Estos tienen que tener un sentimiento diferente, retos que hablen de las funciones únicas del juego que causaron que este se separara en su propia entrada en primer lugar.
