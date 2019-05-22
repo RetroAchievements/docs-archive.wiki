@@ -41,43 +41,43 @@ En el GBC, los 4KB de memoria de 0xD000-0xDFFF son un banco para un bloque de me
 
 Cambiar de Banco (cambiar el valor de 0xFF70) provoca que la memoria en el rango 0xD000-0xDFFF se actualice. Esto aparece como un flickering/parpadeando en el Visor de Memoria y provoca que la búsqueda de memoria sea mas complicada. Si estas escribiendo condiciones dependiendo de la memoria que se encuentra en ese bloque, también vas a requerir que 0xFF70 tenga un valor en especifico para asegurarte que estas utilizando el banco correcto. Los 4KB de memoria de 0xC000-0xCFFF no se cambian como el banco y pueden ser utilizados sin preocupaciones sin condiciones adicionales.
 
-It is not advisable to use these addresses for achievements if there is any alternative to doing so. As of January 2018, RALibretro will only display bank 0x00 at 0xFF70. RetroArch has fluctuating memory banks, but the various addresses do not function in the same manner as RAVisualBoyAdvance. At least until RetroArch receives a memory inspector, achievements using addresses from 0xD000-0xDFFF will only work within RAVisualBoyAdvance.
+No es muy recomendable que utilices estas direcciones en tus logros si es que cuentas con al menos una alternativa para no utilizarnos. Desde Enero del 2018, RALibretro solamente muestra el banco de 0x00 a 0xFF70. RetroArch a estado fluctuando los bancos de memoria, pero algunos valores no funcionan de la misma manera que en RAVisualBoyAdvance. Al menos asta que RetroArch reciba una inspector de memoria, logros que utilicen direcciones en 0xD000-0xDFFF solamente van a funcionar en RAVisualBoyAdvance.
 
 ### GB/GBC BIOS
 
-RALibRetro and RetroArch support the GB/GBC BIOS, which shows the "Nintendo" and "GameBoy" logo before starting the game. This provides approximately four seconds where the main memory ($C000-$DFFF) hasn't been initialized and can't be trusted, and may cause achievements to trigger while loading the game for a subset of users who have the BIOS enabled.
+RALibRetro y RetroArch cuenta con soporte para el BIOS de GB/GBC, que muestra los logos de "Nintendo" y "GameBoy" antes de empezar el juego. Esto provee aproximadamente cuatro segundo donde la memoria principal ($C000-$DFFF) aun no a sido inicializada, y podría provocar que algunos logros se disparen cuando se cargue el juego por algunos usuarios que tienen el BIOS habilitado.
 
-To enable this feature, put the bios file (named `gb_bios.bin` or `gbc_bios.bin`) into the system directory of either RALibRetro or RetroArch. When you start the game, you will see the "Nintendo" and "GameBoy" logos before proceeding into the actual game.
+Para habilitar esta característica, pon el archivo del bios (de nombre `gb_bios.bin` o `gbc_bios.bin`) en el folder del directorio del sistema ya sea el de RALibRetro o RetroArch. Cuando empieces el juego, vas a ver los logos de "Nintendo" y "GameBoy" antes de proceder al juego actual.
 
-If this is causing you problems, you may need to add logic to prevent the achievements from triggering while the BIOS is executing, but it would be preferable to use in-game logic if possible (i.e. a specific screen is being displayed).
+Si esto te esta causando problemas, tal vez necesites agregar un poco de lógica para prevenir que los logros salten cuando se encuentre el jugador en el BIOS, pero seria preferible que agregues lógica del juego si es posible (ej. cuando se muestra una pantalla en especifico).
 
-The BIOS code is loaded from $0000-$00FF, so identify some chunk of that memory that's unique while the BIOS is running and ignore it. For example, the last four bytes of the GBC BIOS block are `3E 11 E0 50`, so you could add this condition to the achievement to prevent it from triggering while the BIOS is running.
+El código del BIOS es cargado en $0000-$00FF, así que identifica ese pedazo de memoria cuando estés en el BIOS y haz que lo ignore tu logro. Por ejemplo, los últimos cuatro bytes del bloque del BIOS del GBC son `3E 11 E0 50`, asi que podrías agregar esta condición al logro para prevenir que el logro salte cuando el BIOS se encuentra corriendo.
 ```
 32-bit 0x00FC != 0x50E0113E
 ```
-After the BIOS completes, the block is blanked out with FF's, and repurposed for interrupt vectors. For more detail, see [A Look at the GameBoy bootstrap](https://realboyemulator.wordpress.com/2013/01/03/a-look-at-the-game-boy-bootstrap-let-the-fun-begin/).
+Después de que el BIOS se termina, el bloque es rellenado con puras FF's, y es re-asignado para vectores de interrupción. Para mas detalles, mira [Un vistazo a la pantalla de inicio del GameBoy](https://realboyemulator.wordpress.com/2013/01/03/a-look-at-the-game-boy-bootstrap-let-the-fun-begin/).
 
-**NOTE**: The last four bytes of the GB BIOS are `3E 01 E0 50`. So the GB condition would be:
+**NOTA**: Los últimos cuatro bytes del BIOS del GB son `3E 01 E0 50`. Así que la condición para el BIOS seria:
 ```
 32-bit 0x00FC != 0x50E0013E
 ```
 
 ## Nintendo 64 (RAP64)
 
-### Using GameShark Codes for Addresses
+### Utilizando códigos GameShark para Direcciones
 
-GameShark codes can be a valuable resource for finding addresses you can't or don't feel like finding. They have 12 characters per line and are fairly easy to parse.
+Los códigos de GameShark pueden ser un valioso recurso para encontrar direcciones que no puedes o sientes que no las puedes encontrar. Estos cuentan con 12 caracteres por linea y son sencillamente fáciles de compilar.
 
 `[AA][BBBBBB] [CCCC]`
 
-[AA] is the codetype. This is a short instruction to the GameShark that defines what to do with the next value. If you understand what the GameShark code does you can use it to help with condition-making.
+[AA] es el tipo de código. Esta es una pequeña instrucción para el GameShark que define que hacer con el siguiente valor. Si entiendes que es lo que hace ese código GameShark puedes utilizar como ayuda para crear una condición.
 
-* **80, 88:** The address is 8-bit. Sets the value [00CC] to the address [BBBBBB].
-* **81, 89:** The address is 16-bit. Sets the value [CCCC] to the address [BBBBBB].
-* **D0:** The address is 8-bit. Checks if [00CC] is equal to the value at address [BBBBBB] then executes the next line if it is.
-* **D2:** The address is 8-bit. Checks if [00CC] is DIFFERENT to the value at address [BBBBBB] then executes the next line if it is.
-* **D1:** The address is 16-bit. Checks if [CCCC] is equal to the value at address [BBBBBB] then executes the next line if it is.
-* **D3:** The address is 16-bit. Checks if [CCCC] is DIFFERENT to the value at address [BBBBBB] then executes the next line if it is.
+* **80, 88:** La dirección es de 8-bit. Pone el valor en [00CC] en la dirección [BBBBBB].
+* **81, 89:** La dirección es de 16-bit. Pone el valor en [CCCC] en la dirección [BBBBBB].
+* **D0:** La dirección es de 8-bit. Checa si [00CC] es igual al valor en la dirección en [BBBBBB] entonces ejecuta la siguiente linea si así lo es.
+* **D2:** La dirección es de 8-bit. Checa si [00CC] is DIFFERENT to the value at address [BBBBBB] then executes the next line if it is.
+* **D1:** La dirección es de 16-bit. Checks if [CCCC] is equal to the value at address [BBBBBB] then executes the next line if it is.
+* **D3:** La dirección es de 16-bit. Checks if [CCCC] is DIFFERENT to the value at address [BBBBBB] then executes the next line if it is.
 
 Here are some examples:
 * Paper Mario: Infinite HP:
