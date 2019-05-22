@@ -148,6 +148,7 @@
   - [Creación de Iconos y Badges](Badge-and-Icon-Creation-es)
   - [Tablas de Clasificación](Leaderboards-es)
   - [Rich Presence](Rich-Presence-es)
+  - [Trabajando con el ROM apropiado](Working-with-the-Right-ROM-es)
   - [Identificación del Juego](Game-Identification-es)
-  - [Guia para Sets Bonus](Bonus-Sets-es)
+  - [Guía para Sets Bonus](Bonus-Sets-es)
   - [Logros para ROM hacks](Achievements-for-ROM-hacks-es)
