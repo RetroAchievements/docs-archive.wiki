@@ -152,4 +152,4 @@
   - [Identificación del Juego](Game-Identification-es)
   - [Guía para Sets Bonus](Bonus-Sets-es)
   - [Logros para ROM hacks](Achievements-for-ROM-hacks-es)
-  - [Console Specific Tips](Console-Specific-Tips-es)
+  - [Tips Específicos por Consola](Console-Specific-Tips-es)
