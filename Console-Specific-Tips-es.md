@@ -34,7 +34,7 @@ Para mas información mira: http://gameboy.mongenel.com/dmg/asmmemmap.html
 
 Similar que el NES, algunas variables tal vez se muestren mas de una vez cuando te encuentres buscando en el inspector de memoria. El segundo resultado es lo que se le conoce como ECHO RAM, que es un espejo de la memoria actual. Aunque algunos emuladores tienden a ignorar esta área o a emularla incorrectamente, se recomienda NO utilizarla para nada y siempre utilizar el primer resultado.
 
-El Game Boy tiene 8KB de RAM empezando en 0xC000. La ECHO RAM empieza en 0xE000, asi que si tus direcciones empiezan con una E vas a tener que remplazar el primer carácter que no tenga un cero con una C. Recuerda: C es lo correcto, E es la echo!
+El Game Boy tiene 8KB de RAM empezando en 0xC000. La ECHO RAM empieza en 0xE000, así que si tus direcciones empiezan con una E vas a tener que remplazar el primer carácter que no tenga un cero con una C. Recuerda: C es lo correcto, E es la echo!
 
 ### GBC
 En el GBC, los 4KB de memoria de 0xD000-0xDFFF son un banco para un bloque de memoria mas grande de 32kb que no es directamente accesible por el procesador. Los Bits 0-2 de 0xFF70 indican cual banco esta cargado en el bloque de memoria 0xD000-0xDFFF. Es una "función" utilizada para expandir el almacenamiento de los ROMs del GBC mientras aun se tiene el soporte para ROMs del GB original.
@@ -74,47 +74,47 @@ Los códigos de GameShark pueden ser un valioso recurso para encontrar direccion
 
 * **80, 88:** La dirección es de 8-bit. Pone el valor en [00CC] en la dirección [BBBBBB].
 * **81, 89:** La dirección es de 16-bit. Pone el valor en [CCCC] en la dirección [BBBBBB].
-* **D0:** La dirección es de 8-bit. Checa si [00CC] es igual al valor en la dirección en [BBBBBB] entonces ejecuta la siguiente linea si así lo es.
-* **D2:** La dirección es de 8-bit. Checa si [00CC] is DIFFERENT to the value at address [BBBBBB] then executes the next line if it is.
-* **D1:** La dirección es de 16-bit. Checks if [CCCC] is equal to the value at address [BBBBBB] then executes the next line if it is.
-* **D3:** La dirección es de 16-bit. Checks if [CCCC] is DIFFERENT to the value at address [BBBBBB] then executes the next line if it is.
+* **D0:** La dirección es de 8-bit. Checa si [00CC] es igual al valor en la dirección [BBBBBB] entonces ejecuta la siguiente linea si así lo es.
+* **D2:** La dirección es de 8-bit. Checa si [00CC] es DIFERENTE al valor en la dirección [BBBBBB] entonces ejecuta la siguiente linea si así lo es.
+* **D1:** La dirección es de 16-bit. Checa si [CCCC] es igual al valor en la dirección [BBBBBB] entonces ejecuta la siguiente linea si así lo es.
+* **D3:** La dirección es de 16-bit. Checa si [CCCC] es DIFERENTE al valor en la dirección [BBBBBB] entonces ejecuta la siguiente linea si así lo es.
 
-Here are some examples:
+Aquí están algunos ejemplos:
 * Paper Mario: Infinite HP:
 
 `[80][10F292] [0032]`
 
-Sets the 8-bit value at 0x10F292 to 0x32 (50). So this means Mario's HP is an 8-bit value at 0x10F292.
+Cambia el valor de 8-bit en 0x10F292 a 0x32 (50). Entonces esto significa que el HP de Mario es un valor de 8-bit en 0x10F292.
 
-* Donkey Kong 64: Play as Rambi: 
+* Donkey Kong 64: Juega como Rambi: 
 
 `[80][74E77C] [0006]`
 
-Sets the 8-bit value at 0x74E77C to 6. So this means the character you're playing as is an 8-bit value at 0x74E77C.
+Cambia el valor de 8-bit en 0x74E77C a 6. Entonces esto significa que el personaje el cual estas utilizando ahora es un valor de 8-bit en 0x74E77C.
 
-* Chameleon Twist 2: Hold L to Moon Jump:
+* Chameleon Twist 2: Deja presionado L para hacer el Moon Jump:
 
-`[D0][18BAB5] [0020] <- Looking at this one`
+`[D0][18BAB5] [0020] <- Estamos revisando este`
 
 `[81][18B9E0] [4200]`
 
-Checks if the 8-bit value at 0x18BAB5 is equal to 0x20. This means 0x18BAB5 contains a button press variable and Bit5 (0x20) corresponds to L.
+Checa si el valor de 8-bit en 0x18BAB5 es igual a 0x20. Esto significa que 0x18BAB5 contiene una variable de presionado de botón y el Bit5 (0x20) corresponde a la L.
 
-[Anti-GSC](http://viper.shadowflareindustries.com/antigsc/index.php?codes&dev=gs&system=n64) and [GameHacking](https://gamehacking.org/system/n64) are both good resources for finding GameShark codes.
+[Anti-GSC](http://viper.shadowflareindustries.com/antigsc/index.php?codes&dev=gs&system=n64) y [GameHacking](https://gamehacking.org/system/n64) los dos son buenos recursos para encontrar códigos de GameShark.
 
 
 ## Neo Geo
 
-### Mandatory UniBIOS protection
+### Protección Obligatoria del UniBIOS
 
-UniBIOS allows several debugging options, and also access the database of individual cheats for every game. Therefore all achievements for Neo Geo need to be protected from abusing it. The simpliest solution here is disallowing UniBIOS usage completely, directly from the level of achievement code.
+UniBIOS permite severas opciones de desarrollador, y también accesa a la base de datos de cheats de cada juego. Por eso mismo todos los logros para Neo Geo necesitan estar protegidos de esto. La solución mas simple para hacer esto es desabilitar el uso del UniBIOS completamente, directamente desde el código de logro.
 
-Fortunately part of UniBIOS data seems to be reflected in two address strings in the RAM: `0x00fe30` and `0x00fe50`. While UniBIOS is active `0x00fe30` in 32-bit size seems to always brings the same value (for every Neo Geo game) which is `80025632`, and it doesn't seem to change after the ROM was loaded. For any other BIOS, the value is always 0, (except for the moment the RAM is overloaded by the diagnostic program, after the ROM was loaded).
+Afortunadamente la parte de la data del UniBIOS parece ser reflejada en dos cadenas de direcciones en la RAM: `0x00fe30` y `0x00fe50`. Mientras el UniBIOS este activo `0x00fe30` en 32-bit parece mostrar siempre el mismo valor (para cada uno de los juegos de Neo Geo game) que es `80025632`, y no parece que cambie después que el ROM ya fue cargado. Para cualquier otro BIOS, el valor siempre es 0, (excepto en el momento en el que la RAM es cargada de nuevo en el programa de diagnostico, después de haber cargado el ROM).
 
-To protect achievements from using UniBIOS all we need to do is to include a simple protection which will reset when `0x00fe30` in 32-bit size is not equal to `0`. This additionally, eventually protect the achievement from unlocking during RAM diagnostic process.
+Para proteger tus logros del uso completo del UniBIOS lo único que necesitamos hacer es incluir una simple protección que se va resetear cuando el valor de 32-bit en `0x00fe30` no sea igual a `0`. Esto adicionalmente protege, al logro de que salte durante el proceso de diagnostico de RAM.
 
-**Here is how the protection should look alike (selected in the Achievement Editor):**
+**Así es como se debería de ver la protección (seleccionada en el Editor de Logros):**
 ![unineo1](http://bit.ly/UniNeo1)
 
-**Here is how the same RAM region looks when other BIOS are used (here MSV):**
+**Así es como se ve la misma región de la RAM cuando se utilizan otros BIOS (aqui se esta utlizando MSV):**
 ![unineo2](http://bit.ly/UniNeo2)
