@@ -138,7 +138,7 @@
     - [Utilizando Valores Delta y Hit Counts para Detectar un Incremento](Using-Delta-Values-and-Hit-Counts-to-Detect-an-Increment-es)
     - [Un Ejemplo Simple en como evitar el Abuso de Estados de Guardado](Simple-Example-of-How-to-Avoid-Load-State-Abusing-es)
     - [Evitar el Problema de que un Contador se Incremente Dos Veces en el Mismo Frame](Circumvent-the-Problem-of-a-Counter-Incrementing-Twice-in-the-Same-Frame-es)
-    - [Creando un Temporizador con un ResetIf Hits basandote en la Velocidad de un Juego](Creating-a-Timer-with-ResetIf-Hits-based-on-the-Speed-of-the-Game-es)
+    - [Creando un Temporizador con un ResetIf Hits basándote en la Velocidad de un Juego](Creating-a-Timer-with-ResetIf-Hits-based-on-the-Speed-of-the-Game-es)
   - [Plantillas para Logros](Achievement-Templates-es)
   - [Tips y Trucos](Tips-and-Tricks-es)
   - [Escala de Dificultad y Balance](Difficulty-Scale-and-Balance-es)
@@ -152,3 +152,4 @@
   - [Identificación del Juego](Game-Identification-es)
   - [Guía para Sets Bonus](Bonus-Sets-es)
   - [Logros para ROM hacks](Achievements-for-ROM-hacks-es)
+  - [Console Specific Tips](Console-Specific-Tips-es)
