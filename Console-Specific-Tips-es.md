@@ -80,7 +80,7 @@ Los códigos de GameShark pueden ser un valioso recurso para encontrar direccion
 * **D3:** La dirección es de 16-bit. Checa si [CCCC] es DIFERENTE al valor en la dirección [BBBBBB] entonces ejecuta la siguiente linea si así lo es.
 
 Aquí están algunos ejemplos:
-* Paper Mario: Infinite HP:
+* Paper Mario: HP Infinito:
 
 `[80][10F292] [0032]`
 
