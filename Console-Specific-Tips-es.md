@@ -116,5 +116,5 @@ Para proteger tus logros del uso completo del UniBIOS lo único que necesitamos 
 **Así es como se debería de ver la protección (seleccionada en el Editor de Logros):**
 ![unineo1](http://bit.ly/UniNeo1)
 
-**Así es como se ve la misma región de la RAM cuando se utilizan otros BIOS (aqui se esta utlizando MSV):**
+**Así es como se ve la misma región de la RAM cuando se utilizan otros BIOS (utilizando MSV):**
 ![unineo2](http://bit.ly/UniNeo2)
