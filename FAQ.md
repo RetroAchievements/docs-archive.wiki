@@ -103,9 +103,7 @@ Keep in mind that not every RetroArch core is compatible with RetroAchievements.
 
 #### How can I see the badge when I earn an achievement on RetroArch?
 
-**RetroArch doesn't support this feature**. When you earn an achievement you only see a text with the achievement title and then
-the description. There is a topic about this [on the RetroArch's issue tracker](https://github.com/libretro/RetroArch/issues/3946), but it doesn't seem to be a priority for any active developer. Are you a C coder and wanna give it a try? Any contribution is very welcome!
-
+This feature was implemented in RetroArch 1.7.7 (May/2019), however there are some platforms where it still doesn't work (such as PS Vita). You just need to assure the Menu Widget option enabled (and it's usually enabled by default).
 
 
 ## What are the white points?
