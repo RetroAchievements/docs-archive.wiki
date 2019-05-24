@@ -1,1 +1,0 @@
-Document moved/renamed to **[Global Leaderboard and Achievement Hunting Rules](Global-Leaderboard-and-Achievement-Hunting-Rules)**.
