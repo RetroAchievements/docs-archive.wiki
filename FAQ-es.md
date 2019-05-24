@@ -1,4 +1,30 @@
-# FAQ (Preguntas Frecuentes)
+# Preguntas Frecuentes
+
+- [¿Qué es RetroAchievements.org?](#qué-es-retroachievementsorg)
+- [¿Qué emulador necesito usar?](#qué-emulador-necesito-usar)
+    - [Emuladores oficiales de RetroAchievements.org](#emuladores-oficiales-de-retroachievementsorg)
+        - [¿Cómo accedo a la interfaz (Overlay) de logros?](#cómo-accedo-a-la-interfaz-overlay-de-logros)
+    - [Emulador RetroArch](#emulador-retroarch)
+        - [¿Qué núcleos (Core) RetroArch debería usar?](#qué-núcleos-core-retroarch-debería-usar)
+        - [¿Cómo puedo ver la insignia (Badge) cuando gano un logro en RetroArch?](#cómo-puedo-ver-la-insignia-badge-cuando-gano-un-logro-en-retroarch)
+- [RetroArch/RALibretro no corre mi juego de arcade. ¿Que tengo que hacer?](#retroarchralibretro-no-corre-mi-juego-de-arcade-que-tengo-que-hacer)
+- [¿Será RetroAchievements compatible con PlayStation?](#será-retroachievements-compatible-con-playstation)
+- [¡Mi correo electrónico de bienvenida se ha perdido!](#mi-correo-electrónico-de-bienvenida-se-ha-perdido)
+- [¿Donde puedo encontrar ROMs?](#donde-puedo-encontrar-roms)
+- [¿Por qué mi juego no está cargando sus logros?](#por-qué-mi-juego-no-está-cargando-sus-logros)
+- [¿Qué es el modo "Hardcore"?](#qué-es-el-modo-hardcore)
+- [¡No obtuve este logro! (o lo obtuve en un momento equivocado)](#no-obtuve-este-logro-o-lo-obtuve-en-un-momento-equivocado)
+- [Completé un logro difícil pero no se activó, ¿se me puede desbloquear manualmente?](#completé-un-logro-difícil-pero-no-se-activó-se-me-puede-desbloquear-manualmente)
+- [¡Yo también quiero hacer logros!](#yo-también-quiero-hacer-logros)
+- [¿Que son los Puntos Blancos (White points)?](#que-son-los-puntos-blancos-white-points)
+- [¿Qué se considera hacer trampa (para el Hardcore)? ¿Qué pasa si encuentro evidencia de un tramposo?](#qué-se-considera-hacer-trampa-para-el-hardcore-qué-pasa-si-encuentro-evidencia-de-un-tramposo)
+- [¿Qué pasa si obtengo un logro que no gané?](#qué-pasa-si-obtengo-un-logro-que-no-gané)
+- [¿Cómo puedo restablecer mi contraseña? (Si no la recuerdo)](#cómo-puedo-restablecer-mi-contraseña-si-no-la-recuerdo)
+- [¿Porque no puedo ver mi nueva foto de perfil?](#porque-no-puedo-ver-mi-nueva-foto-de-perfil)
+- [¿Voy obtener algún privilegio si me convierto en Patreon?](#voy-a-obtener-algún-privilegio-si-me-convierto-en-patreon)
+- [¿RetroAchievements esta haciendo dinero por medio de la emulación?](#retroAchievements-esta-haciendo-dinero-por-medio-de-la-emulación)
+
+
 
 ## ¿Qué es RetroAchievements.org?
 
@@ -52,13 +78,21 @@ Actualmente se pueden obtener logros a través de RetroArch en las siguientes pl
 Una vez que lo hayas instalado y hecho la configuración inicial, sigue esta guía para configurar los logros: [https://docs.libretro.com/guides/retroachievements/](https://docs.libretro.com/guides/retroachievements/)
 
 
-#### ¿Qué núcleos (Core) RetroArch debería usar?
+#### ¿Qué núcleo (Core) RetroArch debería usar?
 
 Hay que tener en cuenta que no todos los núcleos (Core) de RetroArch son compatibles con RetroAchievements. [Consulta esta lista para ver cuál elegir](https://docs.libretro.com/guides/retroachievements/#cores-compatibility).
 
-#### ¿Cómo puedo ver la insignia cuando gano un logro en RetroArch?
+#### ¿Cómo puedo ver la insignia (Badge) cuando gano un logro en RetroArch?
 
-**RetroArch no es compatible con esta característica**. Cuando ganas un logro, solo ves un texto con el título del logro y la descripción. Hay un tema sobre esto [en el rastreador de problemas de RetroArch](https://github.com/libretro/RetroArch/issues/3946), pero no parece ser una prioridad para ningún desarrollador activo. ¿Eres un codificador de C y quieres intentarlo? Cualquier contribución es bienvenida!
+Esta función fue implementada en RetroArch 1.7.7 (May/2019), aunque aun hay algunas plataformas en las que aun no funciona (como en el PS Vita). Simplemente necesitas percatarte que la opción de Menu Widget este habilitada (que usualmente lo esta por default).
+
+## RetroArch/RALibretro no corre mi juego de arcade. ¿Que tengo que hacer?
+
+**Primero lo primero**: percatate de estar utilizando el núcleo de RetroArch correcto. Checa aqui cual nucleo deberias de utilizar para poder utilizar la función de RetroAchievements en juegos de arcade: https://docs.libretro.com/guides/retroachievements/#arcade
+
+**Segundo punto**: Los ROMs de Arcade son mas complicados que los de consolas. Hay algunos conceptos y terminologias que necesitas entender y asi todo va a empezar a tener sentido. Aquí hay un buen texto en ingles sobre este tema: [Demystifying MAME ROMs](https://web.archive.org/web/20161116054839/http://choccyhobnob.com/articles/demystifying-mame-roms/).
+
+**Tip Pro**: utiliza tu motor de búsqueda preferido para buscar un "set de referencia" (utilizar ROMs de manera aleatoria de diferentes fuentes es un método de "prueba y error" y lo mas probable es que te frustres demasiado).
 
 ## ¿Será RetroAchievements compatible con PlayStation?
 
@@ -160,3 +194,17 @@ Justo aquí:
 En el sitio, página principal, mientras no esté conectado:
 
 ![reset password](https://i.imgur.com/3AxGYWe.png)
+
+## ¿Porque no puedo ver mi nueva foto de perfil?
+
+Presiona `Ctrl + F5` (en la mayoría de navegadores). Algunas veces después de haber cambiado tu foto de perfil (también conocido como avatar o foto de usuario) necesitas refrescar la cache de tu navegador; en la mayoría de los navegadores la manera mas rápida de hacerlo es con `Ctrl + F5`.
+
+## ¿Voy obtener algún privilegio si me convierto en Patreon?
+
+En el sitio web vas a obtener un badge que dice "I helped fund RA!". En el servidor de discord vas a tener acceso a un canal dedicado. Aunque **estamos inmensamente agradecido por los aportes de nuestros Patreons**, no hay otro bonus aparte de esos.
+
+Gracias a las [contribuciones de Patreon](https://www.patreon.com/bePatron?u=5403777) el proyecto de RetroAchievements puede pagar un servidor decente en el sitio web, correr el bot de discord y también realizar respaldos cada cierto tiempo (para recuperar información en caso de un desastre), y todo esto con una experiencia libre de anuncios. La comunidad entera le merece un gran gracias a los patreons.
+
+## ¿RetroAchievements esta haciendo dinero por medio de la emulación?
+
+No. RetroAchievements es una comunidad de fans devotos que quieren rendirle homenaje a sus juegos favoritos creando y sacando logros! Aunque también aceptamos donaciones por medio de [Patreon](https://www.patreon.com/bePatron?u=5403777) todo el dinero donado se utiliza para pagar los gastos de los servidores y mantener el sitio completamente libre de anuncios. Todos los programadores y desarrolladores entregan su tiempo a lo mejor para la comunidad a su propio costo.
