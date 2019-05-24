@@ -175,7 +175,7 @@ En [Coleccionando un item N veces](#coleccionando-un-item-n-veces) estamos conta
 
 La técnica utilizada aquí se baza en otras dos:
 
-- [Utilizando SubSource para Contar Incrementos Especificos](SubSource-es#Utilizando-subSource-para-contar-Incrementos-Especificos)
+- [Utilizando SubSource para Contar Incrementos Especificos](SubSource-Flag-es#utilizando-subsource-para-contar-incrementos-especificos)
 - [Bandera `AddHits`](AddHits-Flag-es)
 
 Aquí esta el truco:
