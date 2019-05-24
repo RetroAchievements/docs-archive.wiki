@@ -182,7 +182,7 @@ Observando este ejemplo, si el valor de 16-bit en $0085 es igual a 0, el string 
 
 Strings de Display asociados con una clausula condicional soportan todo la misma sintaxis que el string de display predeterminado. En este ejemplo, puedes ver que el lookup `@Zona` se utiliza en los dos strings condicionales y en el string predeterminado. 
 
-La frase condicional soporta todos los asesores de direcciones previamente mencionados así como la lógica de los AND (_) y OR (S). Nota: las clausulas OR aun requieren un grupo 'core', [así como en los logros](Achievement-Logic-Feature-es#grupos).
+La frase condicional soporta todos los asesores de direcciones previamente mencionados así como la lógica de los AND (_) y OR (S). Nota: las clausulas OR aun requieren un grupo 'core', [así como en los logros](Alt-Groups-es).
 
 * `?0xH1234=32_0xH2345=0?ejemplo y`
 
