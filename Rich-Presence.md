@@ -182,7 +182,7 @@ Looking at this example, if the 16-bit value at $0085 is 0, the display string i
 
 Display strings associated with a conditional clause support all of the same syntax as the default display string. In this example, you can see the `@Landscape` lookup is used in both the conditional display string and the default display string. The lookup itself only has to be defined once.
 
-The conditional phrase supports all of the previously mentioned address accessors as well as AND (_) and OR (S) logic. Note that OR clauses still require a 'core' group, [just like achievements](Achievement-Logic-Features#groups).
+The conditional phrase supports all of the previously mentioned address accessors as well as AND (_) and OR (S) logic. Note that OR clauses still require a 'core' group, [just like achievements](Alt-Groups).
 
 * `?0xH1234=32_0xH2345=0?and example`
 
