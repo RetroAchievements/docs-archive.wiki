@@ -111,6 +111,8 @@
   - [Código de Conducta del Usuario](Users-Code-of-Conduct-es)
   - [FAQ - Preguntas Frecuentes](FAQ-es)
   - [Mi juego no esta cargando los logros](My-game-is-not-loading-achievements-es)
+  - [Como contribuir si no eres un desarrollador](How-to-contribute-if-you-are-not-a-developer-es)
+  - [Contribuyendo con los documentos](Contributing-with-the-docs-es)
   - [Descargas](Downloads-es)
 
 ### Desarrolladores
