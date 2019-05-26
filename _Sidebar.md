@@ -113,6 +113,7 @@
   - [Mi juego no esta cargando los logros](My-game-is-not-loading-achievements-es)
   - [Como contribuir si no eres un desarrollador](How-to-contribute-if-you-are-not-a-developer-es)
   - [Contribuyendo con los documentos](Contributing-with-the-docs-es)
+  - [Como funciona la Documentación de RA](How-RA-Documentation-Works-es)
   - [Descargas](Downloads-es)
 
 ### Desarrolladores
