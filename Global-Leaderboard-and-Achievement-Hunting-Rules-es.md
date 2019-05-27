@@ -29,26 +29,26 @@ Esta reglas son diseñadas para mantener a los jugadores honestos en sus partida
 
 ## Tablas Globales
 
-Las tablas globales de RetroAchievements es la competencia principal y oficial. Este incluye rango unico del sitio basado en tu suma de puntos de logros en comparación con todos los demás jugadores rankeados. Cualquier cuenta con puntos mayor a 0 es rankeada automáticamente.
+Las tablas globales de RetroAchievements es la competencia principal y oficial. Este incluye un rango único del sitio basado en tu suma de puntos de logros en comparación con todos los demás jugadores rankeados. Cualquier cuenta con puntos mayor a 0 es rankeada automáticamente.
 
-What is considered fair and legitimate play versus unfair (cheating) on the global leaderboard has been shaped continually by the community since it's inception. The rules below are what we expect from every player who would like to participate in the ranking system. Any indication of a player's failure to follow the rules herein may lose use of the global leaderboard, also known as **[Untracked](#untracked)** status.
-
-
-## Hardcore mode
-
-Hardcore mode is a feature where the emulator disables **all** savestate ability, rewind and the slow motion. The [fast-forward feature is the only accepted exception](#allowed-1).
-
-When playing in hardcore mode the points you earn worth double the achievement's points. So if the achievement set worths 400 points and you complete it in hardcore mode you'll get 800 points.
-
-Users who take the global leaderboard seriously will most likely earn achievements in hardcore mode to get more points.
-
-**NOTE**: when playing with hardcore mode disabled (also known as "softcore"), expect to have some issues. Read in [this link Why you shouldn't use the load state feature](Why-you-shouldn't-use-the-load-state-feature).
+Lo que es considerado como una partida justa y legitima contra lo que se considera que no es justo (cheating) en las tablas globales a ido tomando forma por la comunidad desde sus orígenes. La reglas de abajo son lo que se espera de cada jugador que participa en en el rankeado global. Cualquier indicación de que un jugador no este siguiendo las reglas este puede llegar a perder el uso de las tablas globales, también conocido como el estatus **[No Trackeado/Untracked](#no-trackeado-untracked)**.
 
 
+## Modo Hardcore
 
-## Untracked
+El modo Hardcore es una función donde el emulador desactiva **completamente** la habilidad de estados de guardado (savestate), rebobinar (rewind) y cámara lenta (slow motion). La [función de fast-forward es la única excepción aceptada](#permitido-1).
 
-An **untracked** account doesn't appear in the global ranking, its activities do not appear in the feed, it's no longer listed among all other earners of each achievement (on the achievement page) and their entries on specific leaderboards will not be publicly visible.
+Cuando juegas en modo hardcore los puntos que consigas valen el doble. Entonces si el set de logros tiene un valor de 400 puntos y lo terminas en modo hardcore vas a obtener 800 puntos.
+
+Los usuarios que se toman en serio las tablas de clasificación son mas probables que consigan puntos en modo hardcore.
+
+**NOTA**: cuando se juega con el modo hardcore desactivado (también conocido como "softcore"), espera tener algunos problemas. Lee en [este enlace porque no deberías de utilizar la función de cargado de estado](Why-you-shouldn't-use-the-load-state-feature-es).
+
+
+
+## No Trackeado/Untracked
+
+Una cuenta **no trackeada** no aparece en el ranking global, sus actividades no aparecen en el feed, it's no longer listed among all other earners of each achievement (on the achievement page) and their entries on specific leaderboards will not be publicly visible.
 
 However an **untracked** account still can enjoy the RetroAchievements and get the badges for completing games.
 
