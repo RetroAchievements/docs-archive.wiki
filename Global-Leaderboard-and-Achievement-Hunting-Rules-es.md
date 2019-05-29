@@ -48,36 +48,36 @@ Los usuarios que se toman en serio las tablas de clasificación son mas probable
 
 ## No Trackeado/Untracked
 
-Una cuenta **no trackeada** no aparece en el ranking global, sus actividades no aparecen en el feed, it's no longer listed among all other earners of each achievement (on the achievement page) and their entries on specific leaderboards will not be publicly visible.
+Una cuenta **no trackeada** no aparece en el ranking global, sus actividades no aparecen en el feed, no se muestra con todos los demás usuarios que consiguieron algún logro (en la pagina del logro) y sus entradas en las tablas de clasificaciones no son publicamente visible.
 
-However an **untracked** account still can enjoy the RetroAchievements and get the badges for completing games.
+Sin embargo una cuenta **No Trackeada** aun puede disfrutar de RetroAchievements y conseguir los emblemas por completar juegos.
 
-This status was created so people can do whatever they want with their accounts (like cheating or sharing the account between friends/family) without messing with the fair competitive aspect of the global leaderboards.
-So, if you want to enjoy the RetroAchievements but not compete in the global leaderboard you can ask to have your account untracked. Just send a message to RAdmin requesting that.
+Este estatus fue creado para que la gente puede hacer lo que quiera con sus cuentas (como hacer trampa o compartir contenido en sus amigos/familia) sin meterse con el aspecto justo y competitivo de las tablas globales.
+Así que, si quieres disfrutar de RetroAchievements pero no quieres competir en las tablas globales puedes solicitar que tu cuenta se deje de trackear. Simplemente manda un mensaje a RAdmin solicitandolo.
 
 
-## Not Allowed
+## No Permitido
 
-1. [Do not use methods that circumvent achievement code to instantly unlock achievements.](#not-allowed-1)
-2. [Do not earn achievements in a way that is unintended by the achievement developer.](#not-allowed-2)
-3. [Do not use save files that are not your own or were made by under other conditions of play.](#not-allowed-3)
-4. [Do not modify the game's file(s) or memory by any means.](#not-allowed-4)
-5. [Do not use game files or programs known as "trainers".](#not-allowed-5)
-6. [Do not use TAS (tool-assisted speedrunning), bots, or complex scripting to gain achievements.](#not-allowed-6)
-7. [Do not allow other people to access your account and earn achievements for you.](#not-allowed-7)
-8. [Do not be abusive to developers.](#not-allowed-8)
-9. [Do not create or share cheating methods.](#not-allowed-9)
-10. [Do not use in-game cheat codes unless it is specified as allowed by the developer.](#not-allowed-10)
+1. [No utilices métodos que alteren el código del logro para desbloquearlos inmediatamente.](#no-permitido-1)
+2. [No consigas logros en una manera en la que no fueron las intenciones del desarrollador del logro.](#no-permitido-2)
+3. [No utilices archivos de guardado que no sean tuyos o fueron hechos para jugar con otras condiciones.](#no-permitido-3)
+4. [De ninguna manera modifiques el(los) archivo(s) o memoria del juego.](#no-permitido-4)
+5. [No utilices archivos de juego o programas conocidos como "trainers".](#no-permitido-5)
+6. [No utilices TAS (tool-assisted speedrunning), bots, o escritura compleja para conseguir logros.](#no-permitido-6)
+7. [No permitas que otra gente acceda a tu cuenta y consiga logros por ti.](#no-permitido-7)
+8. [No seas abusivo/a con los desarrolladores.](#no-permitido-8)
+9. [No crees o compartas métodos para hacer trampa.](#no-permitido-9)
+10. [No utilices códigos dentro del juego al menos que sea permitido por el desarrollador.](#no-permitido-10)
 
-### <a name="not-allowed-1"></a>1. Do not use methods that circumvent achievement code to instantly unlock achievements.
+### <a name="no-permitido-1"></a>1. No utilices métodos que alteren el código del logro para desbloquearlos inmediatamente.
 
-Even if you "should have" unlocked the achievement. Even if the game is bugged. Even if the achievement is removed or broken entirely. When it's detected it will most likely lead the account to be **[Untracked](#untracked)**.
+Incluso si "tu tuviste" que haber conseguido ese logro. Incluso si el juego esta buggeado. Incluso si el logro esta completamente roto o removido. Cuando esto es detectado es muy probable que tu cuenta se pase a **[Untracked](#no-trackeado-untracked)**.
 
 In the cases where you should have unlocked the achievement but it didn't triggered or it didn't get registered in the site due to a network problem, you should [follow the steps described in FAQ to request a manual unlock](FAQ/#i-completed-a-hard-cheevo-but-it-didnt-trigger-can-it-be-manually-awarded-to-me).
 
 **NOTE**: be sure you are using the latest release version of an approved supported emulator.
 
-### <a name="not-allowed-2"></a>2. Do not earn achievements in a way that is unintended by the achievement developer.
+### <a name="no-permitido-2"></a>2. No consigas logros en una manera en la que no fueron las intenciones del desarrollador del logro.
 
 If you discover a back-door to an achievement this is a bug. Please report this bug using a ticket report.
 
@@ -90,7 +90,7 @@ See also the [allowed rule 2](#allowed-2).
 - You've found a method of earning a damageless boss achievements while taking damage during the fights.
 
 
-### <a name="not-allowed-3"></a>3. Do not use save files that are not your own or were made by under other conditions of play.
+### <a name="no-permitido-3"></a>3. No utilices archivos de guardado que no sean tuyos o fueron hechos para jugar con otras condiciones.
 
 Even if your save got lost/corrupted or you need a save from earlier in the game because you missed something.
 
@@ -100,7 +100,7 @@ Even if your save got lost/corrupted or you need a save from earlier in the game
 - Begging a friend to send you his save file because your house burned down and you lost all your PC files.
 - Loading a save file for Hardcore you created in a while playing on a non-RA emulator.
 
-### <a name="not-allowed-4"></a>4. Do not modify the game's file(s) or memory by any means.
+### <a name="no-permitido-4"></a>4. De ninguna manera modifiques el(los) archivo(s) o memoria del juego.
 
 **Examples**:
 
@@ -108,7 +108,7 @@ Even if your save got lost/corrupted or you need a save from earlier in the game
 - Editing the stats or unlocks in a game, and then saving the data.
 
 
-### <a name="not-allowed-5"></a>5. Do not use game files or programs known as "trainers".
+### <a name="no-permitido-5"></a>5. No utilices archivos de juego o programas conocidos como "trainers".
 
 Programs which can boost your powers in games, unlock debug modes, speed the game up, modify game code, etc.
 
@@ -120,7 +120,7 @@ Programs which can boost your powers in games, unlock debug modes, speed the gam
 - Game Genie / Action Replay and other such similar cheat tools.
 
 
-### <a name="not-allowed-6"></a>6. Do not use TAS (tool-assisted speedrunning), bots, or complex scripting to gain achievements.
+### <a name="no-permitido-6"></a>6. No utilices TAS (tool-assisted speedrunning), bots, o escritura compleja para conseguir logros.
 
 These are all advanced scripting of a game far beyond simple tasks (sometimes even synced to clockspeed) to allow complex, unique, and/or non-monotonous/non-repetitive sections of a game to be played without human interaction.
 
@@ -131,7 +131,7 @@ These are all advanced scripting of a game far beyond simple tasks (sometimes ev
 - using complex scripts that complete entire games or large portions of games with no human input but requiring many unique actions.
 
 
-### <a name="not-allowed-7"></a>7. Do not allow other users to access your account and earn achievements for you.
+### <a name="no-permitido-7"></a>7. No permitas que otra gente acceda a tu cuenta y consiga logros por ti.
 
 Including your "little brother" or your "cousin". You must earn your achievements yourself. Letting people earn achievements on your account is not allowed in general and if anyone cheats or breaks the rules on your account, you will still be held accountable.
 
@@ -142,14 +142,14 @@ Including your "little brother" or your "cousin". You must earn your achievement
 - Letting your little brother work on a grindy achievement for you.
 
 
-### <a name="not-allowed-8"></a>8. Do not be abusive to developers
+### <a name="no-permitido-8"></a>8. No seas abusivo/a con los desarrolladores.
 
 Via forums, PMs, discord, email, etc. You’re allowed to complain, ask for changes, leave negative reviews/comments and other such respectful criticisms, but you give all of us in the achievement hunting community a really bad name when you harass/attack developers because of what they did to their game’s achievements.
 
 **Examples**: Issuing threats or flagrant insults to devs because they added achievements to their game that you do not like; using extreme/excessive rudeness while demanding a developer remove or change achievements; etc.
 
 
-### <a name="not-allowed-9"></a>9. Do not create or share cheating methods.
+### <a name="no-permitido-9"></a>9. No crees o compartas métodos para hacer trampa.
 
 **Examples**:
 
@@ -159,7 +159,7 @@ Via forums, PMs, discord, email, etc. You’re allowed to complain, ask for chan
 - Teaching someone how to hide cheating.
 - Creating a non-allowed complex script and sharing it around even if you never use it yourself.
 
-### <a name="not-allowed-10"></a>10. Do not use in-game cheat codes unless it is specified as allowed by the developer.
+### <a name="no-permitido-10"></a>10. No utilices códigos dentro del juego al menos que sea permitido por el desarrollador.
 
 The other side of the coin for [allowed 2](#allowed-2). Cheat codes and debug modes are not allowed unless the developer has made note of which and when it is allowed. Even if the achievements are earnable with cheat codes this is usually unintended behavior, considered cheating if done intentionally, and should be reported as a bug via the ticket system.
 
