@@ -71,130 +71,129 @@ Así que, si quieres disfrutar de RetroAchievements pero no quieres competir en 
 
 ### <a name="no-permitido-1"></a>1. No utilices métodos que alteren el código del logro para desbloquearlos inmediatamente.
 
-Incluso si "tu tuviste" que haber conseguido ese logro. Incluso si el juego esta buggeado. Incluso si el logro esta completamente roto o removido. Cuando esto es detectado es muy probable que tu cuenta se pase a **[Untracked](#no-trackeado-untracked)**.
+Incluso si "tu tuviste" que haber conseguido ese logro. Incluso si el juego estaba buggeado. Incluso si el logro esta completamente roto o removido. Cuando esto es detectado es muy probable que tu cuenta se pase a **[Untracked](#no-trackeado-untracked)**.
 
-In the cases where you should have unlocked the achievement but it didn't triggered or it didn't get registered in the site due to a network problem, you should [follow the steps described in FAQ to request a manual unlock](FAQ/#i-completed-a-hard-cheevo-but-it-didnt-trigger-can-it-be-manually-awarded-to-me).
+En los casos en que el logro tuvo que haberse desbloqueado pero no paso o no se registro en el sitio debido a un problema de red, deberás de [seguir los pasos descritos en el FAQ para solicitar un desbloqueo manual](FAQ-es/#completé-un-logro-difícil-pero-no-se-activó-se-me-puede-desbloquear-manualmente).
 
-**NOTE**: be sure you are using the latest release version of an approved supported emulator.
+**NOTA**: percatate de utilizar la ultima versión disponible para ese emulador.
 
 ### <a name="no-permitido-2"></a>2. No consigas logros en una manera en la que no fueron las intenciones del desarrollador del logro.
 
-If you discover a back-door to an achievement this is a bug. Please report this bug using a ticket report.
+Si descubres un atajo a un logro esto es un bug. Por favor reporta este bug creando un ticket de reporte.
 
-See also the [allowed rule 2](#allowed-2).
+Tambien mira la [regla permitida 2](#permitido-2).
 
-**Examples:** 
+**Ejemplos:** 
 
-- You unlock achievements for finishing levels via a level select cheat code, it's a bug and must be reported/fixed.
-- You notice that if you go back and forth between two rooms you unlock achievements intended for progressing though the game.
-- You've found a method of earning a damageless boss achievements while taking damage during the fights.
+- Desbloqueaste logros terminando niveles por medio de un código de selección de niveles, y tiene que ser reportado/arreglado.
+- Te diste cuenta que si entras y sales entre dos cuartos desbloqueas logros intencionados para progresión del juego.
+- Encontraste un método para conseguir logros de no recibir daño contra un jefe mientras conseguías daño en la pelea.
 
 
 ### <a name="no-permitido-3"></a>3. No utilices archivos de guardado que no sean tuyos o fueron hechos para jugar con otras condiciones.
 
-Even if your save got lost/corrupted or you need a save from earlier in the game because you missed something.
+Incluso si tu archivo esta perdido/corrupto o necesitas un archivo de guardado de cierta parte en el juego por que se te paso algo.
 
-**Examples**:
+**Ejemplos**:
 
-- Downloading a clicker game save online.
-- Begging a friend to send you his save file because your house burned down and you lost all your PC files.
-- Loading a save file for Hardcore you created in a while playing on a non-RA emulator.
+- Descargar un archivo de guardado en linea.
+- Rogarle a un amigo que te mande su archivo de guardado por que se incendio tu casa y se perdieron todos tus archivos de la PC.
+- Cargar un archivo de guardado que creaste en un emulador sin soporte para RA, a uno con soporte para RA.
 
 ### <a name="no-permitido-4"></a>4. De ninguna manera modifiques el(los) archivo(s) o memoria del juego.
 
-**Examples**:
+**Ejemplos**:
 
-- Opening up specific game files with a text/hex editor and changing values to what you want; editing properties such as "read-only" for game files; etc. 
-- Editing the stats or unlocks in a game, and then saving the data.
+- Abrir los archivos del juegos con un editor de texto/hex y cambiar los valores a tu gusto; editar propiedades para archivos del juego de "solo-lectura"; etc. 
+- Editar las estadísticas o desbloqueables del juego, y después guardar tu partida.
 
 
 ### <a name="no-permitido-5"></a>5. No utilices archivos de juego o programas conocidos como "trainers".
 
-Programs which can boost your powers in games, unlock debug modes, speed the game up, modify game code, etc.
+Programas que pueden potenciar tus poderes en juegos, desbloquear modo de desarrollador, aumentar la velocidad del juego, modificar el código del juego, etc.
 
-**Examples**:
+**Ejemplos**:
 
-- Using a trainer program for anything.
-- Using trained ROMs for any game (they will not be linked).
-- Using unofficial/old mods/emulators that act as trainers or debug/cheat toolsets.
-- Game Genie / Action Replay and other such similar cheat tools.
+- Utilizar un programa trainer para lo que sea.
+- Utilizar ROMs modificados para cualquier juego (estos no ni siquiera deberían de ser linkeados).
+- Utilizar emuladores no-oficiales/antiguos-mods que actuan como trainers o herramientas de desarrollo/cheats.
+- Game Genie / Action Replay y cualquier otra herramienta de cheats similar.
 
 
 ### <a name="no-permitido-6"></a>6. No utilices TAS (tool-assisted speedrunning), bots, o escritura compleja para conseguir logros.
 
-These are all advanced scripting of a game far beyond simple tasks (sometimes even synced to clockspeed) to allow complex, unique, and/or non-monotonous/non-repetitive sections of a game to be played without human interaction.
+Estos ya es scripting avanzado que va mas alla de tareas simples (algunas veces incluso sincronizado con la velocidad de reloj del procesador) para permitir que secciones del juegos que sean jugadas de una manera compleja/única/o no-monotona/no-repetitiva y sin interacción humana alguna.
 
-**Examples**:
+**Ejemplos**:
 
-- using a TAS to complete a difficult speedrun or no-death achievement.
-- using a complex script with advanced functionality.
-- using complex scripts that complete entire games or large portions of games with no human input but requiring many unique actions.
+- Utilizar TAS para completar un speedrun complicado o un logro de no morir.
+- Utilizar un script complejo con funciones avanzadas.
+- Utilizar scripts complejos que te completan un juego por completo o porciones grandes del juego sin ninguna interacción humana pero que requieren algunas acciones especiales.
 
 
 ### <a name="no-permitido-7"></a>7. No permitas que otra gente acceda a tu cuenta y consiga logros por ti.
 
-Including your "little brother" or your "cousin". You must earn your achievements yourself. Letting people earn achievements on your account is not allowed in general and if anyone cheats or breaks the rules on your account, you will still be held accountable.
+Incluyendo tu "hermano pequeño" o tu "primo". Tu tienes que conseguir logros por ti mismo. Permitir que otra gente consiga logros en tu cuenta no esta permitido en general y si alguien hace trampa o rompe las reglas en tu cuenta tu vas a ser el responsable por sus acciones.
 
-**Examples**:
+**Ejemplos**:
 
-- Having a friend who is more skilled at a game complete a difficult section for you in a single-player game.
-- Letting someone log into your RA account to beat a difficult part of a game for you.
-- Letting your little brother work on a grindy achievement for you.
+- Permitir que un amigo que esta mas amaestrado en un juego complete secciones mas difíciles en un juego de single-player.
+- Permitir que alguien inicie sección en tu cuenta para que pase alguna parte complicada de un juego por ti.
+- Permitir que tu hermano pequeño trabaje en un logro de grindear por ti.
 
 
 ### <a name="no-permitido-8"></a>8. No seas abusivo/a con los desarrolladores.
 
-Via forums, PMs, discord, email, etc. You’re allowed to complain, ask for changes, leave negative reviews/comments and other such respectful criticisms, but you give all of us in the achievement hunting community a really bad name when you harass/attack developers because of what they did to their game’s achievements.
+Por medio del foro, Mensajes Privados, Discord, email, etc. Tienes permitido quejarte, solicitar cambios, dejar comentarios/reseñas negativas y otras criticas de manera respetuosa, pero tu das un nombre muy mal en la comunidad de cazadores de logros cuando hostigas/atacas a desarrolladores debido a lo que hicieron con los logros de su juego.
 
-**Examples**: Issuing threats or flagrant insults to devs because they added achievements to their game that you do not like; using extreme/excessive rudeness while demanding a developer remove or change achievements; etc.
+**Ejemplos**: Mandar amenazas o insultos a desarrolladores porque agregaron logros a su juego que a ti no te gusta; utilizando una agresividad extrema/excesiva mientras exiges al desarrollador que remueva cambie los logros; etc.
 
 
 ### <a name="no-permitido-9"></a>9. No crees o compartas métodos para hacer trampa.
 
-**Examples**:
+**Ejemplos**:
 
-- Teaching someone how to use memory hacking tools.
-- Posting on the forums to promote an egregious game file edit method.
-- Sending someone a link to memory hacking tools or a trainer programs.
-- Teaching someone how to hide cheating.
-- Creating a non-allowed complex script and sharing it around even if you never use it yourself.
+- Enseñarle a laguien como utilizar herramientas de hackeado de memoria.
+- Postear en los foros, promoviendo un metodo para editar un archivo de juego.
+- Mandarle a alguien un link a una herramienta de hackeado de memoria o para programas trainer.
+- Enseñarle a alguien como hacer trampa sin que se note.
+- Crear un script complejo no-permitido y compartirlo inclusive si tu nunca lo utilizaste personalmente.
 
 ### <a name="no-permitido-10"></a>10. No utilices códigos dentro del juego al menos que sea permitido por el desarrollador.
 
-The other side of the coin for [allowed 2](#allowed-2). Cheat codes and debug modes are not allowed unless the developer has made note of which and when it is allowed. Even if the achievements are earnable with cheat codes this is usually unintended behavior, considered cheating if done intentionally, and should be reported as a bug via the ticket system.
+El otro lado de la moneda para [permitido 2](#permitido-2). Cheat codes y modos debug no están permitidos mientras el desarrollador a hecho una nota en la que dice donde y cuando es permitido. Incluso si los logros son conseguibles con cheat codes este usualmente es un comportamiento no permitido, considerando que utilizaste cheats de una manera intencional, deberías de reportarlo como un bug con el sistema de tickets.
 
-## Allowed
+## Permitido
 
-1. [Fast-forward is allowed.](#allowed-1)
-2. [*When explicitly said in achievement's description*, in-game cheat codes/modes and in-game debug tools are allowed.](#allowed-2)
-3. [Making use of in-game glitches, in-game exploits, and "cheesy" tactics are allowed.](#allowed-3)
-4. [Using online guides/walkthroughs is allowed.](#allowed-4)
-5. [Playing co-op/competitive games with another player or players is allowed.](#allowed-5)
-6. [Turbo is allowed.](#allowed-6)
-
-
-### <a name="allowed-1"></a>1. Fast-forward is allowed.
-
-Even in hardcore mode fast-forward is allowed, as a modern convenience. It's ~~almost~~ a consensus that fast-forward offers no risk to the fairplay and then it's available for everyone to use it.
-
-**NOTE**: in *softcore* mode savestates, rewind and slow motion are also allowed, but expect to have some issues. Read in [this link Why you shouldn't use the load state feature](Why-you-shouldn't-use-the-load-state-feature).
+1. [Fast-forward esta permitido.](#permitido-1)
+2. [*Cuando dice explicitamente en la descripción de logro*, cheat codes/modo dentro del juego están permitidos y herramientas de desarrollo/debug están permitidas.](#permitido-2)
+3. [Hacer uso de glitches dentro del juego, exploits, y tacticas "cheesy" es permitido.](#permitido-3)
+4. [Utilizar guias/walkthroughs en linea es permitido.](#permitido-4)
+5. [Jugar juegos en co-op/competitivo con otro jugador o jugadores es permitido.](#permitido-5)
+6. [Turbo esta permitido.](#permitido-6)
 
 
-### <a name="allowed-2"></a>2. *When explicitly said in achievement's description*, in-game cheat codes/modes and in-game debug tools are allowed.
+### <a name="permitido-1"></a>1. Fast-forward esta permitido.
 
-This is a complement to the [not allowed rule 2](#not-allowed-2).
+Incluso en modo hardcore el fast-forward esta permitido, como una conveniencia de la actualidad. Es ~~casi~~ un hecho de que el fast-forward ofrece una partida justa y por eso esta disponible para que todos lo utilicen.
 
-The achievement developer's are instructed to [protect their work so the achievements can't be unlocked easily by simply using a cheat code](Developers-Code-of-Conduct#every-achievement-set-must-have). However, some cool and fun challenges can be created taking advantage of some cheats. In these specific cases, using in-game cheats are allowed.
+**NOTA**:en modo *softcore* savestates, rewind y camara-lenta también están permitidos, pero ten en cuenta que podrias llegar a tener algunos problemas. Checa [este link de Porque no deberías de utilizar la función de cargado de estado](Why-you-shouldn't-use-the-load-state-feature-es).
 
-**NOTE**: if you find achievements unlockable by using in-game cheats with no pertinent description, consider opening a ticket and reporting it.
 
-**Examples**:
+### <a name="permitido-2"></a>2. *Cuando dice explicitamente en la descripción de logro*, cheat codes/modo dentro del juego están permitidos y herramientas de desarrollo/debug están permitidas.
+Este es un complemento a la [regla no permitida numero 2](#no-permitido-2).
+
+El desarrollador de logros The achievement developer's are instructed to [protect their work so the achievements can't be unlocked easily by simply using a cheat code](Developers-Code-of-Conduct#every-achievement-set-must-have). However, some cool and fun challenges can be created taking advantage of some cheats. In these specific cases, using in-game cheats are allowed.
+
+**NOTA**: if you find achievements unlockable by using in-game cheats with no pertinent description, consider opening a ticket and reporting it.
+
+**Ejemplos**:
 
 - In [Tetris (Game Boy)](http://retroachievements.org/game/508) you should activate the speed cheat to earn the [Challenge of the Gods](http://retroachievements.org/achievement/46820) achievement, where you have to clear 20 lines on speed 19.
 - In [Guerrilla War (NES)](http://retroachievements.org/game/1727) you're allowed to use the "level and difficulty select screen" cheat to earn the achievements where you have to beat the stages without killing any hostages.
 
 
-### <a name="allowed-3"></a>3. Making use of in-game glitches, in-game exploits, and "cheesy" tactics are allowed.
+### <a name="permitido-3"></a>3. Hacer uso de glitches dentro del juego, exploits, y tacticas "cheesy" es permitido.
 
 In-game glitches/exploits/cheesy tactics are allowed, *however developers can code their achievements to disallow them programatically.* It's usually mentioned in the achievement's description.
 
@@ -210,12 +209,12 @@ This does not include when there are flaws in the achievement developer's code. 
 **Examples where developers disallow it**: Megaman (NES) - beat bosses damageless without using the pause glitch.
 
 
-### <a name="allowed-4"></a>4. Using online guides/walkthroughs is allowed.
+### <a name="permitido-4"></a>4. Utilizar guias/walkthroughs en linea es permitido.
 
 **Examples**: youtube video guides; GameFAQs; puzzle solutions; collectible lists; etc.
 
 
-### <a name="allowed-5"></a>5. Playing co-op/competitive games with another player or players is allowed.
+### <a name="permitido-5"></a>5. Jugar juegos en co-op/competitivo con otro jugador o jugadores es permitido.
 
 Playing co-op is allowed, *however developers can code their achievements to disallow them programatically.* It's usually mentioned in the achievement's description.
 
@@ -224,7 +223,7 @@ See also [not allowed rule 2](#not-allowed-2).
 **Examples**: a skilled friend playing Streets of Rage or Goof Troop with you; etc.
 
 
-### <a name="allowed-6"></a>6. Turbo is allowed.
+### <a name="permitido-6"></a>6. Turbo esta permitido.
 
 Turbo is where you hold a single button down and the button is automatically re-pressed again and again quickly. Turbo is either built into controllers, or into emulation software. In either case it is allowed.
 
