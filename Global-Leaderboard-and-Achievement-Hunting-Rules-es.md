@@ -183,80 +183,80 @@ Incluso en modo hardcore el fast-forward esta permitido, como una conveniencia d
 ### <a name="permitido-2"></a>2. *Cuando dice explicitamente en la descripción de logro*, cheat codes/modo dentro del juego están permitidos y herramientas de desarrollo/debug están permitidas.
 Este es un complemento a la [regla no permitida numero 2](#no-permitido-2).
 
-El desarrollador de logros The achievement developer's are instructed to [protect their work so the achievements can't be unlocked easily by simply using a cheat code](Developers-Code-of-Conduct#every-achievement-set-must-have). However, some cool and fun challenges can be created taking advantage of some cheats. In these specific cases, using in-game cheats are allowed.
+El desarrollador de logros debería de estar capacitado en [proteger su trabajo para que estos no se desbloqueen fácilmente simplemente ingresando cheat codes](Developers-Code-of-Conduct-es#cada-set-de-logros-tiene-que-tener). Sin embargo, algunos retos muy cool y divertidos puedes ser creados si tomamos ventaja de los cheats. En estos casos en especifico, utilizar cheats del juego esta permitido.
 
-**NOTA**: if you find achievements unlockable by using in-game cheats with no pertinent description, consider opening a ticket and reporting it.
+**NOTA**: si encuentras logros desbloqueables con uso de cheats y que en estos no este descrito que se puedan utilizar, considera abrir un ticket y reportarlo.
 
 **Ejemplos**:
 
-- In [Tetris (Game Boy)](http://retroachievements.org/game/508) you should activate the speed cheat to earn the [Challenge of the Gods](http://retroachievements.org/achievement/46820) achievement, where you have to clear 20 lines on speed 19.
-- In [Guerrilla War (NES)](http://retroachievements.org/game/1727) you're allowed to use the "level and difficulty select screen" cheat to earn the achievements where you have to beat the stages without killing any hostages.
+- En [Tetris (Game Boy)](http://retroachievements.org/game/508) necesitas activar el código de velocidad para conseguir el   logro [Reto de los Dioses (Challenge of the Gods)](http://retroachievements.org/achievement/46820), donde necesitas limpiar 20 lineas en velocidad 19.
+- En [Guerrilla War (NES)](http://retroachievements.org/game/1727) tienes permitido utilizar el código de "selección de niveles y dificultad" para conseguir logros donde necesitas completar stages sin acecinar a ningún rehén.
 
 
-### <a name="permitido-3"></a>3. Hacer uso de glitches dentro del juego, exploits, y tacticas "cheesy" es permitido.
+### <a name="permitido-3"></a>3. Hacer uso de glitches dentro del juego, exploits, y tácticas "monótonas" (cheesy tactics) es permitido.
 
-In-game glitches/exploits/cheesy tactics are allowed, *however developers can code their achievements to disallow them programatically.* It's usually mentioned in the achievement's description.
+Glitches/exploits/tacticas-monótonas esta permitido, *aunque los desarrolladores pueden programar sus logros para desactivarlos.* Esto es usualmente mencionado en la descripción del logro.
 
-This does not include when there are flaws in the achievement developer's code. In such cases, please create a ticket report, and earn the achievement as intended by the developer. See also [not allowed rule 2](#not-allowed-2).
+Esto no incluye cuando hay fallas en el código del logro del desarrollador. En esos casos, por favor crea un ticket de reporte, y consigue el logro como se supone que el desarrollador quería que se obtuviera. También mira [regla no permitida 2](#no-permitido-2).
 
-**Examples**:
+**Ejemplos**:
 
-- Breaking out out of normal bounds to avoid enemies.
-- Doing something strange inside of a game to "bug a game out" so you become invincible.
-- Accessing powerful items earlier than intended.
-- Standing somewhere enemies can’t hit you.
+- Traspasar la colisión para evadir enemigos.
+- Hacer algo raro dentro del juego para "buggearlo de cierta manera" y consigas invisibilidad.
+- Conseguir items poderosos antes de lo intencionado.
+- Ponerte en un lugar donde los enemigos no te puedan golpear.
 
-**Examples where developers disallow it**: Megaman (NES) - beat bosses damageless without using the pause glitch.
+**Ejemplos cuando los desarrolladores lo desabilitan**: Megaman (NES) - vence a los jefes sin recibir daño sin utilizar el glitch de pausa.
 
 
-### <a name="permitido-4"></a>4. Utilizar guias/walkthroughs en linea es permitido.
+### <a name="permitido-4"></a>4. Utilizar guías/walkthroughs en linea es permitido.
 
-**Examples**: youtube video guides; GameFAQs; puzzle solutions; collectible lists; etc.
+**Ejemplos**: vídeo guías de youtube; GameFAQs; soluciones de puzzles; lista de coleccionables; etc.
 
 
 ### <a name="permitido-5"></a>5. Jugar juegos en co-op/competitivo con otro jugador o jugadores es permitido.
 
-Playing co-op is allowed, *however developers can code their achievements to disallow them programatically.* It's usually mentioned in the achievement's description.
+Jugar co-op esta permitido, *sin embargo los desarrolladores pueden codificar sus logros para desactivarlo.* Esto es usualmente mencionado en la descripción del logro.
 
-See also [not allowed rule 2](#not-allowed-2).
+También mira [regla no permitida 2](#no-permitido-2).
 
-**Examples**: a skilled friend playing Streets of Rage or Goof Troop with you; etc.
+**Ejemplos**: un amigo con experiencia jugando Streets of Rage o Goof Troop contigo; etc.
 
 
 ### <a name="permitido-6"></a>6. Turbo esta permitido.
 
-Turbo is where you hold a single button down and the button is automatically re-pressed again and again quickly. Turbo is either built into controllers, or into emulation software. In either case it is allowed.
+Turbo es cuando dejas presionado solamente un botón y el botón es automáticamente presionado una y otra vez. Esta función ya sea que esta integrada en el control, o en el emulador. En los dos de los casos esta permitido.
 
-In cases where there is any more complex scripting than repeating the same button in quick succession, this is not allowed. See [Not allowed 6](#not-allowed-6).
-
-
-
-## Penalties for Cheating
-
-Upon cheating being detected, the account will be set as [Untracked](#untracked-status). There are some cases where the account will be banned.
+En casos en los que hay un scripting mas complejo aparte de solamente presionar un botón repetidamente, esto ya no esta permitido. Mira [regla No Permitida 6](#no-permitido-6).
 
 
 
-## How to Clean and Appeal Cheating
+## Sanciones por hacer trampa
 
-The fastest way: Reset all your points. If you've been previously **untracked** and would like it reversed please inform RAdmin of your action.
-
-If you have ways to prove you played without cheating, send a message to RAdmin, but keep in mind that RA staff are all volunteers and it can take time to judge your case.
-
-If you wish to come forward and admit cheating, this will be greatly appreciated and taken into consideration during your appeal.
+Cuando se detecte que se hace trampa, la cuenta va a ser puesta como [Untracked](#estado-no-rastreado-untracked). Hay algunos casos en donde la cuenta puede llegar a ser banneada.
 
 
 
-## If You Need Help
+## Como limpiar tu nombre y apelar el hacer trampa
 
-If you ever have a question, comment, or suggestions - feel welcome to contact RAdmin or the RA staff (@mods and @admins) on our discord server.
+La manera mas rápida: Resetea todos tus puntos. Si fuiste previamente puesto como **untracked** y te gustaría que se te regresara al estado normal por favor informalo con RAdmin para que tomen la acción necesaria.
 
-These rules will be amended from time to time as needed.
+Si tienes maneras de demostrar que jugabas sin hacer trampa, manda un mensaje a RAdmin, pero ten en cuenta que todo el staff de RA son voluntarios y puede llegar a tomar un tiempo para que revisen tu caso.
+
+Si deseas tener la iniciativa de admitir que hacías trampa, esto es realmente apreciado y se toma en consideración durante tu caso.
 
 
 
-## Special Thanks
+## Si necesitas ayuda
 
-This document is heavily based on the [100Pals Unified Achievement Hunting Rules](https://100pals.co/rules). This version is trimmed down and tailored with topics that are relevant to the RetroAchievements context.
+Si alguna vez tuviste una pregunta, comentario, o sugerencias - siéntete libre de contactar a RAdmin o al staff de RA (@mods y @admins) en el servidor de discord.
 
-The [100Pals](https://100pals.co/) is a community with experienced achievement hunters that exist since achievements were first released on Steam in 2007.
+Estas reglas serán corregidas cada cierto tiempo si esto es requerido.
+
+
+
+## Agradecimientos Especiales
+
+Este documento esta fuertemente basado en [las reglas de casería de logros de 100Pals](https://100pals.co/rules). Aunque esta versión esta un poco mas resumida y modificada con temas relevantes en cuanto al contexto de RetroAchievements.
+
+[100Pals](https://100pals.co/) es una comunidad con cazadores de logros experimentados que existe desde que los logros fueron implementados en Steam por primera vez en 2007.
