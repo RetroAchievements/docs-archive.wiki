@@ -18,7 +18,7 @@ Esta reglas son diseñadas para mantener a los jugadores honestos en sus partida
 
 - [Tablas Globales](#tablas-globales)
 - [Modo Hardcore](#modo-hardcore)
-- [No Trackeado/Untracked](#no-trackeado-untracked)
+- [No Trackeado/Untracked](#no-trackeadountracked)
 - [No Permitido](#no-permitido)
 - [Permitido](#permitido)
 - [Sanciones por hacer trampa](#sanciones-por-hacer-trampa)
@@ -31,7 +31,7 @@ Esta reglas son diseñadas para mantener a los jugadores honestos en sus partida
 
 Las tablas globales de RetroAchievements es la competencia principal y oficial. Este incluye un rango único del sitio basado en tu suma de puntos de logros en comparación con todos los demás jugadores rankeados. Cualquier cuenta con puntos mayor a 0 es rankeada automáticamente.
 
-Lo que es considerado como una partida justa y legitima contra lo que se considera que no es justo (cheating) en las tablas globales a ido tomando forma por la comunidad desde sus orígenes. La reglas de abajo son lo que se espera de cada jugador que participa en en el rankeado global. Cualquier indicación de que un jugador no este siguiendo las reglas este puede llegar a perder el uso de las tablas globales, también conocido como el estatus **[No Trackeado/Untracked](#no-trackeado-untracked)**.
+Lo que es considerado como una partida justa y legitima contra lo que se considera que no es justo (cheating) en las tablas globales a ido tomando forma por la comunidad desde sus orígenes. La reglas de abajo son lo que se espera de cada jugador que participa en en el rankeado global. Cualquier indicación de que un jugador no este siguiendo las reglas este puede llegar a perder el uso de las tablas globales, también conocido como el estatus **[No Trackeado/Untracked](#no-trackeadountracked)**.
 
 
 ## Modo Hardcore
@@ -71,7 +71,7 @@ Así que, si quieres disfrutar de RetroAchievements pero no quieres competir en 
 
 ### <a name="no-permitido-1"></a>1. No utilices métodos que alteren el código del logro para desbloquearlos inmediatamente.
 
-Incluso si "tu tuviste" que haber conseguido ese logro. Incluso si el juego estaba buggeado. Incluso si el logro esta completamente roto o removido. Cuando esto es detectado es muy probable que tu cuenta se pase a **[Untracked](#no-trackeado-untracked)**.
+Incluso si "tu tuviste" que haber conseguido ese logro. Incluso si el juego estaba buggeado. Incluso si el logro esta completamente roto o removido. Cuando esto es detectado es muy probable que tu cuenta se pase a **[Untracked](#no-trackeadountracked)**.
 
 En los casos en que el logro tuvo que haberse desbloqueado pero no paso o no se registro en el sitio debido a un problema de red, deberás de [seguir los pasos descritos en el FAQ para solicitar un desbloqueo manual](FAQ-es/#completé-un-logro-difícil-pero-no-se-activó-se-me-puede-desbloquear-manualmente).
 
