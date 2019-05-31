@@ -1,6 +1,6 @@
 ## En Resumen - Las Reglas de Oro
 
-Participantes de las [Tablas de Clasificación Globales](#tablas-de-clasificación-globales) necesitan conseguir sus logros de manera justa y legitima.
+Participantes de las [Tablas de Clasificación Globales](#tablas-globales) necesitan conseguir sus logros de manera justa y legitima.
 
 En general, un jugador tiene que desbloquear logro de la siguiente manera:
 
