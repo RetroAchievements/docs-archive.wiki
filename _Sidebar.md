@@ -110,6 +110,7 @@
 
   - [Código de Conducta del Usuario](Users-Code-of-Conduct-es)
   - [FAQ - Preguntas Frecuentes](FAQ-es)
+  - [Tablas Globales y Reglas para la Casería de Logros](Global-Leaderboard-and-Achievement-Hunting-Rules-es)
   - [Mi juego no esta cargando los logros](My-game-is-not-loading-achievements-es)
   - [Como contribuir si no eres un desarrollador](How-to-contribute-if-you-are-not-a-developer-es)
   - [Contribuyendo con los documentos](Contributing-with-the-docs-es)
@@ -119,7 +120,7 @@
 ### Desarrolladores
 
   - [Intro](Developer-docs-es)
-  - [Codigo de Conducta del Desarrollador](Developers-Code-of-Conduct-es)
+  - [Código de Conducta del Desarrollador](Developers-Code-of-Conduct-es)
   - [Como convertirme en un Desarrollador de Logros](How-to-Become-an-Achievement-Developer-es)
   - [Primeros pasos como un Desarrollador de Logros](Getting-Started-as-an-Achievement-Developer-es)
   - [Un vistazo al Inspector de Memoria](Memory-Inspector-Overview-es)
