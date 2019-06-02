@@ -42,7 +42,7 @@ These don't contain Overlay themes, you can download default and custom ones usi
 - [Floating IPS](https://www.romhacking.net/utilities/1040) - ROM Patcher, applies and creates IPS and BPS patches
 - [Alcohol Portable](https://bit.ly/RAPortableA ) - Virtual Drive Software (For PCEngine)
 - [7-Zip](https://bit.ly/RA7zip) - For unpacking downloads from this page
-
+- [RapidCRC](http://rapidcrc.sourceforge.net/) - Drag and drop multiple files to get md5s and CRCs. Can output text files.
 
 ## Online Tools
 
