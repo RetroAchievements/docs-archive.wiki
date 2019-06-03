@@ -22,7 +22,7 @@ Esta reglas son diseñadas para mantener a los jugadores honestos en sus partida
 - [No Permitido](#no-permitido)
 - [Permitido](#permitido)
 - [Sanciones por hacer trampa](#sanciones-por-hacer-trampa)
-- [How to Clean and Appeal Cheating](#how-to-clean-and-appeal-cheating)
+- [Como limpiar tu nombre y apelar el hacer trampa](#como-limpiar-tu-nombre-y-apelar-el-hacer-trampa)
 - [Si necesitas ayuda](#si-necesitas-ayuda)
 - [Agradecimientos Especiales](#agradecimientos-especiales)
 
