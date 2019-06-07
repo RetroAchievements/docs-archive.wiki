@@ -116,7 +116,7 @@ To make AES BIOS emulation mode work in your emulator:
 
 If you keep only those files, AES mode will be automatically forced for any NeoGeo game (recommended).
 
-**Important!** The files which are highlighted on this picture (`neo-epo.bin` and `neo-po.bin`) are the only one actually related to AES mode, and you probably will need to include them in your archive to make AES mode work for you.
+**Important!** The files which are highlighted on this picture (`neo-epo.bin` and `neo-po.bin`) are the only one actually related to AES mode, and you probably will need to include them in your archive to make AES mode work for you. `neo-po.bin` is necessary for japanese-only titles or to make the japanese versions to work, but due to emulation issue it also forces japanese language as default, that's why you will need to remove it to display english in some games.
 
 4. Load any FBA compatible neo geo ROM. More complete archive (including files needed to run MVS and UniBIOS modes) might need additional configuration to force AES mode:
 
