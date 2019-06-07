@@ -3,6 +3,25 @@ This document describes all the steps that any aspiring achievement developer mu
 **Anyone can become a RetroAchievements developer if they put in the effort.**
 
 **Strongly recommended**: join our Discord server so you can get in contact with other achievement developers who can show you the ropes and help you along. If you already know what game you want to work on, go ahead and ask for the `jr-dev` role. This gives you access to the `#jr-devs` channel, where you can talk to code reviewers and ask any development related questions.
+## Finding a Game to Work on
+
+Follow the [guidelines on the Developer's Code of Conduct](Developers-Code-of-Conduct#working-on-empty-sets) to find a game to work on achievements for it. The basics are that you must declare you plans to work on the game on in the forum, and then as you work on the game, add your plans for the game in the forum.
+
+**Tip**: for your first achievement set it's recommended to choose a game that doesn't yet have achievements **and** is not very popular.
+
+
+## Planning your Achievement Set
+
+Once you find a game to work on you need to plan your Achievement Set.
+
+Be sure you know enough about the game to make a good set. Check the GameFAQs or something, try to learn more about the game, its secrets and details. Here is a good guide to help you with this: [Set Development Roadmap](Set-Development-Roadmap).
+
+Post your plans on the official game's forum topic, so the community can leave suggestions and provide feedback. This is required behavior for all devs and jr-dev.
+
+**IMPORTANT!: be open to receive feedback and suggestions.**
+
+**See also**: [Achievement Design](Achievement-Design), it's an extensive guide on how to design good and interesting achievements. It's not about the technical side but the conceptual.
+
 
 
 ## Required Knowledge
@@ -61,26 +80,6 @@ In order to become familiar to those techniques you must practice. **You can use
 - Do **NOT** delete/overwrite any existing Code Note.
 
 - On this **practicing** phase, keep your work in local and do **NOT** upload any achievement. You'll do it later when you find a game to actually work on.
-
-
-## Finding a Game to Work on
-
-Follow the [guidelines on the Developer's Code of Conduct](Developers-Code-of-Conduct#working-on-empty-sets) to find a game to work on achievements for it. The basics are that you must declare you plans to work on the game on in the forum, and then as you work on the game, add your plans for the game in the forum.
-
-**Tip**: for your first achievement set it's recommended to choose a game that doesn't yet have achievements **and** is not very popular.
-
-
-## Planning your Achievement Set
-
-Once you find a game to work on you need to plan your Achievement Set.
-
-Be sure you know enough about the game to make a good set. Check the GameFAQs or something, try to learn more about the game, its secrets and details. Here is a good guide to help you with this: [Set Development Roadmap](Set-Development-Roadmap).
-
-Post your plans on the official game's forum topic, so the community can leave suggestions and provide feedback. This is required behavior for all devs and jr-dev.
-
-**IMPORTANT!: be open to receive feedback and suggestions.**
-
-**See also**: [Achievement Design](Achievement-Design), it's an extensive guide on how to design good and interesting achievements. It's not about the technical side but the conceptual.
 
 
 ## Post your achievements to Unofficial for reviewing
