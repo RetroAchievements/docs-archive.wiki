@@ -9,6 +9,7 @@ These don't contain Overlay themes, you can download default and custom ones usi
 - [RAP64](https://bit.ly/RAP64_) - Nintendo 64
 - [Project64 Plugin Pack](https://bit.ly/RAP64PluginRApositoryPack) - Up-to-date plugin pack needed to make Project64 work.
 - [RAMeka](https://bit.ly/RAMeka__) - Master System
+- [RAQuasi88](https://dl.dropboxusercontent.com/s/glhxbkbcioon56z/RAQuasi88.7z) - PC-8800 series
 - [RALibretro](https://bit.ly/RALibRetro) - (**Work in Progress**) a libretro front-end that support many systems. More info on [RALibretro page](RALibretro).
 - [RetroArch](https://retroarch.com/?page=platforms) - **NOTE:** it's used only for playing, not for cheevos development.
 
