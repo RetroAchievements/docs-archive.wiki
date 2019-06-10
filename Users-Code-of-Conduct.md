@@ -27,6 +27,7 @@ We want a free, open, positive and welcoming environment. Remember the human; we
 - Posting pornography, as in images or descriptions of erotic behavior intended to cause sexual excitement. 
 - Posting gruesome or gory images intended to cause disgust.
 - Publishing others' private information, such as a photos of them or their physical or electronic address, without explicit permission.
+- Public accusations of other users of cheating. If you suspect others of cheating, share your evidence with the mods/admin.
 
 These behaviors may result in the offender getting muted, kicked or banned from the Discord server and/or RetroAchievements.org
 
