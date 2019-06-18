@@ -33,8 +33,12 @@ As long as the player is on stage. The core group is true. If the player looks u
 **Advanced:** An *Alt group* can be used to create a ResetIf condition that is only active some of the time.
 
 If you create an *Alt group* containing a PauseIf condition and a ResetIf condition, you can use the PauseIf condition to disable the ResetIf condition under certain circumstances without disabling the entire achievement.
+
 - The Reset will still affect all groups, including your core group. The Pause will only pause the *Alt group* containing the PauseIf.
-- This logic can be applied to multiple *Alt groups* in the same achievement to protect several separate Reset statements. 
+
+- This logic can be applied to multiple *Alt groups* in the same achievement to protect several separate Reset statements.
+ 
 - **Make sure** that you have at least one *Alt group* that will be true or the achievement won't trigger. The easiest way to do this is to create an extra alt group that has one condition that is ``Value 1 = Value 1``.
+
 - **Beware**: If your Pause condition is false, and the Reset condition is also false, the group will be considered true unless you have another always false condition in the group. When using an *Alt group* to segregate a PauseIf, make sure to include an always false condition like ``Value 1 = Value 0``.
 
