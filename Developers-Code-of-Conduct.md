@@ -195,13 +195,17 @@ If the developer is active, you can assist them in the resolution.
 
 If the developer is inactive you can freely resolve their tickets. However you're only allowed to fix the achievement to match the description; **do not change the intention of the achievement without going through the revision process**.
 
+## Developer Status Extended Inactivity
+
+If a developer is inactive for 2 years or longer, meaning within 2 years they have not created any new achievements or resolved any incoming tickets, their developer status will expire.
+
+If this happens to you, you are very welcome to come back to the scene if you want to create new content for our community. First you'll want to review and understand this document (the Developer Code of Conduct). When you feel ready to adhere to it, message us to user [RAdmin](http://retroachievements.org/createmessage.php?t=RAdmin) (a shared admin mail account) here on site or speak to the admin or mod users on the [RetroAchievements Discord server](https://discord.gg/dq2E4hE) to check how to get your developer status back.
 
 ## Achievement Ownership
 
 **When you publish your work you are giving it over to the community** to be reviewed and reworked over time - see [Achievement Set Revisions](Achievement-Set-Revisions). 
 
 While the original developer does not own published achievements they are still the caretaker in terms of bug fixing and maintenance. If another developer revises the achievement they are the new caretaker of that achievement.
-
 
 ## Feedback about the Developer's Code of Conduct
 
