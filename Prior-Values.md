@@ -7,7 +7,7 @@ Examples of how it can be used:
 
 ### Comparison of memory types across several frames:
 
-| Frame | Value | Delta | Prior |
+| Frame | Mem   | Delta | Prior |
 | ----- | ----- | ----- | ----- |
 |    1 |   25 |    0 |    0 |
 |    2 |   25 |   25 |    0 |
@@ -17,4 +17,4 @@ Examples of how it can be used:
 |    6 |   35 |   35 |   30 |
 |    7 |   40 |   35 |   35 |
 
-Delta is always one frame behind Value. Prior is only updated when Value changes.
+Delta is always one frame behind Mem. Prior is only updated when Mem changes.
