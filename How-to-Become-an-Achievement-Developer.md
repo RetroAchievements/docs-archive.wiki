@@ -72,6 +72,10 @@ Here is a list of some advanced concepts/techniques. **They are not required to 
 
 The [Real Examples](Real-Examples) and [Achievement Templates](Achievement-Templates) pages are useful resources to see how those techniques work.
 
+## Code Notes
+
+Non-devs can create and delete code notes that they have created, but they cannot delete or edit any notes created by others. Developers CAN edit and remove notes by other users, and these changes are site-wide.
+
 
 ## Practicing
 
