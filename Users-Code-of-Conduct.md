@@ -4,6 +4,8 @@
 
 We want a free, open, positive and welcoming environment. Remember the human; we're all here because we want to connect over a shared passion for retro gaming!
 
+For forum threads and Discord channels be sure to keep on topic. In some channels you'll have more flexibility than others.
+
 
 ### Examples of behavior that contributes to creating a positive environment include
 
