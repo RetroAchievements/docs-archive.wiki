@@ -38,7 +38,7 @@ These don't contain Overlay themes, you can download default and custom ones usi
 
 ## Overlay SoundPacks
 
-- [Spyro] (https://bit.ly/2ZUywzo) by [rabbids4eva] (https://retroachievements.org/user/rabbids4eva)
+- [Spyro] (https://bit.ly/SpyroRA) by [rabbids4eva] (https://retroachievements.org/user/rabbids4eva)
 
 ## Tools 
 
