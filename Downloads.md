@@ -40,7 +40,7 @@ These don't contain Overlay themes, you can download default and custom ones usi
 
 - [Spyro](https://bit.ly/SpyroRA) by [rabbids4eva](https://retroachievements.org/user/rabbids4eva)
 - [Gex](http://bit.ly/2X54iYo) by [rabbids4eva](https://retroachievements.org/user/rabbids4eva)
-- [PlayStation 2](http://bit.ly/2ZS3Mic) by [rabbids4eva](https://retroachievements.org/user/rabbids4eva)
+- [PlayStation 2](http://bit.ly/2ISxu0X) by [rabbids4eva](https://retroachievements.org/user/rabbids4eva)
 - [LittleBIGPlanet](http://bit.ly/2RATOPk) by [rabbids4eva](https://retroachievements.org/user/rabbids4eva)
 
 ## Tools 
