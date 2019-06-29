@@ -30,18 +30,15 @@ These don't contain Overlay themes, you can download default and custom ones usi
 - [Sonic](https://bit.ly/RAOSonicM) by [matheus2653](https://retroachievements.org/User/matheus2653)  
 - [Arnold Schwarzenegger](https://bit.ly/RAOArnold) by [Salsa](https://retroachievements.org/User/Salsa)  
 - [Reginaldo Rossi](https://bit.ly/RAORRossi) by [Salsa](https://retroachievements.org/User/Salsa)  
-
+- [Spyro](https://bit.ly/SpyroRA) by [rabbids4eva](https://retroachievements.org/user/rabbids4eva)
+- [Gex](http://bit.ly/2X54iYo) by [rabbids4eva](https://retroachievements.org/user/rabbids4eva)
+- [PlayStation 2](http://bit.ly/2ISxu0X) by [rabbids4eva](https://retroachievements.org/user/rabbids4eva)
+- [LittleBIGPlanet](http://bit.ly/2RATOPk) by [rabbids4eva](https://retroachievements.org/user/rabbids4eva)
 
 ### Multiple (customizable)  
 
 - [The Legend of Zelda franchise](https://bit.ly/RAOZeldaM) by [kdecks](https://retroachievements.org/User/kdecks)
 
-### Overlay SoundPacks
-
-- [Spyro](https://bit.ly/SpyroRA) by [rabbids4eva](https://retroachievements.org/user/rabbids4eva)
-- [Gex](http://bit.ly/2X54iYo) by [rabbids4eva](https://retroachievements.org/user/rabbids4eva)
-- [PlayStation 2](http://bit.ly/2ISxu0X) by [rabbids4eva](https://retroachievements.org/user/rabbids4eva)
-- [LittleBIGPlanet](http://bit.ly/2RATOPk) by [rabbids4eva](https://retroachievements.org/user/rabbids4eva)
 
 ## Tools 
 
