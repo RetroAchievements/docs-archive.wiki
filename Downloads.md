@@ -36,7 +36,7 @@ These don't contain Overlay themes, you can download default and custom ones usi
 
 - [The Legend of Zelda franchise](https://bit.ly/RAOZeldaM) by [kdecks](https://retroachievements.org/User/kdecks)
 
-## Overlay SoundPacks
+### Overlay SoundPacks
 
 - [Spyro](https://bit.ly/SpyroRA) by [rabbids4eva](https://retroachievements.org/user/rabbids4eva)
 - [Gex](http://bit.ly/2X54iYo) by [rabbids4eva](https://retroachievements.org/user/rabbids4eva)
