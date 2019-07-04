@@ -38,6 +38,9 @@ This prevents players from needing to unnecessarily re-earn achievements, restri
 
 If producing the revision is taking a longer time, every two months (+/- 2 weeks) make a new post in the official forum topic explaining your current progress and renewing the revision. Not doing so will invalidate the revision; the revision plan will need to get new approval.
 
+If you are making a major revision and the set is has not be rescored since July 2019, include a new scoring using the new [tier-based scoring system](https://retroachievements.org/viewtopic.php?t=9049&c=47752).
+
+
 ### No need for approval
 
 - Adding rich presence to an entry that doesn't have rich presence.
