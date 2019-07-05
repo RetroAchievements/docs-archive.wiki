@@ -29,7 +29,6 @@ For forum threads and Discord channels be sure to keep on topic. In some channel
 - Posting pornography, as in images or descriptions of erotic behavior intended to cause sexual excitement. 
 - Posting gruesome or gory images intended to cause disgust.
 - Publishing others' private information, such as a photos of them or their physical or electronic address, without explicit permission.
-- Public accusations of other users of cheating. If you suspect others of cheating, share your evidence with the mods/admin.
 
 These behaviors may result in the offender getting muted, kicked or banned from the Discord server and/or RetroAchievements.org
 
@@ -58,6 +57,7 @@ Check the [Global Leaderboard and Achievement Hunting Rules](Global-Leaderboard-
 
 Accounts that are proven to be cheating will be set to "[Untracked](Global-Leaderboard-and-Achievement-Hunting-Rules#untracked)" and in some cases they can be banned.
 
+If you suspect others of cheating, do not make a public accusation. Share your evidence with the mods/admin and wait at least a week for careful review. Cheat accusations can be extremely disruptive to the community and are often unfounded or do not have strong enough evidence to warrant punishment. If after time you feel the evidence you have brought has not been handled fairly, you can post about it, but it must be grounded in strong evidence-based fact. No blank accusations, hunches or evidence with reasonable doubt are acceptable.
 
 ## Reporting
 
