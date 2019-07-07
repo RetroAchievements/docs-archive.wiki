@@ -4,8 +4,6 @@
 
 We want a free, open, positive and welcoming environment. Remember the human; we're all here because we want to connect over a shared passion for retro gaming!
 
-For forum threads and Discord channels be sure to keep on topic. In some channels you'll have more flexibility than others.
-
 
 ### Examples of behavior that contributes to creating a positive environment include
 
@@ -23,7 +21,7 @@ For forum threads and Discord channels be sure to keep on topic. In some channel
 - Advertising products, services, or other Discord servers without approval.
 - Bigotry: This includes racism, sexism, elitism; intolerance regarding others' nation, religion, sexual orientation, political beliefs, etc.
 - Public or private harassment. Harassment on RetroAchievements is defined as systematic and/or continued actions to torment or demean someone in a way that would make a reasonable person conclude that RetroAchievements is not a safe platform to express their ideas (obviously, such ideas must not violate this Code of Conduct) or participate in the conversation, or fear for their safety.
-- Defamation, as in making false statements about a person that injure their reputation.
+- Defamation, as in making *false statements* about a person that injure their reputation.
 - Threats of violence.
 - Unwelcome sexual attention or advances towards others.
 - Posting pornography, as in images or descriptions of erotic behavior intended to cause sexual excitement. 
@@ -50,6 +48,48 @@ The moderators will step in to cool things down if arguments start getting out o
 When making a public criticism stay civil by keeping to the facts and your opinions without making personal attacks. Not following this will result in moderation.
 
 For the sanity and morale of the community try to keep your criticism encouraging, constructive and optimistic.
+
+## Discord Chat Specific Rules
+
+Stay on topic within the channel you are in. Some channels are strict in this while others are very flexible. Check the channel description at the top and also see how others are using the channel.
+
+## Forum Specific Rules
+
+- All posts need to be on-topic. If you want to chat you can use the front page site chat or the community [Discord server](https://discord.gg/dq2E4hE). If you want to change the subject, create a new topic or find a related one.
+
+### Forum Etiquette 
+#### Post it! 
+- Your post directly relates to the subject of the thread. 
+- Your post brings new ideas or outlooks to the discussion. 
+- Your post has your ideas and point of view on the subject. 
+- Your post is a direct answer to the question of others. 
+- Your post is reiterating long buried points that you believe need new light. 
+- Your post has reasoned criticism of other's view points and ideas. 
+- Your post has evidence to back up your claims.
+
+#### Leave it out! 
+- Trolling, or making fun of the position or character of others. 
+- Vague complaints.
+- memes, jokes, idle chat. 
+- Agreeing or validating other users, *without adding reasoning*. 
+- Disagreeing or criticizing the position of others with others without providing a reasoned counter-argument. 
+- Spam and content-less posts. 
+- Directly or indirectly attacking the character of other posters. 
+- Aggressively or passive-aggressively attacking the position of others. 
+- Arguing with or opposing moderator directions. 
+
+If others are showing bad form *do not play the moderator!*
+- Instead of matching or one-uping their tone be the bigger person and use good forum etiquette. 
+- Instead of telling them they are spamming/trolling/flaming/being toxic ignore that portion or all of what they've said and contact a moderator (if needed). Responding or playing moderator adds fuel to the fire and feeds trolls. 
+
+If you feel moderation is needed direct your issues to [RAdmin](http://retroachievements.org/createmessage.php?t=RAdmin), a shared mod-mail account, via PM.
+
+If you have problems with how any moderation action takes place send a PM to RAdmin](http://retroachievements.org/createmessage.php?t=RAdmin) or email ramodmail@gmail.com. This is a shared moderation account that all mods and admin see, the issue will be discussed and dealt with fairly.
+
+### Arguments
+
+It's fine and often good to have an argument, but it's important to keep it productive. See [Graham's Hierarchy of Disagreement](https://en.wikipedia.org/wiki/File:Graham%27s_Hierarchy_of_Disagreement.svg) to know what is appropriate. Anything below **contradiction** is not good enough for the forum, as in criticizing tone, attacking the character of others or name-calling isn't acceptable.
+
 
 ## Cheating
 
