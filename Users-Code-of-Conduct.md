@@ -84,7 +84,7 @@ If others are showing bad form *do not play the moderator!*
 
 If you feel moderation is needed direct your issues to [RAdmin](http://retroachievements.org/createmessage.php?t=RAdmin), a shared mod-mail account, via PM.
 
-If you have problems with how any moderation action takes place send a PM to RAdmin](http://retroachievements.org/createmessage.php?t=RAdmin) or email ramodmail@gmail.com. This is a shared moderation account that all mods and admin see, the issue will be discussed and dealt with fairly.
+If you have problems with how any moderation action takes place send a PM to [RAdmin](http://retroachievements.org/createmessage.php?t=RAdmin) or email ramodmail@gmail.com. This is a shared moderation account that all mods and admin see, the issue will be discussed and dealt with fairly.
 
 ### Arguments
 
