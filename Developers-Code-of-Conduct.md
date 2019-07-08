@@ -14,9 +14,8 @@ This document lays out for developers the rights, responsibilities and rules for
 
 ## tl;dr - Developers must do the following to keep in good standing
 
-- When planning to work on a new game reserve it by [announcing your basic plan in the forum](#announcing-your-plans-to-work-on-a-game) on a new post.
-- Only announce new plans when you are [free of tickets](#handling-tickets). Follow other set [reservations rules](#rules-on-reserving-games-for-development) too.
-- Wait 3 days after your [plans have been posted](#announcing-your-plans-to-work-on-a-game) to promote any achievements to core.
+- When planning to work on a new game reserve it by [announcing your plan to work on it](#reserving-a-game-for-achievement-development) on a new post.
+- Only announce new plans when you are [free of tickets](#handling-tickets).
 - Keep your work free from [unwelcome concepts](#unwelcome-concepts).
 - Use [protective code](#every-achievement-set-must-have) preventing potential cheating and exploits.
 - Leave accurate [code notes](#code-notes) for each achievement condition you've used.
@@ -24,75 +23,18 @@ This document lays out for developers the rights, responsibilities and rules for
 - [Resolve tickets](#handling-tickets), and leave notes each time you do.
 - **Once you publish your work, you are giving it over to the community to be [reviewed and reworked over time](#achievementset-ownership).**
 
+## Developing a new achievement set
 
-## Before you Begin
-
-### Are you free of tickets?
-
-Before working on new games you must resolve all open tickets you have. Once you're free of tickets, then go ahead.
-
-### Is the game present on the database?  
-
-#### No
-
-Then ask for it to be added on Discord **#help-me** or on our forums and some dev will add it for you. It's essential you [choose the right ROM(s) to work with](Working-with-the-Right-ROM). If you want to work on a ROM hack, check the [achievements for ROM hacks](Achievements-for-ROM-hacks) doc first.
-
-#### Yes
-
-Good! Go ahead.
+Before you begin working on a new achievement set go through the [new achievement set checklist](New-achievement-set-checklist).
 
 
-### Does the game already have an achievement set?  
+## Reserving a game for achievement development
 
-#### Yes
-
-If there is an existing set, don't give up. You can still improve it, by adding/removing/reworking achievements, or make changes to titles and images, etc. However you'll need to go through the [set revision process](Achievement-Set-Revisions).
-
-#### No
-
-Look deeper. Often there are multiple entries in the database for the same game under different titles. Once you're sure, you'll need to check if there's another dev working on the game.
-
-**Note:** Only one achievement set is allowed per game per console. For details see [working with the right ROM](Working-with-the-Right-ROM).
-
-
-### Is another developer working on the game?
-
-To be sure if there's another dev working on a game, check the game's official forum topic (that's the official way to [reserve a game to work on](#rules-on-reserving-games-for-development)). This is needed to avoid conflicts between multiple devs working on the same game.
-
-#### Yes
-
-It may be possible that developer has stopped working on it. Developers are expected to renew their reservation every two months. Look at the time stamps to see when the developer posted a reservation for development. If the developer has not stated or renewed their reservation on the game after two months you can assume it has been abandoned and then you can post your plans to work.
-
-#### No
-
-Great! You're free to go ahead! The next step is to announce your plans to develop achievements for the game.
-
-
-## Announcing your plans to work on a game
-
-Announcing your achievement set plans is done by posting in the game's official forum topic what you have in mind for the set.
-
-Posting your plans is is how to officially reserve a game for you to work on, however there are some [rules about reserving listed below](#rules-on-reserving-games-for-development) that you must be aware.
-
-### Important Notes
-
-- **There's no need to leave a complete and detailed plan!** Only a simple outline of what your intentions are (your plans will most likely evolve after researching the game's memory). Do this so the community can leave suggestions and provide feedback.
-
-- Try to be open to suggestions. If you don't agree with the feedback received, you can go ahead with your concept. But keep the following in mind:
-    - You must adhere to the [Basic Achievement Design Guidelines](#basic-achievement-design-guidelines), otherwise your set won't be approved.
-    - **When you publish your work you are giving it over to the community to be reviewed and reworked over time.**
-
-- If someone picked a game you're interested before you, don't get frustrated. You are encouraged to request collaboration. You can post your desire to collaborate in the forum or send them a message to get permission from them to publish your contributions. You can also wait and go through an [Achievement Set Revision](Achievement-Set-Revisions) after the set is published.
-
-
-### Rules on reserving games for development
-
-These rules below exist to easily know who is working on what, define what's acceptable, prevent games from getting stuck in development, protect Developers from undue social pressure.
-
-#### 1. **The only way to reserve a game is by posting your plan in the official forum topic of the game on a new post**.
+#### 1. **The only way to reserve a game is by clearly stating your goal to create achievements in the official forum topic of the game on a new post**.
    
-- No other plans or lists posted anywhere else are to be considered in this.
+- No other declarations, plans or lists posted anywhere else are to be considered in this.
 - Code notes do not reserve a game (if you have added notes but not reserved the game in the forum, any other developer is free to work on it).
+- It is recommended that post a list of planned achievements, so the community can review your work and give you feedback.
 
 #### 2. Maximum number of concurrent reserved games:
 - **Junior Developer**: 1.
@@ -102,14 +44,21 @@ These rules below exist to easily know who is working on what, define what's acc
 
 #### 3. Only reserve a game for development when you're really going to start working on it. In other words, do not reserve games just to block others from working on it.
 
-#### 4. You can renew your reservation every two months (+/- 2 weeks) if you've not finished your set.
+#### 4. You can renew your reservation every three months (+/- 2 weeks) if you've not finished your set.
 - To renew the reservation, post about it on the official game's forum topic.
 - Do not edit your previous declarations, but make a new post talking about your current progress.
 - Avoid locking down a set indefinitely. If it appears a developer continues to delay development on a set with little or no progress the staff may intervene.
 
 #### 5. Do not ask, pressure or discourage anyone from working on any game, in public or in private (of course, assuming the person is already following all other standards on this Code of Conduct).
 
-#### 6.  Once you posted your plan, **wait at least *72 hours* before promoting any achievement to Core**. This gives time for community review your plan and give feedback. This waiting period starts after your plan has been presented in its complete (or mostly complete) form.
+### Important Notes
+
+- If you post a complete plan, be open to suggestions; you can get excellent input and suggestions this way.
+- Let others know if you welcome collaborators.
+- You must adhere to the [Basic Achievement Design Guidelines](#basic-achievement-design-guidelines), otherwise your set won't be approved.
+- **When you publish your work you are giving it over to the community to be reviewed and reworked over time.**
+
+- If someone picked a game you're interested in before you, don't get frustrated. You are encouraged to request collaboration. You can post your desire to collaborate in the forum or send them a message to get permission from them to publish your contributions. You can also wait and go through an [Achievement Set Revision](Achievement-Set-Revisions) after the set is published.
 
 
 ## Basic Achievement Design Guidelines
@@ -118,16 +67,16 @@ These rules below exist to easily know who is working on what, define what's acc
 
 You can (and should) be as creative as you can, but there are some concepts that are **NOT** welcome for achievements, such as:
 
-##### - Require glitches (acceptable in [Bonus sets](Bonus-Sets)).
-##### - Require two players.
-##### - Require perfection all game (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
-##### - Dying (simply), or playing bad without any purpose.
-##### - NSFW content in text or image.
-##### - Achievements popping frequently with little effort from the player (including multiple achievements for doing the same task, such as one for beating a boss and another one for getting the item left by the boss, etc.)
-##### - Achievements obtainable with zero effort for no meaningful purpose (example: start the game as character X, collect one coin). It's acceptable if there's something fun/historical/interesting you want to address.
-##### - Require excessive repetitive grinding, such as reaching level 99 in an RPG, for no meaningful purpose (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
-##### - Rely entirely on randomness, especially when there are extremely low odds. However, for games where the randomness is a major aspect, it may be appropriate.
-##### - "Secret Achievements", where the players have no indication of what they're going after. If you want to prevent spoilers give at least a clue on the Achievement Title/Description. Otherwise the players will start to search on web or mess with Achievement Editor/Memory Inspector, and in the process they can stumble across even worse spoilers.
+##### 1. Require glitches (acceptable in [Bonus sets](Bonus-Sets)). 
+##### 2. Require two players.
+##### 3. Require perfection all game (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
+##### 4. Dying (simply), or playing bad without any purpose.
+##### 5. NSFW content in text or image.
+##### 6. Achievements popping frequently with little effort from the player (including multiple achievements for doing the same task, such as one for beating a boss and another one for getting the item left by the boss, etc.)
+##### 7. Achievements obtainable with zero effort for no meaningful purpose (example: start the game as character X, collect one coin). It's acceptable if there's something fun/historical/interesting you want to address.
+##### 8. Require excessive repetitive grinding, such as reaching level 99 in an RPG, for no meaningful purpose (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
+##### 9. Rely entirely on randomness, especially when there are extremely low odds. However, for games where the randomness is a major aspect, it may be appropriate.
+##### 10. "Secret Achievements", where the players have no indication of what they're going after. If you want to prevent spoilers give at least a clue on the Achievement Title/Description. Otherwise the players will start to search on web or mess with Achievement Editor/Memory Inspector, and in the process they can stumble across even worse spoilers.
 
 With every rule, there's an exception. This is especially true with unwelcome concepts. All unwelcome concepts have some wiggle room. when in doubt consult with the admin team.
 
@@ -135,10 +84,10 @@ With every rule, there's an exception. This is especially true with unwelcome co
 
 **Protection** for situations where the players can get achievements without effort, such as:
 
-- Demo mode;
-- Ingame cheat codes;
-- Battery saves;
-- Passwords.
+1. Demo mode;
+2. Ingame cheat codes;
+3. Battery saves;
+4. Passwords.
 
 **See also**: [Achievement Templates](Achievement-Templates) and [Real Examples](Real-Examples) for some well known protection techniques.
 
@@ -197,7 +146,7 @@ If the developer is inactive you can freely resolve their tickets. However you'r
 
 ## Developer Status Extended Inactivity
 
-If a developer is inactive for 2 years or longer, meaning within 2 years they have not created any new achievements or resolved any incoming tickets, their developer status will expire.
+If a developer is inactive for two years or longer, meaning within two years they have not created any new achievements or resolved any incoming tickets, their developer status will expire.
 
 If this happens to you, you are very welcome to come back to the scene if you want to create new content for our community. First you'll want to review and understand this document (the Developer Code of Conduct). When you feel ready to adhere to it, message us to user [RAdmin](http://retroachievements.org/createmessage.php?t=RAdmin) (a shared admin mail account) here on site or speak to the admin or mod users on the [RetroAchievements Discord server](https://discord.gg/dq2E4hE) to check how to get your developer status back.
 
