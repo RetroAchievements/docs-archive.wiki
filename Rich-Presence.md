@@ -282,3 +282,15 @@ The Rich Presence Monitor (openable from the RetroAchievments menu) reads this f
 If you make changes to the `XXX-Rich.txt` file, and reselect the menu option, it will read the new changes and allow you to immediate test them without applying the changes to the server. Continue to make changes and reselect the menu option until the script is behaving as you expect, then copy the contents to the server page to make it available to everyone else.
 
 **NOTE**: The `XXX-Rich.txt` file is overwritten with the current server data each time the game is opened. As long as you still have the file open in an editor, you can always save your changes over the updated file after reopening the game.
+
+### Parse Errors
+
+|Code|Enum|Description|
+|----|----|-----------|
+|-2|`INVALID_MEMORY_OPERAND`|A memory operand was expected and not found. Memory operands start with `0x`, then a size indicator. The most common causes of this are forgetting the `0x` or having an `_S` or `__` in the script.|
+|-3|`INVALID_CONST_OPERAND`|A lookup key could not be evaluated. The most common cause of this is using hex without the `0x` prefix|
+|-6|`INVALID_OPERATOR`|An unknown operator was encountered. The most common cause of this is using `!` instead of `!=`|
+|-16|`MISSING_VALUE`|A macro was encountered without providing a value (i.e. `@Points` instead of `@Points(0xh1234)`)|
+|-18|`MISSING_DISPLAY_STRING`|The rich presence script did not contain a `Display:` element, or contained only conditional display strings|
+
+Additionally, if you see `[Unknown macro]`, that means the macro name could not be resolved. For example `@Points(0xh1234)` without defining `Format:Points` would generate `[Unknown macro]Points(0xh1234)`.
