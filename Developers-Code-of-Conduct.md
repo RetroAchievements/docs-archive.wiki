@@ -21,7 +21,7 @@ This document lays out for developers the rights, responsibilities and rules for
 - Leave accurate [code notes](#code-notes) for each achievement condition you've used.
 - For set revisions, follow the [revision policy](Achievement-Set-Revisions).
 - [Resolve tickets](#handling-tickets), and leave notes each time you do.
-- **Once you publish your work, you are giving it over to the community to be [reviewed and reworked over time](#achievementset-ownership).**
+- Like a wiki, once you publish your work, you are giving it over to the community to be [reviewed and reworked over time](#achievementset-ownership).
 
 ## Developing a new achievement set
 
@@ -30,26 +30,35 @@ Before you begin working on a new achievement set go through the [new achievemen
 
 ## Reserving a game for achievement development
 
-#### 1. **The only way to reserve a game is by clearly stating your goal to create achievements in the official forum topic of the game on a new post**.
-   
+#### 1. How to Reserve
+The only way to reserve a game is by clearly stating your goal to create achievements in the official forum topic of the game on a new post.
+
 - No other declarations, plans or lists posted anywhere else are to be considered in this.
 - Code notes do not reserve a game (if you have added notes but not reserved the game in the forum, any other developer is free to work on it).
 - It is recommended that post a list of planned achievements, so the community can review your work and give you feedback.
 
-#### 2. Maximum number of concurrent reserved games:
+#### 2. Concurrent Reservations Limit
+As in the maximum number of achievement sets one developer can have reserved at once.
 - **Junior Developer**: 1.
 - **Developer**: 4.
 - **Veteran Developer**: 8 (a Veteran Developer is someone who is Developer for at least 18 months *and* has published at least 20 achievement sets).
 - *Note:* Working on an approved revision or joining another developer in a cooperative effort does not reduce from this total.
 
-#### 3. Only reserve a game for development when you're really going to start working on it. In other words, do not reserve games just to block others from working on it.
+#### 3. Reservation Timing
+- Only reserve a game for development when you start working on it. In other words, do not reserve games just to block others from working on it.
+- Please reserve the set as soon as you begin working and not as you are finishing your work.
 
-#### 4. You can renew your reservation every three months (+/- 2 weeks) if you've not finished your set.
+#### 4. Reservation Renewals
+You can renew your reservation every three months (+/- 2 weeks) if you've not finished your set.
 - To renew the reservation, post about it on the official game's forum topic.
 - Do not edit your previous declarations, but make a new post talking about your current progress.
 - Avoid locking down a set indefinitely. If it appears a developer continues to delay development on a set with little or no progress the staff may intervene.
 
-#### 5. Do not ask, pressure or discourage anyone from working on any game, in public or in private (of course, assuming the person is already following all other standards on this Code of Conduct).
+#### 5. Respecting Reservations
+Do not ask, pressure or discourage anyone from working on any game, in public or in private (of course, assuming the person is already following all other standards on this Code of Conduct).
+
+#### 6. Reservation Cool-Down
+After the time you've reserved a set wait at least 48 hours before you publish it. This allows reservation review and to clear up any possible reservation disputes.
 
 ### Important Notes
 
@@ -78,7 +87,7 @@ You can (and should) be as creative as you can, but there are some concepts that
 ##### 9. Rely entirely on randomness, especially when there are extremely low odds. However, for games where the randomness is a major aspect, it may be appropriate.
 ##### 10. "Secret Achievements", where the players have no indication of what they're going after. If you want to prevent spoilers give at least a clue on the Achievement Title/Description. Otherwise the players will start to search on web or mess with Achievement Editor/Memory Inspector, and in the process they can stumble across even worse spoilers.
 
-With every rule, there's an exception. This is especially true with unwelcome concepts. All unwelcome concepts have some wiggle room. when in doubt consult with the admin team.
+- With every rule, there's an exception. This is especially true with unwelcome concepts. All unwelcome concepts have some wiggle room. when in doubt consult with the admin team.
 
 ### Every Achievement Set MUST Have
 
@@ -108,6 +117,17 @@ With every rule, there's an exception. This is especially true with unwelcome co
     - Use `[m]` in the end of achievement's title to flag it as missable.
 - An achievement guide. Guides can be created and posted [here](https://github.com/RetroAchievements/guides/wiki). 
 
+### Achievement Scoring
+
+When [scoring](Achievement-Scoring) achievements match your scores to one of these 5 tiers. There is no achievment set point cap. 
+
+-   0-5 Easy / Minor Significance  
+-   10 Medium / Intermediate Significance  
+-   25 Hard / Major Significance  
+-   50 Very Hard / Completion Level Significance  
+-   100 "Impossible" (Typically for bonus sets)  
+
+When scoring there are other [factors to be considered](Achievement-Scoring#factors-to-consider-while-scoring-achievements), such as achievement spread and game length.
 
 ### Tools to Help you Succeed
 
