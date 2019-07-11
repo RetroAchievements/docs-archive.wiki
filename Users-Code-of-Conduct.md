@@ -53,13 +53,9 @@ For the sanity and morale of the community try to keep your criticism encouragin
 
 Stay on topic within the channel you are in. Some channels are strict in this while others are very flexible. Check the channel description at the top and also see how others are using the channel.
 
-## Forum Specific Rules
-
-- All posts need to be on-topic. If you want to chat you can use the front page site chat or the community [Discord server](https://discord.gg/dq2E4hE). If you want to change the subject, create a new topic or find a related one.
-
-### Forum Etiquette 
-#### Post it! 
-- Your post directly relates to the subject of the thread. 
+## Forum Etiquette 
+### Post it! 
+- Your post is on-topic, it directly relates to the subject of the thread.
 - Your post brings new ideas or outlooks to the discussion. 
 - Your post has your ideas and point of view on the subject. 
 - Your post is a direct answer to the question of others. 
@@ -67,10 +63,11 @@ Stay on topic within the channel you are in. Some channels are strict in this wh
 - Your post has reasoned criticism of other's view points and ideas. 
 - Your post has evidence to back up your claims.
 
-#### Leave it out! 
+### Leave it out! 
 - Trolling, or making fun of the position or character of others. 
 - Vague complaints.
-- memes, jokes, idle chat. 
+- memes, teasing.
+- Off topic chatting or meta-discussion.
 - Agreeing or validating other users, *without adding reasoning*. 
 - Disagreeing or criticizing the position of others with others without providing a reasoned counter-argument. 
 - Spam and content-less posts. 
