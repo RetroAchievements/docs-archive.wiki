@@ -25,7 +25,7 @@ This is a general road map for a set's development cycle when being developed by
 
 ### 1. Voting
 This is when a game undergoing the workshop treatment is decided on. 
-* Announcements should be made in the `#event-news` channel. 
+* Announcements should be made in the `#community-news` channel and pinging the `@event-news` role.
 * The first ten suggestions will be put up for a vote. 
 * Polls can be submitted in the `#poll-me` channel for the widest reach. 
 * Allow a 24-hour voting period, but do not use timed polls until ghost voting can be dealt with. 
