@@ -14,7 +14,7 @@ If you wish to participate in the workshop, request the `@workshop` role from an
 * The game picked for each workshop cannot be reserved by a developer.
 * Only work on the set when you can also be active for the `#workshop` channel. Arrangements can be made, though.
 * Do not make yourself hard to work with. Go into the workshop with an open mind.
-* Do not get greedy about credit and do not 'hog the set.' Once contribution credits are implement, they will be put to good use here. In the meantime, specific credits will be stated on Discord and the game's forum thread.
+* Do not get greedy about credit and do not 'hog the set.' Once contribution credits are implemented, they will be put to good use here. In the meantime, specific credits will be stated on Discord and the game's forum thread.
 * When and if you decide to participate, announce what you are doing and present your findings and progress. This is to prevent participants from overlapping on tasks. This is especially important for tasks where overwriting someone else's work can occur (i.e. code notes). 
 * There is no time limit for the checklist. Every step will take as long as they need to take. 
 * MIA users should not stall a set's progress. 
