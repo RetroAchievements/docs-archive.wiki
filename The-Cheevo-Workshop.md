@@ -9,6 +9,7 @@ If you are not a developer, you can still contribute by submitting ideas, design
 If you wish to participate in the workshop, request the `@workshop` role from an admin or a mod. 
 
 ## Rules
+* One set at a time!
 * Adhere to the [Developer's Code of Conduct.](https://github.com/RetroAchievements/docs/wiki/Developers-Code-of-Conduct)
 * The game picked for each workshop cannot be reserved by a developer.
 * Only work on the set when you can also be active for the `#workshop` channel. Arrangements can be made, though.
@@ -66,7 +67,8 @@ Once an achievement list is created and a sufficient amount of addresses have be
 * Allow at least one week without legitimate tickets before starting game submissions for the next workshop.
 
 ## Other Information
-This is the bot command that was used for the first poll (note there are only 8 because there were only 8 legit suggestions):
+
+* This is the bot command that was used for the first poll (note there are only 8 because there were only 8 legit suggestions):
 
 `!poll 'Please select one of the following for the workshop:'
 'Pokemon Trading Card Game 2 (GBC) - <https://retroachievements.org/game/3692>'
@@ -78,4 +80,5 @@ This is the bot command that was used for the first poll (note there are only 8 
 'Glover (N64) - <https://retroachievements.org/game/10309>'
 'ToeJam and Earl in Panic on Fonkotron (Mega Drive) <https://retroachievements.org/game/806>'`
 
+* An evolving badge is planned for all participants. The badge will detail how many workshops a user has participated in.
 
