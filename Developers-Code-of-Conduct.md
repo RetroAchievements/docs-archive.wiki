@@ -67,7 +67,9 @@ After the time you've reserved a set wait at least 48 hours before you publish i
 - You must adhere to the [Basic Achievement Design Guidelines](#basic-achievement-design-guidelines), otherwise your set won't be approved.
 - **When you publish your work you are giving it over to the community to be reviewed and reworked over time.**
 
-- If someone picked a game you're interested in before you, don't get frustrated. You are encouraged to request collaboration. You can post your desire to collaborate in the forum or send them a message to get permission from them to publish your contributions. You can also wait and go through an [Achievement Set Revision](Achievement-Set-Revisions) after the set is published.
+- If someone else voices desire to work on a set that you've reserved within the last 72 hours (beyond suggesting ideas), consider ways in which you can collaborate with them.
+
+- If someone reserved a game you're interested in before you, don't get frustrated. You are encouraged to request collaboration. You can post your desire to collaborate in the forum or send them a message to get permission from them to publish your contributions. You can also wait and go through an [Achievement Set Revision](Achievement-Set-Revisions) after the set is published.
 
 
 ## Basic Achievement Design Guidelines
