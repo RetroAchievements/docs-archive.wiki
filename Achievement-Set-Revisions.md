@@ -25,7 +25,7 @@ Anyone in the community can express their concerns or objections. Allow time for
 
 Once the discussion has settled a vote should be posted by a developer in the #revision-voting channel. 
 
-The vote is approved/rejected after 72 hours. It is pass/fail by simple majority.
+The vote is approved/rejected after 48 hours. It is pass/fail by simple majority.
 
 ### When making a revision
 - Do not make copies of existing achievements, or clone and demote existing copies. If there are issues with current achievements make fixes to the existing ones.
