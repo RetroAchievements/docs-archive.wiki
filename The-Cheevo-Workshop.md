@@ -48,7 +48,7 @@ Once an achievement list is created and a sufficient amount of addresses have be
 
 ### 4. Final Draft, Information, Protection, Badges
 * Agree upon and post a final draft of the achievement plan.
-* Decide how to split up the uploads into unofficial. 
+* Decide how to split up the uploads into unofficial. A lot of 'obvious' achievements such as progress and collectibles can be split up between participants. The easiest way to do this is to split them up evenly, but if there's any left over, they can be uploaded by the CheevoWorkshop user. 
 * Come up with names, descriptions, and badges for each achievement.
 * Properly allocate the points.
 * Add password, cheat, and/or save protection.
