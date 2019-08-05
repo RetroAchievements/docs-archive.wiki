@@ -1,6 +1,8 @@
 ## Revisions - Working on Sets with Existing Achievements
 
-Revisions, as in working on a set that has existing achievements typically requires community approval by presenting your plan in the forum and presenting your plan in the #revision-voting channel in Discord. Not all changes need approval.
+Revisions, as in working on a set that has existing achievements typically requires community approval by presenting your plan in the forum and presenting your plan in the #revision-voting channel in Discord. 
+
+You do not need approval to rework achievements or achievement sets where you are the only author. A major aspect or revision voting is getting permission to change the work of others. There are [other cases](#no-need-for-approval) where you might not need to make a revision plan as well.
 
 ### Preparing your plan
 
@@ -43,9 +45,9 @@ If you are making a major revision and the set is has not be rescored since July
 
 ### No need for approval
 
-- Adding rich presence to an entry that doesn't have rich presence.
+- Adding rich presence or leaderboards to an entry that doesn't have them.
 
-- Making changes to an achievement where you are the original author and no other developer has revised it.
+- Making changes to an achievement or to an achievment set where you are the original author and no other developer has revised it; it is still a good idea to post the plan for your changes in the forum.
 
 - Resolving tickets or bugs on achievements made by developers who have have **10 or more open tickets that are older than two months** (you can see their open tickets from the Ticket Manager). This developer is considered **inactive** in their tickets. In these cases you're only allowed to fix the achievement to match the description; do not change the intention of the achievement without going through the revision process above. If you find a problem with an achievment that has an **active developer** either create a ticket or contact them to assist in resolution.
 
