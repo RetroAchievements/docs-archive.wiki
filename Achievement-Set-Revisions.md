@@ -4,6 +4,8 @@ Revisions, as in working on a set that has existing achievements typically requi
 
 You do not need approval to rework achievements or achievement sets where you are the only author. A major aspect or revision voting is getting permission to change the work of others. There are [other cases](#no-need-for-approval) where you might not need to make a revision plan as well.
 
+**Note:** Replacing existing Game Icons and Badges is handled through a community vote in Discord. See [Game Icon Gauntlet](Badge-and-Icon-Creation#game-icon-gauntlet).
+
 ### Preparing your plan
 
 Any developer wanting to revise a set need to:
@@ -53,10 +55,4 @@ If you are making a major revision and the set is has not be rescored since July
 
 - Adding battery save, cheat code, or password protections to achievements where the developer is **inactive**. (be sure to properly test your changes). If they are **active**, either create a ticket or contact them to assist applying the improvements.
 
-- Making changes to game page information and screenshots (but make backup of previous images in forum. Regarding the game icon, check the [Game Icon Gauntlet process](Badge-and-Icon-Creation#game-icon-gauntlet))
-
-- Updating badges (keep in mind [the guidelines here](Badge-and-Icon-Creation#uploading-badges-non-developer))
-
-## Making changes to game icons/trophies
-
-Due to the importance of game icons making changes to these these are handled through a community vote. See [Game Icon Gauntlet](Badge-and-Icon-Creation#game-icon-gauntlet).
+- Making updates to game page information and title / screenshot, but not the game Icon or Badges. For those check [Game Icon Gauntlet process](Badge-and-Icon-Creation#game-icon-gauntlet)).
