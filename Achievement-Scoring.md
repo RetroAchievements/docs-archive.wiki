@@ -18,6 +18,14 @@ The set cap on RetroAchievments was 400 until June 2019. Before that time most s
 
 In a effort to rebalance sets more fairly, rescoring former sets is an ongoing community project. You can see the master thread forum topic [here](https://retroachievements.org/viewtopic.php?t=9049&c=47752), and contribute into how you feel various sets should be scored [here](https://docs.google.com/spreadsheets/d/1Dtf3oWXMt5l44i_qEtU9WODPbkgjY71tlN4i2-nPum0/edit#gid=1101362288).
 
+### Developer Rescoring
+- Developers can freely rescore sets and achievements where they are the solo author. Please continue to post in the Community Set Re-scoring Master Thread once you've rescored a set or sets.
+- If you would like to rescore a set where you are not the author and the set has inactive dev(s), post your plan in this thread. If no one objects here after 24 hours you can input a new score. If there are active devs, contact them or post your rescores into the RA Rescoring Sheets gsheet[RA Rescoring Sheets gsheet](https://docs.google.com/spreadsheets/d/1Dtf3oWXMt5l44i_qEtU9WODPbkgjY71tlN4i2-nPum0/edit?usp=sharing, once there is a minimum of 3 scores a new score will be entered.
+
+### Community Rescoring
+- You can continue to help rescore by using the community [rescore sheet](https://docs.google.com/spreadsheets/d/1Dtf3oWXMt5l44i_qEtU9WODPbkgjY71tlN4i2-nPum0/edit?usp=sharing).
+- Once at least 3 people have added new scores to a set contact RAdmin or @rescore in the #rescore-project channel.
+
 
 ## Factors to Consider While Scoring Achievements
 
