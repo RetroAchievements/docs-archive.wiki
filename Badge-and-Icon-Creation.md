@@ -6,7 +6,7 @@ Table of Contents
    - [Other Icon Design tips](#other-icon-design-tips)
       - [Icon file and size - best practices](#icon-file-and-size---best-practices)
    - [Uploading game Icons (Developer)](#uploading-game-icons-developer)
-   - [Uploading game Icons (non-Developer)](#uploading-game-icons-non-developer)
+   - [Uploading game Icons and Badges (non-Developer)](#uploading-game-icons-non-developer)
    - [Game Icon Gauntlet](#game-icon-gauntlet)
       - [Rules for Submitting a new game Icon](#rules-for-submitting-a-new-game-icon)
       - [The Icon Gauntlet Vote](#the-icon-gauntlet-vote)
@@ -15,8 +15,8 @@ Table of Contents
 - [Achievement Badges](#achievement-badges)
    - [Badge creation guidelines and tips](#badge-creation-guidelines-and-tips)
       - [Badge file and size - best practices](#badge-file-and-size---best-practices)
-   - [Uploading a Badge (Developer)](#uploading-a-badge-developer)
-   - [Uploading Badges (Non-Developer)](#uploading-badges-non-developer)
+   - [Uploading Badges for new Achievements (developer)](#uploading-a-badge-for-new-achievements-developer)
+   - [Making new badges for existing](#making-new-badges-for-existing-achievements)
    - [What happens to the image when you upload a Badge](#what-happens-to-the-image-when-you-upload-a-badge)
    - [Badge Server Files](#badge-server-files)
 - [Where you'll see Badges and Icons are displayed](#where-youll-see-badges-and-icons-are-displayed)
@@ -76,27 +76,29 @@ If a game has existing achievements game Icon changes need to go through the [Ic
 
 ### Uploading game Icons (non-Developer)
 
-Yes you absolutely can, but read the rules for the [Icon Gauntlet](#game-icon-gauntlet). It will also be good to review the guidelines for [designing new game Icons](#designing-new-game-icons---styling-guide).
+Yes, you absolutely can, but read the rules for the [Icon Gauntlet](#game-icon-gauntlet). It will also be good to review the guidelines for [designing new game Icons](#designing-new-game-icons---styling-guide).
 
 
 ### Game Icon Gauntlet
 
-The game Icon Gauntlet pits a user posted new Icon in a **head-to-head** fight with the standing Icon. The **popular vote** which will take place in the [#Icon-Gauntlet](https://discordapp.com/channels/310192285306454017/527943666812321795) Discord channel and will determine which stays and which goes. All verified Discord users are eligible to cast their deciding vote. [Spawncalibur](http://retroachievements.org/User/Spawncalibur) is the manager of all aspects of this on ongoing contest.
+The game Icon Gauntlet pits a user posted new Icons and Badges in a **head-to-head** fight with the standing Icon. The **popular vote** which will take place in the [#Icon-Gauntlet](https://discordapp.com/channels/310192285306454017/527943666812321795) Discord channel and will determine which stays and which goes. All verified Discord users are eligible to cast their deciding vote. [DrPixel](http://retroachievements.org/User/DrPixel) is the manager of all aspects of this on ongoing contest.
 
 #### Rules for Submitting a new game Icon
-- Any verified RetroAchievments user can submit a new game Icon.
-- Only submit Icons for games that have existing achievements.
-- Icon submissions must be related to the game, no lewd graphics.
+- Any verified RetroAchievments user can submit a new game Icon or Badges.
+- Only submit Icons and Badges for games that have existing achievements.
+- Icon and Badge submissions must be related to the game or achievements; no lewd graphics.
 - *Recommended:* Icons are best created at 96x96, 64x64 or 32x32. Create PNG image files for best quality.
+- *Recommended:* Badges are best created at 64x64 or 32x32. Create PNG image files for best quality.
 - Post them in [this forum topic](http://retroachievements.org/viewtopic.php?t=8064&o=0).
    - To properly display the image post it using the image forum tag ``[img=http://YourImageURL.png]``
-   - State the game that your Icon is intended to replace. (Even better use the ``[game=GameID]`` forum tag. You can see the game id by looking at the url of the game page)
+   - State the game that your Icon or Badges are intended to replace. (Even better use the ``[game=GameID]`` forum tag. You can see the game id by looking at the url of the game page)
+- When posting a new set of Badges, post all the new images along side the old ones so they can easily be presented side-by-side publicly.
 
 #### The Icon Gauntlet Vote
 - The vote takes place in the [#Icon-Gauntlet](https://discordapp.com/channels/310192285306454017/527943666812321795) Discord channel and open is to all Verified _(green name)_ Discord users.
 - New votes are posted weekly and the vote lasts for the week.
 - Majority wins.
-- If tie happens there will be a revote.
+- In the event of a tie, there will be a revote.
 
 ### What happens to the image when you upload a game Icon
 
@@ -164,7 +166,7 @@ Badges are the user created images for individual achievements of a game.
 - Design images at 64x64, 48x48 or 32x32 for sharpest clarity. Badges should be made in a way that the subject is clear even when sized at 32x32, as they are often reduced to this size, like on the global feed.
 
 
-### Uploading a Badge (Developer)
+### Uploading a Badge for new achievements (Developer)
 
 If you are creating new achievements you are free to upload badges for them. 
 
@@ -178,19 +180,19 @@ Upload ``.jpg``, ``.jpg`` or ``.gif`` file types. It's not entirely important ho
 
 If the game has existing badges review and follow the procedure for [Uploading Badges (Non-Developer)](#uploading-badges-non-developer).
 
-### Uploading Badges (Non-Developer)
+### Making new Badges for existing achievements
 
-Post all the new images you'd like to replace current ones in the forum topic for that game. Also list which Badges they meant to replace. A developer or mod will review your work and decide if they are to be replaced. If so they will post a backup of the current Icons in the forum game topic, and replace the existing ones.
+If you'd like to make improved badges for existing achievement you can. Your images will go through the (Game Icon Gauntlet)[#game-icon-gauntlet], which will put your creations to a community vote.
 
-This backup is necessary in cases where there are disagreements about the new Badges. In some cases some or all of the new Badges will be reverted to the old.
+Post all the new images you'd like to replace current ones in the [Icon Gauntlet Forum Topic](http://retroachievements.org/viewtopic.php?t=8064&o=0). Also post all the badges that the new images are meant to replace. They will be placed for a community review by as a single vote. After a community vote is complete if you are a dev you can replace the Badges or if you are not, ask for help in the #help-me channel on Discord or in the [Icon Gauntlet Forum Topic](http://retroachievements.org/viewtopic.php?t=8064&o=0).
 
 It's easiest to just reference the old and new Badges as `img` links:
-- example: `[img=https://retroachievements.org/Badge/01234.png] -> [img=https://retroachievements.org/badge/56789.png]`
-- (Dev) make sure to capture the old Badge ID from the Achievement Editor before uploading the new Badge
-- the new Badge ID will appear in the Achievement Editor after uploading it.
-- both values can also be captured from the web site, but you have to copy the image links as the hover link is for the achievement.
+- Example: `[img=https://retroachievements.org/Badge/01234.png] -> [img=https://retroachievements.org/badge/56789.png]`
+- (Dev) Make sure to capture the old Badge ID from the Achievement Editor before uploading the new Badge
+- The new Badge ID will appear in the Achievement Editor after uploading it.
+- Both values can also be captured from the web site, but you have to copy the image links as the hover link is for the achievement.
 
-Here is a perfect example of [how to properly back up changed Badges](https://retroachievements.org/viewtopic.php?t=612&o=17).
+Here is a perfect example of [how to effectively post new and old Badges](https://retroachievements.org/viewtopic.php?t=612&o=17).
 
 ### What happens to the image when you upload a Badge
 
@@ -211,9 +213,9 @@ They are stored on site in the following manner and place: `i.retroachievements.
 
 - On leaderboards: 96x96 (Icon only)
 - In RA Emulators 64x64
-- Game Pages: 64x64
+- Game Pages: 96x96
 - User Pages: 48x48
-- Currently Playing and Global Feed: 32x32
+- Currently Playing (front page), New Achievements, Similar Games: 32x32
 
 The actual images are not being resized. The image is scaled by the browser to the display size. Some browsers such as Android's browser will display larger images more clearly. You can also increase your browser zoom to see them more clearly.
 
