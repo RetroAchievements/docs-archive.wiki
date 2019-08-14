@@ -45,6 +45,8 @@ See also: [Unwelcome Concepts](Developers-Code-of-Conduct#unwelcome-concepts) an
 
 - **We love Art**:  Pretty badges are rewarding badges! It should visually represent the achievement itself, or hint at the location in the game for secrets.  Matching to the game's art style works well.  Google Image searches for "Sprite Sheets" is an useful tip to include some game art. If you're a good graphics artist, updating badges is your time to shine! More info can be found at the [Badge and Icon Creation page](Badge-and-Icon-Creation).
 
+- **Regional Consideration**: For games with text-triggered achievements (especially RPGs) it's recommend to find an event flag instead of hooking onto text or text ID. Text presentation varies between regional versions making multi-region support difficult.
+
 
 ## Naming Convention Tips
 
