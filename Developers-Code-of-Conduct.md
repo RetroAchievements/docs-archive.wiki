@@ -112,12 +112,13 @@ You can (and should) be as creative as you can, but there are some concepts that
 **Note**: Rich Presence, Leaderboards, and game page images/information can only be added by full developers
 
 
-### Recommended but not required for any Achievement Set
+### Recommended but not required
 
 - Leaderboards for scores and time challenges.
 - Missable achievements flagged, especially for RPGs and long games. 
     - Use `[m]` in the end of achievement's title to flag it as missable.
 - An achievement guide. Guides can be created and posted [here](https://github.com/RetroAchievements/guides/wiki). 
+- For games with text-triggered achievements (especially RPGs) it's recommend to find an event flag instead of hooking onto text or text ID. Text presentation varies between regional versions making multi-region support difficult.
 
 ### Achievement Scoring
 
