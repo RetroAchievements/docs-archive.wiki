@@ -65,6 +65,8 @@ English is the Primary language of RetroAchievements. Translation Patches are so
 
 Sometimes translation patches may critically differ from the developer MD5 in memory differences that you may find online.  Before linking these patches check with the original developer or do deep memory tests to ensure total compatibility. You can link translation patches you find online to core sets as long as the game's core achievements all function correctly and do not make the game more or less difficult.
 
+**Tip:** For games with text-triggered achievements (especially RPGs) it's recommend to find an event flag instead of hooking onto text or text ID. Text presentation varies between regional versions making multi-region support difficult.
+
 Examples:
 - [Bahamut Lagoon, T+Eng1.3-Copier_DeJap](http://www.romhacking.net/translations/280/); Japanese to English translation for [Bahumut Lagoon](https://retroachievements.org/Game/2257)
 - [Clock Tower, T+Eng1.01_Aeon Genesis](http://www.romhacking.net/translations/302/); Japanese to English translation for [Clock Tower](https://retroachievements.org/Game/2374)
