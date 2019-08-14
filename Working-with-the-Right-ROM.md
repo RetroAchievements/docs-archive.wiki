@@ -41,6 +41,8 @@ We welcome and would like to continue improving our support for all regional ver
 
 When looking at how games with regional versions are handled our standard is **one entry per game per console**. It is ideal that if one loads up the US or Japanese version of Donkey Kong, Pac-Man or Contra, they will earn the same achievements from the same entry. But there are some situations where it is better for our library and players to split off regional versions into their own unique entry. If the community has reason to believe that it's better for an entry to be split it can be reviewed and approved by the developer team after a discussion and vote.
 
+**Tip:** For games with text-triggered achievements (especially RPGs) it's recommend to find an event flag instead of hooking onto text or text ID. Text presentation varies between regional versions making multi-region support difficult.
+
 ### Localization Differences
 
 The types of changes made during localization (most commonly from Japanese to English) can vary wildly. Any of the following changes may result from a localization:
