@@ -38,26 +38,33 @@ The only way to reserve a game is by clearly stating your goal to create achieve
 - It is recommended that post a list of planned achievements, so the community can review your work and give you feedback.
 
 #### 2. Concurrent Reservations Limit
+
 As in the maximum number of achievement sets one developer can have reserved at once.
+
 - **Junior Developer**: 1.
 - **Developer**: 4.
 - **Veteran Developer**: 8 (a Veteran Developer is someone who is Developer for at least 18 months *and* has published at least 20 achievement sets).
 - *Note:* Working on an approved revision or joining another developer in a cooperative effort does not reduce from this total.
 
 #### 3. Reservation Timing
+
 - Only reserve a game for development when you start working on it. In other words, do not reserve games just to block others from working on it.
 - Please reserve the set as soon as you begin working and not as you are finishing your work.
 
 #### 4. Reservation Renewals
+
 You can renew your reservation every three months (+/- 2 weeks) if you've not finished your set.
+
 - To renew the reservation, post about it on the official game's forum topic.
 - Do not edit your previous declarations, but make a new post talking about your current progress.
 - Avoid locking down a set indefinitely. If it appears a developer continues to delay development on a set with little or no progress the staff may intervene.
 
 #### 5. Respecting Reservations
+
 Do not ask, pressure or discourage anyone from working on any game, in public or in private (of course, assuming the person is already following all other standards on this Code of Conduct).
 
 #### 6. Reservation Cool-Down
+
 After the time you've reserved a set wait at least 48 hours before you publish it. This allows reservation review and to clear up any possible reservation disputes.
 
 ### Important Notes
@@ -78,18 +85,18 @@ After the time you've reserved a set wait at least 48 hours before you publish i
 
 You can (and should) be as creative as you can, but there are some concepts that are **NOT** welcome for achievements, such as:
 
-##### 1. Require glitches (acceptable in [Bonus sets](Bonus-Sets)). 
-##### 2. Require two players.
-##### 3. Require perfection all game (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
-##### 4. Dying (simply), or playing bad without any purpose.
-##### 5. NSFW content in text or image.
-##### 6. Achievements popping frequently with little effort from the player (including multiple achievements for doing the same task, such as one for beating a boss and another one for getting the item left by the boss, etc.)
-##### 7. Achievements obtainable with zero effort for no meaningful purpose (example: start the game as character X, collect one coin). It's acceptable if there's something fun/historical/interesting you want to address.
-##### 8. Require excessive repetitive grinding, such as reaching level 99 in an RPG, for no meaningful purpose (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
-##### 9. Rely entirely on randomness, especially when there are extremely low odds. However, for games where the randomness is a major aspect, it may be appropriate.
-##### 10. "Secret Achievements", where the players have no indication of what they're going after. If you want to prevent spoilers give at least a clue on the Achievement Title/Description. Otherwise the players will start to search on web or mess with Achievement Editor/Memory Inspector, and in the process they can stumble across even worse spoilers.
+1. Require glitches (acceptable in [Bonus sets](Bonus-Sets)). 
+2. Require two players.
+3. Require perfection all game (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
+4. Dying (simply), or playing bad without any purpose.
+5. NSFW content in text or image.
+6. Achievements popping frequently with little effort from the player (including multiple achievements for doing the same task, such as one for beating a boss and another one for getting the item left by the boss, etc.)
+7. Achievements obtainable with zero effort for no meaningful purpose (example: start the game as character X, collect one coin). It's acceptable if there's something fun/historical/interesting you want to address.
+8. Require excessive repetitive grinding, such as reaching level 99 in an RPG, for no meaningful purpose (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
+9. Rely entirely on randomness, especially when there are extremely low odds. However, for games where the randomness is a major aspect, it may be appropriate.
+10. "Secret Achievements", where the players have no indication of what they're going after. If you want to prevent spoilers give at least a clue on the Achievement Title/Description. Otherwise the players will start to search on web or mess with Achievement Editor/Memory Inspector, and in the process they can stumble across even worse spoilers.
 
-- With every rule, there's an exception. This is especially true with unwelcome concepts. All unwelcome concepts have some wiggle room. when in doubt consult with the admin team.
+**Note**: With every rule, there's an exception. This is especially true with unwelcome concepts. All unwelcome concepts have some wiggle room. when in doubt consult with the admin team.
 
 ### Every Achievement Set MUST Have
 
