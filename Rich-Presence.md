@@ -1,6 +1,6 @@
 ## Introduction
 
-Rich Presence **(RP)** is brief overview of what active players are currently doing in their game. To have RP in a game you need a Rich Presence Script **(RPS)** which is created by Developers. The Script check the player's game memory and as programmed reports the values of certain addresses with definitions assigned by the Developer such as which stage the player is on, how many lives they have, if the game is paused, what game mode they are playing, what the player has accomplished, etc. This information is reported back to the website. **Every game published should have at least a basic RPS.**
+Rich Presence **(RP)** is brief overview of what active players are currently doing in their game. To have RP in a game you need a Rich Presence Script **(RPS)** which is created by Developers. The Script checks the player's game memory and as programmed reports the values of certain addresses with definitions assigned by the Developer such as which stage the player is on, how many lives they have, if the game is paused, what game mode they are playing, what the player has accomplished, etc. This information is reported back to the website. **Every game published should have at least a basic RPS.**
 
 **Example of RP in action:**
 
@@ -15,7 +15,7 @@ The best way to understand Rich Presence is to look at various examples in game,
 
 ### How Does it work?
 
-Every time a game is launched, it fetches the achievements in a 'patch' file for the ROM which details all the achievements and memory addresses (and leaderboards) that can be watched for. It will also request a Rich Presence Script for the currently loaded ROM. The emulator will report back to the website every 120 seconds. Similarly, every 120 seconds or so, the 'active players' box on the frontpage will refresh, detailing the last known activity of all active players. If there isn't a rich presence script given, the text will be 'earning achievements' if playing a game with achievements, 'playing [game]' if playing a game without achievements, or 'developing achievements' if the memory dialog is open and visible. 
+Every time a game is launched, it fetches the achievements in a 'patch' file for the ROM which details all the achievements and memory addresses (and leaderboards) that can be watched for. It will also request a Rich Presence Script for the currently loaded ROM. The emulator will report back to the website every 120 seconds. Similarly, every 120 seconds or so, the 'active players' box on the front page will refresh, detailing the last known activity of all active players. If there isn't a rich presence script given, the text will be 'earning achievements' if playing a game with achievements, 'playing [game]' if playing a game without achievements, or 'developing achievements' if the memory dialog is open and visible. 
 
 The RPS for each game can be found under the development section on each game's page: 
 
