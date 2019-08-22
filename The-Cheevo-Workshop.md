@@ -1,4 +1,5 @@
 # The Cheevo Workshop
+_This page is a work in progress. Guidelines are not final; we're still getting kinks worked out._
 
 ## Details
 
