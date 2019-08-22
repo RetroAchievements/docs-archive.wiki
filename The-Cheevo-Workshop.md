@@ -11,12 +11,12 @@ If you wish to participate in the workshop, request the `@workshop` role from an
 ## Rules
 * One set at a time!
 * Adhere to the [Developer's Code of Conduct.](https://github.com/RetroAchievements/docs/wiki/Developers-Code-of-Conduct)
-* The game picked for each workshop cannot be reserved by a developer.
-* Only work on the set when you can also be active for the `#workshop` channel. Arrangements can be made, though.
+* The game picked for each workshop cannot be reserved by a developer at the time it is chosen.
 * Do not make yourself hard to work with. Go into the workshop with an open mind.
-* Do not get greedy about credit and do not 'hog the set.' Once contribution credits are implemented, they will be put to good use here. In the meantime, specific credits will be stated on Discord and the game's forum thread.
-* When and if you decide to participate, announce what you are doing and present your findings and progress. This is to prevent participants from overlapping on tasks. This is especially important for tasks where overwriting someone else's work can occur (i.e. code notes). 
-* There is no time limit for the checklist. Every step will take as long as they need to take. 
+* Do not get greedy about credit and do not try to 'hog the set.' Once contribution credits are implemented, they will be put to good use here. In the meantime, specific credits will be stated on Discord and the game's forum thread.
+* When and if you decide to participate, announce how you'd like to contribute and present your findings and progress. This is to prevent participants from overlapping on tasks. This is especially important for tasks where overwriting someone else's work can occur (i.e. code notes). 
+* A set lead should be voted on by workshop participants.
+* The set lead is responsible for maintaining a development schedule (aka due dates). 
 * MIA users should not stall a set's progress. 
 * This is **not** a competition. Use the workshop to build a good set, to help others, and to learn.
 
@@ -31,8 +31,9 @@ This is when a game undergoing the workshop treatment is decided on.
 * Allow a 24-hour voting period, but do not use timed polls until ghost voting can be dealt with. 
 * Be sure to research each game, mostly to see if a set has already been reserved or not.
 
-### 2. Research, Digging, Planning
+### 2. Team Building, Research, Digging, Planning
 Once a game has been selected, the workshop can begin their work immediately. The following should take place during this step:
+* Form a team. Someone may request to be the set lead to guide the development process. If there are disputes on who is the set lead, a vote among workshop participants shall decide who ultimately gets the role. 
 * Edit the game page to make sure all information, screenshots, box art, etc. are accurate.
 * Set reservation on the game's forum thread. This post is to be made by [CheevoWorkshop](https://retroachievements.org/user/CheevoWorkshop), so it will require an admin's approval. Participants should be listed. An example of a CheevoWorkshop post can be found [here.](https://retroachievements.org/viewtopic.php?t=5995&c=48703)
 * Check gamefaqs, tcrf.net, gamehacking.org, YouTube, etc. Present any interesting discoveries that can be utilized for the achievement set.
@@ -42,13 +43,13 @@ Once a game has been selected, the workshop can begin their work immediately. Th
 
 ### 3. Set Development
 Once an achievement list is created and a sufficient amount of addresses have been found, actual set development can occur. Consistency is very important here. **Please note that nothing should be uploaded to Unofficial during this step.**
-* Split the set up among the participating developers. 
+* The set lead may split the set up among the participating developers. 
 * Agree on logic that is used.
 * Achievements should be tested locally. Issues that arise should be discussed in the `#workshop` channel. This will inform other participants of potential issues as well as lead to possible solutions.
 
 ### 4. Final Draft, Information, Protection, Badges
 * Agree upon and post a final draft of the achievement plan.
-* Decide how to split up the uploads into unofficial. A lot of 'obvious' achievements such as progress and collectibles can be split up between participants. The easiest way to do this is to split them up evenly, but if there's any left over, they can be uploaded by the CheevoWorkshop user. 
+* If applicable, decide how to split up the uploads into unofficial. A lot of 'obvious' achievements such as progress and collectibles can be split up between participants. The easiest way to do this is to split them up evenly, but if there's any left over, they can be uploaded by the CheevoWorkshop user or set lead. 
 * Come up with names, descriptions, and badges for each achievement.
 * Properly allocate the points.
 * Add password, cheat, and/or save protection.
@@ -64,7 +65,7 @@ Once an achievement list is created and a sufficient amount of addresses have be
 ### 6. Core, Tickets, Feedback, Cooldown
 * Push the set to core and make an announcement.
 * Whoever takes credit for an achievement will be responsible for potential tickets. Be sure to fix them. Announce fixes in `#workshop` in cases the fixes would apply to achievements uploaded by other users.
-* Allow at least one week without legitimate tickets before starting game submissions for the next workshop.
+* There should be a cooldown period after each set. This is to deal with any initial tickets and to discuss potential submissions for the next workshop.
 
 ## Other Information
 
