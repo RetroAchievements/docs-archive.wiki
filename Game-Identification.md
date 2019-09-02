@@ -105,3 +105,11 @@ __NOTE__: As saving and other manipulations can mutate disk data, local copies o
 Disk images (both floppy and hard disks) loaded in drive 1 are fully hashed.
 
 __NOTE__: As saving and other manipulations can mutate disk data, local copies of loaded images are required to ensure that their hashes do not change across sessions.
+
+## PlayStation
+
+The primary executable and its name are hashed as follows:
+* The SYSTEM.CNF file is loaded and parsed. The primary executable is identified by the BOOT= line within.
+* The primary executable name (and it's path) are extracted from SYSTEM.CNF and written to a buffer
+* The contents of the primary executable are appended to the buffer
+* The buffer is hashed
