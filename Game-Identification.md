@@ -54,9 +54,9 @@ The entire file is hashed.
 
 ## Sega CD
 
-_TODO_: Need to investigate this further. Is this system even supported?
+The first 512 bytes of track 0 are hashed. This contains the volume header and ROM header.
 
-A 1KB buffer is hashed. The first 512 bytes of the buffer are the first 512 bytes of track 0. I'm not sure what's in the second 512 bytes.
+Immediately following those 512 bytes are an arbitrary amount of code that validates the region and loads the primary executable. Without processing the code, we cannot determine what additional file(s) to hash, so this was determined to be sufficient as an alternative to hashing the entire CD.
 
 ## GameGear
 
