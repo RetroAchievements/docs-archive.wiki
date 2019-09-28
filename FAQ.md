@@ -14,7 +14,7 @@
 - [Where can I find ROMs?](#where-can-i-find-roms)
 - [Why is my game not loading up achievements?](#why-is-my-game-not-loading-up-achievements)
 - [RetroArch/RALibretro doesn't launch my arcade game. What should I do?](#retroarchralibretro-doesnt-launch-my-arcade-game-what-should-i-do)
-- [Will RetroAchievements support PlayStation?](#will-retroachievements-support-playstation)
+- [Will RetroAchievements support this or that console?](#will-retroachievements-support-this-or-that-console)
 - [What do I do when the achievement isn't working right?](#what-do-i-do-when-the-achievement-isnt-working-right)
     - [How do I report a broken achievement?](#how-do-i-report-a-broken-achievement)
         - [What details should I add to a broken achievement report?](#what-details-should-i-add-to-a-broken-achievement-report)
@@ -147,11 +147,11 @@ A good practice is to check the official game's forum topic. If you still don't 
 
 
 
-## Will RetroAchievements support PlayStation?
+## Will RetroAchievements support this or that console?
 
-**Short answer:** Yes, it will. But there's no estimated time of arrival.
+**Short answer:** Yes, it will.
 
-**Long answer:** The current method of creating achievements has limitations that directly influence the quality of the achievements. PlayStation games are a bit more complex than those for consoles already supported here (except maybe Nintendo 64). And consequently the achievements for PS games deserve a greater elaboration and care. We all have great respect for the PlayStation console, and that is exactly why we want to implement improvements in the toolkit used to build achievements before adding this support.
+**Long answer:** The only correct answer to this question is "Whenever someone with the skills and desire to code support, does just that." - Everyone here is a volunteer so additional support and features happen when they happen. 
 
 
 
