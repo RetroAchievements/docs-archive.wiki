@@ -1,0 +1,85 @@
+# Supported Consoles
+
+|Console ID|Console Name|Core or Emu|RALib Support|Notes|
+|---|---|---|---|---|
+|1|Mega Drive/Genesis|Genesis Plus GX|Yes||
+|2|Nintendo 64|Mupen64Plus|   |   |
+|3|SNES|Snes9x|Yes|   |
+|4|Game Boy|Gambatte|Yes|   |
+|5|Game Boy Advance|Mednafen VBA|Yes|   |
+|6|Game Boy Color|Gambatte|Yes|   |
+|7|NES|FCEUmm|Yes|   |
+|8|PC Engine|Mednafen PCE-Fast<BR>Mednafen SuperGrafx|Yes|   |
+|9|Sega CD|Genesis Plus GX|Yes|   |
+|10|Sega 32X|PicoDrive|Yes|   |
+|11|Master System|Genesis Plus GX|Yes|   |
+|12|PlayStation|Mednafen PSX<br>PCSX ReARMed|Yes|   |
+|13|Atari Lynx|Mednafen Handy|Yes|   |
+|14|Neo Geo Pocket|Mednafen Neopop|Yes|   |
+|15|Game Gear|Genesis Plus GX|Yes|   |
+|25|Atari 2600|Stella|Yes|   |
+|27|Arcade|FinalBurn Neo|Yes|* Needs Updated Board List<br>* Needs Screen Rotation Support|
+|28|Virtual Boy|Mednafen VB|Yes|   |
+|33|SG-1000|Genesis Plus GX|Yes|   |
+|38|Apple II|Stand Alone|No|   |
+|39|Saturn|Mednafen Saturn|Yes|   |
+|44|ColecoVision|blueMSX|Yes|   |
+|47|PC-8000/8800|Quasi88|No|   |
+|51|Atari 7800|ProSystem|Yes|   |
+
+# Supported But Not Validated
+
+|Console ID|Console Name|Core or Emu|RALib Support|Notes|
+|---|---|---|---|---|
+|17|Atari Jaguar|Virtual Jaguar|Yes|   |
+|46|Vectrex|Vecx|Yes|   |
+|49|PC-FX|Mednafen PC-FX|Yes|   |
+|53|WonderSwan|Mednafen Cygne|Yes|   |
+
+# Unsupported Consoles
+
+|Console ID|Console Name|Core or Emu|RALib Support|Notes|
+|---|---|---|---|---|
+|16|GameCube|Dolphin|   |   |
+|18|Nintendo DS|DeSmuMe|Needs Work|*No Touch Support|
+|19|Wii|Dolphin|   |   |
+|20|Wii U|   |   |   |
+|21|PlayStation 2|   |   |   |
+|22|Xbox|   |   |   |
+|24|Pokemon Mini|   |   |   |
+|26|DOS|   |   |   |
+|29|MSX|blueMSX|Needs Work|   |
+|30|Commodore 64|vice|Needs Work|   |
+|31|ZX81|EightyOne|Needs Work|*Memory Not Mapped|
+|32|Oric|   |   |   |
+|34|Vic-20|   |Needs Work|*Game Load Error|
+|35|Amiga|fsuae|Needs Work|*Game Load Error|
+|36|Atari ST|Hatari|Needs Work|*Won't Load Core|
+|37|Amstrad CPC|Cap32|Needs Work|*Game Load Error|
+|40|Dreamcast|reicast|Needs Work|*RALib Crashes|
+|41|PlayStation Portable|PPSSPP|Needs Work|*RA Lib Crashes Upon Startup|
+|42|Philips CD-I|   | |   |
+|43|3DO Interactive Multiplayer|4DO|Needs Work|*Game Load Error|
+|45|Intellivision|FreeIntv|Needs Work|*Memory Not Mapped|
+|48|PC-9800|   |   |   |
+|50|Atari 5200|Atari800|Needs Work|*Won't Load Core|
+|52|Sharp X68K|px68k|   |   |
+|54|Cassette Vision|   |   |   |
+|55|Super Cassette Vision|   |   |   |
+
+
+# Does Not Have Console ID
+
+|Console ID|Console Name|Core or Emu|RALib Support|Notes|
+|---|---|---|---|---|
+|   |PocketStation|pockystation| |   |
+|   |Nintendo 3DS|Citra| |   |
+|   |Magnavox Odyssey|O2EM| |   |
+|   |ZX Spectrum|FUSE| |   |
+|   |Game & Watch|gw| |   |
+|   |Tomson TO8/TO8D|Theodore| |   |
+|   |FM Towns|   |   |   |
+|   |Fairchild Channel-F|   |   |   |
+|   |Nokia N-Gage|   |   |   |
+|   |Sega PICO|   |   |   |
+|   |TIC-80|   |   |   |
