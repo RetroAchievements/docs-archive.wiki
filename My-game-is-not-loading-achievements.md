@@ -1,17 +1,17 @@
 # My game is not loading achievements
 
 Maybe you loaded up your game but you see a popup:  
-![no achievements 1](https://i.imgur.com/i8LL73y.png)  
+![no achievements 1](https://i.lensdump.com/i/iHoCMQ.png)  
 Then you check the overlay (typically ESC) and see:  
-![no achievements 2](https://i.imgur.com/QaIJrWx.png)
+![no achievements 2](https://i.lensdump.com/i/iHo6dM.png)
 
 Or maybe you got these messages:
 
-![nocheevos](https://camo.githubusercontent.com/be4a9d2919e4ac631ad78c6bb125eed24218c3c0/68747470733a2f2f692e696d6775722e636f6d2f7a4a4f6d6c58432e706e67)
+![nocheevos](https://i.lensdump.com/i/iHoJaa.png)
 
 and
 
-![nocheevos2](https://camo.githubusercontent.com/0eb5659706615243b9b0a39f82df0cbc45edc5a5/68747470733a2f2f692e696d6775722e636f6d2f463543666f74742e706e67)
+![nocheevos2](https://i.lensdump.com/i/iHoV6e.png)
 
 When any of these situations happens, either your game doesn't have achievements yet or more likely you have the incorrect ROM.
 
