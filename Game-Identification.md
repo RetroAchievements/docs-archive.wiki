@@ -88,7 +88,14 @@ The entire file is hashed.
 
 ## PCEngine CD
 
-_TODO_: I'm not really sure how this works. RAPCE hashes the "Mainboard Main ROM", but I couldn't get it to work. RALibRetro doesn't appear to hash anything, and there's no special code in RetroArch, so it would appear to be hashing the entire file, but which file? The zip is a bin/cue with multiple track files.
+The boot code and disc title are hashed as follows:
+* Read 128 bytes from sector 1 of the data track (PCE predates ISO-9660, so there's no file system to read).
+* If "PC Engine CD-ROM SYSTEM" does not exist at 32 bytes into the data, discard as invalid.
+* Copy the last 22 bytes of the data into a buffer. This is the disc title, and _usually_ identifies the game.
+* The first three bytes of the data are a little-endian sector index for the boot code.
+* The fourth byte is the number of sectors that the boot code occupies.
+* The boot code is appended to the buffer (N sectors, starting at sector X)
+* The buffer is hashed.
 
 ## FBA (Arcade)
 
@@ -110,6 +117,6 @@ __NOTE__: As saving and other manipulations can mutate disk data, local copies o
 
 The primary executable and its name are hashed as follows:
 * The SYSTEM.CNF file is loaded and parsed. The primary executable is identified by the BOOT= line within.
-* The primary executable name (and it's path) are extracted from SYSTEM.CNF and written to a buffer
-* The contents of the primary executable are appended to the buffer
-* The buffer is hashed
+* The primary executable name (and it's path) are extracted from SYSTEM.CNF and written to a buffer.
+* The contents of the primary executable are appended to the buffer.
+* The buffer is hashed.
