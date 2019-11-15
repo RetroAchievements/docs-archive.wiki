@@ -34,6 +34,9 @@ These don't contain Overlay themes, you can download default and custom ones usi
 - [Gex](http://bit.ly/2X54iYo) by [rabbids4eva](https://retroachievements.org/user/rabbids4eva)
 - [PlayStation 2](http://bit.ly/2ISxu0X) by [rabbids4eva](https://retroachievements.org/user/rabbids4eva)
 - [LittleBIGPlanet](http://bit.ly/2RATOPk) by [rabbids4eva](https://retroachievements.org/user/rabbids4eva)
+- [Kula World / Roll Away](https://mega.nz/#!doongahR!l1L1KVT0SJ7csHZq2M6BCp0CRSRligl0U5VnVSlUe70) by [rabbids4eva](https://retroachievements.org/user/rabbids4eva)
+- [MediEvil](https://mega.nz/#!w1wDTI5Q!YpTHp2k6MuM-JQd6ynXtML-qjK1dWDRdn9vkKRQd6T0) by [rabbids4eva](https://retroachievements.org/user/rabbids4eva)
+- [wip3out](https://mega.nz/#!EhxDhYBR!PjyK-Z5zmPf0NQBAd5xONY3GelCym7whN5dTy7an8lM) by [rabbids4eva](https://retroachievements.org/user/rabbids4eva)
 
 ### Multiple (customizable)  
 
