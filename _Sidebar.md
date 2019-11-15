@@ -42,6 +42,8 @@
   - [AddSource Flag](AddSource-Flag)
   - [SubSource Flag](SubSource-Flag)
   - [AddHits Flag](AddHits-Flag)
+  - [AddAddress Flag](AddAddress-Flag)
+  - [Measured Flag](Measured-Flag)
   - [Combining Flags](Combining-Flags)
   - [Alt Groups](Alt-Groups)
   - [Minimum Required Versions for Logic Features](Minimum-Required-Versions-for-Logic-Features)
