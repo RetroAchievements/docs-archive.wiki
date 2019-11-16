@@ -98,10 +98,13 @@ FormatType=VALUE
 Begin with `Format:`, then the name of the format type. On the next line, give `FormatType=`, then one of the following: `VALUE`, `SCORE` (or `POINTS`), `TIME` (or `FRAMES`), `SECS`, `MILLISECS`, or `OTHER`. 
 
 - `VALUE`: generic value, no leading zeroes. 
-- `SCORE`/`POINTS`: "000130 points" 
+- `SCORE`/`POINTS`: generic value, padded with leading 0s to 6 digits.
 - `TIME`/`FRAMES`: value describes the number of frames elapsed, and will be turned into 00:00.00 
 - `SECS`: value describes the number of seconds elapsed, and will be turned into 00:00 
 - `MILLISECS`: value describes the number of hundredths of a second elapsed, and will be turned into 00:00.00 
+- `MINUTES`: value describes the number of minutes elapsed, and will be turned into 0h00
+- `SECS_AS_MINS`: value describes the number of seconds elapsed, and will be turned into 0h00
+
 
 ## Display
 
