@@ -1,27 +1,3 @@
-Table of Contents
-- [Game Icons](#game-icons)
-   - [Designing new game Icons - styling guide](#designing-new-game-icons---styling-guide)
-      - [Flexibility for the styling guide](#flexibility-for-the-styling-guide)
-      - [Do I have to follow this styling guide?](#do-i-have-to-follow-this-styling-guide)
-   - [Other Icon Design tips](#other-icon-design-tips)
-      - [Icon file and size - best practices](#icon-file-and-size---best-practices)
-   - [Uploading game Icons (Developer)](#uploading-game-icons-developer)
-   - [Uploading game Icons and Badges (non-Developer)](#uploading-game-icons-non-developer)
-   - [Game Icon Gauntlet](#game-icon-gauntlet)
-      - [Rules for Submitting a new game Icon](#rules-for-submitting-a-new-game-icon)
-      - [The Icon Gauntlet Vote](#the-icon-gauntlet-vote)
-   - [What happens to the image when you upload a game Icon](#what-happens-to-the-image-when-you-upload-a-game-icon)
-   - [Icon server files](#icon-server-files)
-- [Achievement Badges](#achievement-badges)
-   - [Badge creation guidelines and tips](#badge-creation-guidelines-and-tips)
-      - [Badge file and size - best practices](#badge-file-and-size---best-practices)
-   - [Uploading Badges for new achievements (developer)](#uploading-a-badge-for-new-achievements-developer)
-   - [Making new badges for existing achievements](#making-new-badges-for-existing-achievements)
-   - [What happens to the image when you upload a Badge](#what-happens-to-the-image-when-you-upload-a-badge)
-   - [Badge Server Files](#badge-server-files)
-- [Where you'll see Badges and Icons are displayed](#where-youll-see-badges-and-icons-are-displayed)
-
-
 ## Game Icons
 Icons are **user uploaded** images that are used throughout the site to represent a game. Due to their prominence on game and user pages they are worth special attention.
 
