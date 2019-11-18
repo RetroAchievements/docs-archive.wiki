@@ -4,10 +4,12 @@
 
 ![image](https://user-images.githubusercontent.com/32680403/68913137-9396d780-0717-11ea-871f-150903408d5f.png)
 
-The 32-bit value at 0x0112F8 is a pointer to the data for the first character in the party. When the party order changes, the pointer will point at a different block of memory, but data within the block will have the same structure. 
+The 32-bit value at 0x0112F8 is a pointer to the data for the first character in the party. When the party order changes, the pointer will point at a different block of memory, but data within the block will have the same structure.
+
 * The value is an address in the actual system representation and differs from the addresses provided by the memory inspector. However, you can rely on the fact that the memory inspector represents the same memory, so while the actual address may differ, the sequence of bytes does not.
 
 To translate the real pointer to a memory inspector address, we compare the two values. For example:
+
 - The 32-bit value at 0x0112F8 is 0x800110B8.
 - The memory we're interested in is at 0x011114 in the memory inspector.
 - Using a 24-bit read instead of a 32-bit read gives us 0x0110B8
