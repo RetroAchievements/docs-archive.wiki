@@ -9,4 +9,4 @@ Sometimes it's useful to know when a feature was added/changed and the implicati
 | Delay achievement processing for 100 frames on load | 0.073<br>(31-Aug-2018) | (see line below) |
 | Replace 100 frame delay with delayed activation logic | 0.075<br>(04-Feb-2019) | 1.6.3<br>(28-Jul-2017) |
 | AndNext | 0.76<br>(21-Jun-2019) | 1.7.7<br>(7-May-2019) |
-| Prior | 0.76<br>(21-Jun-2019) | 1.77<br>(7-May-2019) |
+| Prior | 0.76<br>(21-Jun-2019) | 1.7.7<br>(7-May-2019) |
