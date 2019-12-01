@@ -17,6 +17,7 @@ These don't contain Overlay themes, you can download default and custom ones usi
 
 [Preview gallery](https://bit.ly/RAOPreviews)
 
+[Default theme file](https://github.com/RetroAchievements/RAInterface/blob/master/overlay/theme-coloredgrey.json) showing all available settings. Must be named `theme.json` when placed in `overlay` subdirectory.
 
 ### Single  
 
