@@ -196,15 +196,13 @@ In this example we want to detect a value changing from `V1` to `V2` ten times:
 
 ID | Special? | Type | Memory   | Cmp | Type  | Mem/Val      | Hits
 ---|----------|------|----------|-----|-------|--------------|-----
- 1 |          | Delta| 0xADDRESS| =   | Value | 0xV1         | (10)
+ 1 | AndNext  | Delta| 0xADDRESS| =   | Value | 0xV1         | 
  2 |          | Mem  | 0xADDRESS| =   | Value | 0xV2         | (10)
- 3 | PauseIf  | Mem  | 0xADDRESS| =   | Delta | 0xADDRESS    |
 
 **Requirements**
 
-- 1: If value in `0xADDRESS` in the previous frame is `0xV1`, increases the hitcount (up to 10).
-- 2: If the current value in `0xADDRESS` is `0xV1`, increases the hitcount (up to 10).
-- 3: Do not increase the hitcounts in 1 and 2 if there's change in `0xADDRESS`.
+- 1: If value in `0xADDRESS` in the previous frame is `0xV1`
+- 2: AND If the current value in `0xADDRESS` is `0xV2`, increases the hitcount (up to 10).
 
 
 ## Conditional Resets
