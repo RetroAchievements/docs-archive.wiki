@@ -20,6 +20,10 @@ The entire file is hashed.
 
 This may result in three unique hashes for each game. The z64 extension is big endian (ABCD). The n64 extension is little endian (DCBA). And the v64 extension is middle endian (BADC).
 
+## Nintendo DS
+
+An NDS ROM has a 0x160 byte header. In this header are pointers to icon/title information and to the boot code for both processors. The hash method combines the header, the two pieces of boot code, and the icon/title information and hashes the result.
+
 ## GB
 
 The entire file is hashed.
@@ -37,6 +41,10 @@ _NOTE_: RAVBA appears to 0-pad the data if the the size specified by the ROM (ad
 The entire file is hashed.
 
 ## VirtualBoy
+
+The entire file is hashed.
+
+## Pokemon Mini
 
 The entire file is hashed.
 
@@ -73,6 +81,10 @@ The entire file is hashed.
 ## Atari Lynx
 
 If the ROM starts with `LYNX\0`, the first 64 bytes are ignored and the remaining file contents are hashed. If the ROM does not start with `LYNX\0`, the entire file is hashed.
+
+## Atari Jaguar
+
+The entire file is hashed.
 
 ## ColecoVision
 
@@ -120,3 +132,7 @@ The primary executable and its name are hashed as follows:
 * The primary executable name (and it's path) are extracted from SYSTEM.CNF and written to a buffer.
 * The contents of the primary executable are appended to the buffer.
 * The buffer is hashed.
+
+## WonderSwan
+
+The entire file is hashed.
