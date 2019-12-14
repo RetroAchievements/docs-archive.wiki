@@ -8,7 +8,7 @@ In general, a player must unlock achievements:
 2. inside of a game by in-game actions;
 3. by their own control;
 4. without outside-modifying game files or game code;
-5. without using another player’s save file, and;
+5. without using another player’s save files or passwords, and;
 6. without using outside cheat programs.
 
 These rules are designed to keep players honest in their gameplay and honest towards each other in [Global Leaderboard](#global-leaderboard) competition.
@@ -60,7 +60,7 @@ So, if you want to enjoy the RetroAchievements but not compete in the global lea
 
 1. [Do not use methods that circumvent achievement code to instantly unlock achievements.](#not-allowed-1)
 2. [Do not earn achievements in a way that is unintended by the achievement developer.](#not-allowed-2)
-3. [Do not use save files that are not your own or were made by under other conditions of play.](#not-allowed-3)
+3. [Do not use save files or passwords that are not your own or were made by under other conditions of play.](#not-allowed-3)
 4. [Do not modify the game's file(s) or memory by any means.](#not-allowed-4)
 5. [Do not use game files or programs known as "trainers".](#not-allowed-5)
 6. [Do not use TAS (tool-assisted speedrunning), bots, or complex scripting to gain achievements.](#not-allowed-6)
@@ -90,9 +90,9 @@ See also the [allowed rule 2](#allowed-2).
 - You've found a method of earning a damageless boss achievements while taking damage during the fights.
 
 
-### <a name="not-allowed-3"></a>3. Do not use save files that are not your own or were made by under other conditions of play.
+### <a name="not-allowed-3"></a>3. Do not use save files or passwords that are not your own or were made by under other conditions of play.
 
-Even if your save got lost/corrupted or you need a save from earlier in the game because you missed something.
+Occasionally a developer might provide a save file or password for you to use to earn certain achievements. This is appropriate according to the judgement of the set developer.
 
 **Examples**:
 
