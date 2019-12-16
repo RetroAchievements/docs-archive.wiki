@@ -133,6 +133,15 @@ Here's a list of the current staff members in alphabetical order.
 
   <tr>
     <td align="center">
+      <a href="https://retroachievements.org/User/meleu"><img src="https://retroachievements.org/UserPic/meleu.png"></a>
+    </td>
+    <td>
+<b>meleu</b>: Admin, Discord bot developer, site developer, RADocs maintainer, sporadic RetroArch contributor.
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
       <a href="https://retroachievements.org/User/Salsa"><img src="https://retroachievements.org/UserPic/Salsa.png"></a>
     </td>
     <td>
@@ -231,7 +240,7 @@ Here's a list of the current staff members in alphabetical order.
       <a href="https://retroachievements.org/User/meleu"><img src="https://retroachievements.org/UserPic/meleu.png"></a>
     </td>
     <td>
-<b>meleu</b>: Discord bot developer, site developer, RADocs maintainer.
+<b>meleu</b>: Discord bot developer, site developer, RADocs maintainer, sporadic RetroArch contributor.
     </td>
   </tr>
 
