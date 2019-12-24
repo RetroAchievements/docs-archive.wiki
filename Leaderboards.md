@@ -89,6 +89,8 @@ This might seem daunting, because we don't know what these addresses mean. That'
 
 **Pro-tip:** **STA**, **CAN**, and **SUB** support all logic available in the [achievement editor](Achievement-Logic-Features). The easiest way to make sure you get them written correctly is to create local achievements that capture the events, then extract the serialized values from the "XXX-User.txt" file associated to the game you're working on.
 
+**Note**: You can use HitCounts in the Start/Submit/Cancel triggers, but you are responsible for resetting them. These triggers are evaluated every frame, and the state of the leaderboard is dependent on which ones are true. As such, the HitCount will increment even when the leaderboard is not active unless you have an explicit ResetIf condition.
+
 ### Cancel Conditions
 
 **CAN**: `0xhfe13<d0xhfe13`
@@ -106,6 +108,7 @@ The cancel section checks if the player's LIVES counter ever becomes lower. Lite
 The submit section checks if the current frame has the 'endlevel' flag set to true (or `!=0`, 'nonzero'), and the previous frame (delta) has it set to false (or `=0`, 'zero'). This suggests that the player has reached the end of the level, and has proven to be a fairly sturdy benchmark.
 
 **Tip**: it can be useful to watch these values in memory to see how they perform, and what sort of values they end up at in different circumstances.
+
 
 ### Value Interpreter
 
@@ -138,6 +141,25 @@ There is also a symbol which only works in this field. Connecting two value cond
 **NOTE**: **Time (Milliseconds)** is actually hundredths of a second, not thousandths of a second. i.e. a Value of 6234 would be 62.34 seconds, not 6.234 seconds.
 
 **Tip**: modifier is a decimal value, so if you need to divide by two, you can multiply by 0.5: `0xhfe24*0.5`
+
+### Value from HitCount
+
+Starting with the 0.77 DLL (and RetroArch 1.8.2), you can use the Measured flag to count the number of times something happens and submit that as the value. To do so, your Value field should look like a trigger that only has one Measured condition. You can use AddHits, AddSource, SubSource, AddAddress, and AndNext in conditions leading up to the Measured condition for more complex measurements. 
+
+The HitCount on the condition will automatically be set to 0 when the leaderboard starts, and the HitCount will be submitted as the Value when the leaderboard submit trigger activates. Do not include an explicit Hit target, or that will be the maximum value that can be submitted.
+
+For example:
+```
+M:0xH1234!=d0xH1234
+```
+Would submit the number of times the byte at $1234 changed while the leaderboard was active.
+```
+N:0xH1234!=20_M:0xH1234!=d0xH1234
+```
+Would submit the number of times the byte at $1234 changed to something other than 20 while the leaderboard was active.
+
+Since this is trigger syntax, you cannot use multiplication or any of the other value-specific flags mentioned in the previous section.
+
 
 ## Further help
 
