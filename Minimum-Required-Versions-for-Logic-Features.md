@@ -10,6 +10,6 @@ Sometimes it's useful to know when a feature was added/changed and the implicati
 | Replace 100 frame delay with delayed activation logic | 0.075<br>(04-Feb-2019) | 1.6.3<br>(28-Jul-2017) |
 | AndNext | 0.76<br>(21-Jun-2019) | 1.7.7<br>(7-May-2019) |
 | Prior | 0.76<br>(21-Jun-2019) | 1.7.7<br>(7-May-2019) |
-| AddAddress | 0.77<br>(30-Nov-2019) | 1.8.2<br>(TBD) |
-| Measured | 0.77<br>(30-Nov-2019) | 1.8.2<br>(TBD) |
-| 24-bit read | 0.77<br>(30-Nov-2019) | 1.8.2<br>(TBD) |
+| AddAddress | 0.77<br>(30-Nov-2019) | 1.8.2<br>(25-Dec-2019) |
+| Measured | 0.77<br>(30-Nov-2019) | 1.8.2<br>(25-Dec-2019) |
+| 24-bit read | 0.77<br>(30-Nov-2019) | 1.8.2<br>(25-Dec-2019) |
