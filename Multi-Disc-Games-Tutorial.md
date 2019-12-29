@@ -11,16 +11,19 @@ When you're finished save the text document in the same location as your game di
 
 **Step 4:** Rename the document, changing the extension from .txt to .m3u
 ![](https://i.imgur.com/bVgfM92.png)
+
 **Note:** If you can't see the .txt extension at the end of your text document title you need to change your settings to show known file extensions. In Windows 10 it's very simple, you can find that on your folder under 'View' and a checkbox reading 'File name extensions'
 ![](https://i.imgur.com/HUljBjA.png)
 
 Now you're done! Simple, huh? From here on out, when you start the game, load it using the .m3u file you've just created.
 
 **NOTE:** If you have already played the first disc of a game and find your saves no longer there, you can retrieve them by navigating to your emulators 'saves' folder, finding the save for your first disc and renaming it to match the .m3u you've created. for example:
+
 'Metal Gear Solid (v1.1) (Disc 1).mcr'   >   'Metal Gear Solid (v1.1).mcr'
 
 
 **Changing Discs in RAlibretro**
+
 To change discs on RAlibretro, when the game prompts you, go to the file menu and follow these steps
 ![](https://i.imgur.com/X5aLvnt.png)
 
@@ -31,11 +34,12 @@ And that's it!
 
 
 **Changing Discs in Retroarch**
+
 You'll find the option in Retroarch under 'Quick Menu > Disk Control'
 ![](https://i.imgur.com/rnmLM9l.png)
 ![](https://i.imgur.com/9XaMXCF.png)
 
-Step 1: Select 'Disk Cycle Tray Status' (Note: If you have the 'Pause when menu activated option on, you'll need to turn the menu off and on again so that the game knows the disc tray has been opened)
-Step 2: Select 'Disk Index' (Left and right to change discs)
-Step 3: Select 'Disk Cycle Tray Status' again
+**Step 1:** Select 'Disk Cycle Tray Status' (Note: If you have the 'Pause when menu activated option on, you'll need to turn the menu off and on again so that the game knows the disc tray has been opened)
+**Step 2:** Select 'Disk Index' (Left and right to change discs)
+**Step 3:** Select 'Disk Cycle Tray Status' again
 And you're done!
