@@ -39,7 +39,7 @@ You'll find the option in Retroarch under 'Quick Menu > Disk Control'
 ![](https://i.imgur.com/rnmLM9l.png)
 ![](https://i.imgur.com/9XaMXCF.png)
 
-**Step 1:** Select 'Disk Cycle Tray Status' (Note: If you have the 'Pause when menu activated option on, you'll need to turn the menu off and on again so that the game knows the disc tray has been opened)
+**Step 1:** Select 'Disk Cycle Tray Status' (Note: If you have the 'Pause when menu activated option' on, you'll need to turn the menu off and on again so that the game knows the disc tray has been opened)
 
 **Step 2:** Select 'Disk Index' (Left and right to change discs)
 
