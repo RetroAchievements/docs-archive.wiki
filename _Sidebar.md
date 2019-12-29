@@ -11,7 +11,6 @@
 - [A message for Achievement Hunters and Completionists about revisions](A-message-for-Achievement-Hunters-and-Completionists-about-revisions)
 - [How to configure OBS Studio to see the popups](How-to-configure-OBS-Studio-to-see-the-popups)
 - [RABot, the RA Discord Robot](RABot,-the-RA-Discord-Robot)
-- [Contributing with the docs](Contributing-with-the-docs)
 - [Badge and Icon Creation](Badge-and-Icon-Creation)
 - RAEmulators
   - [RAQUASI88](RAQUASI88)
@@ -19,7 +18,7 @@
 - [Downloads](Downloads)
 - [Free Games](Free-Games)
 - [Useful Links](Useful-Links)
-- [How RA Documentation Works](How-RA-Documentation-Works)
+- [Contributing with the docs](Contributing-with-the-docs)
 - [About Us](About-Us)
 
 ## Developers
