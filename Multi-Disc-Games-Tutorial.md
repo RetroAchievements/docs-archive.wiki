@@ -22,6 +22,9 @@ Now you're done! Simple, huh? From here on out, when you start the game, load it
 'Metal Gear Solid (v1.1) (Disc 1).mcr'   >   'Metal Gear Solid (v1.1).mcr'
 
 
+
+
+
 **Changing Discs in RAlibretro**
 
 To change discs on RAlibretro, when the game prompts you, go to the file menu and follow these steps
@@ -34,6 +37,9 @@ To change discs on RAlibretro, when the game prompts you, go to the file menu an
 **Step 3:** File > CDROM > Close Tray
 
 And that's it!
+
+
+
 
 
 **Changing Discs in Retroarch**
