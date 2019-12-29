@@ -30,11 +30,11 @@ Now you're done! Simple, huh? From here on out, when you start the game, load it
 To change discs on RAlibretro, when the game prompts you, go to the file menu and follow these steps
 ![](https://i.imgur.com/X5aLvnt.png)
 
-**Step 1:** File > CDROM > Open Tray
+**Step 1:** File > CD-ROM > Open Tray
 
-**Step 2:** File > CDROM > Click desired disc
+**Step 2:** File > CD-ROM > Desired Disc
 
-**Step 3:** File > CDROM > Close Tray
+**Step 3:** File > CD-ROM > Close Tray
 
 And that's it!
 
