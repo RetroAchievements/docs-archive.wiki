@@ -65,7 +65,7 @@
 - [Rich Presence](Rich-Presence)
 - [Working with the Right ROM](Working-with-the-Right-ROM)
 - [Game Identification](Game-Identification)
-- [Emulator support and issues](Emulator-support-and-issues)
+- [Emulator Support and Issues](Emulator-Support-and-Issues)
 - [Bonus Set Guide](Bonus-Sets)
 - [Achievements for ROM hacks](Achievements-for-ROM-hacks)
 - [Console Specific Tips](Console-Specific-Tips)
