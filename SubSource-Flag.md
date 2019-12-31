@@ -32,7 +32,7 @@ If the result of your Sub Source operation is a negative number, it is possible 
 
 So, let's say you want to check if `value(0x8010) = 1` minus `value(0x8020) = 2` equals `-1`. This is how you would do it:
 
-![Sub Source negative numbers](https://i.imgur.com/MbRcoIN.png)
+![sub](https://user-images.githubusercontent.com/4047771/71596195-a1a88800-2b0c-11ea-8893-24b89d8337f5.png)
 
 This means `-2 + 1 = -1`, which is true.
 
