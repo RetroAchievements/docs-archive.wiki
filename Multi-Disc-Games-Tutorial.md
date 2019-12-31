@@ -16,7 +16,7 @@ When you're finished save the text document in the same location as your game di
 
 ![](https://i.imgur.com/bVgfM92.png)
 
-**Note:** If you can't see the .txt extension at the end of your text document title you need to change your settings to show known file extensions. In Windows 10 it's very simple, you can find that on your folder under 'View' and a checkbox reading 'File name extensions'
+**NOTE:** If you can't see the .txt extension at the end of your text document title you need to change your settings to show known file extensions. In Windows 10 it's very simple, you can find that on your folder under 'View' and a checkbox reading 'File name extensions'
 
 ![](https://i.imgur.com/HUljBjA.png)
 
