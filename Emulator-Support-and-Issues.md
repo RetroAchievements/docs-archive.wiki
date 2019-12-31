@@ -1,4 +1,4 @@
-# Supported Consoles
+## Supported Consoles
 
 |Console ID|Console Name|Standalones|Cores|RALib Support|Notes|
 |---|---|---|---|---|---|
@@ -27,7 +27,7 @@
 |47|PC-8000/8800|Quasi88| |No|   |
 |51|Atari 7800| |ProSystem|Yes|   |
 
-# Supported But Not Validated
+## Supported But Not Validated
 
 |Console ID|Console Name|Standalones|Cores|RALib Support|Notes|
 |---|---|---|---|---|---|
@@ -36,7 +36,7 @@
 |49|PC-FX| |Mednafen PC-FX|Yes|   |
 |53|WonderSwan| |Mednafen Cygne|Yes|   |
 
-# Unsupported Consoles
+## Unsupported Consoles
 
 |Console ID|Console Name|Standalones|Cores|RALib Support|Notes|
 |---|---|---|---|---|---|
@@ -68,7 +68,7 @@
 |55|Super Cassette Vision| |   |   |   |
 
 
-# Does Not Have Console ID
+## Does Not Have Console ID
 
 |Console ID|Console Name|Standalones|Cores|RALib Support|Notes|
 |---|---|---|---|---|---|
