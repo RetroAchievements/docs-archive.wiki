@@ -3,7 +3,7 @@
 |Console ID|Console Name|Standalones|Cores|RALib Support|Notes|
 |---|---|---|---|---|---|
 |1|*Sega Genesis<br>*Mega Drive|RAGens|Genesis Plus GX|Yes||
-|2|Nintendo 64| |Mupen64Plus|   |   |
+|2|Nintendo 64|Project64 |Mupen64Plus|   |   |
 |3|*SNES<br>*Super Famicom<br>*Satellaview<br>*Sufami Turbo|RASnes9x|Snes9x|Yes|   |
 |4|Game Boy|RAVBA|Gambatte|Yes|   |
 |5|Game Boy Advance|RAVBA|Mednafen VBA|Yes|   |
@@ -36,32 +36,32 @@
 |Console ID|Console Name|Standalones|Cores|RALib Support|Notes|
 |---|---|---|---|---|---|
 |46|Vectrex| |Vecx|Yes|   |
-|49|PC-FX| |Mednafen PC-FX|Yes|   |
+|49|PC-FX| |Mednafen PC-FX|Yes|*Will likely need updates to hashing|
 
 ## Unsupported Consoles
 
 |Console ID|Console Name|Standalones|Cores|RALib Support|Notes|
 |---|---|---|---|---|---|
-|16|GameCube| |Dolphin|   |   |
-|19|Wii| |Dolphin|   |   |
-|20|Wii U| |   |   |   |
-|21|PlayStation 2| |   |   |   |
+|16|GameCube| |Dolphin|Needs work|Crashes RALib when testing|
+|19|Wii| |Dolphin|Needs work|Crashes RALib when testing|
+|20|Wii U| |   |   |Untested|
+|21|PlayStation 2| |   |   |Crashes RALib when testing|
 |22|Xbox| |   |   |   |
-|26|DOS| |   |   |   |
-|29|MSX| |blueMSX|Needs Work|   |
-|30|Commodore 64| |vice|Needs Work|   |
+|26|DOS| |   |Needs work|Needs keyboard support and a reliable hashing method|
+|29|MSX| |blueMSX|Needs Work|Needs keyboard support|
+|30|Commodore 64| |vice|Needs Work|Needs keyboard support|
 |31|ZX81| |EightyOne|Needs Work|*Memory Not Mapped|
 |32|Oric| |   |   |   |
 |34|Vic-20| |   |Needs Work|*Game Load Error|
 |35|Amiga| |fsuae|Needs Work|*Game Load Error|
 |36|Atari ST| |Hatari|Needs Work|*Won't Load Core|
 |37|Amstrad CPC| |Cap32|Needs Work|*Game Load Error|
-|40|Dreamcast| |reicast|Needs Work|*RALib Crashes|
-|41|PlayStation Portable| |PPSSPP|Needs Work|*RA Lib Crashes Upon Startup|
-|42|Philips CD-I| |   | |   |
+|40|Dreamcast| |reicast|Needs Work|*Crashes RALib when testing|
+|41|PlayStation Portable| |PPSSPP|Needs Work|*Crashes RALib|
+|42|Philips CD-I| |   | |Untested|
 |43|3DO Interactive Multiplayer| |4DO|Needs Work|*Game Load Error|
 |45|Intellivision| |FreeIntv|Needs Work|*Memory Not Mapped|
-|48|PC-9800| |   |   |   |
+|48|PC-9800| |   |   |*Crashes RALib when testing|
 |50|Atari 5200| |Atari800|Needs Work|*Won't Load Core|
 |52|Sharp X68K| |px68k|   |   |
 |54|Cassette Vision| |   |   |   |
