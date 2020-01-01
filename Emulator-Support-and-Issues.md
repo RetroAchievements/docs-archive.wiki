@@ -18,7 +18,7 @@
 |14|*Neo Geo Pocket<br>*Neo Geo Pocket Color| |Mednafen Neopop|Yes|   |
 |15|Game Gear|RAMeka|Genesis Plus GX|Yes|   |
 |17|Atari Jaguar| |Virtual Jaguar|Yes|   |
-|18|Nintendo DS| |DeSmuMe|Needs Work|*No Microphone Support|
+|18|Nintendo DS| |DeSmuMe|Needs Work|*No Microphone Support<br>*No DSi support|
 |24|Pokemon Mini| |PokeMini|   |
 |25|Atari 2600| |Stella|Yes|   |
 |27|Arcade| |FinalBurn Neo|Yes|* Needs Updated Board List|
