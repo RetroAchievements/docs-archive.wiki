@@ -18,7 +18,8 @@
 |14|Neo Geo Pocket| |Mednafen Neopop|Yes|   |
 |15|Game Gear|RAMeka|Genesis Plus GX|Yes|   |
 |17|Atari Jaguar| |Virtual Jaguar|Yes|   |
-|24|Pokemon Mini| |   |   |
+|18|Nintendo DS| |DeSmuMe|Needs Work|*No Microphone Support|
+|24|Pokemon Mini| |PokeMini|   |
 |25|Atari 2600| |Stella|Yes|   |
 |27|Arcade| |FinalBurn Neo|Yes|* Needs Updated Board List|
 |28|Virtual Boy| |Mednafen VB|Yes|   |
@@ -26,7 +27,7 @@
 |38|Apple II| | |No|   |
 |39|Saturn| |Mednafen Saturn|Yes|   |
 |44|ColecoVision|RAMeka|blueMSX|Yes|   |
-|47|PC-8000/8800|Quasi88| |No|   |
+|47|PC-8000/8800|RAQuasi88| |No|   |
 |51|Atari 7800| |ProSystem|Yes|   |
 |53|WonderSwan| |Mednafen Cygne|Yes|*SRAM is not mapped, so some games are not doable|
 
@@ -42,7 +43,6 @@
 |Console ID|Console Name|Standalones|Cores|RALib Support|Notes|
 |---|---|---|---|---|---|
 |16|GameCube| |Dolphin|   |   |
-|18|Nintendo DS| |DeSmuMe|Needs Work|*No Touch Support|
 |19|Wii| |Dolphin|   |   |
 |20|Wii U| |   |   |   |
 |21|PlayStation 2| |   |   |   |
