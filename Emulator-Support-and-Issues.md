@@ -2,20 +2,20 @@
 
 |Console ID|Console Name|Standalones|Cores|RALib Support|Notes|
 |---|---|---|---|---|---|
-|1|Mega Drive/Genesis|RAGens|Genesis Plus GX|Yes||
+|1|*Sega Genesis<br>*Mega Drive|RAGens|Genesis Plus GX|Yes||
 |2|Nintendo 64| |Mupen64Plus|   |   |
-|3|SNES|RASnes9x|Snes9x|Yes|   |
+|3|*SNES<br>*Super Famicom<br>*Satellaview<br>*Sufami Turbo|RASnes9x|Snes9x|Yes|   |
 |4|Game Boy|RAVBA|Gambatte|Yes|   |
 |5|Game Boy Advance|RAVBA|Mednafen VBA|Yes|   |
 |6|Game Boy Color|RAVBA|Gambatte|Yes|   |
-|7|NES|RANes|FCEUmm|Yes|*The Mesen core is fine, except for games that utilize SRAM in achievements|
-|8|PC Engine| |Mednafen PCE-Fast<BR>Mednafen SuperGrafx|Yes|   |
-|9|Sega CD| |Genesis Plus GX|Yes|*Current does not support multi-disc games of games that utilize the Sub CPU|
+|7|*NES<br>*Famicom<br>*Famicom Disk System|RANes|FCEUmm|Yes|*The Mesen core is fine, except for games that utilize SRAM in achievements|
+|8|*TurboGrafx-16<br>*PC Engine<br>*TurboGrafx-CD<br>*PC Engine CD<br>*SuperGrafx| |Mednafen PCE-Fast<BR>Mednafen SuperGrafx|Yes|*SuperGrafx games only work on the Mednafen SuperGrafx core|
+|9|*Mega CD<br>*Sega CD| |Genesis Plus GX|Yes|*Current does not support multi-disc games or games that utilize the Sub CPU|
 |10|Sega 32X| |PicoDrive|Yes|*Several games are problematic|
-|11|Master System|RAMeka|Genesis Plus GX|Yes|   |
+|11|*Master System<br>*Mark III|RAMeka|Genesis Plus GX|Yes|   |
 |12|PlayStation| |Mednafen PSX<br>PCSX ReARMed|Yes|   |
 |13|Atari Lynx| |Mednafen Handy|Yes|   |
-|14|Neo Geo Pocket| |Mednafen Neopop|Yes|   |
+|14|*Neo Geo Pocket<br>*Neo Geo Pocket Color| |Mednafen Neopop|Yes|   |
 |15|Game Gear|RAMeka|Genesis Plus GX|Yes|   |
 |17|Atari Jaguar| |Virtual Jaguar|Yes|   |
 |18|Nintendo DS| |DeSmuMe|Needs Work|*No Microphone Support|
@@ -29,7 +29,7 @@
 |44|ColecoVision|RAMeka|blueMSX|Yes|   |
 |47|PC-8000/8800|RAQuasi88| |No|   |
 |51|Atari 7800| |ProSystem|Yes|   |
-|53|WonderSwan| |Mednafen Cygne|Yes|*SRAM is not mapped, so some games are not doable|
+|53|*WonderSwan<br>*WonderSwan Color| |Mednafen Cygne|Yes|*SRAM is not mapped, so some games are not doable|
 
 ## Supported But Not Validated
 
