@@ -2,23 +2,25 @@
 
 |Console ID|Console Name|Standalones|Cores|RALib Support|Notes|
 |---|---|---|---|---|---|
-|1|Mega Drive/Genesis| |Genesis Plus GX|Yes||
+|1|Mega Drive/Genesis|RAGens|Genesis Plus GX|Yes||
 |2|Nintendo 64| |Mupen64Plus|   |   |
-|3|SNES| |Snes9x|Yes|   |
-|4|Game Boy| |Gambatte|Yes|   |
-|5|Game Boy Advance| |Mednafen VBA|Yes|   |
-|6|Game Boy Color| |Gambatte|Yes|   |
-|7|NES| |FCEUmm|Yes|   |
+|3|SNES|RASnes9x|Snes9x|Yes|   |
+|4|Game Boy|RAVBA|Gambatte|Yes|   |
+|5|Game Boy Advance|RAVBA|Mednafen VBA|Yes|   |
+|6|Game Boy Color|RAVBA|Gambatte|Yes|   |
+|7|NES|RANes|FCEUmm|Yes|*The Mesen core is fine, except for games that utilize SRAM in achievements|
 |8|PC Engine| |Mednafen PCE-Fast<BR>Mednafen SuperGrafx|Yes|   |
-|9|Sega CD| |Genesis Plus GX|Yes|   |
-|10|Sega 32X| |PicoDrive|Yes|   |
+|9|Sega CD| |Genesis Plus GX|Yes|*Current does not support multi-disc games of games that utilize the Sub CPU|
+|10|Sega 32X| |PicoDrive|Yes|*Several games are problematic|
 |11|Master System|RAMeka|Genesis Plus GX|Yes|   |
 |12|PlayStation| |Mednafen PSX<br>PCSX ReARMed|Yes|   |
 |13|Atari Lynx| |Mednafen Handy|Yes|   |
 |14|Neo Geo Pocket| |Mednafen Neopop|Yes|   |
 |15|Game Gear|RAMeka|Genesis Plus GX|Yes|   |
+|17|Atari Jaguar| |Virtual Jaguar|Yes|   |
+|24|Pokemon Mini| |   |   |
 |25|Atari 2600| |Stella|Yes|   |
-|27|Arcade| |FinalBurn Neo|Yes|* Needs Updated Board List<br>* Needs Screen Rotation Support|
+|27|Arcade| |FinalBurn Neo|Yes|* Needs Updated Board List|
 |28|Virtual Boy| |Mednafen VB|Yes|   |
 |33|SG-1000|RAMeka|Genesis Plus GX<br>blueMSX|Yes|   |
 |38|Apple II| | |No|   |
@@ -26,15 +28,14 @@
 |44|ColecoVision|RAMeka|blueMSX|Yes|   |
 |47|PC-8000/8800|Quasi88| |No|   |
 |51|Atari 7800| |ProSystem|Yes|   |
+|53|WonderSwan| |Mednafen Cygne|Yes|*SRAM is not mapped, so some games are not doable|
 
 ## Supported But Not Validated
 
 |Console ID|Console Name|Standalones|Cores|RALib Support|Notes|
 |---|---|---|---|---|---|
-|17|Atari Jaguar| |Virtual Jaguar|Yes|   |
 |46|Vectrex| |Vecx|Yes|   |
 |49|PC-FX| |Mednafen PC-FX|Yes|   |
-|53|WonderSwan| |Mednafen Cygne|Yes|   |
 
 ## Unsupported Consoles
 
@@ -46,7 +47,6 @@
 |20|Wii U| |   |   |   |
 |21|PlayStation 2| |   |   |   |
 |22|Xbox| |   |   |   |
-|24|Pokemon Mini| |   |   |   |
 |26|DOS| |   |   |   |
 |29|MSX| |blueMSX|Needs Work|   |
 |30|Commodore 64| |vice|Needs Work|   |
