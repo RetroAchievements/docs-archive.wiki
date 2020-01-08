@@ -149,6 +149,7 @@ To specify what size of address you are are checking there are various character
 - A bit6 address's character is `s` (or `S`). At 0xs10 the address is one bit, the seventh bit: `0x00 0000`  
 - A bit7 address's character is `t` (or `T`). At 0xt10 the address is one bit, the top bit: `x000 0000`  
 - A 32bit address's character is `x` (or `X`). At 0xx10 the address is four bytes and 32 bits.
+- A 24bit address's character is `w` (or `W`). At 0xW10 the address three bytes and 24 bits.
 
 Summarizing on a table:
 
@@ -166,6 +167,7 @@ Lower4        | `0xL`  | `0xL01234`
 Upper4        | `0xU`  | `0xU01234`
 8bit          | `0xH`  | `0xH01234`
 16bit         | `0x`   | `0x01234`
+24bit         | `0xW`  | `0xW123`
 32bit         | `0xX`  | `0xX01234`
 
 ### Conditional Display Strings
@@ -214,7 +216,7 @@ This is most commonly used for score and time, but often other types of display 
 
 ## Limits
 
-- 16,000 character limit for script  
+- 65,000 character limit for script  
 - 100 character limit for what is displayed  
 - Unicode characters are allowed
 
