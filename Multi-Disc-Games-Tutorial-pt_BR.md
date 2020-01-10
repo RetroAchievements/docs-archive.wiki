@@ -6,7 +6,7 @@ Alterar os discos no Playstation exige que você crie um arquivo playlist (.m3u)
 
 **Passo 2:** Abra o Bloco de notas.
 
-**Passo 3:** Digite os nomes dos seus arquivos .cue _exatamente_ como eles estão nomeados no arquivo de disco. Quando você terminar, seu documento de texto vai estar parecido com isso:
+**Passo 3:** Digite no bloco de notas o nome dos arquivos .cue _exatamente_ da forma que eles estão escritos. Quando você terminar, seu documento de texto vai estar parecido com algo mais ou menos assim:
 
 ![](https://i.imgur.com/cClkh4P.png)
 
