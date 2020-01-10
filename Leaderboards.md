@@ -51,6 +51,7 @@ Lower4        | `0xL`  | `0xL01234`
 Upper4        | `0xU`  | `0xU01234`
 8bit          | `0xH`  | `0xH01234`
 16bit         | `0x`   | `0x01234`
+24bit         | `0xW`  | `0xW01234`
 32bit         | `0xX`  | `0xX01234`
 
 ## Example
