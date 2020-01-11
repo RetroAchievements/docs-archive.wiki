@@ -84,6 +84,7 @@
   - [Código de Conduta do Usuário](Users-Code-of-Conduct-pt_BR)
   - [FAQ - Perguntas Frequentes](FAQ-pt_BR)
   - [Como contribuir se você não é um desenvolvedor](How-to-contribute-if-you-are-not-a-developer-pt_BR)
+  - [Tutorial para Jogos Multi-Discos](Multi-Disc-Games-Tutorial-pt_BR)
 
 
 ### Desenvolvedores
