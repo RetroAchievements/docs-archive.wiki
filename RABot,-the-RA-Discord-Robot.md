@@ -262,11 +262,3 @@ Searches AniList for your query, getting anime results.
 
 ![anime](https://user-images.githubusercontent.com/8508804/51226577-1bb12280-1937-11e9-880a-8263330199bd.png)
 
-
-## Bot games
-
-### `!akinator`
-
-**Alias**: `!aki`
-
-You think about a real or fictional character, the bot will try to guess who it is.
