@@ -23,7 +23,7 @@ Any developer wanting to revise a set need to:
     - In the game page forum thread in full
     - In #revision-voting post a link to it
 
-**Note:** Anonymous revisions - If desired, a developer can choose to propose a revision plan while remaining anonymous throughout the voting process.  Simply contact a mod or admin to request that the plan be presented on your behalf.
+**Note:** Anonymous revision proposals - If desired, a developer can choose to propose a revision plan while remaining anonymous throughout the voting process.  Simply contact a mod or admin to request that the plan be presented on your behalf.
 
 ### Getting Community Approval
 
