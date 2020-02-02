@@ -214,6 +214,7 @@ This does not include when there are flaws in the achievement developer's code. 
 
 **Examples**: youtube video guides; GameFAQs; puzzle solutions; collectible lists; etc.
 
+**A note on honesty**: Using solvers for sudoku/picross is considered cheating.  Unenforceable tolerated cheating but cheating nonetheless.
 
 ### <a name="allowed-5"></a>5. Playing co-op/competitive games with another player or players is allowed.
 
