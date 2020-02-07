@@ -99,6 +99,7 @@ Occasionally a developer might provide a save file or password for you to use to
 - Downloading a clicker game save online.
 - Begging a friend to send you his save file because your house burned down and you lost all your PC files.
 - Loading a save file for Hardcore you created in a while playing on a non-RA emulator.
+- Loading a save file for Hardcore you created in Softcore in order to gain Hardcore points.
 
 ### <a name="not-allowed-4"></a>4. Do not modify the game's file(s) or memory by any means.
 
