@@ -139,6 +139,8 @@ Remember that 'Format' field that can be either **Score**, **Time (Frames)**, **
 
 There is also a symbol which only works in this field. Connecting two value conditions with `$` will cause only the one with the highest value to be used.
 
+**NOTE**: The value calculation is performed using 32-bit signed integers. As such, the maximum value is 2147483647 and the minimum value is -2147483648. Values above the maximum will wrap around and register as very negative numbers. 
+
 **NOTE**: **Time (Milliseconds)** is actually hundredths of a second, not thousandths of a second. i.e. a Value of 6234 would be 62.34 seconds, not 6.234 seconds.
 
 **Tip**: modifier is a decimal value, so if you need to divide by two, you can multiply by 0.5: `0xhfe24*0.5`
