@@ -87,7 +87,7 @@ Examples:
 
 ## Bonus Set Patches
 
-Cosmetic hacks that produce a unique MD5 for a **Bonus Set** are **possibly allowed** to become linked under due review process. They must still be deep-memory tested against the core set to ensure their memory is all in the right place.  These involve artful edits to game title screens that must meet specific guidelines. For Bonus Set cosmetic patches to enable a player to reach the Bonus Set instead of the original game set, please speak with [Salsa](http://retroachievements.org/user/Salsa) if you intend to help out in creating them. Salsa heads the Bonus Set IPS patch creation sub-community of development for RetroAchievements.
+Cosmetic hacks that produce a unique MD5 for a **Bonus Set** are **possibly allowed** to become linked under due review process. They must still be deep-memory tested against the core set to ensure their memory is all in the right place.  These involve artful edits to game title screens that must meet specific guidelines. For Bonus Set cosmetic patches to enable a player to reach the Bonus Set instead of the original game set, please speak with [BenGhazi](https://retroachievements.org/user/BenGhazi) if you intend to help out in creating them.
 
 
 ## Consultation
