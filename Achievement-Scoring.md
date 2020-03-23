@@ -14,18 +14,9 @@ Scoring from set to set will never perfectly match up, but this scoring system a
 
 ## Rescoring
 
-The set cap on RetroAchievments was 400 until June 2019. Before that time most sets were balanced to 400 points regardless of length or difficulty. 
+Up until June 2019, RetroAchievements had a 400-point cap per set, with no restrictions on individual achievements. The set cap was removed to put less focus on set totals and more on the achievements themselves. This initiative was also meant to eliminate the misconception that a set worth 400 points is a "complete" set. 
 
-In a effort to rebalance sets more fairly, rescoring former sets is an ongoing community project. You can see the master thread forum topic [here](https://retroachievements.org/viewtopic.php?t=9049&c=47752), and contribute into how you feel various sets should be scored [here](https://docs.google.com/spreadsheets/d/1Dtf3oWXMt5l44i_qEtU9WODPbkgjY71tlN4i2-nPum0/edit#gid=1101362288).
-
-### Developer Rescoring
-- Developers can freely rescore sets and achievements where they are the solo author. Please continue to post in the Community Set Re-scoring Master Thread once you've rescored a set or sets.
-- If you would like to rescore a set where you are not the author and the set has inactive dev(s), post your plan in this thread. If no one objects here after 24 hours you can input a new score. If there are active devs, contact them or post your rescores into the [RA Rescoring Sheets gsheet](https://docs.google.com/spreadsheets/d/1Dtf3oWXMt5l44i_qEtU9WODPbkgjY71tlN4i2-nPum0/edit?usp=sharing), once there is a minimum of 3 scores a new score will be entered.
-
-### Community Rescoring
-- You can continue to help rescore by using the community [rescore sheet](https://docs.google.com/spreadsheets/d/1Dtf3oWXMt5l44i_qEtU9WODPbkgjY71tlN4i2-nPum0/edit?usp=sharing).
-- Once at least 3 people have added new scores to a set contact RAdmin or @rescore in the #rescore-project channel.
-
+As with revisions and aesthetic changes, a rescore typically requires community approval. You can find more information on rescores [here](https://docs.retroachievements.org/Achievement-Set-Revisions/).
 
 ## Factors to Consider While Scoring Achievements
 
