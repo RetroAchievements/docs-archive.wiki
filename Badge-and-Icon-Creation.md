@@ -5,9 +5,9 @@ Icons are **user uploaded** images that are used throughout the site to represen
 
   ![Sonic the Hedgehog Icon](https://retroachievements.org/Images/016743.png)  
 
-### Designing new game Icons - styling guide
+### Designing New Game Icons - Styling Guide
 
-When designing a new game icon consider the following: Much of the community prefers that **game Icons use art assets that were made for the original game;**
+When designing a new game icon consider the following: Much of the community prefers that **game icons use art assets that were made for the original game;**
 - from inside the game, 
 - or for the game documents, 
 - or for the game manual, 
@@ -18,63 +18,40 @@ Using more current designs (or fan art) for classic video game characters might 
 
 ![mario time](https://user-images.githubusercontent.com/32706333/52103977-93bd5080-25a5-11e9-9226-4f1af1bbfa81.png)
 
-#### Flexibility for the styling guide
+#### Flexibility for the Styling Guide
 - For unlicensed games or ``~hacks~`` where there is little original art available non-official art might be reasonable.
 - Making modifications to the art assets available for would usually be reasonable.
 - Using outside or hand-made assets, say for a title or border, would be reasonable so long as the main subject uses official art.
 
-#### Do I have to follow this styling guide?
+#### Do I Have to Follow This Styling Guide?
 
 The style you choose for your designs is still up to you. You can break these rules so long as you do not break any copyright law, or upload anything vulgar, offensive or pornographic.
 
-### Other Icon Design tips
+### Other Icon Design Tips
 - Browse the [games list](http://retroachievements.org/gameList.php), to find Icons that speak to you. Mimic and innovate on the style of your favorites.
 - Many of the [Badge creation tips](#badge-creation-guidelines-and-tips) apply here as well.
 
-#### Icon file and size - best practices
+#### Icon File and Size - Best Practices
 - Uploaded Icons should be square (have the same X and Y dimensions), otherwise the resulting image will be distorted and ugly.
 - Upload using non-interlaced PNG format; avoid using a transparency layer as it will come out in the end with a flat white box.
 - Design images at 96x96 (preferred), 64x64, 48x48 or 32x32 for sharpest clarity. Icons and badges should be made in a way that the subject is clear even when sized at 32x32 as they are often reduced to this size, like on the global feed.
 
 
-### Uploading game Icons (Developer)
+### Uploading Game Icons (Developer)
 
-Achievement Developers are allowed to change game Icons freely for entries that do not have achievements. As a Developer if you'd like to post a backup of the previous image there, if there is one, or backup yours in the forum you're free to but not required. As you create a new set of achievement you are free to create or choose the image you'd like to use as the game Icon.
+Achievement Developers are allowed to change game icons freely for entries that do not have achievements. As a Developer if you'd like to post a backup of the previous image there, if there is one, or backup yours in the forum you're free to but not required. As you create a new set of achievements you are free to create or choose the image you'd like to use as the game icon.
 
-To change a game Icon first go to the game page and click on the Dev tools:  
+To change a game icon first go to the game page and click on the Dev tools:  
 ![change game icon 1](https://camo.githubusercontent.com/cc05291f1f0da98ef8fd429fbdd6f201735c3edb/68747470733a2f2f692e696d6775722e636f6d2f7371784f6a794c2e706e67)
 
 Then click the choose file button highlighted. Find the file on your PC, and then press the submit button highlighted:  
 ![change game icon 2](https://user-images.githubusercontent.com/32706333/52103542-62438580-25a3-11e9-8ede-ce5857abd7ce.png)
 
-If a game has existing achievements game Icon changes need to go through the [Icon Gauntlet](#game-icon-gauntlet).
+If a game has existing achievements, game icon changes need to go through [revision process](http://docs.retroachievements.org/Achievement-Set-Revisions/).
 
+### Uploading game icons (non-Developer)
 
-### Uploading game Icons (non-Developer)
-
-Yes, you absolutely can, but read the rules for the [Icon Gauntlet](#game-icon-gauntlet). It will also be good to review the guidelines for [designing new game Icons](#designing-new-game-icons---styling-guide).
-
-
-### Game Icon Gauntlet
-
-The game Icon Gauntlet pits a user posted new Icons and Badges in a **head-to-head** fight with the standing Icon. The **popular vote** which will take place in the [#Icon-Gauntlet](https://discordapp.com/channels/310192285306454017/527943666812321795) Discord channel and will determine which stays and which goes. All verified Discord users are eligible to cast their deciding vote. [DrPixel](http://retroachievements.org/User/DrPixel) is the manager of all aspects of this on ongoing contest.
-
-#### Rules for Submitting a new game Icon
-- Any verified RetroAchievments user can submit a new game Icon or Badges.
-- Only submit Icons and Badges for games that have existing achievements.
-- Icon and Badge submissions must be related to the game or achievements; no lewd graphics.
-- *Recommended:* Icons are best created at 96x96, 64x64 or 32x32. Create PNG image files for best quality.
-- *Recommended:* Badges are best created at 64x64 or 32x32. Create PNG image files for best quality.
-- Post them in [this forum topic](http://retroachievements.org/viewtopic.php?t=8064&o=0).
-   - To properly display the image post it using the image forum tag ``[img=http://YourImageURL.png]``
-   - State the game that your Icon or Badges are intended to replace. (Even better use the ``[game=GameID]`` forum tag. You can see the game id by looking at the url of the game page)
-- When posting a new set of Badges, post all the new images along side the old ones so they can easily be presented side-by-side publicly.
-
-#### The Icon Gauntlet Vote
-- The vote takes place in the [#Icon-Gauntlet](https://discordapp.com/channels/310192285306454017/527943666812321795) Discord channel and open is to all Verified _(green name)_ Discord users.
-- New votes are posted weekly and the vote lasts for the week.
-- Majority wins.
-- In the event of a tie, there will be a revote.
+Yes, you absolutely can, but they are subject to [revisions](http://docs.retroachievements.org/Achievement-Set-Revisions/). It will also be good to review the guidelines for [designing new game icons](#designing-new-game-icons---styling-guide).
 
 ### What happens to the image when you upload a game Icon
 
@@ -158,7 +135,7 @@ If the game has existing badges review and follow the procedure for [Uploading B
 
 ### Making new Badges for existing achievements
 
-If you'd like to make improved badges for existing achievement you can. Your images will go through the (Game Icon Gauntlet)[#game-icon-gauntlet], which will put your creations to a community vote.
+If you'd like to make improved badges for existing achievements, you can. Your images will go through the (revision process)[https://docs.retroachievements.org/Achievement-Set-Revisions/], which will put your creations to a community vote.
 
 Post all the new images you'd like to replace current ones in the [Icon Gauntlet Forum Topic](http://retroachievements.org/viewtopic.php?t=8064&o=0). Also post all the badges that the new images are meant to replace. They will be placed for a community review by as a single vote. After a community vote is complete if you are a dev you can replace the Badges or if you are not, ask for help in the #help-me channel on Discord or in the [Icon Gauntlet Forum Topic](http://retroachievements.org/viewtopic.php?t=8064&o=0).
 
