@@ -49,43 +49,11 @@ When making a public criticism stay civil by keeping to the facts and your opini
 
 For the sanity and morale of the community try to keep your criticism encouraging, constructive and optimistic.
 
-## Discord Chat Specific Rules
-
-Stay on topic within the channel you are in. Some channels are strict in this while others are very flexible. Check the channel description at the top and also see how others are using the channel.
-
-## Forum Etiquette 
-### Post it! 
-- Your post is on-topic, it directly relates to the subject of the thread.
-- Your post brings new ideas or outlooks to the discussion. 
-- Your post has your ideas and point of view on the subject. 
-- Your post is a direct answer to the question of others. 
-- Your post is reiterating long buried points that you believe need new light. 
-- Your post has reasoned criticism of other's view points and ideas. 
-- Your post has evidence to back up your claims.
-
-### Leave it out! 
-- Trolling, or making fun of the position or character of others. 
-- Vague complaints.
-- memes, teasing.
-- Off topic chatting or meta-discussion.
-- Agreeing or validating other users, *without adding reasoning*. 
-- Disagreeing or criticizing the position of others with others without providing a reasoned counter-argument. 
-- Spam and content-less posts. 
-- Directly or indirectly attacking the character of other posters. 
-- Aggressively or passive-aggressively attacking the position of others. 
-- Arguing with or opposing moderator directions. 
-
-If others are showing bad form *do not play the moderator!*
-- Instead of matching or one-uping their tone be the bigger person and use good forum etiquette. 
-- Instead of telling them they are spamming/trolling/flaming/being toxic ignore that portion or all of what they've said and contact a moderator (if needed). Responding or playing moderator adds fuel to the fire and feeds trolls. 
+## Contacting the Staff
 
 If you feel moderation is needed direct your issues to [RAdmin](http://retroachievements.org/createmessage.php?t=RAdmin), a shared mod-mail account, via PM.
 
 If you have problems with how any moderation action takes place send a PM to [RAdmin](http://retroachievements.org/createmessage.php?t=RAdmin) or email ramodmail@gmail.com. This is a shared moderation account that all mods and admin see, the issue will be discussed and dealt with fairly.
-
-### Arguments
-
-It's fine and often good to have an argument, but it's important to keep it productive. See [Graham's Hierarchy of Disagreement](https://en.wikipedia.org/wiki/File:Graham%27s_Hierarchy_of_Disagreement.svg) to know what is appropriate. Anything below **contradiction** is not good enough for the forum, as in criticizing tone, attacking the character of others or name-calling isn't acceptable.
 
 
 ## Cheating
