@@ -28,7 +28,7 @@ The complete list of pages is on the sidebar, but here's a brief description of 
 
 - [How to contribute if you are not a developer](How-to-contribute-if-you-are-not-a-developer): if you don't know how to develop achievements, there are many other ways to contribute with the community.
 
-You can help to improve these docs editing/creating the pages at [RetroAchievements wiki](https://github.com/RetroAchievements/docs/wiki).
+You can help to improve these docs by editing/creating the pages at [RetroAchievements wiki](https://github.com/RetroAchievements/docs/wiki).
 
 ## Translations
 
