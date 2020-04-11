@@ -297,5 +297,8 @@ If you make changes to the `XXX-Rich.txt` file, and reselect the menu option, it
 |-6|`INVALID_OPERATOR`|An unknown operator was encountered. The most common cause of this is using `!` instead of `!=`|
 |-16|`MISSING_VALUE`|A macro was encountered without providing a value (i.e. `@Points` instead of `@Points(0xh1234)`)|
 |-18|`MISSING_DISPLAY_STRING`|The rich presence script did not contain a `Display:` element, or contained only conditional display strings|
+|-20|`RC_INVALID_VALUE_FLAG`|A non-combining flag is used in a non-trigger context. Combining flags are AddSource, SubSource, AddHits, AddAddress and AndNext.
 
 Additionally, if you see `[Unknown macro]`, that means the macro name could not be resolved. For example `@Points(0xh1234)` without defining `Format:Points` would generate `[Unknown macro]Points(0xh1234)`.
+
+This issue happens sometimes when a Rich Presence is created in the `<GameID>-Rich.txt` file in the `RACache>Data` folder. In this case the issue can be fixed by adding an empty line at the start of the file.
