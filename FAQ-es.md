@@ -75,12 +75,12 @@ Actualmente se pueden obtener logros a través de RetroArch en las siguientes pl
 - [stable](https://buildbot.libretro.com/stable/)
 - [nightly](https://buildbot.libretro.com/nightly/)
 
-Una vez que lo hayas instalado y hecho la configuración inicial, sigue esta guía para configurar los logros: [https://docs.libretro.com/guides/retroachievements/](https://docs.libretro.com/guides/retroachievements/)
+Una vez que lo hayas instalado y hecho la configuración inicial, sigue esta guía para configurar los logros: [https://libretro.readthedocs.io/en/latest/guides/retroachievements/](https://libretro.readthedocs.io/en/latest/guides/retroachievements/)
 
 
 #### ¿Qué núcleo (Core) RetroArch debería usar?
 
-Hay que tener en cuenta que no todos los núcleos (Core) de RetroArch son compatibles con RetroAchievements. [Consulta esta lista para ver cuál elegir](https://docs.libretro.com/guides/retroachievements/#cores-compatibility).
+Hay que tener en cuenta que no todos los núcleos (Core) de RetroArch son compatibles con RetroAchievements. [Consulta esta lista para ver cuál elegir](https://libretro.readthedocs.io/en/latest/guides/retroachievements/#cores-compatibility).
 
 #### ¿Cómo puedo ver la insignia (Badge) cuando gano un logro en RetroArch?
 
@@ -88,7 +88,7 @@ Esta función fue implementada en RetroArch 1.7.7 (May/2019), aunque aun hay alg
 
 ## RetroArch/RALibretro no corre mi juego de arcade. ¿Que tengo que hacer?
 
-**Primero lo primero**: percatate de estar utilizando el núcleo de RetroArch correcto. Checa aqui cual nucleo deberias de utilizar para poder utilizar la función de RetroAchievements en juegos de arcade: https://docs.libretro.com/guides/retroachievements/#arcade
+**Primero lo primero**: percatate de estar utilizando el núcleo de RetroArch correcto. Checa aqui cual nucleo deberias de utilizar para poder utilizar la función de RetroAchievements en juegos de arcade: https://libretro.readthedocs.io/en/latest/guides/retroachievements/#arcade
 
 **Segundo punto**: Los ROMs de Arcade son mas complicados que los de consolas. Hay algunos conceptos y terminologias que necesitas entender y asi todo va a empezar a tener sentido. Aquí hay un buen texto en ingles sobre este tema: [Demystifying MAME ROMs](https://web.archive.org/web/20161116054839/http://choccyhobnob.com/articles/demystifying-mame-roms/).
 

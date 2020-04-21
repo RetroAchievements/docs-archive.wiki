@@ -48,9 +48,9 @@ Atualmente você pode ganhar conquistas via RetroArch nessas seguintes plataform
 
 Você pode [conseguir o RetroArch aqui](https://www.retroarch.com/index.php?page=platforms).
 
-Uma vez voce instalado e feito a configuração inicial, seguindo este guia para configurar as Conquistas: [https://docs.libretro.com/guides/retroachievements/](https://docs.libretro.com/guides/retroachievements/)
+Uma vez voce instalado e feito a configuração inicial, seguindo este guia para configurar as Conquistas: [https://libretro.readthedocs.io/en/latest/guides/retroachievements/](https://libretro.readthedocs.io/en/latest/guides/retroachievements/)
 
-**Mantenha em mente que nem todos os cores do RetroArch é compativel com o RetroAchievements. [Confira esta lista para ver qual escolher](https://docs.libretro.com/guides/retroachievements/#cores-compatibility).**
+**Mantenha em mente que nem todos os cores do RetroArch é compativel com o RetroAchievements. [Confira esta lista para ver qual escolher](https://libretro.readthedocs.io/en/latest/guides/retroachievements/#cores-compatibility).**
 
 `Nota do tradutor: Cores são arquivos que permitem que o RetroArch seja capaz de interpretar emuladores e posteriormente, ROMs.`
 

@@ -93,12 +93,12 @@ Currently you can earn achievements via RetroArch on the following platforms:
 - [stable](https://buildbot.libretro.com/stable/)
 - [nightly](https://buildbot.libretro.com/nightly/)
 
-Once you installed and did the initial configuration, follow this guide to setup Achievements: [https://docs.libretro.com/guides/retroachievements/](https://docs.libretro.com/guides/retroachievements/)
+Once you installed and did the initial configuration, follow this guide to setup Achievements: [https://libretro.readthedocs.io/en/latest/guides/retroachievements/](https://libretro.readthedocs.io/en/latest/guides/retroachievements/)
 
 
 #### Which RetroArch core should I use?
 
-Keep in mind that not every RetroArch core is compatible with RetroAchievements. [Check this list to see which one to choose](https://docs.libretro.com/guides/retroachievements/#cores-compatibility).
+Keep in mind that not every RetroArch core is compatible with RetroAchievements. [Check this list to see which one to choose](https://libretro.readthedocs.io/en/latest/guides/retroachievements/#cores-compatibility).
 
 
 #### How can I see the badge when I earn an achievement on RetroArch?
@@ -139,7 +139,7 @@ A good practice is to check the official game's forum topic. If you still don't 
 
 ## RetroArch/RALibretro doesn't launch my arcade game. What should I do?
 
-**First things first**: be sure you're using the correct RetroArch core. Check here which core you should use to get the RetroAchievements feature for arcade games: https://docs.libretro.com/guides/retroachievements/#arcade
+**First things first**: be sure you're using the correct RetroArch core. Check here which core you should use to get the RetroAchievements feature for arcade games: https://libretro.readthedocs.io/en/latest/guides/retroachievements/#arcade
 
 **Second thing**: Arcade ROMs are more complicated than console ROMs. There are a few concepts and terminology you need to understand and then it will start to make sense. Here is a good text on this matter: [Demystifying MAME ROMs](https://web.archive.org/web/20161116054839/http://choccyhobnob.com/articles/demystifying-mame-roms/).
 
