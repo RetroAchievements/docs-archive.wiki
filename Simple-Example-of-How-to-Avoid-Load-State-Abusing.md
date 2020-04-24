@@ -1,4 +1,8 @@
-(Edit as of dll version 0.73 this is usually inaccurate)
+_NOTE:_ Load State abuse is currently only an issue in RetroArch. In the standalone emulators, the hit counts are persisted with the save state, so they can't be arbitrarily manipulated as described below. In both RetroArch and the standalone emulators, save states cannot be loaded in hardcore, which further limits the impact of abuse. If your achievement misfires when using load states, we won't hold it against you but you may receive tickets. Just be aware of the problem and if you can attribute the failure to using load states and confirm the user was using load states, you can close the ticket with "Another Reason" and detail why you believe its related to using load states.
+
+Applying a solution similar to the one below also protects against cheat codes or passwords where the user might skip right to the last level. Use your best judgment when deciding how much effort you want to apply in adding logic like this to your sets. It's much more important that the set functions appropriately in hardcore mode (where you cannot load states). You should still protect against cheat codes, passwords, and in-game saves.
+
+***
 
 In this example the game is [Zooming Secretary (NES)](http://retroachievements.org/Game/4650), and the Achievement is [Great Job! - Now you can take a rest](http://retroachievements.org/Achievement/55102), for beating the game.
 
