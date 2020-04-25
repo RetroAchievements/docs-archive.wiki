@@ -118,3 +118,17 @@ To protect achievements from using UniBIOS all we need to do is to include a sim
 
 **Here is how the same RAM region looks when other BIOS are used (here MSV):**
 ![unineo2](http://bit.ly/UniNeo2)
+
+## PlayStation
+
+The RAM from $0000-$FFFF is reserved for the kernel. The boot executable name appears to reliably be placed at $9E18 AND $B8B0. The boot executable name almost always contains the disc serial, which is unique per region, so this can often be used to determine which version of a game the player is using. 
+
+```
+Spyro the Dragon                         SCUS_942.28
+
+9E18 5C 53 43 55 53 5F 39 34 32 2E 32 38 3B 31
+      \  S  C  U  S  _  9  4  2  .  2  8  ;  1
+      
+B8B0 63 64 72 6F 6D 3A 5C 53 43 55 53 5F 39 34 32 2E 32 38 3B 31
+      c  d  r  o  m  :  \  S  C  U  S  _  9  4  2  .  2  8  ;  1
+```
