@@ -86,9 +86,9 @@ After the time you've reserved a set wait at least 48 hours before you publish i
 You can (and should) be as creative as you can, but there are some concepts that are **NOT** welcome for achievements, such as:
 
 1. Require glitches (acceptable in [Bonus sets](Bonus-Sets)). 
-2. Require two players.
+2. Require two players (acceptable in [Multi sets](Multi-Sets)).
 3. Require perfection all game (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
-4. Dying (simply), or playing bad without any purpose.
+4. Dying (simply), or playing bad without any purpose (acceptable for extra content like special cutscene).
 5. NSFW content in text or image.
 6. Achievements popping frequently with little effort from the player (including multiple achievements for doing the same task, such as one for beating a boss and another one for getting the item left by the boss, etc.)
 7. Achievements obtainable with zero effort for no meaningful purpose (example: start the game as character X, collect one coin). It's acceptable if there's something fun/historical/interesting you want to address.
