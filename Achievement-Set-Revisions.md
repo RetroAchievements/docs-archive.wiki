@@ -74,24 +74,38 @@ Some achievement sets can be rescored without going through the voting process:
 
 
 ## Icon Gauntlet
-The Icon Gauntlet pits a user posted new Icons and Badges in a **head-to-head** fight with the standing Icon. The **popular vote** which will take place in the [#Icon-Gauntlet](https://discordapp.com/channels/310192285306454017/527943666812321795) Discord channel and will determine which stays and which goes. All verified Discord users are eligible to cast their deciding vote.
+The Icon Gauntlet is used to vote for new Game Icons or new Badges for a set. With the vote it is checked which version is preferred by the community.
 
-#### Rules for Submitting a new game Icon
-- Any verified RetroAchievments user can submit a new game Icon or Badges.
-- Only submit Icons and Badges for games that have existing achievements.
-- Icon and Badge submissions must be related to the game or achievements; no lewd graphics.
-- *Recommended:* Icons are best created at 96x96, 64x64 or 32x32. Create PNG image files for best quality.
-- *Recommended:* Badges are best created at 64x64 or 32x32. Create PNG image files for best quality.
-- Post them in [this forum topic](http://retroachievements.org/viewtopic.php?t=8064&o=0).
-   - To properly display the image post it using the image forum tag ``[img=http://YourImageURL.png]``
-   - State the game that your Icon or Badges are intended to replace. (Even better use the ``[game=GameID]`` forum tag. You can see the game id by looking at the url of the game page)
-- When posting a new set of Badges, post all the new images along side the old ones so they can easily be presented side-by-side publicly.
+### Approval
 
-#### The Icon Gauntlet Vote
-- The vote takes place in the [#Icon-Gauntlet](https://discordapp.com/channels/310192285306454017/527943666812321795) Discord channel and open is to all Verified _(green name)_ Discord users.
-- New votes are posted weekly and the vote lasts for the week.
-- Majority wins.
-- In the event of a tie, there will be a revote.
+Any user wanting to change the Game Icon or Badges of a set need to:
+
+1. Create the Game Icon or a full set of new badges.
+2. Upload the work on an image sharing site (e.g. https://imgur.com/, http://lensdump.org, etc.)
+3. Post your images in [the correct forum topic](https://retroachievements.org/viewtopic.php?t=8064). 
+
+    - Add the `[game=GameID]` tag and insert the Game ID which can be found in the URL of the game's page.
+    - Add the `[img=http://YourImageURL.png]` tag and insert the URL from your image into it along side the one which should be replaced and mark which of them is the new one.
+
+4. Post the link to the old Icon/Badges and the new ones in the `#revision-voting` channel on Discord or wait until the server team does it.
+     <details>
+      <summary>Discord Template</summary>
+      @icon-gauntlet<br>
+      :bar_chart: [Game Name] [Console]<br>
+      [Game URL]<br>
+      :regional_indicator_a: Current: [Old Image URL]<br>
+      :regional_indicator_b: Contender: [New Image URL]<br>
+      <br>
+      Note: In the case there are several designs, the contender list can be extended.
+     </details
+5. Voting will be active for 24 hours. If the voting passes, a developer can replace the Icon/Badges.
+
+**Notes:** Game icons have the size of 96x96 and badges have a size of 62x64 pixels. PNG images have the best quality.
+
+### No Need for Approval
+
+1. The current game has no badge.
+2. The new icon/badge is exactly the same in a better quality.
 
 ## WIP - Voting
 
