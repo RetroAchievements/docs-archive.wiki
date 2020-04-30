@@ -86,7 +86,7 @@ Upon reserving a set, wait at least 24 hours before promoting it to core. This a
 You can (and should) be as creative as you can, but there are some concepts that are **NOT** welcome for achievements, such as:
 
 1. Require glitches (acceptable in [Bonus sets](Bonus-Sets)). 
-2. Require two players (acceptable in [Multi sets](Multi-Sets)).
+2. Require two players (acceptable in "Multi" sets).
 3. Require perfection all game (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
 4. Dying (simply), or playing bad without any purpose (acceptable for extra content like special cutscene).
 5. NSFW content in text or image.
