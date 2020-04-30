@@ -65,7 +65,7 @@ Do not ask, pressure or discourage anyone from working on any game, in public or
 
 #### 6. Reservation Cool-Down
 
-After the time you've reserved a set wait at least 48 hours before you publish it. This allows reservation review and to clear up any possible reservation disputes.
+Upon reserving a set, wait at least 24 hours before promoting it to core. This allows time for reservation review and to clear up any possible reservation disputes. If you believe a set is ready for core within 24 hours, an early promotion may be subject to approval.
 
 ### Important Notes
 
