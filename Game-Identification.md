@@ -59,7 +59,7 @@ If the ROM starts with `NES\1a`($4E $45 $53 $1A), the first 16 bytes are ignored
 If the size of the file is 512 bytes more than a multiple of 8K, the first 512 bytes are ignored and the remaining file contents are hashed. If the size of the file is not 512 bytes more than a multiple of 8K, the entire file is hashed.
 
 
-## Nintendo DS
+### Nintendo DS
 
 An NDS ROM has a 0x160 byte header. In this header are pointers to icon/title information and to the boot code for both processors. The hash method combines the header, the two pieces of boot code, and the icon/title information and hashes the result.
 
@@ -75,7 +75,7 @@ The first 512 bytes of track 0 are hashed. This contains the volume header and R
 Immediately following those 512 bytes are an arbitrary amount of code that validates the region and loads the primary executable. Without processing the code, we cannot determine what additional file(s) to hash, so this was determined to be sufficient as an alternative to hashing the entire CD.
 
 
-## Atari Lynx
+### Atari Lynx
 
 If the ROM starts with `LYNX\0`, the first 64 bytes are ignored and the remaining file contents are hashed. If the ROM does not start with `LYNX\0`, the entire file is hashed.
 
