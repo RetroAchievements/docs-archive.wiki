@@ -3,7 +3,7 @@
 Any changes to a set with existing achievements is considered a revision. They typically require community approval by presenting a plan in the game's forum topic and in the `#revision-voting` channel on Discord. 
 
 There are three types:
-- [Standard Revisions](#Standard-Revisions) - Changes to an achievement set that affect another developer's work. These include adding achievements, removing achievements, reworking existing achievements, making changes to existing leaderboards, and making changes to existing rich presence. (pingable Discord role is `@revision-voting`)
+- [Standard Revisions](#Standard-Revisions) - Changes to an achievement set that affect another developer's work. These include adding achievements, removing achievements, and reworking existing achievements. (pingable Discord role is `@revision-voting`)
 - [Rescores](#Rescores) - Changes to the point value of an achievement. (pingable Discord role is `@rescore`)
 - [Icon-Gauntlet](#Icon-Gauntlet) - Changes to a game page's icon that is awarded upon mastering a set and changes to the individual achievement badges. (pingable Discord role is `@icon-gauntlet`)
 
@@ -17,8 +17,6 @@ Any developer wanting to revise a set need to:
     - Addition
     - Demotion
     - Achievement rework
-    - Change to leaderboards
-    - Change to rich presence
 
 2. Resolve the open tickets for all achievements that will be kept in the set.
 
@@ -28,10 +26,9 @@ Any developer wanting to revise a set need to:
 
 **Note:** Anonymous revision proposals - If desired, a developer can choose to propose a revision plan while remaining anonymous throughout the voting process.  Simply contact a mod or admin to request that the plan be presented on your behalf.
 
-### Approval
 Anyone in the community can express their concerns or objections. Allow time for discussion and for the developer to adjust their plan if they decide to. If any concerns or objections were expressed, regardless of the developer adjusting the plan, a vote will take place.
 
-Once the discussion has settled a vote should be posted by a developer in the #revision-voting channel. 
+Once the discussion has settled, a vote should be posted by a developer in the #revision-voting channel. 
 
 The vote is approved/rejected after 24 hours. It is pass/fail by simple majority.
 
@@ -40,25 +37,22 @@ The vote is approved/rejected after 24 hours. It is pass/fail by simple majority
 
 - If you are adding a **similar** concept to one found in the set, where possible reuse the old concept and update it rather than make a new one.
 
-This prevents players from needing to unnecessarily re-earn achievements, restricts needless changes to sets, and preserves good quality developer work and concepts.
+This prevents players from having to unnecessarily re-earn achievements, restricts needless changes to sets, and preserves good quality developer work and concepts.
 
-### After Approval
-
-If producing the revision is taking a longer time, every three months (+/- 2 weeks) make a new post in the official forum topic explaining your current progress and renewing the revision. Not doing so will invalidate the revision; the revision plan will need to get new approval.
+If producing the revision is taking a longer time, every three months (+/- 2 weeks) make a new post in the official forum topic explaining your current progress and renew the revision. Not doing so will invalidate the revision and the plan will need to get approved again. 
 
 ### No Need for Approval
  - Adding rich presence or leaderboards to an entry that doesn't have them.
  - Making changes to an achievement or to an achievement set where you are the original author and no other developer has revised it; it is still a good idea to post the plan for your changes in the forum. 
  - Resolving tickets or bugs on achievements made by developers who have have **10 or more open tickets that are older than two months** (you can see their open tickets from the Ticket Manager). This developer is considered **inactive** in their tickets. In these cases you're only allowed to fix the achievement to match the description; do not change the intention of the achievement without going through the revision process above. If you find a problem with an achievement that has an **active developer** either create a ticket or contact them to assist in resolution.
  - Adding battery save, cheat code, or password protections to achievements where the developer is **inactive**. (be sure to properly test your changes). If they are **active**, either create a ticket or contact them to assist applying the improvements.
- - Fixing misspellings, grammatical errors, and other typos in the achievement names or descriptions.
+ - Fixing misspellings, grammatical errors, and other typos in the achievement names or descriptions. In some cases, these are intentional, so be sure to make note of it in the forum. 
  - Making updates to game page information and title / screenshot / box art images.
 
 ## Rescores
 
-Up until June 2019, RetroAchievements sets had a cap of 400 points, with no restrictions on individual achievements. The set cap was removed to focus less on overall set totals and more on the achievements themselves. This initiative was also meant to eliminate the misconception that a set worth 400 points is a "complete" set, but is also an ongoing community project to promote fairness across the board. Information on the scoring process can be found [here](https://docs.retroachievements.org/Achievement-Scoring/).
+Up until June 2019, RetroAchievements sets had a cap of 400 points, with no restrictions on individual achievements. The set cap was removed to focus less on overall set totals and more on the achievements themselves. This initiative was also meant to eliminate the misconception that a set worth 400 points is a "complete" set, but is also an ongoing community effort to promote fairness across the board. Information on the scoring process can be found [here](https://docs.retroachievements.org/Achievement-Scoring/).
 
-### Approval
 Anyone wanting to rescore a set needs to:
 1. Prepare a rescore plan that shows the original scores and the proposed scores. A quick and easy way to do this is by utilizing [this sheet](https://docs.google.com/spreadsheets/d/1Klh_O66a_ZOtxIAvCv4n7L032GwvAwctTDsdp1zlfAQ/edit?usp=sharing); you can enter the Game ID in F2 to bring up a full list of that game's achievements and scores.
 2. Post the plan in the game's forum topic.
@@ -100,13 +94,17 @@ Any user wanting to change the Game Icon or Badges of a set need to:
      </details
 5. Voting will be active for 24 hours. If the voting passes, a developer can replace the Icon/Badges.
 
-**Notes:** Game icons have the size of 96x96 and badges have a size of 62x64 pixels. PNG images have the best quality.
+**Notes:** Game icons have the size of 96x96 and badges have a size of 64x64 pixels. PNG images have the best quality.
 
 ### No Need for Approval
 
 1. The current game has no badge.
-2. The new icon/badge is exactly the same in a better quality.
+2. The new icon/badge(s) display the same content, but are of better quality.
 
-## WIP - Voting
+## Voting and Discussion
 
-*General info on voting and info about abusing the revision process.*
+Revision voting was originally dev-only and remained that way until late-2019 when the top 150 players were granted access to the channels. More recently, this was discarded in favor of an opt-in role that any verified Discord user can obtain.
+
+- If you vote against changes in a set, please state your reasoning in the discussion channel. This is so potential compromises can be made for a broader acceptance of the changes.
+- Hijacking revision, rescore, or icon-gauntlet votes will not be tolerated. Votes from alt accounts will be discarded if discovered and repeated occurrences will result in the alt account being removed from the server. If the alt's primary account is confirmed, they will be issued the `@vote-ban` role, which prevents further participation in voting.
+
