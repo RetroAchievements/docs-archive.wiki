@@ -70,8 +70,6 @@ Some achievement sets can be rescored without going through the voting process:
 ## Icon Gauntlet
 The Icon Gauntlet is used to vote for new Game Icons or new Badges for a set. With the vote it is checked which version is preferred by the community.
 
-### Approval
-
 Any user wanting to change the Game Icon or Badges of a set need to:
 
 1. Create the Game Icon or a full set of new badges.
