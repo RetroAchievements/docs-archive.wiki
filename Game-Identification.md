@@ -57,15 +57,14 @@ Disk images (both floppy and hard disks) loaded in drive 1 are fully hashed.
 __NOTE__: As saving and other manipulations can mutate disk data, local copies of loaded images are required to ensure that their hashes do not change across sessions.
 
 
+### Arcade
+
+The filename string without the extension (xxx.zip) is hashed. It is case-sensitive.
+
 
 ### Atari Lynx
 
 If the ROM starts with `LYNX\0`, the first 64 bytes are ignored and the remaining file contents are hashed. If the ROM does not start with `LYNX\0`, the entire file is hashed.
-
-
-### FBA (Arcade)
-
-The filename string without the extension (xxx.zip) is hashed. It is case-sensitive.
 
 
 ### PC-8001 / PC-8801
@@ -108,7 +107,6 @@ The primary executable and its name are hashed as follows:
 * The primary executable name (and it's path) are extracted from SYSTEM.CNF and written to a buffer.
 * The contents of the primary executable are appended to the buffer.
 * The buffer is hashed.
-
 
 
 ### Sega CD
