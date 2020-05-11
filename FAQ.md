@@ -93,17 +93,17 @@ Currently you can earn achievements via RetroArch on the following platforms:
 - [stable](https://buildbot.libretro.com/stable/)
 - [nightly](https://buildbot.libretro.com/nightly/)
 
-Once you installed and did the initial configuration, follow this guide to setup Achievements: [https://libretro.readthedocs.io/en/latest/guides/retroachievements/](https://libretro.readthedocs.io/en/latest/guides/retroachievements/)
+Once you installed and did the initial configuration, follow this guide to setup Achievements: [https://docs.libretro.com/guides/retroachievements/](https://docs.libretro.com/guides/retroachievements/)
 
 
 #### Which RetroArch core should I use?
 
-Keep in mind that not every RetroArch core is compatible with RetroAchievements. [Check this list to see which one to choose](https://libretro.readthedocs.io/en/latest/guides/retroachievements/#cores-compatibility).
+Keep in mind that not every RetroArch core is compatible with RetroAchievements. [Check this list to see which one to choose](https://docs.libretro.com/guides/retroachievements/#cores-compatibility).
 
 
 #### How can I see the badge when I earn an achievement on RetroArch?
 
-This feature was implemented in RetroArch 1.7.7 (May/2019), however there are some platforms where it still doesn't work (such as PS Vita). You just need to assure the Menu Widget option enabled (and it's usually enabled by default).
+This feature was implemented in RetroArch 1.7.7 (May/2019), however there are some platforms where it still doesn't work. You just need to assure the Menu Widget option enabled (and it's usually enabled by default).
 
 
 ## What are the white points?
@@ -139,7 +139,7 @@ A good practice is to check the official game's forum topic. If you still don't 
 
 ## RetroArch/RALibretro doesn't launch my arcade game. What should I do?
 
-**First things first**: be sure you're using the correct RetroArch core. Check here which core you should use to get the RetroAchievements feature for arcade games: https://libretro.readthedocs.io/en/latest/guides/retroachievements/#arcade
+**First things first**: be sure you're using the correct RetroArch core. [Check here which core you should use to get the RetroAchievements feature for arcade games](https://docs.libretro.com/guides/retroachievements/#arcade).
 
 **Second thing**: Arcade ROMs are more complicated than console ROMs. There are a few concepts and terminology you need to understand and then it will start to make sense. Here is a good text on this matter: [Demystifying MAME ROMs](https://web.archive.org/web/20161116054839/http://choccyhobnob.com/articles/demystifying-mame-roms/).
 
@@ -163,6 +163,7 @@ If the achievement wasn't awarded to you can get it [manually awarded](#how-can-
 
 
 ### How do I report a broken achievement?
+
 There are two ways to report broken achievements. In the emulator title bar go to **RetroAchievements** ⇒ **Report Broken Achievements**:
 
 1. For [Official RetroAchevement emulators](#official-retroachievementsorg-emulators) only:
@@ -174,7 +175,6 @@ There are two ways to report broken achievements. In the emulator title bar go t
 ![open-ticket-on-site](https://cdn.discordapp.com/attachments/484977989470126081/533009389490012171/unknown.png)
 
 If you use the [Official RetroAchevement emulators](#official-retroachievementsorg-emulators) you can also report problems from the website achievement page, but it is preferred that you use the method built into the emulators. 
-
 
 
 #### What details should I add to a broken achievement report?
