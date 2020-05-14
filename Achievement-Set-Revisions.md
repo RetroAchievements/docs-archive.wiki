@@ -72,7 +72,7 @@ The Icon Gauntlet is used to vote for new Game Icons or new Badges for a set. Wi
 
 Any user wanting to change the Game Icon or Badges of a set need to:
 
-1. Create the Game Icon or a full set of new badges.
+1. Create the Game Icon or new badges.
 2. Upload the work on an image sharing site (e.g. https://imgur.com/, http://lensdump.org, etc.)
 3. Post your images in [the correct forum topic](https://retroachievements.org/viewtopic.php?t=8064). 
 
@@ -92,7 +92,10 @@ Any user wanting to change the Game Icon or Badges of a set need to:
      </details
 5. Voting will be active for 24 hours. If the voting passes, a developer can replace the Icon/Badges.
 
-**Notes:** Game icons have the size of 96x96 and badges have a size of 64x64 pixels. PNG images have the best quality.
+
+**Notes:** 
+- In cases where there are several designs, the contender list can be extended. **Remember to add the letter emojis, in alphabetical order, as soon as you post the proposal so people can vote by clicking on them.**
+- Game icons have the size of 96x96 and badges have a size of 64x64 pixels. PNG images have the best quality.
 
 ### No Need for Approval
 
