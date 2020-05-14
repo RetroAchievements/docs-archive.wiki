@@ -18,11 +18,9 @@ Any developer wanting to revise a set need to:
     - Demotion
     - Achievement rework
 
-2. Resolve the open tickets for all achievements that will be kept in the set.
+2. Present the plan in the game's forum topic.
 
-3. Present the plan in the game's forum topic.
-
-4. Post a link to that topic in `#revision-voting`. If you're not on Discord, another developer can do it for you.
+3. Post a link to that topic in `#revision-voting`. If you're not on Discord, another developer can do it for you.
 
 **Note:** Anonymous revision proposals - If desired, a developer can choose to propose a revision plan while remaining anonymous throughout the voting process.  Simply contact a mod or admin to request that the plan be presented on your behalf.
 
@@ -33,11 +31,11 @@ Once the discussion has settled, a vote should be posted by a developer in the #
 The vote is approved/rejected after 24 hours. It is pass/fail by simple majority.
 
 ### When Making a Revision
-- Try to avoid making copies of existing achievements, or clone and demote existing copies. If there are issues with current achievements make fixes to the existing ones.
+- Try to avoid making copies of existing achievements, or clone and demote existing copies. If there are issues with current achievements make fixes to the existing ones. 
 
-- If you are adding a **similar** concept to one found in the set, where possible reuse the old concept and update it rather than make a new one.
+- Resolve any open tickets for achievements that will be kept in the set. 
 
-This prevents players from having to unnecessarily re-earn achievements, restricts needless changes to sets, and preserves good quality developer work and concepts.
+- If you are adding a **similar** concept to one found in the set, where possible reuse the old concept and update it rather than make a new one. This prevents players from having to unnecessarily re-earn achievements, restricts needless changes to sets, and preserves good quality developer work and concepts.
 
 If producing the revision is taking a longer time, every three months (+/- 2 weeks) make a new post in the official forum topic explaining your current progress and renew the revision. Not doing so will invalidate the revision and the plan will need to get approved again. 
 
