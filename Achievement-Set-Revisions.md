@@ -22,13 +22,9 @@ Any developer wanting to revise a set need to:
 
 3. Post a link to that topic in `#revision-voting`. If you're not on Discord, another developer can do it for you.
 
+4. Once a revision vote is posted, the developer can address any comments, concerns, and objections the community may have to the plan. The vote is approved/rejected after 24 hours and is pass/fail by simple majority.
+
 **Note:** Anonymous revision proposals - If desired, a developer can choose to propose a revision plan while remaining anonymous throughout the voting process.  Simply contact a mod or admin to request that the plan be presented on your behalf.
-
-Anyone in the community can express their concerns or objections. Allow time for discussion and for the developer to adjust their plan if they decide to. If any concerns or objections were expressed, regardless of the developer adjusting the plan, a vote will take place.
-
-Once the discussion has settled, a vote should be posted by a developer in the #revision-voting channel. 
-
-The vote is approved/rejected after 24 hours. It is pass/fail by simple majority.
 
 ### When Making a Revision
 - Try to avoid making copies of existing achievements, or clone and demote existing copies. If there are issues with current achievements make fixes to the existing ones. 
