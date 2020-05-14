@@ -78,6 +78,8 @@ Any user wanting to change the game icon or badges of a set need to:
 
     - Add the `[game=GameID]` tag and insert the Game ID which can be found in the URL of the game's page.
     - Add the `[img=http://YourImageURL.png]` tag and insert the URL from your image into it along side the one which should be replaced and mark which of them is the new one.
+    - An example of a typical game icon vote can be seen [here](https://i.lensdump.com/i/jmYiMQ.png).
+    - An example of a typical badge vote can be seen [here](https://i.lensdump.com/i/jmYgbx.png).
 
 4. Post links to the old icon/badges and their contenders in the `#revision-voting` channel on Discord by using the following template:
      <details>
@@ -88,12 +90,12 @@ Any user wanting to change the game icon or badges of a set need to:
       :regional_indicator_a: Current: [Old Image URL]<br>
       :regional_indicator_b: Contender: [New Image URL]<br>
       <br>
-     </details
+     </details>
 5. Voting will be active for 24 hours. If the voting passes, a developer can replace the Icon/Badges.
 
 
 **Notes:** 
-- In cases where there are several designs, the contender list can be extended. **Remember to add the letter emojis, in alphabetical order, as soon as you post the proposal so people can vote by clicking on them.**
+- In cases where there are several designs, the contender list can be extended. **Remember to add the letter emojis, in alphabetical order, as soon as you post the proposal so people can vote by clicking on them.** 
 - If you are not active on Discord, you may have someone else post the vote on your behalf. 
 
 ### No Need for Approval
