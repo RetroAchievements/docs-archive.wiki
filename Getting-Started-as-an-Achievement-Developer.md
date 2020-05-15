@@ -26,9 +26,9 @@ After you're sure your achievement is triggering at the conditions you want, you
 
 Before start ensure you have an RA emulator from the [RetroAchievements Download Page](http://retroachievements.org/download.php) first and [create an account](http://retroachievements.org/createaccount.php) so you can log in using the emulator.
 
-In this guide we'll be using RAGens to demonstrate, and the game [Sonic the Hedgehog](http://retroachievements.org/Game/1). We are using RAGens but the same applies for the other emulators.
+In this guide we'll be using RALibRetro with the Genesis Plus GX core to demonstrate, and the game [Sonic the Hedgehog](http://retroachievements.org/Game/1). We are using RALibRetro but the same applies for the standalone emulators.
 
-To begin, run the RAGens executable, and login when prompted. Next, use File -> Open and select whatever ROM you would like to find achievements for.
+To begin, run the RALibRetro executable and login when prompted. If you have not used the Genesis Plus GX core before, you can install it by going to Settings -> Manage Cores -> selecting Sega Genesis in the drop down menu -> clicking Download to the right of the core name. Once the core is installed, go to File -> Select Core -> Sega Genesis -> Genesis Plus GX. Now that you have the core selected, you'll need to load the game. Go to File -> Load Game and select the Sonic the Hedgehog ROM (we recommend using No Intro ROMs by default). 
 
 
 ## Memory Inspector
@@ -44,23 +44,25 @@ The Memory Inspector can be used to find addresses in RAM for us to use. Essenti
 **See also**: [Memory Inspector Overview](Memory-Inspector-Overview) and [Memory Digging Tips](Tips-and-Tricks#memory-digging-tips).
 
 
-To start or restart a test, click **New 8-bit Test** near the top middle.
+To start or restart a test, click **Reset** near the top left.
 
 To keep things simple, we'll start by looking for the memory address which holds the number of rings we have collected. Our steps will be the following:
 
 1. Load the ROM and start a new game.
 
-2. Reset the memory dialog: click **New 8-bit Test**.
+2. Reset the memory dialog: click **Reset**.
 
-3. Return to the game and change the number of rings in memory. For example, collect a ring.
+3. Run the first filter: click **Filter Once**.
 
-4. In the memory dialog, we now want to filter for values that are 'greater than previous values' (symbol `>`). We select this, then hit **Filter**.
+4. Return to the game and change the number of rings in memory. For example, collect a ring.
 
-Each time you perform 3 then 4, the number of possibilities or 'candidates' will get smaller. We will continue doing this until the number of candidates reaches a very small number (as few as possible), it might take 4-5 attempts. Next we can click in the results window, and monitor the memory address in the memory viewer at the bottom. Continue using the game and you should see the values in memory change as you collect rings. If you don't, or if something doesn't look right, try another value. With the first Sonic the Hedgehog, the memory address for the number of rings should be `0xfe20`.
+5. In the memory dialog, we now want to filter for values that are 'greater than previous values' (symbol `>`). We select this, then hit **Filter** again.
 
-- **Note 1**: Using save states (F5 to save state, F8 to load state, F6-F7 to toggle which state to use), you can switch back and forth between different states allowing you to alter what is in RAM, and use this to filter out bad candidates. You can search for values that remain the same (I.e. If you know the value didn't change, use `=`), or values that are different (use 'not equal', symbol `!=`).
+Each time you perform 4 then 5, the number of possibilities or 'candidates' will get smaller. We will continue doing this until the number of candidates reaches a very small number (as few as possible), it can take several attempts. Next we can click in the results window, and monitor the memory address in the memory viewer at the bottom. Continue using the game and you should see the values in memory change as you collect rings. If you don't, or if something doesn't look right, try another value. With the first Sonic the Hedgehog, the memory address for the number of rings should be `0xfe20`.
 
-- **Note 2**: There's unfortunately no guarantee from game to game on how the developers have stored their data (4-bit, 8-bit, 16-bit, binary-coded decimals, negative/inverted, i.e. using 0xff/0xffff to represent 'set', or plain randomly), but eventually you should come across some good address. Note if you are struggling to find good values, post [RetroAchievements.org Development Help forum](http://retroachievements.org/viewforum.php?f=15), or [RetroAchievements Discord server](https://discord.gg/dq2E4hE). There are plenty of people who will be very happy to help!!
+- **Note 1**: Using save states (F5 to save state, F8 to load state, F6-F7 to toggle which state to use), you can switch back and forth between different states allowing you to alter what is in RAM, and use this to filter out bad candidates. You can search for values that remain the same (I.e. If you know the value didn't change, use `=`), or values that are different (use 'not equal', symbol `!=`). Using the example above, you can collect a ring then use the ">" filter, take a few steps then use the "=" filter (since the number of rings did not change), collect more rings and use the ">" filter again, etc.
+
+- **Note 2**: There's unfortunately no guarantee from game to game on how the developers have stored their data (4-bit, 8-bit, 16-bit, binary-coded decimals, negative/inverted, i.e. using 0xff/0xffff to represent 'set', or plain randomly), but eventually you should come across some good addresses. Note if you are struggling to find good values, post in [RetroAchievements.org Development Help forum](http://retroachievements.org/viewforum.php?f=15), or [RetroAchievements Discord server](https://discord.gg/dq2E4hE). There are plenty of people who will be very happy to help!!
 
 - **Tip**: if you'd like to experiment with memory, try entering new values directly into the RAM viewer. This can have devastating effects on the game, or it might do exactly what you expect, (or nothing at all!) It can be useful though, to see if you can enter a value and get the result you expect. Use with caution!
 
@@ -70,7 +72,7 @@ You can find more useful [Memory Digging Tips here](Tips-and-Tricks#memory-diggi
 
 ## Achievement Sets
 
-OK so the memory location for the number of rings is stored at `0xfe20` - note to a non-programmer, we're dealing in [hexadecimal numeral system](https://simple.wikipedia.org/wiki/Hexadecimal_numeral_system) which can be daunting, but don't worry, essentially its just numbers and letters instead of only numbers, and not forgetting `0x` at the start to show that it's a memory location in hex. We've found an address we're interested in and stored it using **Save Note**. We now want to create a new achievement.
+So the memory location for the number of rings is stored at `0xfe20` - note to a non-programmer, we're dealing in [hexadecimal numeral system](https://simple.wikipedia.org/wiki/Hexadecimal_numeral_system) which can be daunting, but don't worry, essentially it's just numbers and letters instead of only numbers, and not forgetting `0x` at the start to show that it's a memory location in hex. We've found an address we're interested in and stored it using **Save Note**. We now want to create a new achievement.
 
 Go to the **RetroAchievements** in the menu, choose **Achievement Sets** and you'll see this dialog:
 
@@ -82,7 +84,7 @@ Here we group all the achievements we know about into three sets:
 
 2. Unofficial/User Achievements (public, but will not award you points: for peer review),
 
-3. Local Achievements (personal to your PC).
+3. Local Achievements (exclusive to your PC).
 
 In the Achievements dialog, click **Local Achievements** (top left), then **Add New Achievement** (top right). This will add a blank entry to the list in the center. Double click on it: if it's not already open, this should select it and open the **Achievement Editor** dialog.
 
@@ -100,7 +102,7 @@ Clicking this button will add several default values to the Requirements list. T
 
 Next we will change these values to the following:
 
-* **Size**: `16-bit`
+* **Size**: `16-bit` - we're using 16-bit because the value *can* exceed 255 (which is 0xff in hex)
 * **Memory**: `0xfe20`
 * **Cmp**: `>=` - this is the comparison to make. We could have any comparison here, but it's sensible to have "greater than or equal to". This is important because if we get 10 rings then a super ring box to have 20, we would miss out having *exactly* 15 rings.
 * **Type**: `Value` - we're comparing this memory value to a fixed value: 15
@@ -110,45 +112,44 @@ Next we will change these values to the following:
 
 With that set, we don't have any more conditions to add, so we return to the **Achievements Dialog**. To be safe, we should save our progress by hitting **Save Local**! This saves everything to file locally to ensure that we won't lose any progress.
 
-- **Note**: usually achievements have more than one requirement to avoid it triggering in a wrong time (i.e. playing demo mode). In this example we are using only one requirement just to simplify the explanation. See more [Achievement Creation Tips here](Tips-and-Tricks#achivement-creation-tips).
+- **Note**: An achievement should have more than one requirement to avoid it triggering at the wrong time (i.e. playing demo mode). In this example, we are using only one requirement to simplify the explanation. See more [Achievement Creation Tips here](Tips-and-Tricks#achivement-creation-tips).
 
 ## Testing the Achievement
 
-We can now 'activate' this achievement locally by hitting **Activate** on the right-hand side. This will start monitoring these memory locations and will award the achievement once all the conditions are true. Now we can go ahead and test to see if this achievement works!
+We can now 'activate' this achievement locally by checking the box next to **Active** on the right-hand side in the Achievement Editor or by selecting the achievement in Achievement Sets and clicking **Activate Selected**. This will start monitoring these memory locations and will award the achievement once all the conditions are true. Now we can go ahead and test to see if this achievement works!
 
 ![testing_achievements](https://i1.lensdump.com/i/jmwMmi.png)
 
-If we press `Esc` n-game, you will see the achievement show up as a demonstration of what it would look like in the in-game overlay!
+If we press `Esc` in-game, you will see the achievement show up as a demonstration of what it would look like in the in-game overlay!
 
 ![testing_achievements2](https://i.lensdump.com/i/jmwYoo.png)
 
-Although the achievement worked fine in our tests, an achievement with a logic like that is not ready to be officially released. First of all: it has only one condition: "collected rings >= 15". The problem is that the memory address used to record the number of collected rings is also used when the game runs in "demo mode" (AI playing the game after your wait a while on the title screen). So, if Sonic collect 15 rings on demo mode this achievement will trigger, which is unwanted.
+Although the achievement worked fine in our tests, an achievement with logic like that is not ready to be officially released. First of all, it has only one condition: "collected rings >= 15". The problem is that the memory address used to record the number of collected rings is also used when the game runs in "demo mode" (AI playing the game after you wait a while on the title screen). So, if Sonic collects 15 rings in demo mode this achievement will trigger, which is unwanted.
 
-Check the tips in the next section below to know how to improve the logic of your achievement and then make it accepted to be officially released.
+Check the tips in the next section below to know how to improve the logic of your achievement and then make it acceptable to be officially released.
 
 
 ## Important Tips
 
-So here are some tips you have to keep in mind when creating your achievements:
+Here are some tips you have to keep in mind when creating your achievements:
 
 - **~~Never~~ Avoid to make achievements with only one condition as much as you can**. Otherwise it will most likely pop at the wrong time. This is the **most common error by a developer**
 
 - If the game has a **demo mode** (AI plays the game after you wait a while on the title screen), make sure to [find the address for it](Tips-and-Tricks#finding-the-address-for-demo-mode) and add a condition so your achievements don't trigger in demo mode. You'll also need to know how to use [PauseIf](Achievement-Logic-Features#pauseif) and [ResetIf](Achievement-Logic-Features#resetif).
 
-- **[PauseIf](Achievement-Logic-Features#pauseif) cheat codes**: If the game has a cheat code to increase lives, select stages, etc. Make sure to find the addresses for it and add some kind of protection in your achievements. OK, maybe it's not a very basic topic, but you have to keep it in mind when creating an official achievement set.
+- **[PauseIf](Achievement-Logic-Features#pauseif) cheat codes**: If the game has a cheat code to increase lives, select stages, etc., make sure to find the addresses for it and add some kind of protection in your achievements. OK, maybe it's not a very basic topic, but you have to keep it in mind when creating an official achievement set.
 
-- **Avoid creating achievements for just entering on a stage.** As it can be earned by a password or a stage select cheat code. Prefer to make achievements for finishing a stage, [like in this template here](Achievement-Templates#finish-level-n). Also, **do not create achievements for just starting a game or "starting a game with character X"**.
+- **Avoid creating achievements for just entering a stage.** As it can be earned by a password or a stage select cheat code. It is preferred to make achievements for finishing stages, [like in this template here](Achievement-Templates#finish-level-n). Also, **do not create achievements for just starting a game or "starting a game with character X"**.
 
-- If you wanna create an achievement for getting a specific and unique item in the game, add some conditions to make sure the player got the item where it is supposed to be obtained, [like in this template here](Achievement-Templates#collect-an-item-in-a-specific-level). Otherwise the achievement will be earnable using password or loading a saved game.
+- If you want to create an achievement for getting a unique item in the game, add some conditions to make sure the player obtained the item where it is supposed to be obtained, [like in this template here](Achievement-Templates#collect-an-item-in-a-specific-level). Otherwise the achievement can be earned by using password or loading a saved game.
 
-- **Avoid making too many achievements about simple things that need near to no effort**. Examples of what **NOT** to do: get one coin or one mushroom on Super Mario Bros.
+- **Avoid making too many achievements about simple things that require minimal effort**. Examples of what **NOT** to do: get one coin or one mushroom on Super Mario Bros.
 
 - Be aware of the [unwelcome achievement's design concepts](Developers-Code-of-Conduct#unwelcome-concepts).
 
-- **Be creative with your achievements**. Those covering unique features and details of the game are the most welcome. The players love when that little detail of a game they love is supported on an achievement. Reading a Walkthrough on [GameFAQs](https://gamefaqs.gamespot.com/) can give some inspiration too.
+- **Be creative with your achievements**. Those covering unique features and details of the game are the most welcome. The players love when that little detail of a game they love is supported on an achievement. Reading a walkthrough on [GameFAQs](https://gamefaqs.gamespot.com/) can give some inspiration too.
 
-- Try spending on the game as much of the time as possible, especially if it's your first attempt on developing achievements. It takes time to know the game more from the inside, and how the memory works there is the best source of ideas for unique achievements.
-
+- It can take a while to understand how the memory works in a game, so try spending as much time with it as you can, especially if it's your first attempt at developing achievements. 
 
 You can find more in the [Tips and Tricks page](Tips-and-Tricks).
 
@@ -159,11 +160,11 @@ Now that you know how to use the Memory Inspector, and the Achievement Editor. I
 
 - In order to refine your achievement logic, you can see what features you have in the [Achievement Logic Features](Achievement-Logic-Features) page.
 
-- You can learn by looking at existing Achievements that other devs made with an extra explanation in the [Real Examples](Real-Examples) page.
+- Another way to learn is by looking at existing achievements that other devs made with an extra explanation in the [Real Examples](Real-Examples) page.
 
 - You can also see some generic examples in the [Achievement Templates](Achievement-Templates) page.
 
-- Once you learned all the basic techniques, if you want to get the Developer status you must follow the steps explained here: [How to Become an Achievement Developer](How-to-Become-an-Achievement-Developer).
+- Once you have learned the basic techniques, you can continue your quest to become an achievement developer by following the steps explained here: [How to Become an Achievement Developer](How-to-Become-an-Achievement-Developer)
 
 
 Have fun!
