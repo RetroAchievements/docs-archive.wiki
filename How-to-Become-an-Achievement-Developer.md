@@ -90,6 +90,8 @@ In order to become familiar to those techniques you must practice. **You can use
 
 After creating some achievements, upload them to Unofficial and then contact a @mod or @code-reviewer on our Discord server (if you don't use Discord, send a message to [RAdmin](http://retroachievements.org/user/RAdmin)) and ask them to find someone to review your work.
 
+Do **NOT** ask another developer to promote your achievements to the Core without a proper review.
+
 Again, **it's extremely important that you are open to receive constructive criticism and helpful advice from the community at any time**.
 
 
