@@ -50,7 +50,7 @@ Any developer wanting to revise a set need to:
  - Making updates to game page information and title / screenshot / box art images.
 
 ### Merging Sets ###
-In the case a revision would include merging two sets together (e.g. The Legend of Zelda for NES and the NES Classic version for GBA), the developer who does the revision needs to keep track on which achievement of the demoted set is equivalent to which achievement in the remaining set. This information can be send to an admin after the revision was successed so the admins can manual unlock the achievements for the users who got them on the on the demoted version.
+In the event that a revision includes merging two sets together (e.g. The Legend of Zelda for NES and the NES Classic version for GBA), the developer who does the revision needs to keep track of achievements in the demoted set and their equivalent achievements in the set it is being merged with. If the revision vote passes, this information must be sent to an admin so the achievements from the merged set can be manually awarded to the earners of the demoted set.
 
 ## Rescores
 
