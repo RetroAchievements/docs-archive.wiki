@@ -35,7 +35,7 @@ To begin, run the RAGens executable, and login when prompted. Next, use File -> 
 
 You should now have your main window running Sonic. There are 3 other dialogs we'll be using, which can be found under **RetroAchievements** in the menu. We'll be dealing with the **Memory Inspector** first:
 
-![memoryinspector](https://user-images.githubusercontent.com/8508804/38775207-485b706e-4053-11e8-9a94-842e7fd838e1.png)
+![memoryinspector](https://i.lensdump.com/i/jmw72x.png)
 
 The Memory Inspector can be used to find addresses in RAM for us to use. Essentially you are on a treasure hunt for memory locations - this dialog will help you examine and filter the game's RAM while the game is running.
 
@@ -74,7 +74,7 @@ OK so the memory location for the number of rings is stored at `0xfe20` - note t
 
 Go to the **RetroAchievements** in the menu, choose **Achievement Sets** and you'll see this dialog:
 
-![achievement_sets](https://user-images.githubusercontent.com/8508804/43732267-8be35738-9987-11e8-9203-c5cae1221562.png)
+![achievement_sets](https://i1.lensdump.com/i/jmwOJH.png)
 
 Here we group all the achievements we know about into three sets:
 
@@ -90,7 +90,7 @@ In the Achievements dialog, click **Local Achievements** (top left), then **Add 
 
 This is how it looks:
 
-![achievement_editor](https://user-images.githubusercontent.com/8508804/33130013-0eb07d96-cf79-11e7-8f73-6d737dfe5e16.png)
+![achievement_editor](https://i.lensdump.com/i/jmwLIm.png)
 
 This is the final dialog where we bring all the data together. Most of the top fields are self explanatory, I.e. Title, Description, Points. The main one is the 'Requirements' part.
 
@@ -116,11 +116,11 @@ With that set, we don't have any more conditions to add, so we return to the **A
 
 We can now 'activate' this achievement locally by hitting **Activate** on the right-hand side. This will start monitoring these memory locations and will award the achievement once all the conditions are true. Now we can go ahead and test to see if this achievement works!
 
-![testing_achievements](https://user-images.githubusercontent.com/8508804/32601362-83dcb788-c529-11e7-8df9-b79038408909.png)
+![testing_achievements](https://i1.lensdump.com/i/jmwMmi.png)
 
 If we press `Esc` n-game, you will see the achievement show up as a demonstration of what it would look like in the in-game overlay!
 
-![testing_achievements2](https://user-images.githubusercontent.com/8508804/32601363-83fced8c-c529-11e7-885f-97d64b0384e5.png)
+![testing_achievements2](https://i.lensdump.com/i/jmwYoo.png)
 
 Although the achievement worked fine in our tests, an achievement with a logic like that is not ready to be officially released. First of all: it has only one condition: "collected rings >= 15". The problem is that the memory address used to record the number of collected rings is also used when the game runs in "demo mode" (AI playing the game after your wait a while on the title screen). So, if Sonic collect 15 rings on demo mode this achievement will trigger, which is unwanted.
 
