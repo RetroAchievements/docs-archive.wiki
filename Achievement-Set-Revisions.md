@@ -49,6 +49,9 @@ Any developer wanting to revise a set need to:
  - Fixing misspellings, grammatical errors, and other typos in the achievement names or descriptions. In some cases, these are intentional, so be sure to make note of it in the forum. 
  - Making updates to game page information and title / screenshot / box art images.
 
+### Merging Sets ###
+In the case a revision would include merging two sets together (e.g. The Legend of Zelda for NES and the NES Classic version for GBA), the developer who does the revision needs to keep track on which achievement of the demoted set is equivalent to which achievement in the remaining set. This information can be send to an admin after the revision was successed so the admins can manual unlock the achievements for the users who got them on the on the demoted version.
+
 ## Rescores
 
 Up until June 2019, RetroAchievements sets had a cap of 400 points, with no restrictions on individual achievements. The set cap was removed to focus less on overall set totals and more on the achievements themselves. This initiative was also meant to eliminate the misconception that a set worth 400 points is a "complete" set, but is also an ongoing community effort to promote fairness across the board. Information on the scoring process can be found [here](https://docs.retroachievements.org/Achievement-Scoring/).
