@@ -86,9 +86,9 @@ In order to become familiar to those techniques you must practice. **You can use
 - On this **practicing** phase, keep your work in local and do **NOT** upload any achievement. You'll do it later when you find a game to actually work on.
 
 
-## Post your achievements to Unofficial for reviewing
+## Get your work reviewed
 
-After creating some achievements, promote them to Unofficial and then contact a @mod or @code-reviewer on our Discord server (if you don't use Discord, send a message to [RAdmin](http://retroachievements.org/user/RAdmin)) and ask them to find someone to review your work.
+After creating some achievements, upload them to Unofficial and then contact a @mod or @code-reviewer on our Discord server (if you don't use Discord, send a message to [RAdmin](http://retroachievements.org/user/RAdmin)) and ask them to find someone to review your work.
 
 Again, **it's extremely important that you are open to receive constructive criticism and helpful advice from the community at any time**.
 
