@@ -38,7 +38,7 @@
   - [Prior Values](Prior-Values)
   - [ResetIf Flag](ResetIf-Flag)
   - [PauseIf Flag](PauseIf-Flag)
-  - [AndNext and OrNext](AndNext-and-OrNext-Flags)
+  - [AndNext and OrNext Flags](AndNext-and-OrNext-Flags)
   - [AddSource Flag](AddSource-Flag)
   - [SubSource Flag](SubSource-Flag)
   - [AddHits Flag](AddHits-Flag)
