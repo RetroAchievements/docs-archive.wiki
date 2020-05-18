@@ -1,74 +1,98 @@
-Here is an overview of the **Memory Inspector** and its features. This tool can be found on "RetroAchievements" tab on any emulator integrated with RA.
+Here is an overview of the **Memory Inspector** and its features. This tool can be found on "RetroAchievements" menu on any emulator integrated with RA.
 
 **See also**: [Memory Digging Tips](Tips-and-Tricks#memory-digging-tips).
 
 ## Memory Inspector Dialog
 
-![memoryinspector-num](https://user-images.githubusercontent.com/8508804/38775140-304dbdf8-4051-11e8-9388-0061222f0bc3.png)
+![memoryinspector-num](https://user-images.githubusercontent.com/32680403/82169863-05dfa480-9880-11ea-8bb0-7873ef2f9d53.png)
 
 
-### 1. Reset to
+### 1. New Search
 
-Click on one of these buttons to start a new test. For most things 8-bit test would be appropriate. 
+This is the first thing you must do when you're looking for something in memory. 
 
+The first drop down allows you to quick select All memory, System RAM, or Cartridge RAM. The field below the first drop down lets you type in a custom range (i.e. 0x10000-0x100FF).
 
-### 2. Filter Values
+The second drop down specifies the size of the data you're interested in finding.
 
-Usually filter for either `=` (equals to) last known value or `!=` (different than) last known value. If you know the exact value you expect something to be, you can use `Given Value`, or if you're convinced that a value should have increased, you could try `>` (greater than) or `<` (less than).
+The `Reset` button clears out any previously captured results (part 3 of the dialog) and captures the current memory state.
 
+### 2. Filter
 
-### 3. Filter!
+Filters the memory state in an attempt to locate a specific memory address.
 
-With every press of this button, you are filtering out values that do not match in memory between the last test and now.
+The first drop down allows you to specify the comparison to use. The second drop down is what you're comparing against. Most of the time you're going to be filtering on `!= Last Value`, which eliminates any results where the memory has changed.
 
+The available comparisons are:
+* `Constant` - comparison is made against the value entered in the field below the drop down.
+* `Last Value` - comparison is made against the value captured by the last applied filter, or the initial value if no filter has been applied
+* `Last Value Plus` - comparison is made against the Last Value plus the value entered in the field below the drop down. If the value were 3, the comparison would me made against a number which is three higher than the Last Value for each value captured by the last applied filter.
+* `Last Value Minus` - the same as Last Value Plus, except the value entered in the field below the drop down is subtracted from each value captured by the last applied filter.
+* `Initial Value` - comparison is made against the value captured when the New Search was begin.
 
-### 4. Results window
+The `Filter Once` button immediately applies the selected filter and updates the Results.
 
-![memoryinspector-filter jpg](https://user-images.githubusercontent.com/8508804/38765608-c43a724c-3f9b-11e8-8ae4-676cc273fb92.png)
+The `Continuous Filter` button applies the selected filter repeatedly until stopped. The fewer the results, the more frequently the filter is applied.
 
-After filtering you'll see in the results window exactly what happened, how many values you've got and how many are left. Some points to note:
+### 3. Results
 
-- Search results show live value changes, so you can more easily identify usable addresses. 
-- Search results are highlighted depending on their criteria. For addresses that don't fit the search filter, they will be highlighted in red. This can be disabled on the `Highlights` checkbox, if preferred.
-- You can also manually exclude any selected addresses from the search. Use Ctrl or Shift to multi-select.
-- **Results History**: You can move backwards (`<<`) or forwards (`>>`) through your previous filtered searches. Keep in mind if you start a new search (such as `New 8-bit Test`), your history will be cleared.
+As filtering is applied, the list of potential matches will appear here.
 
+On the left side is information about the results, including the number of matches, the filter applied, and how many filters have been applied. If you believe you have applied a filter incorrectly, or the filter results in no matches, you can use the `<<` button to return to the previous set of results. You can do this all the way back to the initial results. Similarly, you can use the `>>` button to return to results you have backed out of. Once you apply a new filter, the forward filters are discarded and the `>>` button is disabled.
 
-### 5. Watching
+Below the result information are two buttons. The first allows you to manually remove the selected items from the result set. You can use Ctrl and Shift to select multiple items. The second lets you create a bookmark for an item in the result set. It will appear in the Bookmarks dialog.
 
-Any properly formed value in this area will be watched in the [Memory Viewer](#6-memory-viewer) and bound to the [code notes](#7-code-notes) on the right.  You can highlight and then arrow up and down here to quickly cycle through noted addresses.  The addresses must be `0x` (that's zero, then letter x), followed by hexadecimal digits.
+![memoryinspector-filter jpg](https://user-images.githubusercontent.com/32680403/82170020-7f779280-9880-11ea-84aa-ab2435f294e2.png)
 
+The items in the result set show the address of the match, the current value, and a brief description of the memory at the address. If a code note exists for the address, it will be shown. Otherwise, a general classification of the address will be shown.
 
-### 6. Memory Viewer
+Additionally, items in the result set can be colored. 
+* Red - the item does not currently match the filter
+* Grey - the item does currently match the filter, but at some point since the filter was applied it did not match.
+* Green - the item is bookmarked
+* Blue - the item has a code note
 
-Any watched variable and the variables around it will be shown in this window. You can manually arrow up and down in the viewer to advance the address pane or expand the viewer field by dragging the window vertically to view more addresses at once.  Additional info can be found below, in the [Reading data in the Memory Viewer](#reading-data-in-the-memory-viewer) section. 
+Clicking on a row will set the selected address to the associated item.
 
+### 4. Code Notes
 
-### 7. Code Notes
+Provides detailed information about the selected address, and allows the user to annotate addresses found by the search process. Try to keep your descriptions simple and clear, so they can be easily understood. Clear notes are important for debugging if a problem with an achievement occurs.
 
-Once you've found a memory address you want to make a note of, ensure the value is entered into the 'Watching' dropdown box. Next you can write a short description in the textbox next to it, and click `Save Note`. This will send the memory address and your description to the database, so it can be shared with all developers who work on this game.
+The text field shows the currently selected address from the memory view (part 5 of the dialog). You can manually type in any address, or use the up and down arrows to jump to the next or previous address that have a code note.
 
-Click the dropdown arrow to view what memory addresses have been found so far, and you will be shown the description in the box next to it, to tell you what this memory address is for.
+Just to the right of the text field is a button that opens the Code Notes dialog, which allows you to browse and search through the code notes.
 
-Try and keep your descriptions simple and clear, so they can be easily understood. To rename a note, select it in the drop-down menu, update the description, and click `Save Note`. A dialog will prompt you to overwrite the existing note - check that it is a good change, and click OK.
+Below the text field is a button that will create a bookmark from the selected address.
 
-If you wish to remove a note, select it in the dropdown menu, and click `Remove`.
+The large text area is where you can modify the code note for the selected address. NOTE: the changes are not saved unless you press the Save Note button. If you change the selected address without saving, the changes will be lost.
 
+`Save Note` and `Delete` immediately attempt to update the server - either with the modified note text, or by clearing out the note text.
 
-### 8. Memory Bookmarks
+### 5. Memory View
 
-When you click on the `Open Memory Bookmarker` button you'll see this dialog:
+Allows direct browsing of the memory. The memory updates once per frame as the emulator runs.
 
-![memoryinspector-bookmark jpg](https://user-images.githubusercontent.com/8508804/38765606-c41abac4-3f9b-11e8-91a9-65a28a0dc05b.png)
+The currently selected address appears in red. Addresses with code notes show up blue, and addresses associated to bookmarks show up green.
 
-With this, you can view multiple designated addresses at once instead of having to shuffle around in the Inspector.
+You can click on any piece of data in the memory viewer to jump to the associated address. You can also use the keyboard to navigation around in memory (up/down/left/right/pgup/pgdn/home/end).
 
-The bookmarks can be renamed by double-clicking their description. If you double-click on the address, you can move straight to that point in the Mem Inspector.
+When the memory viewer is focused, a cursor will be visible. You can type any hexadecimal character to change the character at the cursor to another value. This immediately changes the value for the emulator, and may cause unexpected behavior, so use at your own risk. Additionally, modifying memory (through any of the tools) prevents achievements from being unlocked on the server as an anti-cheat mechanism.
 
-Bookmarked addresses will show in the Memory Inspector as green. From here you can also Freeze any bookmarks.
+### Memory Bookmarks
 
-This is helpful for things like health or consumables. Frozen values can be manipulated directly from the inspector. Keep in mind, freezing occurs **1 frame after gameplay.** This means even when frozen, the value will change for atleast one frame before returning to the frozen value. These will always be displayed as yellow.
+You can open the Memory Bookmarks dialog from the RetroAchievements menu. It will also automatically open when adding a bookmark from either of the buttons on the Memory Inspector dialog. 
 
+![memoryinspector-bookmark jpg](https://user-images.githubusercontent.com/32680403/82172473-7fc75c00-9887-11ea-82f0-f1d9c7814180.png)
+
+With this, you can view multiple designated addresses at once instead of having to shuffle around in the Inspector. Bookmarked addresses will show in the Memory Inspector as green.
+
+If you double-click on an address, you can move straight to that address in the Memory Inspector.
+
+The bookmarks can be renamed by clicking their description. This does not update the code note for the associated address.
+
+You can change the size or format of a bookmark by clicking on the field and selecting a new value from the dropdown. Clicking on the value field will allow you to enter a new value for the bookmark. It will automatically be written to the memory.
+
+From here you can also Freeze any bookmarks. This is helpful for things like health or consumables. Keep in mind, freezing occurs **1 frame after gameplay.** This means that even when frozen, the value will change for at least one frame before returning to the frozen value. Frozen bookmarks will be displayed as yellow.
 
 ## Reading data in the Memory Viewer
  
