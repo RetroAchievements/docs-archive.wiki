@@ -60,6 +60,7 @@ In the event that a revision includes merging two sets together (e.g. The Legend
 Up until June 2019, RetroAchievements sets had a cap of 400 points, with no restrictions on individual achievements. The set cap was removed to focus less on overall set totals and more on the achievements themselves. This initiative was also meant to eliminate the misconception that a set worth 400 points is a "complete" set, but is also an ongoing community effort to promote fairness across the board. Information on the scoring process can be found [here](https://docs.retroachievements.org/Achievement-Scoring/).
 
 Anyone wanting to rescore a set needs to:
+
 1. Prepare a rescore plan that shows the original scores and the proposed scores. A quick and easy way to do this is by utilizing [this sheet](https://docs.google.com/spreadsheets/d/1Klh_O66a_ZOtxIAvCv4n7L032GwvAwctTDsdp1zlfAQ/edit?usp=sharing); you can enter the Game ID in F2 to bring up a full list of that game's achievements and scores.
 2. Post the plan in the game's forum topic.
 3. Post a link to the topic in the `#revision-voting` channel on Discord.
@@ -67,13 +68,16 @@ Anyone wanting to rescore a set needs to:
 5. Voting will be active for 24 hours. If a rescore passes, you can make the necessary changes.
 
 ### No Need for Approval
+
 Some achievement sets can be rescored without going through the voting process:
+
 - If you are the only credited author of an achievement set being rescored. 
 - If a co-author you collaborated with on an achievement set gives you their blessing to do a rescore. 
 - If an achievement set was published before June 2019, has **NOT** been rescored yet, and has an inactive dev. Afterwards, these sets will need to go through the approval process. 
 
 
 ## Icon Gauntlet
+
 The Icon Gauntlet is used to vote for new game icons or new badges for a set. With the vote it is checked which version is preferred by the community.
 
 Any user wanting to change the game icon or badges of a set need to:
@@ -88,6 +92,7 @@ Any user wanting to change the game icon or badges of a set need to:
     - An example of a typical badge vote can be seen [here](https://i.lensdump.com/i/jmYgbx.png).
 
 4. Post links to the old icon/badges and their contenders in the `#revision-voting` channel on Discord by using the following template:
+
      <details>
       <summary>Discord Template</summary>
       @icon-gauntlet<br>
@@ -97,10 +102,12 @@ Any user wanting to change the game icon or badges of a set need to:
       :regional_indicator_b: Contender: [New Image URL]<br>
       <br>
      </details>
+
 5. Voting will be active for 24 hours. If the voting passes, a developer can replace the Icon/Badges.
 
 
-**Notes:** 
+**Notes:**
+
 - In cases where there are several designs, the contender list can be extended. **Remember to add the letter emojis, in alphabetical order, as soon as you post the proposal so people can vote by clicking on them.** 
 - If you are not active on Discord, you may have someone else post the vote on your behalf. 
 
