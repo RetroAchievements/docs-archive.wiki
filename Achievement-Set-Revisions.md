@@ -62,9 +62,13 @@ Up until June 2019, RetroAchievements sets had a cap of 400 points, with no rest
 Anyone wanting to rescore a set needs to:
 
 1. Prepare a rescore plan that shows the original scores and the proposed scores. A quick and easy way to do this is by utilizing [this sheet](https://docs.google.com/spreadsheets/d/1Klh_O66a_ZOtxIAvCv4n7L032GwvAwctTDsdp1zlfAQ/edit?usp=sharing); you can enter the Game ID in F2 to bring up a full list of that game's achievements and scores.
+
 2. Post the plan in the game's forum topic.
+
 3. Post a link to the topic in the `#revision-voting` channel on Discord.
+
 4. Prepare to do some negotiating with other users and try to find a good middle-ground.
+
 5. Voting will be active for 24 hours. If a rescore passes, you can make the necessary changes.
 
 ### No Need for Approval
@@ -72,7 +76,9 @@ Anyone wanting to rescore a set needs to:
 Some achievement sets can be rescored without going through the voting process:
 
 - If you are the only credited author of an achievement set being rescored. 
+
 - If a co-author you collaborated with on an achievement set gives you their blessing to do a rescore. 
+
 - If an achievement set was published before June 2019, has **NOT** been rescored yet, and has an inactive dev. Afterwards, these sets will need to go through the approval process. 
 
 
@@ -83,12 +89,17 @@ The Icon Gauntlet is used to vote for new game icons or new badges for a set. Wi
 Any user wanting to change the game icon or badges of a set need to:
 
 1. Create the game icon or new badges. For more info, see [Badge and Icon Creation](http://docs.retroachievements.org/Badge-and-Icon-Creation/).
+
 2. Upload the work on an image sharing site (e.g. https://imgur.com/, http://lensdump.org, etc.)
+
 3. Post your images in [the correct forum topic](https://retroachievements.org/viewtopic.php?t=8064). 
 
     - Add the `[game=GameID]` tag and insert the Game ID which can be found in the URL of the game's page.
+
     - Add the `[img=http://YourImageURL.png]` tag and insert the URL from your image into it along side the one which should be replaced and mark which of them is the new one.
+
     - An example of a typical game icon vote can be seen [here](https://i.lensdump.com/i/jmYiMQ.png).
+
     - An example of a typical badge vote can be seen [here](https://i.lensdump.com/i/jmYgbx.png).
 
 4. Post links to the old icon/badges and their contenders in the `#revision-voting` channel on Discord by using the following template:
@@ -114,7 +125,9 @@ Any user wanting to change the game icon or badges of a set need to:
 ### No Need for Approval
 
 1. The game does not have an achievement set, nor is it reserved by a developer.
+
 2. The entry has no game icon or badges.
+
 3. The new icon/badge(s) display the same content, but are of better quality.
 
 ## Voting and Discussion
