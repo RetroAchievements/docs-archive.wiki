@@ -85,7 +85,7 @@ Upon reserving a set, wait at least 24 hours before promoting it to core. This a
 
 You can (and should) be as creative as you can, but there are some concepts that are **NOT** welcome for achievements, such as:
 
-1. Require glitches (acceptable in [Bonus sets](Bonus-Sets)). 
+1. Require Glitches/Bugs<sup>1</sup> (acceptable in [Bonus sets](Bonus-Sets)). 
 2. Require two players (acceptable in "Multi" sets).
 3. Require perfection all game (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
 4. Dying (simply), or playing bad without any purpose (acceptable for extra content like special cutscene).
@@ -95,6 +95,8 @@ You can (and should) be as creative as you can, but there are some concepts that
 8. Require excessive repetitive grinding, such as reaching level 99 in an RPG, for no meaningful purpose (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
 9. Rely entirely on randomness, especially when there are extremely low odds. However, for games where the randomness is a major aspect, it may be appropriate.
 10. "Secret Achievements", where the players have no indication of what they're going after. If you want to prevent spoilers give at least a clue on the Achievement Title/Description. Otherwise the players will start to search on web or mess with Achievement Editor/Memory Inspector, and in the process they can stumble across even worse spoilers.
+
+<nowiki></nowiki>1) Glitches/Bugs are errors within the game code which cause incorrect and by the game developers unexpected behaviours. Examples are memory overflow, incorrect loaded levels or clipping into objects.
 
 **Note**: With every rule, there's an exception. This is especially true with unwelcome concepts. All unwelcome concepts have some wiggle room. when in doubt consult with the admin team.
 
