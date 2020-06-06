@@ -27,6 +27,7 @@
 |33|SG-1000|RAMeka|Genesis Plus GX<br>blueMSX|Yes|   |
 |38|Apple II| | |No|   |
 |39|Saturn| |Mednafen Saturn|Yes|   |
+|43|3DO Interactive Multiplayer| |Opera|Yes|   |
 |44|ColecoVision|RAMeka|blueMSX|Yes|   |
 |46|Vectrex| |VecX|Yes|   |
 |47|PC-8000/8800|RAQuasi88| |No|   |
@@ -59,7 +60,6 @@
 |40|Dreamcast| |reicast|Needs Work|*Crashes RALib when testing|
 |41|PlayStation Portable| |PPSSPP|Needs Work|*Crashes RALib|
 |42|Philips CD-I| |   | |Untested|
-|43|3DO Interactive Multiplayer| |4DO|Needs Work|*Game Load Error|
 |45|Intellivision| |FreeIntv|Needs Work|*Uncontrollable ([related issue](https://github.com/libretro/FreeIntv/issues/46))|
 |48|PC-9800| |   |   |*Crashes RALib when testing|
 |50|Atari 5200| |Atari800|Needs Work|*Won't Load Core|
