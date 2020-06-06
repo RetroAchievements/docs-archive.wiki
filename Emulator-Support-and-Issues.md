@@ -23,14 +23,15 @@
 |25|Atari 2600| |Stella|Yes|   |
 |27|Arcade| |FinalBurn Neo|Yes|* Needs Updated Board List|
 |28|Virtual Boy| |Mednafen VB|Yes|   |
+|29|MSX| |blueMSX|Yes|*Hash relies on dsk file not being modified|
 |33|SG-1000|RAMeka|Genesis Plus GX<br>blueMSX|Yes|   |
 |38|Apple II| | |No|   |
 |39|Saturn| |Mednafen Saturn|Yes|   |
 |44|ColecoVision|RAMeka|blueMSX|Yes|   |
-|46|Vectrex| |Vecx|Yes|   |
+|46|Vectrex| |VecX|Yes|   |
 |47|PC-8000/8800|RAQuasi88| |No|   |
 |51|Atari 7800| |ProSystem|Yes|   |
-|53|*WonderSwan<br>*WonderSwan Color| |Mednafen Cygne|Yes|*SRAM is not mapped, so some games are not doable|
+|53|*WonderSwan<br>*WonderSwan Color| |Mednafen Cygne|Yes|   |
 
 ## Supported But Not Validated
 
@@ -48,7 +49,6 @@
 |21|PlayStation 2| |   |   |Crashes RALib when testing|
 |22|Xbox| |   |   |   |
 |26|DOS| |   |Needs work|Needs keyboard support and a reliable hashing method|
-|29|MSX| |blueMSX|Needs Work|Needs keyboard support|
 |30|Commodore 64| |vice|Needs Work|Needs keyboard support|
 |31|ZX81| |EightyOne|Needs Work|*Memory Not Mapped|
 |32|Oric| |   |   |   |
