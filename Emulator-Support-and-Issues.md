@@ -27,6 +27,7 @@
 |38|Apple II| | |No|   |
 |39|Saturn| |Mednafen Saturn|Yes|   |
 |44|ColecoVision|RAMeka|blueMSX|Yes|   |
+|46|Vectrex| |Vecx|Yes|   |
 |47|PC-8000/8800|RAQuasi88| |No|   |
 |51|Atari 7800| |ProSystem|Yes|   |
 |53|*WonderSwan<br>*WonderSwan Color| |Mednafen Cygne|Yes|*SRAM is not mapped, so some games are not doable|
@@ -35,7 +36,6 @@
 
 |Console ID|Console Name|Standalones|Cores|RALib Support|Notes|
 |---|---|---|---|---|---|
-|46|Vectrex| |Vecx|Yes|   |
 |49|PC-FX| |Mednafen PC-FX|Yes|*Will likely need updates to hashing|
 
 ## Unsupported Consoles
@@ -60,7 +60,7 @@
 |41|PlayStation Portable| |PPSSPP|Needs Work|*Crashes RALib|
 |42|Philips CD-I| |   | |Untested|
 |43|3DO Interactive Multiplayer| |4DO|Needs Work|*Game Load Error|
-|45|Intellivision| |FreeIntv|Needs Work|*Memory Not Mapped|
+|45|Intellivision| |FreeIntv|Needs Work|*Uncontrollable ([related issue](https://github.com/libretro/FreeIntv/issues/46))|
 |48|PC-9800| |   |   |*Crashes RALib when testing|
 |50|Atari 5200| |Atari800|Needs Work|*Won't Load Core|
 |52|Sharp X68K| |px68k|   |   |
