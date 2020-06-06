@@ -3,7 +3,7 @@
 |Console ID|Console Name|Standalones|Cores|RALib Support|Notes|
 |---|---|---|---|---|---|
 |1|*Sega Genesis<br>*Mega Drive|RAGens|Genesis Plus GX|Yes||
-|2|Nintendo 64|Project64 |Mupen64Plus|   |   |
+|2|Nintendo 64|Project64 |ParaLLEl N64|Yes|*The Mupen64Plus Next core does not expose memory|
 |3|*SNES<br>*Super Famicom<br>*Satellaview<br>*Sufami Turbo|RASnes9x|Snes9x|Yes|   |
 |4|Game Boy|RAVBA|Gambatte|Yes|   |
 |5|Game Boy Advance|RAVBA|Mednafen VBA|Yes|   |
@@ -17,7 +17,7 @@
 |13|Atari Lynx| |Mednafen Handy|Yes|   |
 |14|*Neo Geo Pocket<br>*Neo Geo Pocket Color| |Mednafen Neopop|Yes|   |
 |15|Game Gear|RAMeka|Genesis Plus GX|Yes|   |
-|17|Atari Jaguar| |Virtual Jaguar|Yes|   |
+|17|Atari Jaguar| |Virtual Jaguar|Yes|*No savestate support<br> *[Many issues with the emulation](https://github.com/libretro/virtualjaguar-libretro/issues/38)   |
 |18|Nintendo DS| |DeSmuMe|Needs Work|*No Microphone Support<br>*No DSi support|
 |24|Pokemon Mini| |PokeMini|   |
 |25|Atari 2600| |Stella|Yes|   |
