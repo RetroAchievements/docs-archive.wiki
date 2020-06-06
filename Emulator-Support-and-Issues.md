@@ -5,9 +5,9 @@
 |1|*Sega Genesis<br>*Mega Drive|RAGens|Genesis Plus GX|Yes||
 |2|Nintendo 64|Project64 |ParaLLEl N64|Yes|*The Mupen64Plus Next core does not expose memory|
 |3|*SNES<br>*Super Famicom<br>*Satellaview<br>*Sufami Turbo|RASnes9x|Snes9x|Yes|   |
-|4|Game Boy|RAVBA|Gambatte|Yes|   |
-|5|Game Boy Advance|RAVBA|Mednafen VBA|Yes|   |
-|6|Game Boy Color|RAVBA|Gambatte|Yes|   |
+|4|Game Boy|RAVBA|Gambatte<br>Gearboy<br>Mednafen VBA-M|Yes|   |
+|5|Game Boy Advance|RAVBA|mGBA<br>Mednafen VBA-M<br>VBA Next|Yes|   |
+|6|Game Boy Color|RAVBA|Gambatte<br>Gearboy<br>Mednafen VBA-M|Yes|   |
 |7|*NES<br>*Famicom<br>*Famicom Disk System|RANes|FCEUmm|Yes|*The Mesen core is fine, except for games that utilize SRAM in achievements|
 |8|*TurboGrafx-16<br>*PC Engine<br>*TurboGrafx-CD<br>*PC Engine CD<br>*SuperGrafx| |Mednafen PCE-Fast<BR>Mednafen SuperGrafx|Yes|*SuperGrafx games only work on the Mednafen SuperGrafx core|
 |9|*Mega CD<br>*Sega CD| |Genesis Plus GX|Yes|*Current does not support multi-disc games|
