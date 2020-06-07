@@ -1,85 +1,89 @@
-This page details the hashing method used for each supported system. First listing the systems where the entire game file is hashed, and later listing the peculiar hashing methods.
+This page details the hashing method used for each supported system. First, systems where the entire game file is hashed are listed, and later systems where the RA hash may differ from the file MD5.
 
-## Hashing the Entire File
+## Systems that Hash the Entire File
 
-### Atari 2600
-
-### Atari 7800
-
-### Atari Jaguar
-
-### ColecoVision
-
-### Famicom Disk System
-
-__NOTE__: As saving mutates disk data, local copies of loaded images are required to ensure that their hashes do not change across sessions.
-
-### GameBoy
-
-__NOTE__: RAVBA appears to 0-pad the data if the the size specified by the ROM (address $148) is larger than the file. I have yet to find a case where this occurs.
-
-### GameBoy Color
-
-__NOTE__: RAVBA appears to 0-pad the data if the the size specified by the ROM (address $148) is larger than the file. I have yet to find a case where this occurs.
-
-### GameBoy Advance
-
-### GameGear
-
-### N64
-
-__NOTE__: This may result in three unique hashes for each game. The z64 extension is big endian (ABCD). The n64 extension is little endian (DCBA). And the v64 extension is middle endian (BADC).
-
-### NeoGeo Pocket [Color]
-
-### PCEngine (TurboGrafx16)
-
-### Pokemon Mini
-
-### Sega 32X
-
-### Sega Master System
-
-### Sega MegaDrive (Genesis)
-
-### VirtualBoy
-
-### WonderSwan  [Color]
-
-
-## Peculiar Hashing Methods
-
-
-### Apple II
-
-Disk images (both floppy and hard disks) loaded in drive 1 are fully hashed.
+#### Apple II
 
 __NOTE__: As saving and other manipulations can mutate disk data, local copies of loaded images are required to ensure that their hashes do not change across sessions.
 
+#### Atari 2600
 
-### Arcade
+#### Atari 7800
 
-The filename string without the extension (xxx.zip) is hashed. It is case-sensitive.
+#### Atari Jaguar
+
+#### ColecoVision
+
+#### GameBoy
+
+#### GameBoy Color
+
+#### GameBoy Advance
+
+#### GameGear
+
+#### MSX
+
+__NOTE__: As saving mutates disk data, local copies of loaded images are required to ensure that their hashes do not change across sessions. We do not believe this is working, but have yet to find a game where saving to disk actually works.
+
+#### N64
+
+__NOTE__: This may result in three unique hashes for each game. The z64 extension is big endian (ABCD). The n64 extension is little endian (DCBA). And the v64 extension is middle endian (BADC).
+
+#### NeoGeo Pocket [Color]
+
+#### PCEngine (TurboGrafx16)
+
+#### PC-8001 / PC-8801
+
+__NOTE__: As saving and other manipulations can mutate disk data, local copies of loaded images are required to ensure that their hashes do not change across sessions.
+
+#### Pokemon Mini
+
+#### Sega 32X
+
+#### Sega Master System
+
+#### Sega MegaDrive (Genesis)
+
+#### Vectrex
+
+#### VirtualBoy
+
+#### WonderSwan  [Color]
 
 
-### Atari Lynx
+## Systems that Hash a Portion of the File
+
+
+#### 3DO
+
+The volume header (first 132 bytes of sector 0) and the contents of the LaunchMe file are hashed.
+
+
+#### Arcade
+
+The filename string without the extension (path/galaga.zip -> galaga) is hashed. It is case-sensitive.
+
+
+#### Atari Lynx
 
 If the ROM starts with `LYNX\0`, the first 64 bytes are ignored and the remaining file contents are hashed. If the ROM does not start with `LYNX\0`, the entire file is hashed.
 
 
-### PC-8001 / PC-8801
+#### Famicom Disk System
 
-Load tape images and disk images loaded in drive 1 (program disk data) are fully hashed.
+If the ROM starts with `FDS\1a`($46 $44 $53 $1A), the first 16 bytes are ignored and the remaining file contents are hashed. If the ROM does not start with `FDS\1a` ($46 $44 $53 $1A), the entire file is hashed.
 
-__NOTE__: As saving and other manipulations can mutate disk data, local copies of loaded images are required to ensure that their hashes do not change across sessions.
+__NOTE__: As saving mutates disk data, local copies of loaded images are required to ensure that their hashes do not change across sessions.
 
 
-### NES
+#### NES
 
 If the ROM starts with `NES\1a`($4E $45 $53 $1A), the first 16 bytes are ignored and the remaining file contents are hashed. If the ROM does not start with `NES\1a` ($4E $45 $53 $1A), the entire file is hashed.
 
 
-### Nintendo DS
+#### Nintendo DS
 
 An NDS ROM has a 0x160 byte header. In this header are pointers to icon/title information and to the boot code for both processors. The hash method combines the header, the two pieces of boot code, and the icon/title information and hashes the result.
 
@@ -88,7 +92,7 @@ An NDS ROM has a 0x160 byte header. In this header are pointers to icon/title in
 * The arm7 code address is stored at $30 in the header, and the size is stored at $3C in the header
 
 
-### PCEngine CD
+#### PCEngine CD
 
 The boot code and disc title are hashed as follows:
 * Read 128 bytes from sector 1 of the data track (PCE predates ISO-9660, so there's no file system to read).
@@ -100,7 +104,7 @@ The boot code and disc title are hashed as follows:
 * The buffer is hashed.
 
 
-### PlayStation
+#### PlayStation
 
 The primary executable and its name are hashed as follows:
 * The SYSTEM.CNF file is loaded and parsed. The primary executable is identified by the BOOT= line within.
@@ -109,14 +113,14 @@ The primary executable and its name are hashed as follows:
 * The buffer is hashed.
 
 
-### Sega CD
+#### Sega CD / Sega Saturn
 
 The first 512 bytes of track 0 are hashed. This contains the volume header and ROM header.
 
 Immediately following those 512 bytes are an arbitrary amount of code that validates the region and loads the primary executable. Without processing the code, we cannot determine what additional file(s) to hash, so this was determined to be sufficient as an alternative to hashing the entire CD.
 
 
-### SNES
+#### SNES
 
-If the size of the file is 512 bytes more than a multiple of 8K, the first 512 bytes are ignored and the remaining file contents are hashed. If the size of the file is not 512 bytes more than a multiple of 8K, the entire file is hashed.
+If the size of the file is 512 bytes more than a multiple of 8KB, the first 512 bytes are ignored and the remaining file contents are hashed. If the size of the file is not 512 bytes more than a multiple of 8KB, the entire file is hashed.
 
