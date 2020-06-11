@@ -28,11 +28,11 @@ The available comparisons are:
 * `Last Value` - comparison is made against the value captured by the last applied filter, or the initial value if no filter has been applied
 * `Last Value Plus` - comparison is made against the Last Value plus the value entered in the field below the drop down. If the value were 3, the comparison would me made against a number which is three higher than the Last Value for each value captured by the last applied filter.
 * `Last Value Minus` - the same as Last Value Plus, except the value entered in the field below the drop down is subtracted from each value captured by the last applied filter.
-* `Initial Value` - comparison is made against the value captured when the New Search was begin.
+* `Initial Value` - comparison is made against the value captured when the New Search was begun.
 
 The `Filter Once` button immediately applies the selected filter and updates the Results.
 
-The `Continuous Filter` button applies the selected filter repeatedly until stopped. The fewer the results, the more frequently the filter is applied.
+The `Continuous Filter` button applies the selected filter repeatedly until stopped. The fewer the results, the more frequently the filter is applied. The filter is only applied once every N ms, where N is the number of results / 1000. If there are less than 1000 results, it's applied every frame. If there are 50000 results, it's applied every 500ms (twice a second). If there are 1000000 results, it's only applied every 10 seconds.
 
 ### 3. Results
 
