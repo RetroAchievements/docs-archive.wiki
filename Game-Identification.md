@@ -103,6 +103,16 @@ The boot code and disc title are hashed as follows:
 * The boot code is appended to the buffer (N sectors, starting at sector X)
 * The buffer is hashed.
 
+#### PC-FX
+The boot code and disc title are hashed as follows:
+* Read 32 bytes from sector 0 of the data track (PC-FX predates ISO-9660, so there's no file system to read).
+* If "PC-FX:Hu_CD-ROM" was not read, discard as invalid.
+* Read 128 bytes from sector 1 of the data track into a buffer. This is the volume header and includes the disc title.
+* The 32-bit value at 32-bytes into the buffer is the first sector of the boot code.
+* The 32-bit value at 36-bytes into the buffer is the number of sectors that the boot code occupies.
+* The boot code is appended to the buffer (N sectors, starting at sector X)
+* The buffer is hashed.
+
 
 #### PlayStation
 
