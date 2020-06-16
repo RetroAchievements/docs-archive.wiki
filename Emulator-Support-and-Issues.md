@@ -30,7 +30,8 @@
 |43|3DO Interactive Multiplayer| |Opera|Yes|   |
 |44|ColecoVision|RAMeka|blueMSX|Yes|   |
 |46|Vectrex| |VecX|Yes|   |
-|47|PC-8000/8800|RAQuasi88| |No|*Quasi88 crashes RALib when loading core|
+|47|PC-8000/8800|RAQuasi88|Quasi88|No|*Quasi88 crashes RALib [when loading core](https://github.com/libretro/quasi88-libretro/issues/35) and [when running game](https://github.com/libretro/quasi88-libretro/issues/34) because RALibretro doesn't implement rumble interface.
+|
 |51|Atari 7800| |ProSystem|Yes|   |
 |53|*WonderSwan<br>*WonderSwan Color| |Mednafen Cygne|Yes|   |
 
