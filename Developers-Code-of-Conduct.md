@@ -91,10 +91,11 @@ You can (and should) be as creative as you can, but there are some concepts that
 4. Dying (simply), or playing bad without any purpose (acceptable for extra content like special cutscene).
 5. NSFW content in text or image.
 6. Achievements popping frequently with little effort from the player (including multiple achievements for doing the same task, such as one for beating a boss and another one for getting the item left by the boss, etc.)
-7. Achievements obtainable with zero effort for no meaningful purpose (example: start the game as character X, collect one coin). It's acceptable if there's something fun/historical/interesting you want to address.
+7. Achievements obtainable with zero effort for no meaningful purpose (example: start the game as character X, collect one coin, watch a video). It's acceptable if there's something fun/historical/interesting you want to address.
 8. Require excessive repetitive grinding, such as reaching level 99 in an RPG, for no meaningful purpose (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
 9. Rely entirely on randomness, especially when there are extremely low odds. However, for games where the randomness is a major aspect, it may be appropriate.
 10. "Secret Achievements", where the players have no indication of what they're going after. If you want to prevent spoilers give at least a clue on the Achievement Title/Description. Otherwise the players will start to search on web or mess with Achievement Editor/Memory Inspector, and in the process they can stumble across even worse spoilers.
+11. Sets for games that lack gameplay (videos, music visualizers, jukeboxes, etc) won't be accepted without explicit approval. Approval will be handled via a vote by those with developer status on the Discord server, and requires implementation of sufficiently creative concepts. Book sets are still allowed, but must be worth 0 points.
 
 <nowiki></nowiki>1) Glitches/Bugs are errors within the game code which cause incorrect and by the game developers unexpected behaviours. Examples are memory overflow, incorrect loaded levels or clipping into objects.
 
