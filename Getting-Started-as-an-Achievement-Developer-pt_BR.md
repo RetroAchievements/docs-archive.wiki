@@ -29,6 +29,9 @@ Neste documento, veremos como realizar as etapas acima.
 Depois de ter certeza de que sua conquista está funcionando nas condições desejadas, você pode enviá-la para o servidor. Veremos mais sobre isso adiante.
 
 
+**Tutoriais em Vídeo**: o usuário Thoreau é um criador de conquistas experiente e criou uma série de vídeos mostrando todo o processo de criação de conquistas *em português*. Confira os [vídeos no youtube](https://www.youtube.com/playlist?list=PLWopuYilW8yEWcl53D6h4IBClLilbSqUg).
+
+
 ## Primeiros passos
 
 Antes de começar, certifique-se de ter um emulador RA da página do [RetroAchievements Download Page](http://retroachievements.org/download.php) primeiro e crie uma conta para que você possa fazer login usando o emulador.
