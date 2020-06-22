@@ -30,8 +30,7 @@
 |43|3DO Interactive Multiplayer| |Opera|Yes|   |
 |44|ColecoVision|RAMeka|blueMSX|Yes|   |
 |46|Vectrex| |VecX|Yes|   |
-|47|PC-8000/8800|RAQuasi88|Quasi88|No|*Quasi88 crashes RALib [when loading core](https://github.com/libretro/quasi88-libretro/issues/35) and [when running game](https://github.com/libretro/quasi88-libretro/issues/34) because RALibretro doesn't implement rumble interface.
-|
+|47|PC-8000/8800|RAQuasi88|Quasi88|No|*Quasi88 crashes RALib [when loading core](https://github.com/libretro/quasi88-libretro/issues/35) and [when running game](https://github.com/libretro/quasi88-libretro/issues/34) because RALibretro doesn't implement rumble interface.|
 |51|Atari 7800| |ProSystem|Yes|   |
 |53|*WonderSwan<br>*WonderSwan Color| |Mednafen Cygne|Yes|   |
 
@@ -66,21 +65,22 @@
 |50|Atari 5200| |Atari800|Needs Work|*Won't Load Core|
 |52|Sharp X68K| |px68k|   |   |
 |54|Cassette Vision| |   |   |   |
-|55|Super Cassette Vision| |   |   |   |
+|55|Super Cassette Vision| |   |   |Currently only playable in MAME, which is unsupported.|
 
 
 ## Does Not Have Console ID
 
 |Console ID|Console Name|Standalones|Cores|RALib Support|Notes|
 |---|---|---|---|---|---|
-|   |PocketStation| |pockystation| |   |
-|   |Nintendo 3DS| |Citra| |   |
-|   |Magnavox Odyssey| |O2EM| |   |
-|   |ZX Spectrum| |FUSE| |   |
-|   |Game & Watch| |gw| |   |
-|   |Tomson TO8/TO8D| |Theodore| |   |
+|   |Fairchild Channel-F| |FreeChaF|   |Exposes memory, but has some control issues|
 |   |FM Towns| |   |   |   |
-|   |Fairchild Channel-F| |   |   |   |
+|   |Game & Watch| |gw| |Doesn't expose memory|
+|   |Magnavox Odyssey| |O2EM| |Appears to be fully functional|
+|   |Neo Geo CD| |NeoCD|   |   |
+|   |Nintendo 3DS| |Citra| |   |
 |   |Nokia N-Gage| |   |   |   |
-|   |Sega PICO| |   |   |   |
-|   |TIC-80| |   |   |   |
+|   |PocketStation| |pockystation| |Core doesn't seem functional even in Retroarch|
+|   |Sega PICO| |Picodrive|   |Can't be controlled fully, needs controls related to turning pages in attached books|
+|   |TIC-80| |TIC-80|   |   |
+|   |Tomson TO8/TO8D| |Theodore| |   |
+|   |ZX Spectrum| |FUSE| |   |
