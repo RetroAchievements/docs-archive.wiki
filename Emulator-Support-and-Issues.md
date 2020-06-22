@@ -76,7 +76,7 @@
 |   |FM Towns| |   |   |   |
 |   |Game & Watch| |gw| |Doesn't expose memory|
 |   |Magnavox Odyssey| |O2EM| |Appears to be fully functional|
-|   |Neo Geo CD| |NeoCD|   |   |
+|   |Neo Geo CD| |NeoCD|   |Appears fully functional, needs ID and hashing method|
 |   |Nintendo 3DS| |Citra| |   |
 |   |Nokia N-Gage| |   |   |   |
 |   |PocketStation| |pockystation| |Core doesn't seem functional even in Retroarch|
