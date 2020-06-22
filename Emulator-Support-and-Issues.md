@@ -54,14 +54,14 @@
 |31|ZX81| |EightyOne|Needs Work|*Memory Not Mapped|
 |32|Oric| |   |   |   |
 |34|Vic-20| |   |Needs Work|*Game Load Error|
-|35|Amiga| |fsuae|Needs Work|*Game Load Error|
+|35|Amiga| |P-UAE|Needs Work|*Seems to run fine if zips are loaded. Memory is not exposed.|
 |36|Atari ST| |Hatari|Needs Work|*Won't Load Core|
-|37|Amstrad CPC| |Cap32|Needs Work|*Game Load Error|
+|37|Amstrad CPC| |Cap32|Needs Work|*Memory is exposed. Has 'maching-gun' audio bug. Only one game tested.|
 |40|Dreamcast| |reicast|Needs Work|*Crashes RALib when loading game|
 |41|PlayStation Portable| |PPSSPP|Needs Work|*Crashes RALib when loading game - Emu thread doesn't have scope to core s_instance; runs fast|
 |42|Philips CD-I| |   | |Untested|
 |45|Intellivision| |FreeIntv|Needs Work|*Uncontrollable ([related issue](https://github.com/libretro/FreeIntv/issues/46))|
-|48|PC-9800| |   |   |*Crashes RALib when testing|
+|48|PC-9800| |np2kai|Needs Work|*Memory is not exposed. Ran all 10 games tested.|
 |50|Atari 5200| |Atari800|Needs Work|*Won't Load Core|
 |52|Sharp X68K| |px68k|   |   |
 |54|Cassette Vision| |   |   |   |
