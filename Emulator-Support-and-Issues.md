@@ -50,7 +50,7 @@
 |21|PlayStation 2| |Play|   |Low compatibility with most commercial games; black screen with stuttering sound|
 |22|Xbox| |   |   |   |
 |26|DOS| |   |Needs work|Needs a reliable hashing method|
-|30|Commodore 64| |vice|Needs Work|Crashes RALib when loading game (divide by zero error)|
+|30|Commodore 64| |vice|Needs Work|Cannot find save disk for games like Bard's Tale and Maniac Mansion<br>Uncertain how core handles writing to disk - may affect hashing|
 |31|ZX81| |EightyOne|Needs Work|*Memory Not Mapped|
 |32|Oric| |   |   |   |
 |34|Vic-20| |   |Needs Work|*Game Load Error|
