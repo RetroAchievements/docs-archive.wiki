@@ -31,6 +31,7 @@
 |44|ColecoVision|RAMeka|blueMSX|Yes|   |
 |46|Vectrex| |VecX|Yes|   |
 |47|PC-8000/8800|RAQuasi88|Quasi88|No|*Quasi88 crashes RALib [when loading core](https://github.com/libretro/quasi88-libretro/issues/35). Core writes over dsk file when emulator writes to dsk - this breaks hashing|
+|49|PC-FX| |Mednafen PC-FX|Yes||
 |51|Atari 7800| |ProSystem|Yes|   |
 |53|*WonderSwan<br>*WonderSwan Color| |Mednafen Cygne|Yes|   |
 
@@ -38,7 +39,7 @@
 
 |Console ID|Console Name|Standalones|Cores|RALib Support|Notes|
 |---|---|---|---|---|---|
-|49|PC-FX| |Mednafen PC-FX|Yes|*Will likely need updates to hashing|
+
 
 ## Unsupported Consoles
 
