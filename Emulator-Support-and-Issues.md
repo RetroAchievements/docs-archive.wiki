@@ -58,6 +58,7 @@
 |35|Amiga| |P-UAE|Needs Work|*Seems to run fine if zips are loaded. Memory is not exposed.|
 |36|Atari ST| |Hatari|Needs Work|*Won't Load Core|
 |37|Amstrad CPC| |Cap32|Needs Work|*Memory is exposed. Has 'maching-gun' audio bug. Only one game tested.|
+|37|Amstrad CPC| |CrocoDS|Needs Work|*Memory is NOT exposed. Seems to run fine. Several games tested.|
 |40|Dreamcast| |reicast|Needs Work|*Crashes RALib when loading game|
 |41|PlayStation Portable| |PPSSPP|Needs Work|*Crashes RALib when loading game - Emu thread doesn't have scope to core s_instance; runs fast|
 |42|Philips CD-I| |   | |Untested|
