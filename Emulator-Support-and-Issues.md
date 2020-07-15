@@ -56,7 +56,7 @@
 |32|Oric| |   |   |   |
 |34|Vic-20| |   |Needs Work|*Game Load Error|
 |35|Amiga| |P-UAE|Needs Work|*Seems to run fine if zips are loaded. Memory is not exposed.|
-|36|Atari ST| |Hatari|Needs Work|*Won't Load Core|
+|36|Atari ST| |Hatari|Needs Work|*Memory not exposed. Games seem to run fine.|
 |37|Amstrad CPC| |Cap32|Needs Work|*Memory is exposed. Has 'maching-gun' audio bug. Only one game tested.|
 |37|Amstrad CPC| |CrocoDS|Needs Work|*Memory is NOT exposed. Seems to run fine. Several games tested.|
 |40|Dreamcast| |reicast|Needs Work|*Crashes RALib when loading game|
