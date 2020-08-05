@@ -15,7 +15,7 @@ To translate the real pointer to a memory inspector address, we compare the two 
 - Using a 24-bit read instead of a 32-bit read gives us 0x0110B8
 - 0x011114 - 0x0110B8 = 0x00005C, so that becomes the "base address" in the second condition.
 
-### Types of Pointers
+## Types of Pointers
 
 `AddAddress` is how RAIntegration handles pointers. There are four major types of pointer support:
 
@@ -41,6 +41,11 @@ Would read a 16-bit number from 0x1234 and read the single byte that is that man
 
 NOTE: _Scaling an array index is not currently supported_. The intent is that the first line would become `AddAddress 16-bit Mem 0x1234 * 4` to indicate that each time 0x1234 is incremented by 1, the offset past 0x4567 would be incremented by 4. Attempting to call `AddAddress` four times to simulate the multiplication won't work because each line of the chain is a separate lookup.
 
-### Chaining Pointers
+## Chaining Pointers
 
 `AddAddress` can be chained to perform multi-step lookups, but only one step at a time. As such, you can reference data pointed at by a pointer that's pointed at by another pointer, but you can't reference data in an array that's pointed at by another pointer unless either the array or the array index is at a fixed address.
+
+
+## Video Tutorial
+
+The experienced achievement creator [wilhitewarrior](https://retroachievements.org/User/wilhitewarrior) created a nice video showing how to work with pointers and AddAddress flag. You can check it here: <https://www.youtube.com/watch?v=_gk0vYYlm-E>.
