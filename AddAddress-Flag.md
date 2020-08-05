@@ -48,4 +48,6 @@ NOTE: _Scaling an array index is not currently supported_. The intent is that th
 
 ## Video Tutorial
 
-The experienced achievement creator [wilhitewarrior](https://retroachievements.org/User/wilhitewarrior) created a nice video showing how to work with pointers and AddAddress flag. You can check it here: <https://www.youtube.com/watch?v=_gk0vYYlm-E>.
+The experienced achievement creator [wilhitewarrior](https://retroachievements.org/User/wilhitewarrior) made a nice video showing how to work with pointers and AddAddress flag.
+
+You can check it here: <https://www.youtube.com/watch?v=_gk0vYYlm-E>.
