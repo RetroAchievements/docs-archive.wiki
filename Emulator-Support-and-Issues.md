@@ -8,7 +8,7 @@
 |4|Game Boy|RAVBA|Gambatte<br>Gearboy<br>Mednafen VBA-M|Yes|*mGBA [crashes when unloading](https://github.com/libretro/mgba/issues/188) the core because RALibretro doesn't implement the camera interface|
 |5|Game Boy Advance|RAVBA|mGBA<br>Mednafen VBA-M<br>VBA Next|Yes|   |
 |6|Game Boy Color|RAVBA|Gambatte<br>Gearboy<br>Mednafen VBA-M|Yes|   |
-|7|*NES<br>*Famicom<br>*Famicom Disk System|RANes|FCEUmm|Yes|*The Mesen core is fine, except for games that utilize SRAM in achievements|
+|7|*NES<br>*Famicom<br>*Famicom Disk System|RANes|FCEUmm|Yes||
 |8|*TurboGrafx-16<br>*PC Engine<br>*TurboGrafx-CD<br>*PC Engine CD<br>*SuperGrafx| |Mednafen PCE-Fast<BR>Mednafen SuperGrafx|Yes|*SuperGrafx games only work on the Mednafen SuperGrafx core|
 |9|*Mega CD<br>*Sega CD| |Genesis Plus GX|Yes|*Current does not support multi-disc games|
 |10|Sega 32X| |PicoDrive|Yes|*Several games are problematic|
