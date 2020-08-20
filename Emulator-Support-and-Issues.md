@@ -19,6 +19,7 @@
 |15|Game Gear|RAMeka|Genesis Plus GX|Yes|   |
 |17|Atari Jaguar| |Virtual Jaguar|Yes|*No savestate support<br> *[Many issues with the emulation](https://github.com/libretro/virtualjaguar-libretro/issues/38)   |
 |18|Nintendo DS| |DeSmuMe|Needs Work|*No Microphone Support<br>*No DSi support|
+|23|Magnavox Odyssey 2||O2EM|||
 |24|Pokemon Mini| |PokeMini|   |
 |25|Atari 2600| |Stella|Yes|   |
 |27|Arcade| |FinalBurn Neo|Yes|* Needs Updated Board List|
@@ -39,7 +40,6 @@
 
 |Console ID|Console Name|Standalones|Cores|RALib Support|Notes|
 |---|---|---|---|---|---|
-
 
 ## Unsupported Consoles
 
@@ -68,21 +68,19 @@
 |52|Sharp X68K| |px68k|   |   |
 |54|Cassette Vision| |   |   |   |
 |55|Super Cassette Vision| |   |   |Currently only playable in MAME, which is unsupported.|
-
+|56|Neo Geo CD| |NeoCD|   |Appears fully functional. Needs hashing method|
+|57|Fairchild Channel-F| |FreeChaF|   |Exposes memory, but has some control issues|
+|58|FM Towns| |   |   |   |
+|59|ZX Spectrum| |FUSE| |   |
+|60|Game & Watch| |gw| |Doesn't expose memory|
+|61|Nokia N-Gage| |   |   |   |
+|62|Nintendo 3DS| |Citra| |   |
 
 ## Does Not Have Console ID
 
 |Console ID|Console Name|Standalones|Cores|RALib Support|Notes|
 |---|---|---|---|---|---|
-|   |Fairchild Channel-F| |FreeChaF|   |Exposes memory, but has some control issues|
-|   |FM Towns| |   |   |   |
-|   |Game & Watch| |gw| |Doesn't expose memory|
-|   |Magnavox Odyssey| |O2EM| |Appears to be fully functional|
-|   |Neo Geo CD| |NeoCD|   |Appears fully functional, needs ID and hashing method|
-|   |Nintendo 3DS| |Citra| |   |
-|   |Nokia N-Gage| |   |   |   |
 |   |PocketStation| |pockystation| |Core doesn't seem functional even in Retroarch|
 |   |Sega PICO| |Picodrive|   |Can't be controlled fully, needs controls related to turning pages in attached books|
 |   |TIC-80| |TIC-80|   |   |
 |   |Tomson TO8/TO8D| |Theodore| |   |
-|   |ZX Spectrum| |FUSE| |   |
