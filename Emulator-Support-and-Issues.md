@@ -45,7 +45,7 @@
 
 |Console ID|Console Name|Standalones|Cores|RALib Support|Notes|
 |---|---|---|---|---|---|
-|16|GameCube| |Dolphin|Needs work|Crashes RALib when loading game|
+|16|GameCube| |Dolphin|Needs work|Generates sound but not video in RALibretro|
 |19|Wii| |Dolphin|Needs work|Crashes RALib when testing|
 |20|Wii U| |   |   |Untested|
 |21|PlayStation 2| |Play|   |Low compatibility with most commercial games; black screen with stuttering sound|
@@ -59,8 +59,8 @@
 |36|Atari ST| |Hatari|Needs Work|*Memory not exposed. Games seem to run fine.|
 |37|Amstrad CPC| |Cap32|Needs Work|*Memory is exposed. Has 'maching-gun' audio bug. Only one game tested.|
 |37|Amstrad CPC| |CrocoDS|Needs Work|*Memory is NOT exposed. Seems to run fine. Several games tested.|
-|40|Dreamcast| |reicast|Needs Work|*Crashes RALib when loading game|
-|41|PlayStation Portable| |PPSSPP|Needs Work|*Crashes RALib when loading game - Emu thread doesn't have scope to core s_instance; runs fast|
+|40|Dreamcast| |flycast|Needs Work|runs too fast; crashes when unloading core|
+|41|PlayStation Portable| |PPSSPP|Needs Work|runs too fast|
 |42|Philips CD-I| |   | |Untested|
 |45|Intellivision| |FreeIntv|Needs Work|*Uncontrollable ([related issue](https://github.com/libretro/FreeIntv/issues/46))|
 |48|PC-9800| |np2kai|Needs Work|*Memory is not exposed. Ran all 10 games tested.|
