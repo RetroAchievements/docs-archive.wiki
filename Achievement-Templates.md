@@ -237,9 +237,9 @@ ID | Special? | Type | Memory | Cmp | Type  | Mem/Val
 
 - **Note:** You can use multiple conditional resets, each one in their own alt group to have far greater control of reset behavior.
 
-## Measure How Many Dice Are Rolled In One Round Using AddHits 
+## A Basic Dice Roll Achievement Template 
 
-In the game of Yahtzee, you roll 5 dice in order to achieve the highest score and normal rules allow rolling each dice up to 3 times per round. For simplicity's sake, this example shows only 1 roll of all 5 dice and can be further expanded or used in other games with similar mechanics.
+In the game of Yahtzee, you roll 5 dice in order to achieve the highest score and normal rules allow rolling each dice up to 3 times per round. For simplicity's sake, this example shows only 1 roll of all 5 dice and can be further expanded or used in other games with similar mechanics. This kind of achievement would mostly be useful in RPGs with minigames, party games, or other types of games that are very heavily based on luck.
 
 ID | Special? | Type | Memory     | Cmp | Type  | Mem/Val      |  Hits
 ---|----------|------|------------|-----|-------|------------- |-------
