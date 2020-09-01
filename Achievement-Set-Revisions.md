@@ -27,7 +27,7 @@ Any developer wanting to revise a set need to:
     - Demotion
     - Achievement rework
 
-2. Present the plan in the game's forum topic.
+2. Present the plan in the game's forum topic. **NOTE**: If you have only a vague plan, provide a general idea of what you want to do and don't go too far from that idea.
 
 3. Post a link to that topic in `#revision-voting`. If you're not on Discord, another developer can do it for you.
 
@@ -45,6 +45,7 @@ Any developer wanting to revise a set need to:
 - Since revisions vary in the amount of adjusted content, they are treated the same as an achievement set reservation. If three months have passed since your revision plan was approved, you will need to provide an update that details the current progress. Not doing so will invalidate the revision and the plan will need to be approved again with a new vote. 
 
 ### No Need for Approval
+
  - Making changes to an achievement or to an achievement set where you are the original author and no other developer has revised it; it is still a good idea to post the plan for your changes in the forum. 
  - Resolving tickets or bugs on achievements made by developers who are listed as **inactive** in the [list of developers](https://retroachievements.org/developerstats.php). In these cases you're only allowed to fix the achievement to match the description; do not change the intention of the achievement without going through the revision process above. If you find a problem with an achievement that has an **active developer** either create a ticket or contact them to assist in resolution.
  - Adding battery save, cheat code, or password protections to achievements where the developer is **inactive**. (be sure to properly test your changes). If they are **active**, either create a ticket or contact them to assist applying the improvements.
