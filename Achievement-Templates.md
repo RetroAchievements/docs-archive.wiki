@@ -236,3 +236,25 @@ ID | Special? | Type | Memory | Cmp | Type  | Mem/Val
 - Any true condition. (to satisfy alt behavior having an always true alt is needed)
 
 - **Note:** You can use multiple conditional resets, each one in their own alt group to have far greater control of reset behavior.
+
+## Measure How Many Dice Are Rolled In One Round Using AddHits 
+
+In the game of Yahtzee, you roll 5 dice in order to achieve the highest score and normal rules allow rolling each dice up to 3 times per round. For simplicity's sake, this example shows only 1 roll of all 5 dice and can be further expanded or used in other games with similar mechanics.
+
+ID | Special? | Type | Memory     | Cmp | Type  | Mem/Val      |  Hits
+---|----------|------|------------|-----|-------|------------- |-------
+ 1 | AndNext  | Mem  | 0xDice1Rolled    | =   | Value | 0xV1   |  
+ 2 | AndNext  | Mem  | 0xDice2Rolled    | =   | Value | 0xV1 | 
+ 3 | AndNext  | Mem  | 0xDice3Rolled    | =   | Value | 0xV1 |
+ 4 | AndNext  | Mem  | 0xDice4Rolled    | =   | Value | 0xV1 |
+ 5 | AndNext  | Mem  | 0xDice5Rolled    | =   | Value | 0xV1 |
+ 6 | AddHits  | Mem  | 0xCOUNT     | >   | Delta | 0xCOUNT |
+ 7 | AddHits  | Mem  | 0xCOUNT     | >   | Delta | 0xCOUNT |
+ 8 | AddHits  | Mem  | 0xCOUNT     | >   | Delta | 0xCOUNT |
+ 9 | AddHits  | Mem  | 0xCOUNT     | >   | Delta | 0xCOUNT |
+ 10 | Measured | Value  | 0xV0  | =   | Value | 0xV1 | 5
+
+- Condition 10 is using an impossible condition in order to ensure that only the AddHits will make it true and for readability. 
+- Only 4 AddHits flags are needed here due to how AddHits work. The first AddHits flag always implies that the next Non-Hit condition is true this current frame and will become true again next frame (acts as 2 hits total only on the first hit).
+- All 5 AndNext flags are required in order to insure that 5 dice have been rolled. AndNext flags can be added or removed as needed for the total count required for your game as long as you always make sure the AddHits flag count is 1 less than that.
+- Measured flag isn't required here but does allow a developer to make sure their AddHits are working as intended. When using AddHits, the next Non-Hit condition won't show any direct feedback on what is happening, so using Measured is very useful here and can be viewed by hitting the `Esc` key on your keyboard while the game is running and the achievement is currently active.
