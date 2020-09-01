@@ -10,7 +10,7 @@
 |6|Game Boy Color|RAVBA|Gambatte<br>Gearboy<br>Mednafen VBA-M|Yes|   |
 |7|*NES<br>*Famicom<br>*Famicom Disk System|RANes|FCEUmm|Yes||
 |8|*TurboGrafx-16<br>*PC Engine<br>*TurboGrafx-CD<br>*PC Engine CD<br>*SuperGrafx| |Mednafen PCE-Fast<BR>Mednafen SuperGrafx|Yes|*SuperGrafx games only work on the Mednafen SuperGrafx core|
-|9|*Mega CD<br>*Sega CD| |Genesis Plus GX|Yes|*Current does not support multi-disc games|
+|9|*Mega CD<br>*Sega CD| |Genesis Plus GX|Yes|*Current does not support multi-disc games<br>*Appears to still have unmapped RAM (Ecco 1+2)|
 |10|Sega 32X| |PicoDrive|Yes|*Several games are problematic|
 |11|*Master System<br>*Mark III|RAMeka|Genesis Plus GX|Yes|   |
 |12|PlayStation| |Mednafen PSX<br>PCSX ReARMed|Yes|   |
@@ -54,18 +54,18 @@
 |30|Commodore 64| |vice|Needs Work|Cannot find save disk for games like Bard's Tale and Maniac Mansion<br>Uncertain how core handles writing to disk - may affect hashing|
 |31|ZX81| |EightyOne|Needs Work|*Memory Not Mapped|
 |32|Oric| |   |   |   |
-|34|Vic-20| |   |Needs Work|*Game Load Error|
+|34|Vic-20| |   |Needs Work|Untested with proper BIOS.|
 |35|Amiga| |P-UAE|Needs Work|*Seems to run fine if zips are loaded. Memory is not exposed.|
 |36|Atari ST| |Hatari|Needs Work|*Memory not exposed. Games seem to run fine.|
-|37|Amstrad CPC| |Cap32|Needs Work|*Memory is exposed. Has 'maching-gun' audio bug. Only one game tested.|
+|37|Amstrad CPC| |Cap32|Needs Work|*Memory is exposed<br>*Has 'maching-gun' audio bug in several games depending on machine selected.|
 |37|Amstrad CPC| |CrocoDS|Needs Work|*Memory is NOT exposed. Seems to run fine. Several games tested.|
 |40|Dreamcast| |flycast|Needs Work|runs too fast; crashes when unloading core|
 |41|PlayStation Portable| |PPSSPP|Needs Work|runs too fast|
 |42|Philips CD-I| |   | |Untested|
-|45|Intellivision| |FreeIntv|Needs Work|*Uncontrollable ([related issue](https://github.com/libretro/FreeIntv/issues/46))|
+|45|Intellivision| |FreeIntv|Needs Work|*Controls are much better than they were<br>*Crashes if game is reset<br>*Some crashes that might be related to Intellivoice|
 |48|PC-9800| |np2kai|Needs Work|*Memory is not exposed. Ran all 10 games tested.|
-|50|Atari 5200| |Atari800|Needs Work|*Won't Load Core|
-|52|Sharp X68K| |px68k|   |   |
+|50|Atari 5200| |Atari800|Needs Work|Appears to work fine, the core itself is a bit of a headache, though.|
+|52|Sharp X68K| |px68k|   |Untested with proper BIOS|
 |54|Cassette Vision| |   |   |   |
 |55|Super Cassette Vision| |   |   |Currently only playable in MAME, which is unsupported.|
 |56|Neo Geo CD| |NeoCD|   |Appears fully functional. Needs hashing method|
@@ -74,7 +74,7 @@
 |59|ZX Spectrum| |FUSE| |   |
 |60|Game & Watch| |gw| |Doesn't expose memory|
 |61|Nokia N-Gage| |   |   |   |
-|62|Nintendo 3DS| |Citra| |   |
+|62|Nintendo 3DS| |Citra| |Core doesn't load at all.|
 
 ## Does Not Have Console ID
 
@@ -84,3 +84,4 @@
 |   |Sega PICO| |Picodrive|   |Can't be controlled fully, needs controls related to turning pages in attached books|
 |   |TIC-80| |TIC-80|   |   |
 |   |Tomson TO8/TO8D| |Theodore| |   |
+|   |Sharp X1| |X1 Millennium| |Untested with proper BIOS.|  
