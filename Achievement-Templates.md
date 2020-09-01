@@ -250,6 +250,6 @@ ID | Special? | Type | Memory     | Cmp | Type  | Mem/Val      |  Hits
  5 | Measured | Value  | 0xV0  | =   | Value | 0xV1 | 5
 
 - Conditions 1 - 4 read as: `Add a hit to Condition 5 if COUNT this frame is greater than the last frame (delta)`. When any dice are rolled, COUNT will always increase by 1, so the delta will usually be the last value before you rolled a dice.
-- Condition 10 is using an impossible condition in order to ensure that only the AddHits will make it true and for readability. 
+- Condition 5 is using an impossible condition in order to ensure that only the AddHits will make it true and for readability. 
 - Only 4 AddHits flags are needed here due to how AddHits work. The first AddHits flag always implies that the next Non-Hit condition is true this current frame and will become true again next frame (acts as 2 hits total only on the first hit).
 - Measured flag isn't required here but does allow a developer to make sure their AddHits are working as intended. When using AddHits, the next Non-Hit condition won't show any direct feedback on what is happening, so using Measured is very useful here and can be viewed by hitting the `Esc` key on your keyboard while the game is running and the achievement is currently active.
