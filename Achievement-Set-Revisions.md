@@ -27,7 +27,7 @@ Any developer wanting to revise a set need to:
     - Demotion
     - Achievement rework
 
-2. Present the plan in the game's forum topic. **NOTE**: If you have only a vague plan, provide a general idea of what you want to do and don't go too far from that idea.
+2. Present the plan in the game's forum topic. **NOTE**: Be as specific as possible, but if you have only a vague plan, provide a general idea of what you want to do and don't go too far from that idea.
 
 3. Post a link to that topic in `#revision-voting`. If you're not on Discord, another developer can do it for you.
 
