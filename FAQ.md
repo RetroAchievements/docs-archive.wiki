@@ -1,4 +1,4 @@
-# Frequently Asked Questions
+## Frequently Asked Questions
 
 - [What is RetroAchievements.org?](#what-is-retroachievementsorg)
 - [What is HARDCORE mode?](#what-is-hardcore-mode)
@@ -156,7 +156,7 @@ A good practice is to check the official game's forum topic. If you still don't 
 
 
 
-##How do I request an achievement set?
+## How do I request an achievement set?
 
 On each game's page there is a link to "Request Set".  
 
