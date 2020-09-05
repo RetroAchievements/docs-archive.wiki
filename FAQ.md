@@ -160,9 +160,15 @@ A good practice is to check the official game's forum topic. If you still don't 
 
 On each game's page there is a link to "Request Set".  
 
-![request-set](https://github.com/Keltron3030/images/blob/master/Screenshot_20200904-222427_Chrome.jpg)
+![Request Set Link](https://user-images.githubusercontent.com/42773860/92304598-7acd0c00-ef4d-11ea-8f88-71bd5e8bb940.jpg)
 
-Clicking this will add your name to the list of users who have requested a set for the game. Clicking again will withdraw the request. The total number of requests are tallied and displayed on the [Most Requested Sets](https://retroachievements.org/setRequestList.php) page which can also be sorted by console.  If and when a set is created the user request will be automatically returned to use for another game.
+Clicking this will add your name to the list of users who have requested a set for the game. Clicking again will withdraw the request. To see other users who have requested the set, click on the "Set Requestors for this game" link in the "More Info" section at bottom of the game page.
+
+![Set Requests for Game](https://user-images.githubusercontent.com/42773860/92304711-4c036580-ef4e-11ea-968e-e91ee2af3e6b.jpg)
+
+![User Game Requests](https://user-images.githubusercontent.com/42773860/92304601-7f91c000-ef4d-11ea-8b3e-32ae3aab4d1d.jpg)
+
+The total number of requests are tallied and displayed on the [Most Requested Sets](https://retroachievements.org/setRequestList.php) page which can also be sorted by console.  If and when a set is created the user request will be automatically returned to use for another game.
 
 The number of requests available to a user is determined as follows:
 
