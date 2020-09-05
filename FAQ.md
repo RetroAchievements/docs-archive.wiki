@@ -15,6 +15,7 @@
 - [Why is my game not loading up achievements?](#why-is-my-game-not-loading-up-achievements)
 - [RetroArch/RALibretro doesn't launch my arcade game. What should I do?](#retroarchralibretro-doesnt-launch-my-arcade-game-what-should-i-do)
 - [Will RetroAchievements support this or that console?](#will-retroachievements-support-this-or-that-console)
+- [How do I request an achievement set?](#how-do-i-request-an-achievement-set)
 - [What do I do when the achievement isn't working right?](#what-do-i-do-when-the-achievement-isnt-working-right)
     - [How do I report a broken achievement?](#how-do-i-report-a-broken-achievement)
         - [What details should I add to a broken achievement report?](#what-details-should-i-add-to-a-broken-achievement-report)
@@ -152,6 +153,25 @@ A good practice is to check the official game's forum topic. If you still don't 
 **Short answer:** Yes, it will.
 
 **Long answer:** The only correct answer to this question is "Whenever someone with the skills and desire to code support, does just that." - Everyone here is a volunteer so additional support and features happen when they happen. 
+
+
+
+##How do I request an achievement set?
+
+On each game's page there is a link to "Request Set".  
+
+![request-set](https://github.com/Keltron3030/images/blob/master/Screenshot_20200904-222427_Chrome.jpg)
+
+Clicking this will add your name to the list of users who have requested a set for the game.  The total number of requests are tallied and displayed on the [Most Requested Sets](https://retroachievements.org/setRequestList.php) page which can also be sorted by console.
+
+The number of requests available to a user is determined as follows:
+
+1 for every year you've had your account
+1 for reaching 2500, 5k, 15k, 20k
+1 for every 10k from 20k-180k
+1 for every 20k thereafter
+
+**Note**: All achievement developers are volunteers, requesting a set gives no guarantee that achievements will be made.  The purpose of the request feature is to give developers visibility to what players want most.  You might also consider making achievement suggestions on a game's forum page to help get a set off the ground.
 
 
 
