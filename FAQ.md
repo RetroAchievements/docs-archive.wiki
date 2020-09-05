@@ -162,14 +162,14 @@ On each game's page there is a link to "Request Set".
 
 ![request-set](https://github.com/Keltron3030/images/blob/master/Screenshot_20200904-222427_Chrome.jpg)
 
-Clicking this will add your name to the list of users who have requested a set for the game.  The total number of requests are tallied and displayed on the [Most Requested Sets](https://retroachievements.org/setRequestList.php) page which can also be sorted by console.
+Clicking this will add your name to the list of users who have requested a set for the game. Clicking again will withdraw the request. The total number of requests are tallied and displayed on the [Most Requested Sets](https://retroachievements.org/setRequestList.php) page which can also be sorted by console.  If and when a set is created the user request will be automatically returned to use for another game.
 
 The number of requests available to a user is determined as follows:
 
-1 for every year you've had your account
-1 for reaching 2500, 5k, 15k, 20k
-1 for every 10k from 20k-180k
-1 for every 20k thereafter
+- 1 for every year you've had your account
+- 1 for reaching 2500, 5k, 15k, 20k
+- 1 for every 10k from 20k-180k
+- 1 for every 20k thereafter
 
 **Note**: All achievement developers are volunteers, requesting a set gives no guarantee that achievements will be made.  The purpose of the request feature is to give developers visibility to what players want most.  You might also consider making achievement suggestions on a game's forum page to help get a set off the ground.
 
