@@ -45,15 +45,14 @@ If you still think the achievement set has [unwelcome concepts](https://docs.ret
 
 ### The most important people we have here are the achievement creators.
 
-Achievement creation is a very time consuming activity. The people who create achievements dedicate a big portion of their free time producing content for the benefit of the whole community.
+Don't get it wrong! The RetroAchievements ecosystem has a lot of people, playing many different roles than creating achievements, and they are all important to the community. But the creators are the backbone of RetroAchievements. Without them, this is just a buggy and old fashioned website.
 
-They are the backbone of RetroAchievements. Without them, this is just a buggy and old fashioned website.
+Achievement creation is a very time consuming activity. The people doing it dedicate a big portion of their free time producing content for the benefit of the whole community.
 
-Anyways, even if you're not able to/interested in creating achievements and just want to play, you're still very welcome in our community. In fact **we have countless players that are very valuable members**. The key point here is: get involved and be nice.
+Anyways, even if you're not able to/interested in creating achievements and just want to play, you're also important to us. In fact **we have countless players that are very valuable members**. The key point here is: get involved and be nice.
 
 The more you get involved, the more you are valuable to the community.
 
-Finally: if you have criticism about achievement creators' work, be respectful. Showing bitterness towards them is strongly frowned upon. Be disrespectful with them and you're definitely not welcome here.
+Last but not least, if you have criticism about achievement creators' work, be respectful. Showing bitterness towards them is strongly frowned upon. Be disrespectful with them and you're definitely not welcome here.
 
 This is the RetroAchievements Manifesto and every member of this community should be aware of this.
-
