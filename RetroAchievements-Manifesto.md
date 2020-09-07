@@ -53,7 +53,7 @@ Anyways, even if you're not able to/interested in creating achievements and just
 
 The more you get involved, the more you are valuable to the community.
 
-Finnally: if you have criticism about achievement creators' work, be respectful. Showing bitterness towards them is strongly frowned upon. Be disrespectful with them and you're definitely not welcome here.
+Finally: if you have criticism about achievement creators' work, be respectful. Showing bitterness towards them is strongly frowned upon. Be disrespectful with them and you're definitely not welcome here.
 
 This is the RetroAchievements Manifesto and every member of this community should be aware of this.
 
