@@ -4,7 +4,7 @@
 
 Welcome to the [RetroAchievements documentation](https://docs.retroachievements.org/)!
 
-First of all, you must know and adhere the [User's Code of Conduct](Users-Code-of-Conduct).
+First of all, you must know the [RetroAchievements Manifesto](RetroAchievements-Manifesto) and adhere the [User's Code of Conduct](Users-Code-of-Conduct).
 
 If you're looking for docs about creating achievements, check our [Developer docs](Developer-docs) section.
 
