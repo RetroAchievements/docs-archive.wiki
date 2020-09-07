@@ -33,7 +33,7 @@ And while being part of this community, always keep in mind the following statem
 
 What does that mean?
 
-About statement 1: The most important thing we have here are the achievements.
+### The most important thing we have here are the achievements.
 
 We all love those badges on our profile page, right? Such attachment to that badge sometimes causes frustration when the respective achievement set get a revision. But it's important to keep in mind that this project is constantly evolving.
 
@@ -43,7 +43,7 @@ Also, if you're not able to master an achievement set it doesn't automatically m
 
 If you still think the achievement set has [unwelcome concepts](https://docs.retroachievements.org/Developers-Code-of-Conduct/#unwelcome-concepts), you can post your arguments in the game's forum topic. Just be sure to be respectful in your words. Which brings us to the next point...
 
-About statement 2: The most important people we have here are the achievement creators.
+### The most important people we have here are the achievement creators.
 
 Achievement creation is a very time consuming activity. The people who create achievements dedicate a big portion of their free time producing content for the benefit of the whole community.
 
