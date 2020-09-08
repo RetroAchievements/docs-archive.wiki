@@ -52,7 +52,7 @@
 |22|Xbox| |   |   |   |
 |26|DOS| |   |Needs work|Needs a reliable hashing method|
 |30|Commodore 64| |vice|Needs Work|Cannot find save disk for games like Bard's Tale and Maniac Mansion<br>Uncertain how core handles writing to disk - may affect hashing|
-|31|ZX81| |EightyOne|Needs Work|*Memory Not Mapped|
+|31|ZX81| |EightyOne|Needs Work|*Memory not exposed.|
 |32|Oric| |   |   |   |
 |34|Vic-20| |   |Needs Work|Untested with proper BIOS.|
 |35|Amiga| |P-UAE|Needs Work|*Seems to run fine if zips are loaded. Memory is not exposed.|
@@ -71,7 +71,7 @@
 |56|Neo Geo CD| |NeoCD|   |Appears fully functional. Needs hashing method|
 |57|Fairchild Channel-F| |FreeChaF|   |Exposes memory, but has some control issues|
 |58|FM Towns| |   |   |   |
-|59|ZX Spectrum| |FUSE| |   |
+|59|ZX Spectrum| |FUSE| |*Requires rcheevos memory map to leverage memory descriptors<br>*Requires ability to map keyboard to port 3 (RALibretro)<br>*Uncertain about save support; cannot seem to insert save disk|
 |60|Game & Watch| |gw| |Doesn't expose memory|
 |61|Nokia N-Gage| |   |   |   |
 |62|Nintendo 3DS| |Citra| |Core doesn't load at all.|
