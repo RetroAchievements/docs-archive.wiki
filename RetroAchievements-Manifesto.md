@@ -1,8 +1,10 @@
+**This is the RetroAchievements Manifesto and every member of this community should be aware of this.**
+
 Since the early days of RetroAchievements, this is what we have in our [FAQ](https://docs.retroachievements.org/FAQ/) as the answer for [What is RetroAchievements.org?](https://docs.retroachievements.org/FAQ/#what-is-retroachievementsorg)
 
 > RetroAchievements.org is a zero profit community who collaborate and compete to earn custom-made achievements in classic games through emulation. Achievements are made by and for the community. (...)
 
-In this manifesto we're going to go deeper into the two first parts of that paragraph.
+In this manifesto we're going to go deeper into that answer.
 
 ## RetroAchievements.org is a zero profit community
 
@@ -45,7 +47,7 @@ If you still think the achievement set has [unwelcome concepts](https://docs.ret
 
 ### The most important people we have here are the achievement creators.
 
-Don't get it wrong! The RetroAchievements ecosystem has a lot of people, playing many different roles than creating achievements, and they are all important to the community. But the creators are the backbone of RetroAchievements. Without them, this is just a buggy and old fashioned website.
+Don't get it wrong! The RetroAchievements ecosystem has a lot of people, playing many different roles than creating achievements, and they are all important. But the achievement creators are the backbone of this project. Without them, this is just a buggy and old fashioned website.
 
 Achievement creation is a very time consuming activity. The people doing it dedicate a big portion of their free time producing content for the benefit of the whole community.
 
@@ -54,5 +56,3 @@ Anyways, even if you're not able to/interested in creating achievements and just
 The more you get involved, the more you are valuable to the community.
 
 Last but not least, if you have criticism about achievement creators' work, be respectful. Showing bitterness towards them is strongly frowned upon. Be disrespectful with them and you're definitely not welcome here.
-
-This is the RetroAchievements Manifesto and every member of this community should be aware of this.
