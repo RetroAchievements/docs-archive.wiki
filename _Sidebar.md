@@ -83,7 +83,7 @@
 
 ### Geral
 
-  - [O Manifesto RetroAchievements](RetroAchievements-Manifesto-pt_BR)
+  - [Manifesto RetroAchievements](RetroAchievements-Manifesto-pt_BR)
   - [Código de Conduta do Usuário](Users-Code-of-Conduct-pt_BR)
   - [FAQ - Perguntas Frequentes](FAQ-pt_BR)
   - [Como contribuir se você não é um desenvolvedor](How-to-contribute-if-you-are-not-a-developer-pt_BR)
