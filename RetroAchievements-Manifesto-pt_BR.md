@@ -1,6 +1,6 @@
 # O Manifesto RetroAchievements
 
-**Este é o Manifesto RetroAchievements e todo membro desta comunidade deveria estar ciente disso.**
+**Este é o Manifesto RetroAchievements e todo membro desta comunidade DEVE estar ciente disso.**
 
 Desde os primórdios do RetroAchievements, isto é o que temos no nosso [FAQ](https://docs.retroachievements.org/FAQ/) como resposta para [O que é o RetroAchievements.org?](https://docs.retroachievements.org/FAQ/#what-is-retroachievementsorg)
 
@@ -12,7 +12,7 @@ Neste manifesto nós vamos nos aprofundar nessa resposta.
 
 Nós temos um link de doações na nossa página principal, mas ainda assim nós somos uma comunidade sem fins lucrativos.
 
-Os patronos contribuem com, literalmente, um dólar (1 USD) por mês e, felizmente, nós temos patronos suficiente para pagar o servidor sem que precisemos recorrer aos anúncios irritantes.
+Os patronos contribuem com, literalmente, um Dólar (1 USD) por mês e, felizmente, nós temos patronos suficiente para pagar o servidor sem que precisemos recorrer aos anúncios irritantes.
 
 No entanto, queremos deixar bem claro que obter doações não são o nosso modelo de negócio pelo exato motivo de que **RetroAchievements não é um negócio!**
 
@@ -24,7 +24,7 @@ Nós somos um grupo de pessoas apaixonadas por retrogames. E se você compartilh
 
 Embora estejamos de portas abertas para receber bem qualquer um, nós não estamos desesperadamente implorando por mais usuários. Cabe a você decidir: se você gosta do que nós temos a oferecer, pegue o seu controle e vamos jogar alguns clássicos!
 
-## Conquistas são feitas pela e para a comunidade.
+## Conquistas são feitas pela e para a comunidade
 
 Isto está relacionada com o que foi dito acima. Nós não estamos oferecendo um serviço para pessoas de fora. As coisas que criamos nesta comunidade são para esta mesma comunidade. Você é bem-vindo a ficar com a gente, mas cabe a você decidir se quer ser parte disso.
 
@@ -34,7 +34,7 @@ E enquanto fizer parte desta comunidade, tenha sempre em mente as seguintes afir
 
 **2. As pessoas mais importantes que nós temos aqui são os criadores de conquistas.**
 
-E o que isso significa?
+E o que isso significa? Abaixo, abordaremos de forma mais detalhada cada conceito e os motivos de serem tão fundamentais:
 
 ### A coisa mais importante que nós temos aqui são as conquistas
 
