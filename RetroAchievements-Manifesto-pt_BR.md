@@ -34,7 +34,9 @@ E enquanto fizer parte desta comunidade, tenha sempre em mente as seguintes afir
 
 **2. As pessoas mais importantes que nós temos aqui são os criadores de conquistas;**
 
-**3. Sempre ao pegar um set que acabou de ser lançado no site, tenha paciência com os bugs que poderão surgir.**
+**3. Sempre ao pegar um set que acabou de ser lançado no site, tenha paciência com os bugs que poderão surgir;**
+
+**4. Os criadores de conquistas também são humanos e devem ser reconhecidos pelos seus trabalhos.**
 
 E o que isso significa? Abaixo, abordaremos de forma mais detalhada cada conceito e os motivos de serem tão fundamentais:
 
@@ -62,11 +64,11 @@ Sempre que um set for lançado ao site, pode acontecer que este produza alguns b
 
 Ainda sim, se levarmos em conta que a criação de um set é a criação de algo novo, então tal problema também existe no mundo real. Contudo, as empresas possuem beta testers e executam mais testes com o objetivo de se criar esse algo novo com a melhor qualidade possível, mas ainda assim, este poderá ter bugs, simplesmente pelo fato abordado essencialmente no início do parágrafo anterior: humanamente impossível de se testar todas as possibilidades.
 
-Com base no que foi dito, se você jogou um set lançado recentemente e este possui bugs em algumas conquistas, nós pedimos que não seja agressivo e nem se irrite com estes bugs, pois pode ser que alguns já tenham sido detectados pelo próprio criador e estejam em conserto. Sempre que uma conquista bugar, abra um ticket providenciando o máximo de informação possível, pois isso será de grande ajuda para que o criador da conquista no objetivo de detectar o problema.
+Com base no que foi dito, se você jogou um set lançado recentemente e este possui bugs em algumas conquistas, nós pedimos que não seja agressivo e nem se irrite com estes bugs, pois pode ser que alguns já tenham sido detectados pelo próprio criador e estejam em conserto. Sempre que uma conquista bugar, abra um ticket providenciando o máximo de informação possível, pois isso será de grande ajuda para que o criador da conquista detecte o problema.
 
 Nós pedimos também para que não mande mensagens no mural de comentários deste criador de conquistas, pois o mural de comentários de cada usuário não é o local apropriado para reportar bugs. Prefira abordá-los no tópico oficial do jogo e, se precisar, em mensagens privadas para o criador da conquista bugada. Se você descobrir uma forma não intencional que torne uma conquista mais fácil do que o esperado (exploit), considere escrever uma mensagem privada ao criador desta conquista. Não poste tal problema no fórum ou, caso contrário, outros membros poderão consegui-la de forma negligente — ao qual não é aceito pela comunidade.
 
-## Os criadores de conquistas também são humanos e devem ser reconhecidos pelos seus trabalhos
+### Os criadores de conquistas também são humanos e devem ser reconhecidos pelos seus trabalhos
 
 Se você gostou das conquistas, considere enviar uma mensagem no próprio mural do set agradecendo aos criadores envolvidos na elaboração deste set, enviar um agradecimento via mensagem privada ou postar um comentário em seus murais de mensagens em seus perfis. Os criadores de conquistas gastam MUITO tempo até estas se tornarem realidade. Nós acreditamos que um trabalho bem reconhecido pode motivar um criador de conquista a continuar contribuindo para a comunidade e contribuir para a diversão de todos!
 
