@@ -74,4 +74,4 @@ Se você não gostou das conquistas e/ou possui críticas construtivas, uma disc
 
 Tu pode agradecer a um criador de conquistas também, caso não tenha platinado o set deste. A questão é ser apreciado e ter o trabalho reconhecido sempre que possível! Seja a pessoa a colocar um sorriso no rosto de um criador de conquistas e tenha certeza de que isso será de grande importância pra todos nós!
 
-Por último, mas não menos importante, tenha certeza que **Quanto mais você se envolve, mais valioso você é para a comunidade.** Se você tiver críticas sobre o trabalho dos criadores de conquistas, seja respeitoso com eles. Demonstrar hostilidade em relação a eles é fortemente desaprovado. Seja desrespeitoso com eles e você definitivamente não será bem-vindo aqui.
+Por último, mas não menos importante, tenha certeza que **quanto mais você se envolve, mais valioso você é para a comunidade.** Se você tiver críticas sobre o trabalho dos criadores de conquistas, seja respeitoso com eles. Demonstrar hostilidade em relação a eles é fortemente desaprovado. Seja desrespeitoso com eles e você definitivamente não será bem-vindo aqui.
