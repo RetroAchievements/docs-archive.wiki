@@ -1,3 +1,5 @@
+# O Manifesto RetroAchievements
+
 **Este é o Manifesto RetroAchievements e todo membro desta comunidade deveria estar ciente disso.**
 
 Desde os primórdios do RetroAchievements, isto é o que temos no nosso [FAQ](https://docs.retroachievements.org/FAQ/) como resposta para [O que é o RetrAchievements.org?](https://docs.retroachievements.org/FAQ/#what-is-retroachievementsorg)
