@@ -120,7 +120,7 @@
 
 ### General
 
-  - [Manifesto RetroAchievements Manifesto](RetroAchievements-Manifesto-es)
+  - [Manifesto RetroAchievements](RetroAchievements-Manifesto-es)
   - [Código de Conducta del Usuario](Users-Code-of-Conduct-es)
   - [FAQ - Preguntas Frecuentes](FAQ-es)
   - [Tablas Globales y Reglas para la Casería de Logros](Global-Leaderboard-and-Achievement-Hunting-Rules-es)
