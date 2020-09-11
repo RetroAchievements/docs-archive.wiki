@@ -6,7 +6,7 @@ Desde los primeros días de RetroAchievements, esto es lo que tenemos en nuestro
 
 En este manifiesto exploraremos esa respuesta de manera mas profunda.
 
-## RetroAchievemnts es una comunidad sin animo de lucro.
+## RetroAchievements es una comunidad sin animo de lucro.
 
 Tenemos un enlace de donaciones en la pagina principal pero aun seguimos siendo una una comunidad sin animo de lucro.
 
