@@ -47,7 +47,7 @@ Si aun así piensas que algún logro en el set tiene [conceptos no bienvenidos](
 
 ### Las personas mas importantes que tenemos son los creadores de logros.
 
-¡No se malentienda! En el ecosistema de RetroAchievements ha muchas personas cumpliendo una buena cantidad de roles diferentes a crear logros, y todos son importantes. Pero los creadores de logros son el pilar de este proyecto. Sin ellos, este seria solamente un sitio web jugando a ser anticuado con un manojo de "bugs".
+¡No se malentienda! En el ecosistema de RetroAchievements hay muchas personas cumpliendo una buena cantidad de roles diferentes a crear logros, y todos son importantes. Pero los creadores de logros son el pilar de este proyecto. Sin ellos, este seria solamente un sitio web jugando a ser anticuado con un manojo de "bugs".
 
 Crear logros es un proceso que toma mucho tiempo. Las personas que lo hacen dedican una muy buena parte de su tiempo libre para producir contenido beneficioso para toda la comunidad
 
