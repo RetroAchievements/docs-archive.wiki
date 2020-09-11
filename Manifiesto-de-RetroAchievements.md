@@ -16,7 +16,7 @@ Sin embargo, queremos dejar bien claro que nuestro modelo de negocios no se basa
 
 Organizaciones de negocios esperan ansiosamente la llegada de nuevos clientes. Siempre hacen todo lo posible por complacer a la clientela para seguir obteniendo mas y mas. Pero acá, en RetroAchievements, no somos un negocio, **Somos una comunidad**.
 
-No tenemos clientes, tenemos miembro de la comunidad.
+No tenemos clientes, tenemos miembros de la comunidad.
 
 Somos un grupo de personas apasionadas a los juegos retro. Y si compartes nuestra misma pasión, eres bienvenido a unírtenos.
 
