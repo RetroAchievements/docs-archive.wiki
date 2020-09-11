@@ -1,60 +1,58 @@
-[ORIGINAL VERSION, please translate it to español]
+**Este es el Manifiesto de RetroAchievements del cual todo miembro de la comunidad debería ser consciente**
 
-**This is the RetroAchievements Manifesto and every member of this community should be aware of this.**
+Desde los primeros días de RetroAchievements, esto es lo que tenemos en nuestro [FAQ](https://github.com/RetroAchievements/docs/wiki/FAQ-es) como la respuesta de [¿Que es RetroAchievements.org?](https://github.com/RetroAchievements/docs/wiki/FAQ-es#qu%C3%A9-es-retroachievementsorg)
 
-Since the early days of RetroAchievements, this is what we have in our [FAQ](https://docs.retroachievements.org/FAQ/) as the answer for [What is RetroAchievements.org?](https://docs.retroachievements.org/FAQ/#what-is-retroachievementsorg)
+> RetroAchievements.org es una comunidad sin animo de lucros que colabora y compite para ganar logros personalizados en juegos clásicos a través de la emulación. Los logros son hechos por y para la comunidad. (...)
 
-> RetroAchievements.org is a zero profit community who collaborate and compete to earn custom-made achievements in classic games through emulation. Achievements are made by and for the community. (...)
+En este manifiesto exploraremos esa respuesta de manera mas profunda.
 
-In this manifesto we're going to go deeper into that answer.
+## RetroAchievemnts es una comunidad sin animo de lucro.
 
-## RetroAchievements.org is a zero profit community
+Tenemos un enlace de donaciones en la pagina principal pero aun seguimos siendo una una comunidad sin animo de lucro.
 
-We do have a donation link on our frontpage, but we're still a zero profit community.
+Nuestros patrocinadores contribuyen con literalmente un dolar al mes, y afortunadamente tenemos suficiente para pagar el servidor sin necesitar anuncios molestos
 
-The patrons contribute with literally one dollar per month, and fortunately we have enough patrons to pay the server without needing to rely on annoying adverts.
+Sin embargo, queremos dejar bien claro que nuestro modelo de negocios no se basa exactamente en obtener donaciones, debido a que **¡RetroAchievements no es un negocio!**
 
-However, we want to make very clear that getting donations is not our business model, exactly because **RetroAchievements is not a business!**
+Organizaciones de negocios esperan ansiosamente la llegada de nuevos clientes. Siempre hacen todo lo posible por complacer a la clientela para seguir obteniendo mas y mas. Pero acá, en RetroAchievements, no somos un negocio, **Somos una comunidad**.
 
-Business organizations are always eager to get more customers. They do what they can to please the customers and keep getting more and more of them. But here, at RetroAchievements, we are not a business, **we are a community**.
+No tenemos clientes, tenemos miembro de la comunidad.
 
-We don't have customers, we have community members.
+Somos un grupo de personas apasionadas a los juegos retro. Y si compartes nuestra misma pasión, eres bienvenido a unírtenos.
 
-We are a bunch of people passionate about retrogames. And if you share the same passion, you're very welcome to join us.
-
-Although we're welcoming anyone, we're not desperately begging for more and more users. It's your call: if you like what we have to offer, pick your gamepad and let's play some classics!
+E incluso aunque recibamos a todos, no estamos rogando desesperadamente por la llegada de mas y mas usuarios. La decisión es tuya: Si te gusta lo que ofrecemos ¡Toma tu control y juguemos algunos clásicos!
 
 
-## Achievements are made by and for the community.
+## Los logros están hechos por y para la comunidad.
 
-It's related to what was said above. We are not offering a service for outsiders. The things we create in this community are for this very same community. You're welcome to stay with us, but it's up to you to decide if you want to be part of it.
+Esta relacionado con lo que dijimos mas arriba. No ofrecemos servicios a forasteros. Las cosas que creamos en esta comunidad son hechas para la misma. Eres bienvenido a permanecer con nosotros, pero va de tu parte decidir si quieres ser parte de ella.
 
-And while being part of this community, always keep in mind the following statements:
+Mientras seas parte de esta comunidad, siempre ten en mente las siguientes declaraciones:
 
-**1. The most important thing we have here are the achievements.**
+**1. Lo mas importante que tenemos son los logros.**
 
-**2. The most important people we have here are the achievement creators.**
+**2. Las personas mas importantes que tenemos son los creadores de logros.**
 
-What does that mean?
+¿Que significa esto?
 
-### The most important thing we have here are the achievements.
+### Lo mas importante que tenemos son los logros.
 
-We all love those badges on our profile page, right? Such attachment to that badge sometimes causes frustration when the respective achievement set get a revision. But it's important to keep in mind that this project is constantly evolving.
+A todos nos encantan las medallas en nuestro perfil, ¿no? Tanto así que causa frustración cuando el set de respectiva medalla obtiene una revisión. Pero es importante tener en mente que este proyecto siempre esta evolucionando.
 
-We make achievement set revisions with quality in mind, and to show actual respect for the game. We also have respect for the awards you got, but improving the overall quality of the project has precedence over our individual profile pages and/or our amount of points.
+Hacemos revisiones de sets de logros con la calidad en mente, y para demostrar que respetamos el juego. También respetamos los premios que has obtenido, pero mejorar la calidad general del proyecto toma precedencia sobre perfiles individuales y/o la cantidad de puntos.
 
-Also, if you're not able to master an achievement set it doesn't automatically mean that it needs to be nerfed/demoted/turned into a bonus set. If other players got that, it's probable you can get that too. But if you can't, it's OK too. You don't need to unlock every achievement to keep having fun with old games.
+Otra cosa, sino eres capaz de hacerle "mastered" a un set de logros, eso no automáticamente significa que el set necesita ser hecho mas fácil/degradado/convertirse en bonus. Si otros jugadores lo han obtenido, es muy probable que tu también puedas. Pero incluso si no puedes, no pasa nada. No necesitas desbloquear todos los logros para divertirte con juegos antiguos
 
-If you still think the achievement set has [unwelcome concepts](https://docs.retroachievements.org/Developers-Code-of-Conduct/#unwelcome-concepts), you can post your arguments in the game's forum topic. Just be sure to be respectful in your words. Which brings us to the next point...
+Si aun así piensas que algún logro en el set tiene [conceptos no bienvenidos](https://docs.retroachievements.org/Developers-Code-of-Conduct-es/#unwelcome-concepts), puedes hacer un post de tus argumentos en el foro del juego en cuestión. Simplemente asegúrate de ser respetuoso. Lo que nos lleva al siguiente punto...
 
-### The most important people we have here are the achievement creators.
+### Las personas mas importantes que tenemos son los creadores de logros.
 
-Don't get it wrong! The RetroAchievements ecosystem has a lot of people, playing many different roles than creating achievements, and they are all important. But the achievement creators are the backbone of this project. Without them, this is just a buggy and old fashioned website.
+¡No se malentienda! En el ecosistema de RetroAchievements ha muchas personas cumpliendo una buena cantidad de roles diferentes a crear logros, y todos son importantes. Pero los creadores de logros son el pilar de este proyecto. Sin ellos, este seria solamente un sitio web jugando a ser anticuado con un manojo de "bugs".
 
-Achievement creation is a very time consuming activity. The people doing it dedicate a big portion of their free time producing content for the benefit of the whole community.
+Crear logros es un proceso que toma mucho tiempo. Las personas que lo hacen dedican una muy buena parte de su tiempo libre para producir contenido beneficioso para toda la comunidad
 
-Anyways, even if you're not able to/interested in creating achievements and just want to play, you're also important to us. In fact **we have countless players that are very valuable members**. The key point here is: get involved and be nice.
+A todas estas, incluso si no eres capaz/estas interesado en crear logros y solamente quieres jugar, también eres importante para nosotros. De hecho **tenemos una cantidad incontable de jugadores que son miembros invaluables**
 
-The more you get involved, the more you are valuable to the community.
+Mientras mas involucrado estés, mas valioso eres para la comunidad.
 
-Last but not least, if you have criticism about achievement creators' work, be respectful. Showing bitterness towards them is strongly frowned upon. Be disrespectful with them and you're definitely not welcome here.
+Por ultimo pero no menos importante, si tienes criticas hacia el trabajo de un creador de logros, se respetuoso. Demostrar amargura hacia ellos esta muy mal visto. Ser irrespetuoso hacia ellos hará que definitivamente no seas bienvenido aquí.
