@@ -1,6 +1,6 @@
 # Estado de Presença
 
-**link para texto em inglês:** [Rich Presence](https://github.com/RetroAchievements/docs/wiki/Rich-Presence)
+**link para texto em inglês:** [Rich Presence](https://docs.retroachievements.org/Rich-Presence/)
 
 ## Introdução
 
@@ -169,7 +169,7 @@ Olhando para este exemplo, se o valor de 16 bits em $ 0085 for 0, a seqüência 
 
 As cadeias de exibição associadas a uma cláusula condicional suportam a mesma sintaxe que a cadeia de exibição padrão. Neste exemplo, você pode ver que a pesquisa `@Landscape` é usada na seqüência de exibição condicional e na sequência de exibição padrão. A pesquisa em si só precisa ser definida uma vez.
 
-A frase condicional suporta todos os assessores de endereço mencionados anteriormente, bem como a lógica AND (_) e OR (S). Note que cláusulas OR ainda requerem um grupo 'core',[ just like achievements.](https://github.com/RetroAchievements/docs/wiki/Achievement-Logic-Features#groups)
+A frase condicional suporta todos os assessores de endereço mencionados anteriormente, bem como a lógica AND (_) e OR (S). Note que cláusulas OR ainda requerem um grupo 'core',[ just like achievements.](https://docs.retroachievements.org/Achievement-Logic-Features/)
 
 * `? 0xH1234 = 32_0xH2345 = 0? and example`
 
