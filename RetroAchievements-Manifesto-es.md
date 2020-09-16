@@ -1,3 +1,5 @@
+# Manifiesto de RetroAchievements
+
 **Este es el Manifiesto de RetroAchievements del cual todo miembro de la comunidad debería ser consciente**
 
 Desde los primeros días de RetroAchievements, esto es lo que tenemos en nuestro [FAQ](https://github.com/RetroAchievements/docs/wiki/FAQ-es) como la respuesta de [¿Que es RetroAchievements.org?](https://github.com/RetroAchievements/docs/wiki/FAQ-es#qu%C3%A9-es-retroachievementsorg)
@@ -12,7 +14,7 @@ Tenemos un enlace de donaciones en la pagina principal pero aun seguimos siendo 
 
 Nuestros patrocinadores contribuyen con literalmente un dolar al mes, y afortunadamente tenemos suficiente para pagar el servidor sin necesitar anuncios molestos
 
-Sin embargo, queremos dejar bien claro que nuestro modelo de negocios no se basa exactamente en obtener donaciones, debido a que **¡RetroAchievements no es un negocio!**
+Sin embargo, queremos dejar bien claro que obtener donaciones no es nuestro modelo de negocios, exactamente debido a que **¡RetroAchievements no es un negocio!**
 
 Organizaciones de negocios esperan ansiosamente la llegada de nuevos clientes. Siempre hacen todo lo posible por complacer a la clientela para seguir obteniendo mas y mas. Pero acá, en RetroAchievements, no somos un negocio, **Somos una comunidad**.
 
