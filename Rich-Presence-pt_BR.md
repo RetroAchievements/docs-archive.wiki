@@ -4,7 +4,7 @@
 
 ## Introdução
 
-O Estado de Presença (__RP - Rich Presence__, pela sigla em inglês), é uma breve visão geral do que os jogadores estão fazendo atualmente em seu jogo. Para ter RP em um jogo, você precisa de um __Script do Estado de Presença (ou Rich Presence Script - __RPS__ - pela sigla em inglês). O Script verifica a memória do jogo do jogador e como programado relata os valores de certos endereços com definições atribuídas pelo Desenvolvedor, como em qual estágio o jogador está, quantas vidas eles têm, se o jogo está em pausa, que modo de jogo eles estão jogando, o que o jogador realizou, etc. Esta informação é reportada de volta ao site.
+O Estado de Presença (__RP - Rich Presence__, pela sigla em inglês), é uma breve visão geral do que os jogadores estão fazendo atualmente em seu jogo. Para ter RP em um jogo, você precisa de um Script do Estado de Presença (ou __Rich Presence Script - RPS__ - pela sigla em inglês). O Script verifica a memória do jogo do jogador e como programado relata os valores de certos endereços com definições atribuídas pelo Desenvolvedor, como em qual estágio o jogador está, quantas vidas eles têm, se o jogo está em pausa, que modo de jogo eles estão jogando, o que o jogador realizou, etc. Esta informação é reportada de volta ao site.
 
 __Exemplo de RP em ação:__
 
