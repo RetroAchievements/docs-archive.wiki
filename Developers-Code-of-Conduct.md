@@ -103,6 +103,9 @@ You can (and should) be as creative as you can, but there are some concepts that
 
 ### Every Achievement Set MUST Have
 
+- All game page information filled out, and game images uploaded (if you're not a full-dev, send the images to the code-reviewers).
+- Game Badges for each achievement (they don't need to be distinct from each other, just don't leave them blank);
+
 **Protection** for situations where the players can get achievements without effort, such as:
 
 1. Demo mode;
@@ -113,22 +116,15 @@ You can (and should) be as creative as you can, but there are some concepts that
 **See also**: [Achievement Templates](Achievement-Templates) and [Real Examples](Real-Examples) for some well known protection techniques.
 
 
-### Every Achievement Set SHOULD Have
-
-- At least basic [Rich Presence](Rich-Presence); 
-- Game Badges for each achievement; 
-- All game page information filled out, and game images uploaded.
-
-**Note**: Rich Presence, Leaderboards, and game page images/information can only be added by full developers
-
-
 ### Recommended but not required
 
-- Leaderboards for scores and time challenges.
+- Basic [Rich Presence](Rich-Presence) (only available for full-devs).
+- Leaderboards for scores and time challenges (only available for full-devs).
 - Missable achievements flagged, especially for RPGs and long games. 
     - Use `[m]` in the end of achievement's title to flag it as missable.
 - An achievement guide. Guides can be created and posted [here](https://github.com/RetroAchievements/guides/wiki). 
 - For games with text-triggered achievements (especially RPGs) it's recommend to find an event flag instead of hooking onto text or text ID. Text presentation varies between regional versions making multi-region support difficult.
+
 
 ### Achievement Scoring
 
