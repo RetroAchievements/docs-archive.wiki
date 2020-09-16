@@ -12,9 +12,9 @@ Neste manifesto nós vamos nos aprofundar nessa resposta.
 
 Nós temos um link de doações na nossa página principal, mas ainda assim nós somos uma comunidade sem fins lucrativos.
 
-Os patronos contribuem com, literalmente, um Dólar (1 USD) por mês e, felizmente, nós temos patronos suficiente para pagar o servidor sem que precisemos recorrer aos anúncios irritantes.
+Os patronos contribuem com, literalmente, um dólar (1 USD) por mês e, felizmente, nós temos patronos suficiente para pagar o servidor sem que precisemos recorrer aos anúncios irritantes.
 
-No entanto, queremos deixar bem claro que obter doações não são o nosso modelo de negócio pelo exato motivo de que **RetroAchievements não é um negócio!**
+No entanto, queremos deixar bem claro que obter doações não é o nosso modelo de negócio pelo exato motivo de que **RetroAchievements não é um negócio!**
 
 Organizações de negócios estão sempre ansiosas para obter mais e mais clientes. Elas fazem o que elas podem para agradar os clientes e continuar obtendo cada vez mais. Mas aqui, no RetroAchievements, nós não somos um negócio, **nós somos uma comunidade**.
 
@@ -22,7 +22,7 @@ Não temos clientes, nós temos membros da comunidade.
 
 Nós somos um grupo de pessoas apaixonadas por retrogames. E se você compartilhar da mesma paixão, você é muito bem vindo a se juntar a nós!
 
-Embora estejamos de portas abertas para receber bem qualquer um, nós não estamos desesperadamente implorando por mais usuários. Cabe a você decidir: se você gosta do que nós temos a oferecer, pegue o seu controle e vamos jogar alguns clássicos!
+Embora estejamos de portas abertas para receber bem qualquer um, nós não estamos desesperadamente implorando por mais usuários. Cabe a você decidir: se você gosta do que nós temos a oferecer, pegue o seu joystick e vamos jogar alguns clássicos!
 
 ## Conquistas são feitas pela e para a comunidade
 
@@ -52,7 +52,7 @@ Não nos entenda mal! O ecossistema do RetroAchievements tem muitas pessoas exec
 
 Criação de conquistas é uma atividade que consome muito tempo. As pessoas que fazem isso dedicam uma grande parte do seu tempo livre produzindo conteúdo em prol de toda a comunidade.
 
-De qualquer forma, mesmo que você não consiga estar interessado em criar conquistas e queira apenas jogar, você também é importante para nós! Na verdade **nós temos inúmeros jogadores que são membros muito valiosos**. O ponto-chave aqui é: envolva-se e seja legal.
+De qualquer forma, mesmo que você não consiga ou não esteja interessado em criar conquistas e queira apenas jogar, você também é importante para nós! Na verdade **nós temos inúmeros jogadores que são membros muito valiosos**. O ponto-chave aqui é: envolva-se e seja legal.
 
 Quanto mais você se envolve, mais valioso você é para a comunidade.
 
