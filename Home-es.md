@@ -4,7 +4,7 @@
 
 Bienvenido a la [Documentación de RetroAchievements](https://docs.retroachievements.org/)!
 
-Primero que nada, tienes que seguir y conocer el [Código de Conducta del Usuario](Users-Code-of-Conduct-es).
+Primero que nada, tienes que conocer el [Manifiesto RetroAchievements](RetroAchievements-Manifesto-es) y seguir el [Código de Conducta del Usuario](Users-Code-of-Conduct-es).
 
 Si estas buscando documentos sobre creación de logros, checa nuestra sección de [documentos para Desarrolladores](Developer-docs-es).
 
