@@ -94,7 +94,7 @@ Check the [Global Leaderboard and Achievement Hunting Rules](Global-Leaderboard-
 
 Accounts that are proven to be cheating will be set to "[Untracked](Global-Leaderboard-and-Achievement-Hunting-Rules#untracked)" and in some cases they can be banned.
 
-If you suspect others of cheating, do not make a public accusation. Share your evidence with the mods/admin and wait for careful review. Cheat accusations can be extremely disruptive to the community and are often unfounded or do not have certain enough evidence to warrant punishment. Your accusation will remain anonymous and the admin/staff will publicly post a response to the evidence.
+If you suspect others of cheating, do not make a public accusation. Share your evidence with the mods/admin and wait for careful review. Cheat accusations can be extremely disruptive to the community and are often unfounded or do not have certain enough evidence to warrant punishment. Your accusation will remain anonymous.
 
 >Example: ____ user was accused of cheating, after reviewing evidence, _____, ____, ____. We found that there is sufficient/insufficient evidence for them to be untracked.
 
