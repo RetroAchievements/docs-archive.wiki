@@ -25,7 +25,7 @@ Somos un grupo de personas apasionadas a los juegos retro. Y si compartes nuestr
 E incluso aunque recibamos a todos, no estamos rogando desesperadamente por la llegada de mas y mas usuarios. La decisión es tuya: Si te gusta lo que ofrecemos ¡Toma tu control y juguemos algunos clásicos!
 
 
-## Los logros están hechos por y para la comunidad.
+## Los logros son hechos por y para la comunidad.
 
 Esta relacionado con lo que dijimos mas arriba. No ofrecemos servicios a forasteros. Las cosas que creamos en esta comunidad son hechas para la misma. Eres bienvenido a permanecer con nosotros, pero va de tu parte decidir si quieres ser parte de ella.
 
