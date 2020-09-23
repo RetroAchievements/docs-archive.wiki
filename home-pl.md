@@ -12,4 +12,4 @@ Zachęcamy wszystkich członków społeczności do dołączenia naszego [Serwera
 
 Pełna lista stron jest na bocznym pasku, lecz tu jest krótki opis paru z nich:
 
--[FAQ](): Często zadawane pytania (naprzykład [Jakiego rdzenia powinienem używać do Retroarcha]()) 
+- [FAQ](): Często zadawane pytania (naprzykład [Jakiego rdzenia powinienem używać do Retroarcha]()) 
