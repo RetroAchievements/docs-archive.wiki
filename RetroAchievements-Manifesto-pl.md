@@ -34,3 +34,11 @@ Podczas bycia częścią tej społeczności, pamiętaj poniższe oświadczenia:
 **2. Najważniejszymi osobami są twórcy osiągnięć.**
 
 Co to znaczy?
+
+### Najważniejszą rzeczą jaką tu mamy są osiągnięcia.
+
+Wszyscy kochamy te odznaki na naszej stronie profilowej, racja? Te przywiązanie do odznaki czasem powoduje irytacje kiedy szczególny zestaw osiągnięć przejdzie przez rewizje. Ważne jest pamiętać że ten projekt ciągle ewoluuje.
+
+Robimy Rewizje do zestawów osiągnięć z myślą o jakości, i żeby oddać szacunek grze. Szanujemy również nagrody które posiadasz, lecz polepszanie jakości projektu jest ważniejsze od naszych stron profilowych lub liczby punktów.
+
+Również, jeśli nie jesteś zdolny opanować zestaw osiągnięć, to nie znaczy że automatycznie powinien być ułatwiony/zdjęty/przeniesiony do bonusowego zestawu. Jeżeli innym graczom się udało, jest prawdopodobne że ci się też może udać. Lecz jeśli nie możesz, jest okej. Nie musisz odblokować każdego osiągnięcia aby mieć frajdę z starych gier.
