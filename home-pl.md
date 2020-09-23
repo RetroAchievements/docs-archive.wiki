@@ -3,7 +3,7 @@
 
 Witaj w [dokumentacji RetroAchievements]()!
 
-Na początek, musisz znać [Orędzie RetroAchievements]() wraz z [Kodeksem postępowania Użytkownika]().
+Na początek, musisz znać [Orędzie RetroAchievements](https://github.com/RetroAchievements/docs/wiki/RetroAchievements-Manifesto-pl) wraz z [Kodeksem postępowania Użytkownika]().
 
 Jeżeli szukasz dokumentacji o tworzeniu osiągnięć, sprawdź naszą sekcje [Dokumentacje Developerskie]().
 
