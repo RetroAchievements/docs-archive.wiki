@@ -47,3 +47,6 @@ Jeżeli ciągle myślisz że zestaw osiągnięć ma [niechciany koncept](), moż
 
 ### Najważniejszymi osobami są twórcy osiągnięć.
 
+Nie przyjmij tego źle! Ekosystem RetroAchievements ma wiele osób, którzy mają inne role niż tworzenie osiągnięć i są wszyscy ważni. lecz twórcy osiągnięć są podstawą tego projektu. Bez nich, to jest tylko stara i zbugowana strona.
+
+Tworzenie osiągnięć to proces zajmujący masę czasu. Osoby dedykują sporą część swojego czasu produkując zawartość na korzyść całej społeczności
