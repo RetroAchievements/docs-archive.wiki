@@ -42,3 +42,8 @@ Wszyscy kochamy te odznaki na naszej stronie profilowej, racja? Te przywiązanie
 Robimy Rewizje do zestawów osiągnięć z myślą o jakości, i żeby oddać szacunek grze. Szanujemy również nagrody które posiadasz, lecz polepszanie jakości projektu jest ważniejsze od naszych stron profilowych lub liczby punktów.
 
 Również, jeśli nie jesteś zdolny opanować zestaw osiągnięć, to nie znaczy że automatycznie powinien być ułatwiony/zdjęty/przeniesiony do bonusowego zestawu. Jeżeli innym graczom się udało, jest prawdopodobne że ci się też może udać. Lecz jeśli nie możesz, jest okej. Nie musisz odblokować każdego osiągnięcia aby mieć frajdę z starych gier.
+
+Jeżeli ciągle myślisz że zestaw osiągnięć ma [niechciany koncept](), możesz napisać swoje argumenty w temacie gry na forum. Tylko pisz z szacunkiem, co prowadzi nas do kolejnego punktu...
+
+### Najważniejszymi osobami są twórcy osiągnięć.
+
