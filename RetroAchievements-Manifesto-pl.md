@@ -23,4 +23,13 @@ Jesteśmy grupką ludzi z pasją to gier retro. Jeśli masz taką samą pasję, 
 
 Mimo iż przyjmujemy wszystkich, nie błagamy desperacko o nowych użytkowników. To twój wybór, jeżeli podoba ci się oferta którą mamy, chwyć za pada i zagrajmy w klasyki!
 
-## Osiągnięcia stworzone są przez i dla społeczności
+## Osiągnięcia stworzone są przez i dla społeczności.
+
+To jest powiązane z tym to było podane powyżej. Nie oferujemy usługi dla osób z zewnątrz. Rzeczy które tworzymy w tej społeczności należą do tej samej społeczności. Możesz z nami zostać, ale to twój wybór, czy chcesz być jej częścią.
+
+Podczas bycia częścią tej społeczności, pamiętaj poniższe oświadczenia:
+
+## 1. Najważniejszą rzeczą jaką tu mamy są osiągnięcia.
+## 2. Najważniejszymi osobami są twórcy osiągnięć.
+
+Co to znaczy?
