@@ -171,3 +171,11 @@
   - [Guía para Sets Bonus](Bonus-Sets-es)
   - [Logros para ROM hacks](Achievements-for-ROM-hacks-es)
   - [Tips Específicos por Consola](Console-Specific-Tips-es)
+
+
+---
+
+
+## Polski
+
+- [Wstęp](home-pl)
