@@ -3,3 +3,5 @@
 ---
 
 Witaj w [dokumentacji RetroAchievements]()!
+
+Pierw, musisz znać [Orędzie RetroAchievements]() wraz z [Kodeksem postępowania Użytkownika]().
