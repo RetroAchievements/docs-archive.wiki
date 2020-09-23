@@ -179,3 +179,7 @@
 ## Polski
 
 - [Wstęp](home-pl)
+
+### Główne
+
+- [Orędzie RetroAchievements](RetroAchievements-Manifesto-pl)
