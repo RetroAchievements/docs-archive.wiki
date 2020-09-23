@@ -5,3 +5,7 @@
 Witaj w [dokumentacji RetroAchievements]()!
 
 Pierw, musisz znać [Orędzie RetroAchievements]() wraz z [Kodeksem postępowania Użytkownika]().
+
+Jeżeli szukasz dokumentacji o tworzeniu osiągnięć, sprawdź naszą sekcje [Dokumentacje Developerskie]().
+
+Zachęcamy wszystkich członków społeczności do dołączenia naszego [Serwera Discord](https://discord.gg/dq2E4hE), używamy go do większości komunikacji
