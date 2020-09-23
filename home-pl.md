@@ -13,4 +13,4 @@ Pełna lista stron jest na bocznym pasku, lecz tu jest krótki opis paru z nich:
 
 - [FAQ](): Często zadawane pytania (na przykład [Którego rdzenia powinienem używać do Retroarcha]()).
 
-- [Globalna Tablica Wyników I zasady zdobywania osiągnięć](): Wyjaśnia zasady globalnej tablicy wyników, czym jest status "Untracked", co może być uznawane za oszukiwanie itd.
+- [Globalna Tablica Wyników i Zasady Zdobywania Osiągnięć](): Wyjaśnia zasady globalnej tablicy wyników, czym jest status "Untracked", co może być uznawane za oszukiwanie itd.
