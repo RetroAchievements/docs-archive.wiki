@@ -9,3 +9,7 @@ Pierw, musisz znać [Orędzie RetroAchievements]() wraz z [Kodeksem postępowani
 Jeżeli szukasz dokumentacji o tworzeniu osiągnięć, sprawdź naszą sekcje [Dokumentacje Developerskie]().
 
 Zachęcamy wszystkich członków społeczności do dołączenia naszego [Serwera Discord](https://discord.gg/dq2E4hE), używamy go do większości komunikacji
+
+Pełna lista stron jest na bocznym pasku, lecz tu jest krótki opis paru z nich:
+
+-[FAQ](): Często zadawane pytania (naprzykład [Jakiego rdzenia powinienem używać do Retroarcha]()) 
