@@ -14,3 +14,9 @@ Pełna lista stron jest na bocznym pasku, lecz tu jest krótki opis paru z nich:
 - [FAQ](): Często zadawane pytania (na przykład [Którego rdzenia powinienem używać do Retroarcha]()).
 
 - [Globalna Tablica Wyników i Zasady Zdobywania Osiągnięć](): Wyjaśnia zasady globalnej tablicy wyników, czym jest status "Untracked", co może być uznawane za oszukiwanie itd.
+
+- [Pliki do Ściągnięcia](): alternatywna strona do ściągania plików.
+
+- [Darmowe Gry]: Gry, które są darmowe i legalne do ściągnięcia i grania na emulatorze
+
+- [Moja gra nie ładuje osiągnięć]: Co musisz zrobić, gdy gra nie ładuje osiągnięć
