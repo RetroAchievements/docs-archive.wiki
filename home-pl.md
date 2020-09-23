@@ -11,6 +11,6 @@ Zachęcamy wszystkich członków społeczności do dołączenia naszego [Serwera
 
 Pełna lista stron jest na bocznym pasku, lecz tu jest krótki opis paru z nich:
 
-- [FAQ](): Często zadawane pytania (naprzykład [Jakiego rdzenia powinienem używać do Retroarcha]()).
+- [FAQ](): Często zadawane pytania (na przykład [Którego rdzenia powinienem używać do Retroarcha]()).
 
 - [Globalna Tablica Wyników I zasady polowania na osiągnięcia](): Wyjaśnia zasady globalnej tablicy wyników, czym jest status "Untracked", co może być uznawane za oszukiwanie itd.
