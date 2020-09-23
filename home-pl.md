@@ -17,6 +17,20 @@ Pełna lista stron jest na bocznym pasku, lecz tu jest krótki opis paru z nich:
 
 - [Pliki do Ściągnięcia](): alternatywna strona do ściągania plików.
 
-- [Darmowe Gry](): Gry, które są darmowe i legalne do ściągnięcia i grania na emulatorze
+- [Darmowe Gry](): Gry, które są darmowe i legalne do ściągnięcia i grania na emulatorze.
 
-- [Moja gra nie ładuje osiągnięć](): Co musisz zrobić, gdy gra nie ładuje osiągnięć
+- [Moja gra nie ładuje osiągnięć](): Co musisz zrobić, gdy gra nie ładuje osiągnięć.
+
+- [Czemu nie powinieneś używać funkcji Wczytaj Stan](): Czemu powinieneś oczekiwać problemów używająć funkcji Utwórz/Wczytaj Stan podczas gry.
+
+- [Wiadomość do Łowców osiągnięć i Komplecjonistów o rewizjach](): Czemu nie powinieneś się denerwować jak osiągnięcia zostały poddane rewizji.
+
+- [Jak możesz wspomóc nie będąc developerem](): Jeśli nie wiesz, jak tworzyć osiągnięcia, jest wiele sposobów aby pomóc naszej społeczności.
+
+Możesz wspomóc tę dokumentacje poprzez tworzenie/edytowanie stron na [Wikipedii RetroAchievements](https://github.com/RetroAchievements/docs/wiki).
+
+## Tłumaczenia
+
+- [Portugalski](Home-pt_BR)
+- [Hiszpański](Home-es)
+- [Francuski](Home-fr)
