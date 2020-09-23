@@ -21,4 +21,4 @@ My nie mamy klientów, my mamy członków społeczności.
 
 Jesteśmy grupką ludzi z pasją to gier retro. Jeśli masz taką samą pasję, ciepło cie przywitamy.
 
-Mimo iż przyjmujemy wszystkich, nie błagamy desperacko o nowych użytkowników. To twój wybór, jeżeli podoba ci się oferta, chwyć za pada i zagrajmy w klasyki
+Mimo iż przyjmujemy wszystkich, nie błagamy desperacko o nowych użytkowników. To twój wybór, jeżeli podoba ci się oferta którą mamy, chwyć za pada i zagrajmy w klasyki!
