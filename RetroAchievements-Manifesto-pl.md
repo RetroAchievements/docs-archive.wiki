@@ -14,7 +14,7 @@ Patroni dają dosłownie jednego dolara miesięcznie, a na szczęście mamy wyst
 
 Lecz, chcemy aby to było oczywiste, że zdobywanie dotacji to nie nasz model biznesowy, ponieważ **RetroAchievements.org to nie jest biznes!**
 
-Organizacje są zawsze chętne zyskać nowych klientów. Robią co chcą aby zadowolić klienta, aby zyskiwać ich więcej i więcej, lecz tu, na RetroAchievements
+Organizacje są zawsze chętne zyskać nowych klientów. Robią co chcą aby zadowolić klienta, aby zyskiwać ich więcej i więcej, lecz tu na RetroAchievements
 nie jesteśmy organizacją, **My jesteśmy społecznością.**
 
 My nie mamy klientów, my mamy członków społeczności.
