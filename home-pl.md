@@ -17,6 +17,6 @@ Pełna lista stron jest na bocznym pasku, lecz tu jest krótki opis paru z nich:
 
 - [Pliki do Ściągnięcia](): alternatywna strona do ściągania plików.
 
-- [Darmowe Gry]: Gry, które są darmowe i legalne do ściągnięcia i grania na emulatorze
+- [Darmowe Gry](): Gry, które są darmowe i legalne do ściągnięcia i grania na emulatorze
 
-- [Moja gra nie ładuje osiągnięć]: Co musisz zrobić, gdy gra nie ładuje osiągnięć
+- [Moja gra nie ładuje osiągnięć](): Co musisz zrobić, gdy gra nie ładuje osiągnięć
