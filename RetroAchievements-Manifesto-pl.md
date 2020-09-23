@@ -29,7 +29,8 @@ To jest powiązane z tym to było podane powyżej. Nie oferujemy usługi dla os�
 
 Podczas bycia częścią tej społeczności, pamiętaj poniższe oświadczenia:
 
-**1. Najważniejszą rzeczą jaką tu mamy są osiągnięcia.**                           
+**1. Najważniejszą rzeczą jaką tu mamy są osiągnięcia.**
+                           
 **2. Najważniejszymi osobami są twórcy osiągnięć.**
 
 Co to znaczy?
