@@ -183,3 +183,4 @@
 ### Główne
 
 - [Orędzie RetroAchievements](RetroAchievements-Manifesto-pl)
+- [Kodeks Postępowania Użytkownika](Users-Code-of-Conduct-pl)
