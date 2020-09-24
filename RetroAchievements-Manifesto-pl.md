@@ -51,7 +51,7 @@ Nie przyjmij tego źle! Ekosystem RetroAchievements ma wiele osób, którzy maj�
 
 Tworzenie osiągnięć to proces zajmujący masę czasu. Osoby dedykują sporą część swojego wolnego czasu produkując zawartość na korzyść całej społeczności
 
-Nawet jeśli nie jesteś zdolny lub nie chcesz tworzyć osiągnięć, a chcesz tylko sobie pograć, jesteś również ważny dla nas. **Mamy wielu graczy którzy są wartościowymi członkami.** Punktem kluczowym jest bycie miłym i przykładanie się
+Nawet jeśli nie jesteś zdolny lub nie chcesz tworzyć osiągnięć, a chcesz tylko sobie pograć, jesteś również ważny dla nas. **Mamy wielu graczy którzy są wartościowymi członkami.** Punktem kluczowym jest bycie miłym i staranie się
 
 Tym bardziej się przykładasz, tym bardziej jesteś wartościowy dla naszej społeczności.
 
