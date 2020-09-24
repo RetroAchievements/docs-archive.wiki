@@ -49,4 +49,10 @@ Jeżeli ciągle myślisz że zestaw osiągnięć ma [niechciany koncept](), moż
 
 Nie przyjmij tego źle! Ekosystem RetroAchievements ma wiele osób, którzy mają inne role niż tworzenie osiągnięć i są wszyscy ważni. lecz twórcy osiągnięć są podstawą tego projektu. Bez nich, to jest tylko stara i zbugowana strona.
 
-Tworzenie osiągnięć to proces zajmujący masę czasu. Osoby dedykują sporą część swojego czasu produkując zawartość na korzyść całej społeczności
+Tworzenie osiągnięć to proces zajmujący masę czasu. Osoby dedykują sporą część swojego wolnego czasu produkując zawartość na korzyść całej społeczności
+
+Nawet jeśli nie jesteś zdolny lub nie chcesz tworzyć osiągnięć, a chcesz tylko sobie pograć, jesteś również ważny dla nas. **Mamy wielu graczy którzy są wartościowymi członkami.** Punktem kluczowym jest bycie miłym i przykładanie się
+
+Tym bardziej się przykładasz, tym bardziej jesteś wartościowy dla naszej społeczności.
+
+Na koniec, jeśli masz krytykę na temat pracy twórcy osiągnięć, uszanuj ich. okazywanie rozgoryczenia jest nie mile widziane. Gdy będziesz niemiły wobec nich, za długo tu nie zostaniesz
