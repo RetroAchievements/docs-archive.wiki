@@ -18,3 +18,4 @@ Chcemy wolne, otwarte, pozytywne środowisko. Pamiętaj człeku; wszyscy tu jest
 - Spamienie wiadomościami czy próbowanie wandalizowania Discorda czy strony w jaki kolwiek sposób.
 - Reklamowanie produktów, usług, lub innych serwerów discord bez zezwolenia.
 - Dyskryminacja: w to wchodzi rasizm, seksizm, elityzm, nietolerancja innych krajów, religii, orientacji seksualnej, poglądów politycznych.
+- Publiczne czy prywatne nękanie, Nękanie na RetroAchievements jest definiowane jako systematyczne lub ciągłe dręczenie i poniżanie, do takiego stopnia żeby sensowna osoba bała się wyrażać swoje poglądy (oczywiście, te poglądy nie mogą łamać Kodeks Postępowania), bała się uczestniczyć w konwersacji, lub o swoje bezpieczeństwo
