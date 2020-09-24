@@ -1,4 +1,4 @@
-**To jest Orędzie RetroAchievements, każdy członek społeczności powinien je znać**
+**To jest Orędzie RetroAchievements, które każdy członek społeczności powinien znać**
 
 Od początku istnienia RetroAchievements, to jest nasza odpowiedź z FAQ na temat [Czym jest RetroAchievements.org]()?
 
