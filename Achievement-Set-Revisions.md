@@ -131,6 +131,8 @@ Any user wanting to change the game icon or badges of a set need to:
 
 3. The new icon/badge(s) display the same content, but are of better quality.
 
+5. You are the existing set's sole developer.
+
 ## Voting and Discussion
 
 Revision voting was originally dev-only and remained that way until late-2019 when the top 150 players were granted access to the channels. More recently, this was discarded in favor of an opt-in role that any verified Discord user can obtain. While voting is exclusive to Discord, please remember that anyone can express their comments, questions, concerns, criticisms, etc. in the forum thread in which the plan was posted. The issues regarding Discord exclusivity will be addressed in a future version of the website.
