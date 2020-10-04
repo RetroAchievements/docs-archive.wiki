@@ -52,3 +52,10 @@ Pozostań w temacie kanału w którym jesteś, niektóre kanały są szczegóło
 ## Etyka forum
 
 ### Opublikuj to!
+
+- Twój post jest na temat i jest bezpośrednio z nim powiązany
+- Twój post daje nowe pomysły lub perspektywę na temat dyskusji
+- Twój post ma twoje pomysły i poglądy na temat
+- Twój post odpowiada bezpośrednio na czyjeś pytania
+- Twój post odkopuje stare uwagi, w które wierzysz że potrzebują światła
+- Twój post ma sensowny krytycyzm czyjegoś punktu widzenia lub pomysłów
