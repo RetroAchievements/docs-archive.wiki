@@ -44,3 +44,11 @@ Moderator wstąpi aby uspokoić jeśli konwersacja wyjdzie spod kontroli, w taki
 Podczas robienia publicznej krytyki zachowuj się cywilizowanie i nie atakuj osób, nie stosowanie się do tego będzie skutkować moderacją
 
 Dla zdrowia psychicznego i morałów społeczności spróbuj aby krytyka była zachęcająca, konstrukcyjna i optymistyczna.
+
+## Zasady dla serwera Discord
+
+Pozostań w temacie kanału w którym jesteś, niektóre kanały są szczegółowe, a niektóre są elastyczne. Sprawdź opis kanału na górze i jak inny używają kanał.
+
+## Etyka forum
+
+### Opublikuj to!
