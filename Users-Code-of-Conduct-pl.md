@@ -27,3 +27,11 @@ Chcemy wolne, otwarte, pozytywne środowisko. Pamiętaj człeku; wszyscy tu jest
 - Publikowanie czyiś prywatnych informacji, takich jak ich zdjęcia lub fizyczny czy elektroniczny adres, bez jasnego zezwolenia
 
 Takie zachowanie może skończyć się dla sprawcy wyciszeniem, wykopaniem, lub banem z serwer Discord lub/i z RetroAchievements.org
+
+### Źle widziane zachowanie
+
+- Zacięte publiczne kłótnie 
+- Nadmierny Shitposting
+- Ataki na osobę, w sensie robienie obraźliwych uwag na lub powiązane z osobą, zamiast podawanie dowodów podczas sprawdzania zarzutów lub komentarzy
+
+Moderator wstąpi aby uspokoić jeśli konwersacja wyjdzie spod kontroli, w takim wypadku moderator może usunąć komentarze, tymczasowo wyciszyć użytkowników , poprosić aby porozmawiali prywatnie, lub podjęcie innych akcji które są konieczne aby uciszyć sytuacje. Zachowaj spokój, a wszyscy będziemy mieli lepszy czas
