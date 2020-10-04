@@ -24,6 +24,6 @@ Chcemy wolne, otwarte, pozytywne środowisko. Pamiętaj człeku; wszyscy tu jest
 - Niechciana uwaga seksualna lub podejście wobec innych
 - Postowanie pornografii, w sensie zdjęć lub opisów zachowań erotycznych w celu wzbudzenia ekscytacji seksualnej
 - Postowanie ohydnych lub krwawych obrazów w celu obrzydzenia kogoś
-- Publikowanie czyiś prywatnych informacji, takich jak ich zdjęcia lub fizyczny czy elektroniczny adres bez, bez jasnego zezwolenia
+- Publikowanie czyiś prywatnych informacji, takich jak ich zdjęcia lub fizyczny czy elektroniczny adres, bez jasnego zezwolenia
 
 Takie zachowanie może skończyć się dla sprawcy wyciszeniem, wykopaniem, lub banem z serwer Discord lub/i z RetroAchievements.org
