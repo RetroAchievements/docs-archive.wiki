@@ -59,3 +59,12 @@ Pozostań w temacie kanału w którym jesteś, niektóre kanały są szczegóło
 - Twój post odpowiada bezpośrednio na czyjeś pytania
 - Twój post odkopuje stare uwagi, w które wierzysz że potrzebują światła
 - Twój post ma sensowny krytycyzm czyjegoś punktu widzenia lub pomysłów
+
+### Zostaw!
+
+- Trollowanie, lub nabijanie się z pozycji czyjejś lub kogoś
+- Niejasne narzekanie
+- Memy, dokuczanie
+- Rozmowy nie na temat lub dyskusji na temat dyskusji
+- Zgadzanie się lub zaprzeczanie, bez podawania argumentów 
+- Zaprzeczanie lub krytykowanie czyjejś pozycji bez podawania sensownych kontrargumentów
