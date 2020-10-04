@@ -35,3 +35,12 @@ Takie zachowanie może skończyć się dla sprawcy wyciszeniem, wykopaniem, lub 
 - Ataki na osobę, w sensie robienie obraźliwych uwag na lub powiązane z osobą, zamiast podawanie dowodów podczas sprawdzania zarzutów lub komentarzy
 
 Moderator wstąpi aby uspokoić jeśli konwersacja wyjdzie spod kontroli, w takim wypadku moderator może usunąć komentarze, tymczasowo wyciszyć użytkowników , poprosić aby porozmawiali prywatnie, lub podjęcie innych akcji które są konieczne aby uciszyć sytuacje. Zachowaj spokój, a wszyscy będziemy mieli lepszy czas
+
+### Wyraźnie zezwolone
+
+- Sensowny krytycyzm i kwestionowanie decyzji administracyjnych 
+- Sensowna krytyka kreacji twórców osiągnięć
+
+Podczas robienia publicznej krytyki zachowuj się cywilizowanie i nie atakuj osób, nie stosowanie się do tego będzie skutkować moderacją
+
+Dla zdrowia psychicznego i morałów społeczności spróbuj aby krytyka była zachęcająca, konstrukcyjna i optymistyczna.
