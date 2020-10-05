@@ -68,3 +68,8 @@ Pozostań w temacie kanału w którym jesteś, niektóre kanały są szczegóło
 - Rozmowy nie na temat lub dyskusji na temat dyskusji
 - Zgadzanie się lub zaprzeczanie, bez podawania argumentów 
 - Zaprzeczanie lub krytykowanie czyjejś pozycji bez podawania sensownych kontrargumentów
+- Spam i posty bez kontekstu
+- Agresywne lub pasywno-agresywne atakowanie pozycji innego rozmówcy
+- Kłócenie się lub sprzeciwianie się kierunku moderacji
+
+Jeśli inni zachowują się nieprzyzwoicie *nie graj moderatora!*
