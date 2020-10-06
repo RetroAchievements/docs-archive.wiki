@@ -76,3 +76,7 @@ Jeśli inni zachowują się nieprzyzwoicie *nie graj moderatora!*
 
 - Zamiast próbować się przekrzykiwać, zachowaj dobrą formę i stosuj się do dobrej etykiety
 - Zamiast mówić że spamią/trollują/obrażają/są toksyczni zignoruj część lub całą wiadomość i skontaktuj się z moderatorem (jeśli jest taka konieczność). Odpowiadanie lub granie moderatora karmi trolla
+
+Jeśli czujesz że moderacja jest konieczna, napisz do [Radmina]((http://retroachievements.org/createmessage.php?t=RAdmin), który jest kontem moderatorów
+
+Jeśli masz z jakąkolwiek czynnością moderacji wyślij wiadomość do [Radmina]((http://retroachievements.org/createmessage.php?t=RAdmin) lub wyślij maila do ramodmail@gmail.com. To jest wspólne konto które widzą admini i moderatorzy, problemy będą zaadresowane i załatwione sprawiedliwie 
