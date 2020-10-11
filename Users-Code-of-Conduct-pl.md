@@ -79,4 +79,20 @@ Jeśli inni zachowują się nieprzyzwoicie *nie graj moderatora!*
 
 Jeśli czujesz że moderacja jest konieczna, napisz do [Radmina]((http://retroachievements.org/createmessage.php?t=RAdmin), który jest kontem moderatorów
 
-Jeśli masz problem z jakąkolwiek czynnością moderacji wyślij wiadomość do [Radmina]((http://retroachievements.org/createmessage.php?t=RAdmin) lub wyślij maila do ramodmail@gmail.com. To jest wspólne konto które widzą admini i moderatorzy, problemy będą przedeskutowane i załatwione sprawiedliwie 
+Jeśli masz problem z jakąkolwiek czynnością moderacji wyślij wiadomość do [Radmina]((http://retroachievements.org/createmessage.php?t=RAdmin) lub wyślij maila do ramodmail@gmail.com. To jest wspólne konto które widzą admini i moderatorzy, problemy będą przedyskutowane i załatwione sprawiedliwie 
+
+### Konflikty
+
+Jest ok i często dobrze jak się pojawi konflikt, lecz jest ważne aby był on pozytywny, zobacz Hierarchie Niezgody Grahama (I will make the image later), by zobaczyć co wypada, wszystko pod **Zaprzeczeniem** nie jest wystarczająco dobre na forum, gdyż krytyczny ton, atakowanie innych i wyzwiska nie są akceptowane
+
+## Oszukiwanie
+
+Zobacz listę [Globalną Tablicę Wyników i Zasady Zdobywania Osiągnięć]().
+
+Konta którym udowodniono oszukiwanie będą ustawione na "nie śledzone", a w niektórych wypadkach banowane.
+
+Jeźli podejrzewasz kogoś o oszukiwanie, nie rób publicznych zarzutów. Podziel się dowodami z administacją/moderacją, lub poczekaj na szczegółową ocenę. Zarzuty oszukiwania mogą być bardzo niszczące dla społeczności i są często bezzasadne lub nie mają wystarczająco dowodów aby zostać ukaranym. Twoje zarzuty pozostaną anonimowe 
+
+>Naprzykład:____ użytkownik był oskarżony o oszukiwanie, bo ocenie dowodów, _____, ____, ____. uznaliśmy że jest wystarczająco/niewystarczająco dowodów  aby był nie śledziony.
+
+## Zgładzanie  
