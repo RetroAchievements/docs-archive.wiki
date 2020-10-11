@@ -79,4 +79,4 @@ Jeśli inni zachowują się nieprzyzwoicie *nie graj moderatora!*
 
 Jeśli czujesz że moderacja jest konieczna, napisz do [Radmina]((http://retroachievements.org/createmessage.php?t=RAdmin), który jest kontem moderatorów
 
-Jeśli masz z jakąkolwiek czynnością moderacji wyślij wiadomość do [Radmina]((http://retroachievements.org/createmessage.php?t=RAdmin) lub wyślij maila do ramodmail@gmail.com. To jest wspólne konto które widzą admini i moderatorzy, problemy będą zaadresowane i załatwione sprawiedliwie 
+Jeśli masz problem z jakąkolwiek czynnością moderacji wyślij wiadomość do [Radmina]((http://retroachievements.org/createmessage.php?t=RAdmin) lub wyślij maila do ramodmail@gmail.com. To jest wspólne konto które widzą admini i moderatorzy, problemy będą zaadresowane i załatwione sprawiedliwie 
