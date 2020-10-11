@@ -96,3 +96,7 @@ Jeźli podejrzewasz kogoś o oszukiwanie, nie rób publicznych zarzutów. Podzie
 >Naprzykład:____ użytkownik był oskarżony o oszukiwanie, bo ocenie dowodów, _____, ____, ____. uznaliśmy że jest wystarczająco/niewystarczająco dowodów  aby był nie śledziony.
 
 ## Zgłaszanie  
+
+Przypadki Nieakceptowalnego zachowania lub oszukiwania mogą być zgłaszane do ekipy moderatorów na [serwerze discord](https://discord.gg/dq2E4hE) RetroAchievements (osoby z niebieskimi  pseudonimami). Możesz również skontaktować się ze wszystkimi moderatorami/adminami poprzez wysyłanie prywatnej wiadomości do [Użytkownika Radmin na oficjalnej stronie](https://retroachievements.org/user/RAdmin).
+
+Skargi będą sprawdzone, zbadane i zaadresowane zależnie od okoliczności. 
