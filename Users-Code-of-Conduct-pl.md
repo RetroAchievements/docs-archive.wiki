@@ -95,4 +95,4 @@ Jeźli podejrzewasz kogoś o oszukiwanie, nie rób publicznych zarzutów. Podzie
 
 >Naprzykład:____ użytkownik był oskarżony o oszukiwanie, bo ocenie dowodów, _____, ____, ____. uznaliśmy że jest wystarczająco/niewystarczająco dowodów  aby był nie śledziony.
 
-## Zgładzanie  
+## Zgłaszanie  
