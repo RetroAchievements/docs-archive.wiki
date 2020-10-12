@@ -104,3 +104,17 @@ Skargi będą sprawdzone, zbadane i zaadresowane zależnie od okoliczności.
 ## Obowiązki adminów/moderacji
 
 Admini/moderacja są odpowiedzialni za utrzymywanie naszej społeczności dobrze funkcjonującej. Oni muszą podtrzymywać ten kodeks postępowanie jak i ten [Deweloperów osiągnięć]() na stronie i na discordzie. Ich obowiązki na tych dwóch frontach są opisane poniżej.
+
+### Na stronie
+
+- poprzez zasady kodeksu postępowania, odrzucanie lub usuwanie
+  - komentarzy
+  - osiągnięć
+  - odznak
+  - postów na forum
+  - inne kontrybucje które nie są w tym kodeksie postępowania 
+- "Nie śledzić" użytkownika który został potwierdzonym oszustem 
+- Ostrzegać, banować tymczasowo lub permanentnie członków co łamią ten kodeks postępowania nadmiernie, ostrzeżenie jest pierwsze w większości przypadków 
+  - Kiedy niepoprawne zachowanie jest niejasne, sztab będzie dyskutował o tym jakie akcje powinny być podjęte
+
+### Na Discordzie
