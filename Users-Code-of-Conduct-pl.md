@@ -118,3 +118,6 @@ Admini/moderacja są odpowiedzialni za utrzymywanie naszej społeczności dobrze
   - Kiedy niepoprawne zachowanie jest niejasne, sztab będzie dyskutował o tym jakie akcje powinny być podjęte
 
 ### Na Discordzie
+
+- Pomaganie gdy ktoś o to prosi, najlepiej poprzez pokazywanie strony dokumentacji z odpowiedzią (by ludzie używali dokumentacji aby znajdywać odpowiedzi których potrzebują).
+- Utrzymywanie kanałów w temacie, ale w odpowiednim stopniu rozluźnienia w kanałach generalnych. Żeby pozwolić na naturalny przepływ konwersacji 
