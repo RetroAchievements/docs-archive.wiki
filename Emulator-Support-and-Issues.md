@@ -60,7 +60,7 @@
 |37|Amstrad CPC| |Cap32|Needs Work|*Memory is exposed<br>*Has 'maching-gun' audio bug in several games depending on machine selected.|
 |37|Amstrad CPC| |CrocoDS|Needs Work|*Memory is NOT exposed. Seems to run fine. Several games tested.|
 |40|Dreamcast| |flycast|Needs Work|runs too fast; crashes when unloading core|
-|41|PlayStation Portable| |PPSSPP|Needs Work|runs too fast|
+|41|PlayStation Portable| |PPSSPP|Needs Work|*Runs too fast, but speed seems to normalize [when the PSP UI is brought up](https://youtu.be/2xmSzYtFzbU?t=26), or in one case, [the in-game menu](https://youtu.be/46Efc1qQewE). Might need a frame-limiter.<br>*Memory is exposed and shows 32MB of RAM, but the mapping may require some work. In one game, [the address 0xbe86b4 shows up in the inspector's memory map as 0xbe86b04](https://i1.lensdump.com/i/0TyFec.png).|
 |42|Philips CD-I| |   | |Untested|
 |45|Intellivision| |FreeIntv|Needs Work|*Controls are much better than they were<br>*Crashes if game is reset<br>*Some crashes that might be related to Intellivoice|
 |48|PC-9800| |np2kai|Needs Work|*Memory is not exposed. Ran all 10 games tested.|
