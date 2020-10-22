@@ -184,3 +184,4 @@
 
 - [Orędzie RetroAchievements](RetroAchievements-Manifesto-pl)
 - [Kodeks Postępowania Użytkownika](Users-Code-of-Conduct-pl)
+- [FAQ - Często Zadawane Pytania](FAQ-pl)
