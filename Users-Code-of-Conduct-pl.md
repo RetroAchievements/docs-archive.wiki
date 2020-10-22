@@ -121,3 +121,7 @@ Admini/moderacja są odpowiedzialni za utrzymywanie naszej społeczności dobrze
 
 - Pomaganie gdy ktoś o to prosi, najlepiej poprzez pokazywanie strony dokumentacji z odpowiedzią (by ludzie używali dokumentacji aby znajdywać odpowiedzi których potrzebują).
 - Utrzymywanie kanałów w temacie, ale w odpowiednim stopniu rozluźnienia w kanałach generalnych. Żeby pozwolić na naturalny przepływ konwersacji 
+- Weryfikowanie użytkowników na Discordzie
+- Zapewnienie aby nazwa użytkownika była taka sama jak na stronie. Akceptowany wyjątek: `DiscordNick (RA_Username)`.
+- Zarządzanie rolami, jak:
+   - Dawanie roli 'jr-dev' osobą które są zainteresowane tworzeniem osiągnięć
