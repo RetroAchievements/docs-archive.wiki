@@ -125,3 +125,10 @@ Admini/moderacja są odpowiedzialni za utrzymywanie naszej społeczności dobrze
 - Zapewnienie aby nazwa użytkownika była taka sama jak na stronie. Akceptowany wyjątek: `DiscordNick (RA_Username)`.
 - Zarządzanie rolami, jak:
    - Dawanie roli 'jr-dev' osobą które są zainteresowane tworzeniem osiągnięć
+   - Dawanie 'developer' osobą które mają status Dewelopera na stronie.
+   - Zarządzanie rolą zwycięzców 'AOTW'.
+   - Zarządzanie rolami '*-wiadomości'
+- W wypadku jak ktoś łamie kodeks postępowania nagminnie, administrator/moderator użyje swojego osądu aby wykopać tego użytkownika, pierw dostanie on ostrzeżenie w większości przypadków. Jeśli wróci i będzie się dalej źle zachowywać, zostanie zbanowany
+   - Kiedy nieodpowiednie zachowanie nie jest jasne, sztab wewnątrz przedyskutuje jaka czynność powinna zostać podjęta 
+
+Administatorzy/Moderatorzy którzy nie przestrzega lub nie egzekwuje kodeksu postępowania może zostać tymczasowo lub permanentnie ukarany z założenia innych liderów projektu.
