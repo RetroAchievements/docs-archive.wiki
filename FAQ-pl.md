@@ -5,3 +5,8 @@
 Tutaj jest przykład RAGens, grający w "Street of Rage 2", widać dwie Tablice Wyników (dolny prawy róg), jedno osiągnięcie wyskakuje, a na końcu [Nakładka Osiągnięć]() (Naciśnij `Escape`):
 
 ![sor2-achievements](https://user-images.githubusercontent.com/8508804/32685494-854ad72a-c679-11e7-9bef-6717a5bad046.gif)
+
+
+
+
+## Czym jest tryb HARDCORE?
