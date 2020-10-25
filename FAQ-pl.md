@@ -22,3 +22,7 @@ Oficjalne emulatory **RetroAchievements.org** są bazowane na Windowsie. Dla inn
 ## Oficjalne emulatory RetroAchievements.org
 
 Proszę pobierz emulator twojego wyboru z [strony pobierania](https://retroachievements.org/download.php), zalogować się używając swojego pseudonimu i hasła (tak, musisz pierw stworzyć konto), potem załaduj ROM i zacznij grać!
+
+**Co to jest Nakładka Osiągnięć i jak w nią wejść?**
+
+Nakładka Osiągnięć jest wbudowanym ekranem RetroAchievements, który pokazuje które możesz zyskać i opisy tego co trzeba zrobić, które osiągnięcia zyskałeś, twoje punkty osiągnięć, szczegóły o najlepszych wynikaj tablicy wyników i więcej.
