@@ -18,3 +18,7 @@ Tryb HARDCORE jest dodatkową funkcją żeby oddzielić dobrych graczy od świet
 ## Którego emulatora muszę używać?
 
 Oficjalne emulatory **RetroAchievements.org** są bazowane na Windowsie. Dla innych systemów operacyjnych możesz użyć Retroarch'a. Więcej informacji poniżej:
+
+## Oficjalne emulatory RetroAchievements.org
+
+Proszę pobierz emulator twojego wyboru z [strony pobierania](https://retroachievements.org/download.php), zalogować się używając swojego pseudonimu i hasła (tak, musisz pierw stworzyć konto), potem załaduj ROM i zacznij grać!
