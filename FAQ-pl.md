@@ -14,3 +14,7 @@ Tutaj jest przykład RAGens, grający w "Street of Rage 2", widać dwie Tablice 
 Tryb HARDCORE jest dodatkową funkcją żeby oddzielić dobrych graczy od świetnych graczy: Tryb HARDCORE wyłącza **wszystkie** funkcje stanu zapisu z emulatora:  Nie będziesz mógł zapisywać i wczytywać kiedy chcesz. Będziesz musiał zdobyć osiągnięcia za pierwszym razem, tak jak na oryginalnej konsoli. W nagrodę za to, dostanie standardowe punkty jak i punkty HARDCORE, skutkując w podwojeniu zyskanych punktów! Zwykła gra warta 400 punktów, jest teraz warta 800, jeśli przejdziesz grę całkiem w trybie HARDCORE!
 
 **Notka**: Jeśli chcesz grać w wyłączonym trybem HARDCORE (znany również jako SOFTCORE), oczekuj że możesz mieć pewne problemy. [Przeczytaj w tym linku czemu nie powinieneś używać funkcji wczytania stanu.]()
+
+## Którego emulatora muszę używać?
+
+Oficjalne emulatory **RetroAchievements.org** są bazowane na Windowsie. Dla innych systemów operacyjnych możesz użyć Retroarch'a. Więcej informacji poniżej:
