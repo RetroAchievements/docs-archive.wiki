@@ -1,8 +1,8 @@
 ## Revision Types
 
-Any changes to a set with existing achievements is considered a revision. They typically require community approval by presenting a plan in the game's forum topic and in the `#revision-voting` channel on Discord. 
+Any changes to a set with existing achievements is considered a revision. They typically happens after someone present a plan in the game's forum topic and in the `#revision-voting` channel on Discord and the plan is approved by the achievement creators community.
 
-There are three types:
+There are three types of revisions:
 
 - [Standard Revisions](#Standard-Revisions) - Changes to an achievement set that affect another developer's work. These include adding achievements, removing achievements, and reworking existing achievements.
 - [Rescores](#Rescores) - Changes to the point value of an achievement.
@@ -10,13 +10,12 @@ There are three types:
 
 Each are assigned their own Discord role:
 
-|Type|Role|
-|---|---|
-|Standard Revisions|`@revision-voting`|
-|Rescores|`@rescore`|
-|Icon Gauntlet|`@icon-gauntlet`|
+| Type | Role | Getting the role | Who can get the role |
+|---|---|---|---|
+| Standard Revisions | `@revision-voting` | React with 🗳️ [here](https://discord.com/channels/310192285306454017/400088351224627201/770045526833496084) | achievement creators |
+| Rescores | `@rescore` | React with 💯 [here](https://discord.com/channels/310192285306454017/400088351224627201/770045526833496084) | achievement creators |
+| Icon Gauntlet | `@icon-gauntlet`| React with 🎨 [here](https://discord.com/channels/310192285306454017/340033893522604062/758854476139593748) | any verified discord user |
 
-Any verified Discord users can opt-in to these roles by reacting to the relevant post in the `#welcome` channel. This will enable them to keep track of as well as vote on proposals. 
 
 ## Standard Revisions
 
