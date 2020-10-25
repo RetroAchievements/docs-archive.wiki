@@ -1,4 +1,5 @@
 ## Game Icons
+
 Icons are **user uploaded** images that are used throughout the site to represent a game. Due to their prominence on game and user pages they are worth special attention.
 
 * _Sonic the Hedgehog's game Icon_  
@@ -8,6 +9,7 @@ Icons are **user uploaded** images that are used throughout the site to represen
 ### Designing New Game Icons - Styling Guide
 
 When designing a new game icon consider the following: Much of the community prefers that **game icons use art assets that were made for the original game;**
+
 - from inside the game, 
 - or for the game documents, 
 - or for the game manual, 
@@ -19,6 +21,7 @@ Using more current designs (or fan art) for classic video game characters might 
 ![mario time](https://user-images.githubusercontent.com/32706333/52103977-93bd5080-25a5-11e9-9226-4f1af1bbfa81.png)
 
 #### Flexibility for the Styling Guide
+
 - For unlicensed games or ``~hacks~`` where there is little original art available non-official art might be reasonable.
 - Making modifications to the art assets available for would usually be reasonable.
 - Using outside or hand-made assets, say for a title or border, would be reasonable so long as the main subject uses official art.
@@ -28,10 +31,12 @@ Using more current designs (or fan art) for classic video game characters might 
 The style you choose for your designs is still up to you. You can break these rules so long as you do not break any copyright law, or upload anything vulgar, offensive or pornographic.
 
 ### Other Icon Design Tips
+
 - Browse the [games list](http://retroachievements.org/gameList.php), to find Icons that speak to you. Mimic and innovate on the style of your favorites.
 - Many of the [Badge creation tips](#badge-creation-guidelines-and-tips) apply here as well.
 
 #### Icon File and Size - Best Practices
+
 - Uploaded Icons should be square (have the same X and Y dimensions), otherwise the resulting image will be distorted and ugly.
 - Upload using non-interlaced PNG format; avoid using a transparency layer as it will come out in the end with a flat white box.
 - Design images at 96x96 (preferred), 64x64, 48x48 or 32x32 for sharpest clarity. Icons and badges should be made in a way that the subject is clear even when sized at 32x32 as they are often reduced to this size, like on the global feed.
@@ -66,11 +71,9 @@ Icons are stored on the site in the following manner and place: `i.retroachievem
 
 ## Achievement Badges
 
-
 Badges are the user created images for individual achievements of a game.
 
-* _Sonic the Hedgehog's first Badge - #00199)_  
-  ## ![newbie collector Badge](http://i.retroachievements.org/Badge/00199.png)
+* _Sonic the Hedgehog's first Badge - #00199)_ ![newbie collector Badge](http://i.retroachievements.org/Badge/00199.png)
 
 
 ### Badge creation guidelines and tips
@@ -84,7 +87,6 @@ Badges are the user created images for individual achievements of a game.
 ![Tiny Toons Adventures, 2](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/71983.png)
 ![Metal Slug 3, 1](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/69785.png)
 ![Metal Slug 3, 2](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/69837.png)
-![Legend of Zelda, 1](http://retroachievements.org/badge/62755.png)
 ![Legend of Zelda, 2](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/62775.png)
 ![Banjo Tooie, 1](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/71126.png)
 ![Banjo Tooie, 2](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/71179.png)
@@ -135,11 +137,12 @@ If the game has existing badges review and follow the procedure for [Uploading B
 
 ### Making new Badges for existing achievements
 
-If you'd like to make improved badges for existing achievements, you can. Your images will go through the (revision process)[https://docs.retroachievements.org/Achievement-Set-Revisions/], which will put your creations to a community vote.
+If you'd like to make improved badges for existing achievements, you can. Your images will go through the [revision process](Achievement-Set-Revisions/), which will put your creations to a community vote.
 
 Post all the new images you'd like to replace current ones in the [Icon Gauntlet Forum Topic](http://retroachievements.org/viewtopic.php?t=8064&o=0). Also post all the badges that the new images are meant to replace. They will be placed for a community review by as a single vote. After a community vote is complete if you are a dev you can replace the Badges or if you are not, ask for help in the #help-me channel on Discord or in the [Icon Gauntlet Forum Topic](http://retroachievements.org/viewtopic.php?t=8064&o=0).
 
 It's easiest to just reference the old and new Badges as `img` links:
+
 - Example: `[img=https://retroachievements.org/Badge/01234.png] -> [img=https://retroachievements.org/badge/56789.png]`
 - (Dev) Make sure to capture the old Badge ID from the Achievement Editor before uploading the new Badge
 - The new Badge ID will appear in the Achievement Editor after uploading it.
