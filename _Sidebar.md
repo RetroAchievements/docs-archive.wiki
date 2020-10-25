@@ -172,16 +172,3 @@
   - [Logros para ROM hacks](Achievements-for-ROM-hacks-es)
   - [Tips Específicos por Consola](Console-Specific-Tips-es)
 
-
----
-
-
-## Polski
-
-- [Wstęp](home-pl)
-
-### Główne
-
-- [Orędzie RetroAchievements](RetroAchievements-Manifesto-pl)
-- [Kodeks Postępowania Użytkownika](Users-Code-of-Conduct-pl)
-- [FAQ - Często Zadawane Pytania](FAQ-pl)
