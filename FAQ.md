@@ -173,7 +173,7 @@ The total number of requests are tallied and displayed on the [Most Requested Se
 The number of requests available to a user is determined as follows:
 
 - 1 for every year you've had your account
-- 1 for reaching 2500, 5k, 15k, 20k
+- 1 for reaching 2500, 5k, 10k, 15k, 20k
 - 1 for every 10k from 20k-180k
 - 1 for every 20k thereafter
 
