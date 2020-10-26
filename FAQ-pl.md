@@ -26,3 +26,9 @@ Proszę pobierz emulator twojego wyboru z [strony pobierania](https://retroachie
 **Co to jest Nakładka Osiągnięć i jak w nią wejść?**
 
 Nakładka Osiągnięć jest wbudowanym ekranem RetroAchievements, który pokazuje które możesz zyskać i opisy tego co trzeba zrobić, które osiągnięcia zyskałeś, twoje punkty osiągnięć, szczegóły o najlepszych wynikaj tablicy wyników i więcej.
+
+Normalnie, aby w nią wejść, domyślnym przyciskiem jest przycisk `Escape`, lub używając funkcji pauzy. W większości emulatorów, gra musi być aktywna żeby nakładka działała.
+
+Niektóre emulatory mają przycisk ustawiony na kontrolerze żeby zobaczyć nakładkę osiągnięć. Ogólnie `Escape` na klawiaturze powinien ją włączyć, lecz jeśli chcesz przywiązać przycisk z kontrolera, tutaj jest jak to ustawić na paru oficialnych emulatorach:
+
+- dla RAVBA
