@@ -59,4 +59,8 @@ Gdy już zainstalowałęś zrobiłeś wstępną konfigurację, podążaj za pora
 
 **Jak mogę zobaczyć odznaki gdy zdobędę osiągnięcie na RetroArch?**
 
-Ta funkcja została dodana do RetroArch 1.7.7 (Maj/2019), lecz są platformy na których to ciągle nie działa, musisz się upewnić że opcja Menu Widżeta jest włączona (i jest zwykle włączona domyślnie)
+Ta funkcja została dodana do RetroArch 1.7.7 (Maj/2019), lecz są platformy na których to ciągle nie działa, musisz się upewnić że opcja Menu Widżeta jest włączona (i jest zwykle włączona domyślnie).
+
+## Czym są białe punkty?
+
+Białe punkty, zwane również jako punkty "Retro Ratio", są dodatkowymi punktami bazującymi na trudności osiągnięcia, **lecz ta funkcja nie jest aktualnie do końca precyzyjna**. Wyjaśniona [tu w szczegółach](https://retroachievements.org/viewtopic.php?t=1015)
