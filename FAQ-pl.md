@@ -56,3 +56,7 @@ aktualnie możesz zdobyć osiągnięcia za pomocy Retroarcha na podanych platfor
 - [Conocny](https://buildbot.libretro.com/nightly)
 
 Gdy już zainstalowałęś zrobiłeś wstępną konfigurację, podążaj za poradnikiem, aby ustawić osiągnięcia: [https://docs.libretro.com/guides/retroachievements/](https://docs.libretro.com/guides/retroachievements) 
+
+**Jak mogę zobaczyć odznaki gdy zdobędę osiągnięcie na RetroArch?**
+
+Ta funkcja została dodana do RetroArch 1.7.7 (Maj/2019), lecz są platformy na których to ciągle nie działa, musisz się upewnić że opcja Menu Widżeta jest włączona (i jest zwykle włączona domyślnie)
