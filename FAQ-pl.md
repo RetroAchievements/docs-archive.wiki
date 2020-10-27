@@ -32,3 +32,4 @@ Normalnie, aby w nią wejść, domyślnym przyciskiem jest przycisk `Escape`, lu
 Niektóre emulatory mają przycisk ustawiony na kontrolerze żeby zobaczyć nakładkę osiągnięć. Ogólnie `Escape` na klawiaturze powinien ją włączyć, lecz jeśli chcesz przywiązać przycisk z kontrolera, tutaj jest jak to ustawić na paru oficialnych emulatorach:
 
 - dla RAVBA wejdź w Options ⇒ Key Shortcuts ⇒ Emulation, zaznaczasz Pause, Ustawiasz "Shortcut key" i klikasz "Assign"
+- dla RASNES wejdź w Input ⇒ Customize Hotkeys i zmień Pause na pierwszej stronie
