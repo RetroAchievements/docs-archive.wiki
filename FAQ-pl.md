@@ -34,3 +34,18 @@ Niektóre emulatory mają przycisk ustawiony na kontrolerze żeby zobaczyć nak�
 - dla RAVBA wejdź w Options ⇒ Key Shortcuts ⇒ Emulation, zaznaczasz Pause, Ustawiasz "Shortcut key" i klikasz "Assign"
 - dla RASNES wejdź w Input ⇒ Customize Hotkeys i zmień Pause na pierwszej stronie
 - dla RANES, Config ⇒ Map Hotkeys i zmień "Pause" na przycisk (**Notka**: To może wywalić emulator, zrób to bez załadowanego ROMu dla lepszych szans).
+
+### Emulatory Retroarch
+
+Dla systemów nie-Windowsowych musisz użyć [Retroarcha]()
+
+aktualnie możesz zdobyć osiągnięcia za pomocy Retroarcha na podanych platformach:
+
+- Windows
+- Linux
+- Mac
+- Android (Tak! Możesz zdobywać osiągnięcia przenośnie na swoim telefonie!)
+- Playstation Vita (musi być zhackowany za pomocy [HENkaku](https://henkaku.xyz)
+- Playstation 3
+- Wii U
+- Raspberry PI (zalecane systemy: [RetroPie](https://retropie.org.uk), [lakka](lakka.tv), [RecalBox](https://www.recalbox.com)
