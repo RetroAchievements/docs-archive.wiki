@@ -33,3 +33,4 @@ Niektóre emulatory mają przycisk ustawiony na kontrolerze żeby zobaczyć nak�
 
 - dla RAVBA wejdź w Options ⇒ Key Shortcuts ⇒ Emulation, zaznaczasz Pause, Ustawiasz "Shortcut key" i klikasz "Assign"
 - dla RASNES wejdź w Input ⇒ Customize Hotkeys i zmień Pause na pierwszej stronie
+- dla RANES, Config ⇒ Map Hotkeys i zmień "Pause" na przycisk (**Notka**: To może wywalić emulator, zrób to bez załadowanego ROMu dla lepszych szans).
