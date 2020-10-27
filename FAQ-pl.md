@@ -63,4 +63,4 @@ Ta funkcja została dodana do RetroArch 1.7.7 (Maj/2019), lecz są platformy na 
 
 ## Czym są białe punkty?
 
-Białe punkty, zwane również jako punkty "Retro Ratio", są dodatkowymi punktami bazującymi na trudności osiągnięcia, **lecz ta funkcja nie jest aktualnie do końca precyzyjna**. Wyjaśniona [tu w szczegółach](https://retroachievements.org/viewtopic.php?t=1015)
+Białe punkty, zwane również jako punkty "Retro Ratio", są dodatkowymi punktami bazującymi na trudności osiągnięcia, **lecz ta funkcja nie jest aktualnie do końca precyzyjna**. Wyjaśniona [jest tu w szczegółach](https://retroachievements.org/viewtopic.php?t=1015)
