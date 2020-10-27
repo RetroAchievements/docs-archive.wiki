@@ -54,3 +54,5 @@ aktualnie możesz zdobyć osiągnięcia za pomocy Retroarcha na podanych platfor
 
 - [Stabilny](https://buildbot.libretro.com/stable)
 - [Conocny](https://buildbot.libretro.com/nightly)
+
+Gdy już zainstalowałęś zrobiłeś wstępną konfigurację, podążaj za poradnikiem, aby ustawić osiągnięcia: [https://docs.libretro.com/guides/retroachievements/](https://docs.libretro.com/guides/retroachievements) 
