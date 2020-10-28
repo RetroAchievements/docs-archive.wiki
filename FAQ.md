@@ -86,8 +86,12 @@ Currently you can earn achievements via RetroArch on the following platforms:
 - Android (yes! you can earn achievements on-the-go with your Android phone!)
 - PlayStation Vita (needs to be hacked with [HENkaku](https://henkaku.xyz/))
 - PlayStation 3
+- Playstation 4
 - Wii U
+- Nintendo Switch
 - Raspberry Pi (recommended systems: [RetroPie](https://retropie.org.uk/), [lakka](http://lakka.tv/) and [RecalBox](https://www.recalbox.com/))
+
+Full list of Retroarch supported platforms [is in this link](https://www.retroarch.com/?page=platforms) (except of browser, sadly)
 
 **You can get RetroArch on the following links:**
 
