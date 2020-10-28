@@ -91,7 +91,7 @@ Currently you can earn achievements via RetroArch on the following platforms:
 - Nintendo Switch
 - Raspberry Pi (recommended systems: [RetroPie](https://retropie.org.uk/), [lakka](http://lakka.tv/) and [RecalBox](https://www.recalbox.com/))
 
-Full list of Retroarch supported platforms [is in this link](https://www.retroarch.com/?page=platforms) (except of browser, sadly)
+Full list of Retroarch supported platforms [is in this link](https://www.retroarch.com/?page=platforms)
 
 **You can get RetroArch on the following links:**
 
