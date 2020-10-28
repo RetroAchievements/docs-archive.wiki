@@ -88,6 +88,7 @@ Currently you can earn achievements via RetroArch on the following platforms:
 - PlayStation 3
 - Playstation 4
 - Wii U
+- Nintendo 3DS
 - Nintendo Switch
 - Raspberry Pi (recommended systems: [RetroPie](https://retropie.org.uk/), [lakka](http://lakka.tv/) and [RecalBox](https://www.recalbox.com/))
 
