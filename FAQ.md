@@ -67,7 +67,7 @@ Normally, to access it, this will be set up on ``ESC`` keyboard key, or the paus
 
 Some of the emulators should already be setup assigning a controller button to view the achievement overlay. Generally `ESC` on the keyboard should activate it, but if you want to assign it to a controller, here are some tricks for some of the official emulators:
 
-- For RAVBA, go to Tools ⇒  Key Shortcuts ⇒ Emulation, select pause, set "shortcut key" to a button and click "Assign"
+- For RAVBA, go to Tools ⇒  Key Shortcuts ⇒ Emulation, select "Pause", set "shortcut key" to a button and click "Assign"
 
 - For RASNES, go to Input ⇒ Customize Hotkeys and change Pause/Overlay on page 1.
 
