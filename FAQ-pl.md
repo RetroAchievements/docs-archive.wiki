@@ -64,3 +64,7 @@ Ta funkcja została dodana do RetroArch 1.7.7 (Maj/2019), lecz są platformy na 
 ## Czym są białe punkty?
 
 Białe punkty, zwane również jako punkty "Retro Ratio", są dodatkowymi punktami bazującymi na trudności osiągnięcia, **lecz ta funkcja nie jest aktualnie do końca precyzyjna**. Wyjaśniona [jest tu w szczegółach](https://retroachievements.org/viewtopic.php?t=1015)
+
+## Mój email powitalny zaginął
+
+Niestety czasami email powitalny może zaginąć. Jeśli tak się stało, to zaloguj się na pseudonim/hasło na którym się zarejestrowałeś, potem wejdź w ustawienia. Na górze znajdziesz opcję aby wysłać twój email rejestracyjny ponownie.
