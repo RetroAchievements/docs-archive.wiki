@@ -70,3 +70,5 @@ Białe punkty, zwane również jako punkty "Retro Ratio", są dodatkowymi punkta
 Niestety czasami email powitalny może zaginąć. Jeśli tak się stało, to zaloguj się na pseudonim/hasło na którym się zarejestrowałeś, potem wejdź w ustawienia. Na górze znajdziesz opcję aby wysłać twój email rejestracyjny ponownie.
 
 ## Czemu nie widzę nowego zdjęcia profilowego?
+
+Naciśnij `Ctrl + F5` (na większości przeglądarek). Czasami po tym jak zmieniłeś zdjęcie profilowe (znane również jako awatar lub zdjęcie użytkownika) musisz odświeżyć pamięć cache, w większości przeglądarek `Ctrl + F5` jest najszybszą metodą.
