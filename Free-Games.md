@@ -126,7 +126,7 @@ Some examples of AtariAge Atari 2600 homebrew:
 
 ## N64
 
-- Pyoro 64(https://n64squid.com/pyoro-64/) - by [n64squid](https://n64squid.com)
+- [Pyoro 64](https://n64squid.com/pyoro-64/) - by [n64squid](https://n64squid.com)
 
 
 ## Virtual Boy
