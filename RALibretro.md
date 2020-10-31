@@ -33,6 +33,7 @@ Here is a list of the systems supported currently:
 
 - SNES
 - NES
+- Nintendo 64
 - Mega Drive
 - Master System
 - Gameboy
@@ -47,8 +48,6 @@ Here is a list of the systems supported currently:
 - Virtual Boy
 - Neo Geo (Arcade) - new. **NOTE**: you need to put the `neogeo.zip` BIOS file on the same directory as the ROMs.
 - Capcom Play System 1, 2 and 3 (Arcade) - new
-
-**Nintendo 64 is currently unsupported.**
 
 
 ## Keyboard Input
