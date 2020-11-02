@@ -20,7 +20,7 @@
     - [How do I report a broken achievement?](#how-do-i-report-a-broken-achievement)
         - [What details *I have to add* to a broken achievement report?](#what-details-i-have-to-add-to-a-broken-achievement-report)
         - [What details should I add to a broken achievement report?](#what-details-should-i-add-to-a-broken-achievement-report)
-    - [What is an MD5 hash?](#what-is-an-md5-hash]
+    - [What is an MD5 hash?](#what-is-an-md5-hash)
         - [How do I check the MD5 hash of the game I'm playing?](#how-do-i-check-the-md5-hash-of-the-game-im-playing)
     - [How can I get credit for an achievement I earned but wasn't awarded?](#how-can-i-get-credit-for-an-achievement-i-earned-but-wasnt-awarded)
         - [In short how to request a manual unlock](#in-short-how-to-request-a-manual-unlock)
