@@ -207,6 +207,13 @@ There are two ways to report broken achievements. In the emulator title bar go t
 
 If you use the [Official RetroAchevement emulators](#official-retroachievementsorg-emulators) you can also report problems from the website achievement page, but it is preferred that you use the method built into the emulators. 
 
+#### What details **I have to add** to a broken achievement report?
+
+You have to add those information in order for a developer to recognise an issue:
+
+- Type of issue (doesn't trigger or triggers at the wrong time)
+- Emulator you were using (and core if using RALib/Retroarch)
+- MD5 checksum to recognise a version of the game
 
 #### What details should I add to a broken achievement report?
 
