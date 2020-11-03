@@ -32,7 +32,7 @@
 - [How do I reset my password? (If I don't remember my password)](#how-do-i-reset-my-password-if-i-dont-remember-my-password)
 - [Will I have any privilege if I become a patron?](#will-i-have-any-privilege-if-i-become-a-patron)
 - [Is RetroAchievements profiting off of emulation?](#is-retroachievements-profiting-off-of-emulation)
-- [I was using the site and it crashed (403 error), what happened?](i-was-using-the-site-and-it-crashed-(403-error)-what-happened)
+- [I was using the site and it crashed (403 error), what happened?](#i-was-using-the-site-and-it-crashed-403-error-what-happened)
 
 
 
