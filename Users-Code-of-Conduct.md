@@ -51,7 +51,14 @@ For the sanity and morale of the community try to keep your criticism encouragin
 
 ## Discord Chat Specific Rules
 
-Stay on topic within the channel you are in. Some channels are strict in this while others are very flexible. Check the channel description at the top and also see how others are using the channel.
+- Be nice to other users and treat everyone with respect they deserve.
+
+- You are not allowed to share **any** copyrighted or information about where to find it, we don't support piracy!
+
+- Stay on topic within the channel you are in. Some channels are strict in this while others are very flexible. Check the channel description at the top and also see how others are using the channel.
+
+- When you have an issue or you don't know something ask a moderator. They are there to help you after all.
+
 
 ## Forum Etiquette 
 ### Post it! 
