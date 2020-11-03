@@ -362,3 +362,5 @@ and also some special characters like "%" will cause it
 
 This is because the site lacks a proper framework, so in order to make the database safe the protection was added, removing ability to type those words.
 This issue is **temporary** and will be resolved when the site gets a proper framework later at some point.
+
+The best work around is to copy the text into clipboard before posting it, to ensure that you won't lose anything if it breaks.
