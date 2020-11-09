@@ -26,7 +26,7 @@
 |28|Virtual Boy| |Mednafen VB|Yes|   |
 |29|MSX| |blueMSX|Yes|*Hash relies on dsk file not being modified|
 |33|SG-1000|RAMeka|Genesis Plus GX<br>blueMSX|Yes|   |
-|38|Apple II| | |No|   |
+|38|Apple II|RAppleWin| |No|   |
 |39|Saturn| |Mednafen Saturn|Yes|   |
 |43|3DO Interactive Multiplayer| |Opera|Yes|   |
 |44|ColecoVision|RAMeka|blueMSX|Yes|   |
