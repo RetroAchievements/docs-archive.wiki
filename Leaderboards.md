@@ -23,9 +23,9 @@ Here's a brief explanation of each field of a single Leaderboard:
 
 Those last 4 fields are really important and *LOTS* of care must be taken over the entry of any characters into these strings. That's why they deserve a further explanation:
 
-The **STA** or **Start** condition is a series of values, like an achievement, that must be true in order to start looking for a leaderboard submission. Once the **STA** is true, the game will activate the other three, and will keep processing them constantly.
+The **Start** (**STA**) condition is a series of values, like an achievement, that must be true in order to start looking for a leaderboard submission. 
 
-If a **Cancel** (**CAN**) condition is true, then it will cancel the leaderboard and no score will be submitted. 
+If a **Cancel** (**CAN**) condition is true, then it will cancel the leaderboard and no score will be submitted. NOTE: Cancel is given priority over Start. If both become true in the same frame, the leaderboard will not start.
 
 If the **Submit** (**SUB**) condition is true, then the leaderboard score will be submitted. NOTE: Cancel is given priority over Submit. If both become true in the same frame, the score will not be submitted.
 
