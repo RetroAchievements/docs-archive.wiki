@@ -51,7 +51,7 @@
 |21|PlayStation 2| |Play|   |Low compatibility with most commercial games; black screen with stuttering sound|
 |22|Xbox| |   |   |   |
 |26|DOS| |   |Needs work|Needs a reliable hashing method|
-|30|Commodore 64| |vice|Needs Work|Cannot find save disk for games like Bard's Tale and Maniac Mansion<br>Uncertain how core handles writing to disk - may affect hashing|
+|30|Commodore 64| |vice|Needs Work|• Cannot find save disk for games like Bard's Tale and Maniac Mansion<br>• Uncertain how core handles writing to disk - may affect hashing<br>• How to handle multi-disk games that come in a zip _without an m3u_|
 |31|ZX81| |EightyOne|Needs Work|• Memory not exposed.|
 |32|Oric| |   |   |   |
 |34|Vic-20| |   |Needs Work|Untested with proper BIOS.|
