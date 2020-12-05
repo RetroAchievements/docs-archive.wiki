@@ -8,7 +8,7 @@
 - [Global Leaderboard and Achievement Hunting Rules](Global-Leaderboard-and-Achievement-Hunting-Rules)
 - [My game is not loading achievements](My-game-is-not-loading-achievements)
 - [How to contribute if you are not a developer](How-to-contribute-if-you-are-not-a-developer)
-- [System X wen?](System-X-wen%3F)
+- [System X wen](System-X-wen)
 - [Why you shouldn't use the load state feature](Why-you-shouldn't-use-the-load-state-feature)
 - [A message for Achievement Hunters and Completionists about revisions](A-message-for-Achievement-Hunters-and-Completionists-about-revisions)
 - [Multi-Disc Games Tutorial](Multi-Disc-Games-Tutorial)
