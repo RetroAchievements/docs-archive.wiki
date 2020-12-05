@@ -22,7 +22,7 @@
 |23|Magnavox Odyssey 2||O2EM|||
 |24|Pokemon Mini| |PokeMini|   |
 |25|Atari 2600| |Stella|Yes|   |
-|27|Arcade| |FinalBurn Neo|Yes|•  Needs Updated Board List|
+|27|Arcade| |FinalBurn Neo|Yes|•  Needs Updated Board List<br>• Some boards may not be fully exposed|
 |28|Virtual Boy| |Mednafen VB|Yes|   |
 |29|MSX| |blueMSX|Yes|• Hash relies on dsk file not being modified|
 |33|SG-1000|RAMeka|Genesis Plus GX<br>blueMSX|Yes|   |
