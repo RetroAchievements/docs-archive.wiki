@@ -92,4 +92,10 @@ Dobrym nawykiem może być sprawdzenie oficjalnego tematu gry na forum. Jeśli c
 
 **Potem:** ROMy automatowe są bardziej skomplikowane niż ROMy consolowe. Jest pare terminów i konceptów które musisz zrozumieć aby to nabrało sens. Tutaj jest dobry tekst na ten temat: [Objaśnienie ROMów MAME](https://web.archive.org/web/20161116054839/http://choccyhobnob.com/articles/demystifying-mame-roms).
 
-**Szybka rada** Użyj swojej ulubionej przeglądarki i znajdź "zestaw bazujący" (używanie ROMów losowo wziętych z różnych źródeł polega na metodzie "prób i błędów" i najprawdopodobniej prowadzi do sporej ilości frustracji).
+**Szybka rada:** Użyj swojej ulubionej przeglądarki i znajdź "zestaw bazujący" (używanie ROMów losowo wziętych z różnych źródeł polega na metodzie "prób i błędów" i najprawdopodobniej prowadzi do sporej ilości frustracji).
+
+## Czy RetroAchievements będzie wspierać tą albo tamtą konsolę?
+
+**Krótka odpowiedź:** Tak, będzie
+
+**Długa odpowiedź:** Jedyną poprawną odpowiedzią jest "Kiedykolwiek ktoś z umiejętnością i chęcią kodowania wsparcia to zrobi." - Każdy tutaj jest ochotnikiem więc dodatkowe wsparcie będzie się działo, kiedy będzie się działo.
