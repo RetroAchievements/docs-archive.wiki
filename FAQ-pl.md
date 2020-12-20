@@ -71,8 +71,17 @@ Niestety czasami email powitalny może zaginąć. Jeśli tak się stało, to zal
 
 ## Czemu nie widzę nowego zdjęcia profilowego?
 
-Naciśnij `Ctrl + F5` (na większości przeglądarek). Czasami po tym jak zmieniłeś zdjęcie profilowe (znane również jako awatar lub zdjęcie użytkownika) musisz odświeżyć pamięć cache, w większości przeglądarek `Ctrl + F5` jest najszybszą metodą.
+Naciśnij `Ctrl + F5` (na większości przeglądarek). Czasami po tym jak zmieniłeś zdjęcie profilowe (znane również jako awatar lub zdjęcie użytkownika) musisz odświeżyć pamięć cache; w większości przeglądarek `Ctrl + F5` jest najszybszą metodą.
 
 ## Gdzie mogę znaleść ROMy?
 
-Nie tutaj, jest nielegalne hostowanie lub udostępnianie ROMów. Lecz mamy stronę o [Darmowych Grach]() gdzie możesz znaleźć parę fajny gier homebrew
+Nie tutaj, jest nielegalne hostowanie lub udostępnianie ROMów. Lecz mamy stronę o [Darmowych Grach]() gdzie możesz znaleźć parę fajny gier homebrew.
+
+## Czemu moja gra nie wczytuje osiągnięć?
+
+Może być to:
+
+1. Brak osiągnięć dla tej gry.
+2. Masz zły rom.
+
+Dobrym nawykiem może być sprawdzenie oficjalnego tematu gry na forum. Jeśli ciągle nie masz odpowiedzi sprawdź tą stronę po więcej szczegółów: [Moja gra nie ładuje osiągnięć.]()
