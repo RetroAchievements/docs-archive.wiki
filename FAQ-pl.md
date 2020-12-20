@@ -85,3 +85,11 @@ Może być to:
 2. Masz zły rom.
 
 Dobrym nawykiem może być sprawdzenie oficjalnego tematu gry na forum. Jeśli ciągle nie masz odpowiedzi sprawdź tą stronę po więcej szczegółów: [Moja gra nie ładuje osiągnięć.]()
+
+## RetroArch/RALibretro nie uruchamia mojej gry automatowej. Co powinienem zrobić?
+
+**Najpierw:** Upewnij się że używasz odpowiedniego rdzenia RetroArch. [Kliknij tutaj aby dowiedzieć się jaki rdzeń obsługuje funkcje RetroAchievements dla gier automatowych]().
+
+**Potem:** ROMy automatowe są bardziej skomplikowane niż ROMy consolowe. Jest pare terminów i konceptów które musisz zrozumieć aby to nabrało sens. Tutaj jest dobry tekst na ten temat: [Objaśnienie ROMów MAME](https://web.archive.org/web/20161116054839/http://choccyhobnob.com/articles/demystifying-mame-roms).
+
+**Szybka rada** Użyj swojej ulubionej przeglądarki i znajdź "zestaw bazujący" (używanie ROMów losowo wziętych z różnych źródeł polega na metodzie "prób i błędów" i najprawdopodobniej prowadzi do sporej ilości frustracji).
