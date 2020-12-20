@@ -99,3 +99,26 @@ Dobrym nawykiem może być sprawdzenie oficjalnego tematu gry na forum. Jeśli c
 **Krótka odpowiedź:** Tak, będzie
 
 **Długa odpowiedź:** Jedyną poprawną odpowiedzią jest "Kiedykolwiek ktoś z umiejętnością i chęcią kodowania wsparcia to zrobi." - Każdy tutaj jest ochotnikiem więc dodatkowe wsparcie będzie się działo, kiedy będzie się działo.
+
+## Jak poprosić o zestaw osiągnięć?
+
+Na każdej stronie jest link "Request set"
+
+![Request Set Link](https://user-images.githubusercontent.com/42773860/92304598-7acd0c00-ef4d-11ea-8f88-71bd5e8bb940.jpg)
+
+Kliknięcie tego doda twoją nazwe do listy osób które proszą o zestaw (lub set) osiągnięć do tej gry. Kliknięcie ponownie spowoduje usunięcie prośby. Żeby zobaczyć listę osób proszących o zestaw osiągnięć do tej gry, naciśnij link "Set Requestors for this game" w sekcji "More Info" na dole strony.
+
+![Set Requests for Game](https://user-images.githubusercontent.com/42773860/92304711-4c036580-ef4e-11ea-968e-e91ee2af3e6b.jpg)
+
+![User Game Requests](https://user-images.githubusercontent.com/42773860/92304601-7f91c000-ef4d-11ea-8b3e-32ae3aab4d1d.jpg)
+
+Całkowita lista próśb jest podliczana i wyświetlana na stronie [Najbardziej proszonych setów](https://retroachievements.org/setRequestList.php), która może być sortowana według konsoli. Jeśli i kiedy set będzie stworzony, prośby powrócą do użytkownika, aby mógł użyć je na innej grze.
+
+Liczba próśb jest ustalana według następującej formuły:
+
+- 1 za każdy rok posiadania konta
+- 1 za osiągnięcie 2500, 5k, 10k, 15k, 20k
+- 1 za każde 10k w przedziale 20-180k
+- 1 za każde 20k dalej
+
+**Notka:** Wszyscy twórcy osiągnięć są ochotnikami, prośba o set nie gwarantuje powstanie osiągnięć do tej gry. Cel tej funkcji jest pokazanie developerom tego, co gracze chcą najbardziej. Możesz również zastanowić się na zasugerowaniem osiągnięcia na temacie gry na forum, aby ułatwić zaczęcie tworzenia seta.
