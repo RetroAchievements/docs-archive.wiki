@@ -1,7 +1,8 @@
 ## Achievement Trackers
 ### Retro Achievement Tracker
 Developer: [RetroS3xual](https://retroachievements.org/user/RetroS3xual)<br>
-[Download](https://github.com/Colossus-Gaming/retroachievements-layout-manager/releases)
+[📥 Download](https://github.com/Colossus-Gaming/retroachievements-layout-manager/releases)<br>
+[🎥 Tutorial](https://www.youtube.com/watch?v=yDT2_K8h8fc)
 
 Custom Layout: YES<br>
 Game Information: YES<br>
@@ -11,7 +12,7 @@ Maintained: YES<br>
 
 ### Retreon
 Developer: [glacia](https://retroachievements.org/user/glacia)<br>
-[Download](https://github.com/spaceglace/retreon/releases)
+[📥 Download](https://github.com/spaceglace/retreon/releases)
 
 Custom Layout: YES<br>
 Game Information: YES<br>
