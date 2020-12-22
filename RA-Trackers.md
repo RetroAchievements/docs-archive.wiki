@@ -4,6 +4,8 @@ Developer: [RetroS3xual](https://retroachievements.org/user/RetroS3xual)<br>
 [Download](https://github.com/Colossus-Gaming/retroachievements-layout-manager/releases)
 
 Custom Layout: YES<br>
+Game Information: YES<br>
+User Information: YES<br>
 Maintained: YES<br>
 ![Retro Achievement Tracker](https://user-images.githubusercontent.com/45672834/102937059-9da61080-44a9-11eb-9e09-1bbab1dce0c2.png)
 
@@ -12,6 +14,8 @@ Developer: [glacia](https://retroachievements.org/user/glacia)<br>
 [Download](https://github.com/spaceglace/retreon/releases)
 
 Custom Layout: YES<br>
+Game Information: YES<br>
+User Information: NO<br>
 Maintained: NO<br>
 ![Retreon](https://user-images.githubusercontent.com/45672834/102936351-510e0580-44a8-11eb-93a3-a6fdf9882b99.png)
 
