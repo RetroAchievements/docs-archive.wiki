@@ -92,7 +92,7 @@ An NDS ROM has a 0x160 byte header. In this header are pointers to icon/title in
 * The arm7 code address is stored at $30 in the header, and the size is stored at $3C in the header
 
 
-#### PCEngine CD
+#### PC Engine CD
 
 The boot code and disc title are hashed as follows:
 * Read 128 bytes from sector 1 of the data track (PCE predates ISO-9660, so there's no file system to read).
@@ -118,7 +118,7 @@ The boot code and disc title are hashed as follows:
 
 The primary executable and its name are hashed as follows:
 * The SYSTEM.CNF file is loaded and parsed. The primary executable is identified by the BOOT= line within.
-* The primary executable name (and it's path) are extracted from SYSTEM.CNF and written to a buffer.
+* The primary executable name (and its path) are extracted from SYSTEM.CNF and written to a buffer.
 * The contents of the primary executable are appended to the buffer.
 * The buffer is hashed.
 
