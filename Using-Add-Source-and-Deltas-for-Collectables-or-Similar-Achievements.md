@@ -21,7 +21,3 @@ This method is mostly handy for when the totals between the Delta-type and Mem-t
 
 
 ***
-
-Next, we'll go over how we can use similar logic for cases where the Delta-type and Mem-type groups may have a difference greater than 0x01. 
-
-To be continued...
