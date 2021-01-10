@@ -12,10 +12,10 @@ First, we'll look at an achievement from [Suikoden (PlayStation)](https://retroa
 This particular achievement only requires treasures from Dragon Knights' Fortress, Dragon Den, and Seek Valley; therefore, we only need bit6-7 from `0x1b8244`, bit0-bit5 from `0x1b8245`, and bit3-bit4 from `0x1b824b`. 
 
 **Logic Breakdown**
-- There are two groups of ten conditions with the main differences being the Delta type and the total. This is to ensure that the player goes from nine specific treasures obtained to having all ten specific treasures obtained. *Note: Remember to use hexadecimal for Add Source totals!* 
+- There are two groups of ten conditions with the main differences being the Delta type and the total. This is to ensure that the player goes from nine of these treasures obtained to having all ten of these treasures obtained. *Note: Remember to use hexadecimal for Add Source totals!* 
 - Since we're using bitflags here, the totals for individual conditions will only ever be 0x00 or 0x01. Obviously, we want them all to be 0x01 for the trigger, but we don't want someone to get the achievement simply by loading a save with all ten treasures already found.
 - The trigger is the first frame that the player goes from nine to ten treasures obtained. This is to help prevent the achievement from triggering when it's not supposed to.
-- The Measured flag is on the last condition so the player can check how far they are from their goal. So if they have eight out of ten treasures, the achievement will show that it is 80% complete in the overlay or achievement menu. 
+- The Measured flag is on the last condition so the player can check how far they are from their goal. If they have eight out of ten treasures, the achievement will show that it is 80% complete in the overlay (RAEmus) or achievement menu (RetroArch). 
 
 This method is mostly handy for when the totals between the Delta-type and Mem-type only have a difference of 0x01, but it can be used in various types of achievements: collectables that are only obtainable one-at-a-time, map completion (such as dungeon-crawlers with viewable maps that get revealed as you enter new areas), learnable skills, completing a certain number of side missions, and many others. 
 
