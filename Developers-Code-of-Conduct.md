@@ -44,7 +44,7 @@ As in the maximum number of achievement sets one developer can have reserved at 
 - **Junior Developer**: 1.
 - **Developer**: 4.
 - **Veteran Developer**: 8 (a Veteran Developer is someone who is Developer for at least 18 months *and* has published at least 20 achievement sets).
-- *Note:* Working on an approved revision or joining another developer in a cooperative effort does not reduce from this total.
+- *Note:* Joining another developer in a cooperative effort does not reduce from this total.
 
 #### 3. Reservation Timing
 
