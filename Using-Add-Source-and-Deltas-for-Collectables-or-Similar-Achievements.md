@@ -19,5 +19,3 @@ This particular achievement only requires treasures from Dragon Knights' Fortres
 
 This method is mostly handy for when the totals between the Delta-type and Mem-type only have a difference of 0x01, but it can be used in various types of achievements: collectables that are only obtainable one-at-a-time, map completion (such as dungeon-crawlers with viewable maps that get revealed as you enter new areas), learnable skills, completing a certain number of side missions, and many others. 
 
-
-***
