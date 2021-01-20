@@ -5,6 +5,7 @@ Logging things to be mentioned in the next "year in review" article.
 ### January
 
 - Added Intellivision support (credits? Jamiras?).
+- RAPatches repository - televandalist
 
 
 ## Previous Years
