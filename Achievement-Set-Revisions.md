@@ -75,9 +75,9 @@ Anyone wanting to rescore a set needs to:
 
 Some achievement sets can be rescored without going through the voting process:
 
-- If you are the only credited author of an achievement set being rescored. 
+- If you are the only credited author of an achievement set being rescored and no other developer has rescored it. 
 
-- If a co-author you collaborated with on an achievement set gives you their blessing to do a rescore. 
+- If a co-author you collaborated with on an achievement set gives you their blessing to do a rescore and no other developer has rescored it. 
 
 - If an achievement set was published before June 2019, has **NOT** been rescored yet, and has an inactive dev. Afterwards, these sets will need to go through the approval process. 
 
@@ -130,7 +130,7 @@ Any user wanting to change the game icon or badges of a set need to:
 
 3. The new icon/badge(s) display the same content, but are of better quality.
 
-5. You are the existing set's sole developer.
+5. You are the existing set's sole developer and no other developer has changed the icon/badge(s).
 
 ## Voting and Discussion
 
