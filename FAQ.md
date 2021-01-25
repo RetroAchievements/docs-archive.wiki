@@ -13,6 +13,7 @@
 - [My welcome email has gone missing!](#my-welcome-email-has-gone-missing)
 - [Where can I find ROMs?](#where-can-i-find-roms)
 - [Why is my game not loading up achievements?](#why-is-my-game-not-loading-up-achievements)
+- [Why do I get a message that some achievements are unsupported?](#why-do-i-get-a-message-that-some-achievements-are-unsupported)
 - [RetroArch/RALibretro doesn't launch my arcade game. What should I do?](#retroarchralibretro-doesnt-launch-my-arcade-game-what-should-i-do)
 - [Will RetroAchievements support this or that console?](#will-retroachievements-support-this-or-that-console)
 - [How do I request an achievement set?](#how-do-i-request-an-achievement-set)
@@ -144,6 +145,17 @@ Either:
 2. You have the incorrect rom.
 
 A good practice is to check the official game's forum topic. If you still don't have an answer check this page here for more details: [My game is not loading achievements](My-game-is-not-loading-achievements).
+
+
+## Why do I get a message that some achievements are unsupported?
+
+![Retroarch Unsupported](https://user-images.githubusercontent.com/42773860/105667518-60b6aa80-5ea9-11eb-84a7-f024985c1b5a.png)
+
+![RALibretro Unsupported](https://user-images.githubusercontent.com/32680403/105637785-72a63800-5e2c-11eb-9b88-5df51986075b.png)
+
+This message informs the user that some achievements cannot be activated either because their version of Retroarch does not support some newer logic features, or because required areas of the RAM are not exposed for achievement processing.  
+
+In most cases updating to the lastest version of Retroarch will correct the problem, alternately updating or using a different [supported core](#which-retroarch-core-should-i-use) will resolve the problem. 
 
 
 
