@@ -121,4 +121,10 @@ Liczba próśb jest ustalana według następującej formuły:
 - 1 za każde 10k w przedziale 20-180k
 - 1 za każde 20k dalej
 
-**Notka:** Wszyscy twórcy osiągnięć są ochotnikami, prośba o set nie gwarantuje powstanie osiągnięć do tej gry. Cel tej funkcji jest pokazanie developerom tego, co gracze chcą najbardziej. Możesz również zastanowić się na zasugerowaniem osiągnięcia na temacie gry na forum, aby ułatwić zaczęcie tworzenia seta.
+**Notka:** Wszyscy twórcy osiągnięć są ochotnikami, prośba o set nie gwarantuje powstanie osiągnięć do tej gry. Cel tej funkcji jest pokazanie developerom tego, co gracze chcą najbardziej. Możesz również zastanowić się nad zasugerowaniem osiągnięć na temacie gry na forum, aby ułatwić zaczęcie tworzenia nowego seta.
+
+## Co robić gdy osiągnięcia nie działają prawidłowo?
+
+Kiedy pojawi się problem z osiągnięciami, gdy nie zostałeś nagrodzony osiągnięciem, lub zostałeś nagrodzony w nieodpowiednim momencie, istnieje rozwiązanie tego problemu i możliwość zostania poprawnie nagrodzonym. Najpierw powinieneś [Zgłosić popsute osiągnięcie]() (Jest to solidny sposób aby wnieść wkład w poprawę społeczności!) To stworzy zgłoszenie dla dewelopera osiągnięć, który potem oceni problem i poszuka rozwiązania.
+
+Jeżeli nie zostałeś nagrodzony osiągnięciem możesz zostać [nagrodzony ręcznie](). Będziesz potrzebował [Zgłoszenie zepsutego osiągnięcia]() i [Dowód jego wykonania]()
