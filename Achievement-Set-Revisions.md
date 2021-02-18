@@ -26,11 +26,13 @@ Any developer wanting to revise a set need to:
     - Demotion
     - Achievement rework
 
-2. Present the plan in the game's forum topic. **NOTE**: Be as specific as possible, but if you have only a vague plan, provide a general idea of what you want to do and don't go too far from that idea.
+2. If the original set developer(s) are still active, inform them of your plans. Not only would this be a "courtesy call," they may have valuable insight or resources that you can utilize to help your revision.
 
-3. Post a link to that topic in `#revision-voting`. If you're not on Discord, another developer can do it for you.
+3. Present the plan in the game's forum topic. **NOTE**: Be as specific as possible, but if you have only a vague plan, provide a general idea of what you want to do and don't go too far from that idea.
 
-4. Once a revision vote is posted, the developer can address any comments, concerns, and objections the community may have to the plan. The vote is approved/rejected after 24 hours and is pass/fail by simple majority.
+4. Post a link to that topic in `#revision-voting`. If you're not on Discord, another developer can do it for you.
+
+5. Once a revision vote is posted, the developer can address any comments, concerns, and objections the community may have to the plan. The vote is approved/rejected after 24 hours and is pass/fail by simple majority.
 
 **Note:** Anonymous revision proposals - If desired, a developer can choose to propose a revision plan while remaining anonymous throughout the voting process.  Simply contact a mod or admin to request that the plan be presented on your behalf.
 
