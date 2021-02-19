@@ -15,7 +15,7 @@ Select this option if an achievement popped at a time when it shouldn't have.
 **Doesn't trigger:**
 Select this option if you completed the requirements listed in the description but the achievement didn't trigger.
 
-# Emulator:
+# Emulator
 Select the emulator used in this drop-down menu. If using RetroArch or RALibRetro please also include information about the core used while playing.
 Checksum:
 Select your game's checksum here.
@@ -28,5 +28,5 @@ Go to the Quick Menu, and scroll down to "Information." Under Information, you s
 **To find your Checksum in RALibRetro or other RA standalone emulators:**
 Under the "RetroAchievements" menu, the very last item on the list is "Get ROM Checksum." Simply click that and it will spit it out at you clear as day.
 
-# Description:
+# Description
 This is the most important field of all. Tell us what happened in as much detail as you possibly can. The less information provided here, the more difficult it is for us to figure out what went wrong. Even details that might seem insignificant to you could be very significant to us. The more you can tell us, the better our chances of being able to figure out why it happened. In other words, "Dis no werk!" isn't much help to us in figuring out what the problem was.
