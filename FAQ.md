@@ -206,7 +206,7 @@ The number of requests available to a user is determined as follows:
 
 When problems with achievements occur, either where the achievement wasn't awarded to you or it was awarded at the wrong time, there are solutions to get the problems fixed and for proper credit to be given to you! First you'll want to [report the broken achievement](#how-do-i-report-a-broken-achievement). (This is an excellent way to contribute to the betterment of the community!) It creates a ticket report for the achievement developers who will then review the problem and look for a solution.
 
-If the achievement wasn't awarded to you can get it [manually awarded](#how-can-i-get-credit-for-an-achievement-i-earned-but-wasnt-awarded). You'll need to [report the broken achievement](#how-do-i-report-a-broken-achievement) and provide [proof of completion](#in-detail-how-to-request-a-manual-unlock).
+If the achievement wasn't awarded, you can request a [manual-unlock](#how-can-i-get-credit-for-an-achievement-i-earned-but-wasnt-awarded). You'll need to [report the broken achievement](#how-do-i-report-a-broken-achievement) and provide [proof of completion](#in-detail-how-to-request-a-manual-unlock).
 
 
 ### How do I report a broken achievement?
@@ -289,6 +289,16 @@ and a description that looks similar to this:
     2. What mode you were playing (HARDCORE/softcore)
     3. Link to your [qualified proof](#qualified-proof) of completion. Include proof that the achievement was earned in HARDCORE, if you were playing in HARDCORE.
 
+Previous request examples:
+https://discord.com/channels/310192285306454017/453242743292952578/803985066300145715
+
+https://discord.com/channels/310192285306454017/692553884320923759/782277827512762368
+
+https://discord.com/channels/310192285306454017/310195854642249728/713399944618180629
+
+**Note:** Manual unlocks are intended for players with proof of earning achievements that did not trigger on site due to a bug or network issue.
+
+They are __not__ indented for, and will not be awarded to players who have played the game prior to a set being available, or on an another inherently unsupported platform (original hardware for example).
 
 ### What if I got an achievement I didn't earn?
 
