@@ -216,9 +216,9 @@ This is most commonly used for score and time, but often other types of display 
 
 ## Limits
 
-- 32,000 character limit for script  
-- 100 character limit for what is displayed  
-- Unicode characters are allowed
+- 65,535 character limit for script  
+- 255 character limit for what is displayed  
+- Unicode characters are allowed, some use more characters than 1
 
 ## Syntax Details
 
