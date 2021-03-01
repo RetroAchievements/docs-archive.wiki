@@ -90,11 +90,6 @@ Examples:
 - [Chrono Trigger MSU-1 (with FMV's)](https://www.romhacking.net/forum/index.php?topic=23115.0) for [Chrono Trigger](http://retroachievements.org/game/319)
 
 
-## Bonus Set Patches
-
-Cosmetic hacks that produce a unique MD5 for a **Bonus Set** are **possibly allowed** to become linked under due review process. They must still be deep-memory tested against the core set to ensure their memory is all in the right place.  These involve artful edits to game title screens that must meet specific guidelines. For Bonus Set cosmetic patches to enable a player to reach the Bonus Set instead of the original game set, please speak with [BenGhazi](https://retroachievements.org/user/BenGhazi) if you intend to help out in creating them.
-
-
 ## Consultation
 
 Consult the community via the forum and Discord for review and approval.  You can get a good view-port of what the community likes to see by asking.  Asking for **approval** before linking is an **integral** Developer practice, and falls within your code of conduct as a developer here at RetroAchievements.
