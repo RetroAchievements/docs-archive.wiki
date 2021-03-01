@@ -1,65 +1,54 @@
 _Advanced Developer Topic_
 
 ## What is a Bonus Set?
-Did you think of some real challenges to punish the undertaking gladiator while you where designing a set?  Or maybe some fun extras just cluttered up your core?  Have a high amount of requests for something that just seemed out of place in core?  RetroAchievements is encouraging and welcoming of these challenges and fun, but we'd like to stay organized.  Bonus points for popular sets are a great idea!
+While Bonus sets are subject to debate amongst both players and achievement creators, the overall purpose of a Bonus set is for achievements that were not fit for the core set to have a home and still be obtainable by a devoted player. Think of them as "deluxe" challenges.
 
-## What should I include in a Bonus Set?
+**Note:** The methods to create a Bonus Set and means to play them will change once they become a more integrated feature. As of now, they require a patch to generate a unique hash and are separate entries from the core set, so achievements must be obtained separately as well.
 
-Sets designed to test a Mastery's skill and provide a new challenge and bonus fun.  You should always follow the "Is this really different?" when deciding on Bonus Set Achievements.
+## What Types of Achievements are Suitable for a Bonus Set?
 
-- **Fun Extras**: Sometimes a game just needs more fun!  Have things that just wouldn't fit to core?  A Bonus Set is a good place for them.
+- **Extreme Challenges**: If it's generally voiced a challenge is **too difficult**, it's a prime candidate for a Bonus set.  However, just because the achievement(s) are possible to code does not mean they are possible to obtain; therefore, the achievement must still be obtainable. A good example of this is the infamous [Mr. Perfect from Mega Man (NES)](https://retroachievements.org/achievement/53290), which requires the player to complete the *entire* game without taking damage.
 
-- **Very challenging**: If its generally voiced an Achievement is **too difficult** for the casual player, its a prime candidate for your Bonus Set.  Keep in mind you should limit the difficulty on such a set so that a human can still get them.  Most Expert gamers are still not speed-run quality material.
+- **Showcasing of or Abuse of Glitches**: Glitching can have unpredictable effects in a game's memory, which can result in unwanted behavior for some achievements, thus making them not suitable for a core set. Some examples of this are [Replica from Final Fantasy VII (PlayStation)](https://retroachievements.org/achievement/83776) and [Rare Candy Addiction from Pokemon - Red and Blue Versions (Game Boy](https://retroachievements.org/achievement/57643).
 
-- **Top Secrets or Grind Sessions**: These typically would frustrate a casual player to no end.  But a Bonus Set player would enjoy the challenge.  Examples:  "Get all characters to max level", "Max Strength, Defense, Magic on all Characters", "Hit object X number of times", "Win # of Mini-Games", "Get X rare item".
+- **Grind Sessions**: If overly long and frustrating grinds that have no meaningful purpose aside from just being able to say you did it, they're better suited for Bonus sets. These include leveling characters to the maximum level, maxing out stats, performing a task an absurd amount of times, etc. when none of those things award the player. A good example of something grindy that awards the player, thus making it suitable for core, is [One of a Kind from Final Fantasy IV (SNES)](https://retroachievements.org/achievement/108720), which requires a highly RNG-reliant grind for an to trade for said armor.
 
-## How do I create a Bonus Set?
+## Claiming a Bonus Set
 
-You should of course [pitch the idea first](Achievements-for-ROM-hacks#consultation) .  It is your duty and a rule to do so.
+If a developer has a set claimed, they may publish a Bonus set alongside the Core set without any need to claim the Bonus set separately. 
 
-Currently, creating a Bonus Set is not easy.  You must apply a non-destructive hack to a copy of the original ROM file and release the IPS patch which includes the differences for people to be able to enjoy it.  Patching a ROM file with an IPS patcher is relatively easy.  A player enjoying ROM hacks for additional challenges is well-versed in the procedure.  Creating a safe non-destructive IPS patch, however, is your challenge should you choose to accept it.
+In other cases, a Bonus set will count as a developer claim like any other set. 
 
-More often than not an [admin](http://retroachievements.org/user/RAdmin) (such as [Salsa](http://retroachievements.org/user/Salsa), whom is head of the Bonus Set project patch creation) will be able to put you on the right track.  If you just develop achievements, diving into creating the appropriate patch can be cumbersome and confusing.
+Regardless of who develops a Bonus set or when it is claimed, a **set plan is required** in the forum. This is less about approval and more about ensuring the achievements are in fact Bonus set material. 
 
-If you're a programmer and an artist at that and aware of the proper use of hacking utilities, the steps are provided below for you for generating a cosmetic IPS patch.  Make sure to follow the **guidelines!**
+## How Do I Create a Bonus Set?
 
-**NOTE**
+In their current state, Bonus sets require a patch to modify the ROM. This ensures that the hash will be different so it can be linked to a separate entry. You should not use existing patches or alternate versions of the ROM since this can flag the hash when ran against existing DATs. In other words, the hash needs to be **unique**. 
 
-This method will change as Bonus Set becomes an integrated feature of RetroAchievements and the RetroAchievements emulators.  You can however contribute artful IPS patches and sets for the addition of this automatic feature in the meantime.
+If you do not know how to create one of these patches, you can contact [RAdmin](http://retroachievements.org/user/RAdmin) and request for one to be made. 
 
-### **Step 1** - Obtain the original game
-The first step in designing your Bonus Set is picking up the original game ROM.  We cannot provide a download venue for this.  Do you have your ROM dumper handy?
-
-### **Step 2** - Create a copy of the original game ROM
+### **Step 1** - Create a copy of the original game ROM
 This will be the file you will be editing to become the Bonus Set ROM
 
-### **Step 3** - Grab a hex editor or sprite-hacking tool.
+### **Step 2** - Grab a hex editor or sprite-hacking tool.
 
-You can skip this if you already have one.  Several games already special ROM hacking tool chains.  A lot of them are available here on github, but there's a plethora of them on ROMHacking.net that make the task easier.  You'll need to use a more generic tool for a game that doesn't have one.  The edit needs to be enough to create a new MD5sum for the ROM file.  Tools to edit your ROM can be found on [ROMHacking.net's Utilities Page](http://www.romhacking.net/utilities/). 
+You can skip this if you already have one.  Several games already special ROM hacking tool chains.  A lot of them are available here on GitHub, but there's a plethora of them on ROMHacking.net that make the task easier.  You'll need to use a more generic tool for a game that doesn't have one.  The edit needs to be enough to create a new hash for the ROM file.  Tools to edit your ROM can be found on [ROMHacking.net's Utilities Page](http://www.romhacking.net/utilities/). 
 
 Here are some narrowed searches which may help:
 
 - Sprite Hacking tools - [ROMHacking.net Filtered Search](http://www.romhacking.net/?page=utilities&category=10&platform=25&game=&author=&os=&level=&perpage=20&title=&desc=&utilsearch=Go)
 - Text and texttable hex editors - [ROMHacking.net Filtered Search](http://www.romhacking.net/?page=utilities&category=13&platform=&game=&author=&os=&level=&perpage=20&title=&desc=&utilsearch=Go)
 
-### **Step 4** - Editing by following the rules!
+### **Step 3** - Create a BPS Patch for the [RAPatches Repository](https://github.com/RetroAchievements/RAPatches)
 
-Please see the [Bonus Set Cosmetic Patch](Achievements-for-ROM-hacks#bonus-set-patches) section of the ROM Linking Guidelines for more information.
+The easiest way to do this is with [Floating IPS](https://www.romhacking.net/utilities/1040/); all you do is click "Create Patch,", select the unmodified ROM then modified ROM, and save a BPS patch. Providing this patch is a **must** as it ensures players will be able to play the Bonus set.
 
-**THIS STEP INVOLVES ASKING FOR APPROVAL BEFORE PROGRESSING FURTHER**
+You can put the patch in the RAPatches repository by opening a pull request to add it to appropriate directory. If for any reason, you are not able to or are not comfortable doing so, you can contact [RAdmin](https//retroachievements.org/user/RAdmin) to make sure the patch finds its way into the repository. 
 
-It is **integral** that you ask for approval before linking anything to RetroAchievements.  It is your duty to do so as part of the **RetroAchievements Developer Code of Conduct**.
+### **Step 4** - Link the Hash to the Bonus Set Entry
 
-### **Step 5** - Link the MD5 to the new Bonus Set
+Linking the hash is no different than any other game. Be sure to provide the hash information in #hash-links-log on the RetroAchievements Discord or in the game's forum topic. Make sure all necessary information in the Bonus set's game entry is filled out.
 
-Load it in an RA Emulator after approval, and follow the instructions for linking your new Bonus Set ROM to a new Achievement set on the website.  If your game produces an MD5 which collides with another game, you will have to make further edits to generate an MD5 which RetroAchievements loads as a new game.
+### **Step 5** - Create achievements for the set, announce and release.
 
-### **Step 6** - Edit the new set's details page
-
-Browse to your user page and your new game's page should be listed.  You can edit the game's details, screenshots, and information from the **Dev Options** panel on the new set page.
-
-**ASK AN [ADMIN](http://retroachievements.org/user/RAdmin) TO REVIEW YOUR WORK AFTER COMPLETING THIS STEP**
-
-### **Step 7** - Create achievements for the set, announce and release.
-
-You can now begin developing achievements for your Bonus Set.  When you are finished, announce your Bonus Set and include the working IPS Patch in the forum thread for it after pushing them to Core.  Members currently need to apply the patch to their original game ROM as you have done in testing to play the Bonus Set.  **You are not permitted to release the patched Game ROM itself.  You must release the IPS Patch ONLY to meet with guidelines on not publicly releasing copyrighted content on RetroAchievements).**
+Again, just like any other set. Make sure the patch is linked in the forum so players are able to use it! Also, **remember that it is against the rules to release the patched ROM itself! You must release the BPS patch ONLY to meet with guidelines on not publicly releasing copyrighted content on RetroAchievements).**
