@@ -104,7 +104,8 @@ You can (and should) be as creative as you can, but there are some concepts that
 ### Every Achievement Set MUST Have
 
 - All game page information filled out, and game images uploaded (if you're not a full-dev, send the images to the code-reviewers).
-- Game Badges for each achievement (they don't need to be distinct from each other, just don't leave them blank);
+- Game Badges for each achievement (they don't need to be distinct from each other, just don't leave them blank).
+- Content covering up to completion so long as the game can be beaten. Whether it be defeating the final boss, completing a first loop, or completing all puzzles, achievement sets that do not cover at least beating the game are deemed unfinished and therefore subject to demotion. **Arcade-style games where the focus is on high scores (such as Pac-Man and Crystal Castles) are exempt from this rule.**
 
 **Protection** for situations where the players can get achievements without effort, such as:
 
