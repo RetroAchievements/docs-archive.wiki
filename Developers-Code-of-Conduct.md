@@ -1,6 +1,6 @@
-This document lays out for developers the rights, responsibilities and rules for fairplay.
+This document covers developers' rights, responsibilities, and rules for fair play.
 
-**If you are not a dev check [here how to become a developer](How-to-Become-an-Achievement-Developer).**
+**If you are not a dev, check [how to become a developer](How-to-Become-an-Achievement-Developer).**
   
 **See Also**: [Users Code of Conduct](Users-Code-of-Conduct).
 
@@ -12,21 +12,20 @@ This document lays out for developers the rights, responsibilities and rules for
 4. All achievement sets are open for improvement.
 
 
-## tl;dr - Developers must do the following to keep in good standing
+## Developers must do the following to keep in good standing:
 
-- When planning to work on a new game reserve it by [announcing your plan to work on it](#reserving-a-game-for-achievement-development) on a new post.
+- When planning to work on a new game, reserve it by [announcing your plan to work on it](#reserving-a-game-for-achievement-development) in a new post.
 - Only announce new plans when you are [free of tickets](#handling-tickets).
 - Keep your work free from [unwelcome concepts](#unwelcome-concepts).
-- Use [protective code](#every-achievement-set-must-have) preventing potential cheating and exploits.
-- Leave accurate [code notes](#code-notes) for each achievement condition you've used.
+- Use [protective code](#every-achievement-set-must-have), preventing potential cheating and exploits.
+- Leave accurate [code notes](#code-notes) for each achievement condition you use.
 - For set revisions, follow the [revision policy](Achievement-Set-Revisions).
-- [Resolve tickets](#handling-tickets), and leave notes each time you do.
+- [Resolve tickets](#handling-tickets) and leave notes each time you do.
 - Like a wiki, once you publish your work, you are giving it over to the community to be [reviewed and reworked over time](#achievementset-ownership).
 
 ## Developing a new achievement set
 
 Before you begin working on a new achievement set go through the [new achievement set checklist](New-achievement-set-checklist).
-
 
 ## Reserving a game for achievement development
 
@@ -43,25 +42,25 @@ As in the maximum number of achievement sets one developer can have reserved at 
 
 - **Junior Developer**: 1.
 - **Developer**: 4.
-- **Veteran Developer**: 8 (a Veteran Developer is someone who is Developer for at least 18 months *and* has published at least 20 achievement sets).
+- **Veteran Developer**: 8 (a Veteran Developer is someone who has Developer status for at least 18 months *and* has published at least 20 achievement sets).
 - *Note:* Joining another developer in a cooperative effort does not reduce from this total.
 
 #### 3. Reservation Timing
 
 - Only reserve a game for development when you start working on it. In other words, do not reserve games just to block others from working on it.
-- Please reserve the set as soon as you begin working and not as you are finishing your work.
+- Please reserve a set as soon as you begin working and not as you are finishing your work.
 
 #### 4. Reservation Renewals
 
-You can renew your reservation every three months (+/- 2 weeks) if you've not finished your set.
+You can renew your reservation every three months (+/- two weeks) if you have not finished your set.
 
-- To renew the reservation, post about it on the official game's forum topic.
-- Do not edit your previous declarations, but make a new post talking about your current progress.
-- Avoid locking down a set indefinitely. If it appears a developer continues to delay development on a set with little or no progress the staff may intervene.
+- To renew a reservation, simply state that you are still working on a game in the its official forum topic. This must be a new post; editing your previous declaration is not a valid renewal.
+- Avoid locking down a set indefinitely. If it appears a developer continues to delay development on a set with little or no progress, staff may intervene.
+- Once a reservation has expired, the set is not available to be claimed by another developer until an admin has stated in the forum topic that the set is open for development. If you feel the declaration was overlooked, please contact [RAdmin](https://retroachievements.org/user/RAdmin). 
 
 #### 5. Respecting Reservations
 
-Do not ask, pressure or discourage anyone from working on any game, in public or in private (of course, assuming the person is already following all other standards on this Code of Conduct).
+- Do not ask, pressure or discourage anyone from working on any game, in public or in private (of course, assuming the person is already following all other standards on this Code of Conduct).
 
 #### 6. Reservation Cool-Down
 
@@ -95,11 +94,11 @@ You can (and should) be as creative as you can, but there are some concepts that
 8. Require excessive repetitive grinding, such as reaching level 99 in an RPG, for no meaningful purpose (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
 9. Rely entirely on randomness, especially when there are extremely low odds. However, for games where the randomness is a major aspect, it may be appropriate.
 10. "Secret Achievements", where the players have no indication of what they're going after. If you want to prevent spoilers give at least a clue on the Achievement Title/Description. Otherwise the players will start to search on web or mess with Achievement Editor/Memory Inspector, and in the process they can stumble across even worse spoilers.
-11. Sets for games that lack gameplay (videos, music visualizers, jukeboxes, etc) won't be accepted without explicit approval. Approval will be handled via a vote by those with developer status on the Discord server, and requires implementation of sufficiently creative concepts. Book sets are still allowed, but must be worth 0 points.
+11. Sets for games that lack gameplay (videos, music visualizers, jukeboxes, etc.) won't be accepted without explicit approval. Approval will be handled via a vote by those with developer status on the Discord server, and requires implementation of sufficiently creative concepts. Book sets are still allowed, but must be worth 0 points.
 
-<nowiki></nowiki>1) Glitches/Bugs are errors within the game code which cause incorrect and by the game developers unexpected behaviours. Examples are memory overflow, incorrect loaded levels or clipping into objects.
+<nowiki></nowiki>1) Glitches/Bugs are errors within a game's code which often cause unintended behavior. Examples are memory overflow, incorrectly loaded levels, and clipping into objects.
 
-**Note**: With every rule, there's an exception. This is especially true with unwelcome concepts. All unwelcome concepts have some wiggle room. when in doubt consult with the admin team.
+**Note**: With every rule, there are exceptions. This is especially true with unwelcome concepts. All unwelcome concepts have some wiggle room, so when in doubt, consult with the admin team.
 
 ### Every Achievement Set MUST Have
 
@@ -110,7 +109,7 @@ You can (and should) be as creative as you can, but there are some concepts that
 **Protection** for situations where the players can get achievements without effort, such as:
 
 1. Demo mode;
-2. Ingame cheat codes;
+2. In-game cheat codes;
 3. Battery saves;
 4. Passwords.
 
@@ -129,13 +128,13 @@ You can (and should) be as creative as you can, but there are some concepts that
 
 ### Achievement Scoring
 
-When [scoring](Achievement-Scoring) achievements match your scores to one of these 5 tiers. There is no achievment set point cap. 
+When [scoring](Achievement-Scoring) achievements match your scores to one of these 5 tiers. There is no achievement set point cap. 
 
 -   0-5 Easy / Minor Significance  
 -   10 Medium / Intermediate Significance  
 -   25 Hard / Major Significance  
 -   50 Very Hard / Completion Level Significance  
--   100 "Impossible" (Typically for bonus sets)  
+-   100 Sadistic (Typically for bonus sets)  
 
 When scoring there are other [factors to be considered](Achievement-Scoring#factors-to-consider-while-scoring-achievements), such as achievement spread and game length.
 
@@ -186,6 +185,7 @@ If this happens to you, you are very welcome to come back to the scene if you wa
 
 While the original developer does not own published achievements they are still the caretaker in terms of bug fixing and maintenance. If another developer revises the achievement they are the new caretaker of that achievement.
 
-## Feedback about the Developer's Code of Conduct
+## Feedback about the Developer Code of Conduct
 
-Although the Developer's Code of Conduct is the result of an intense debate, it's not an immutable document. If you have suggestions for improvements, contact us on our Discord server or send a message to [RAdmin](https://retroachievements.org/user/RAdmin).
+Although the Developer Code of Conduct is the result of an intense debate, it's not an immutable document. If you have suggestions for improvements, contact us on our Discord server or send a message to [RAdmin](https://retroachievements.org/user/RAdmin).
+
