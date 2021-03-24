@@ -83,5 +83,5 @@
 |   |PocketStation| |pockystation| |Core doesn't seem functional even in Retroarch|
 |   |Sega PICO| |Picodrive|   |Can't be controlled fully, needs controls related to turning pages in attached books|
 |   |TIC-80| |TIC-80|   |   |
-|   |Tomson TO8/TO8D| |Theodore| |   |
+|   |Thomson TO8/TO8D| |Theodore| |   |
 |   |Sharp X1| |X1 Millennium| |Untested with proper BIOS.|  
