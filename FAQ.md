@@ -27,6 +27,7 @@
         - [In short how to request a manual unlock](#in-short-how-to-request-a-manual-unlock)
         - [In detail how to request a manual unlock](#in-detail-how-to-request-a-manual-unlock)
     - [What if I got an achievement I didn't earn?](#what-if-i-got-an-achievement-i-didnt-earn)
+    - [How do I reset achievements?](#how-do-i-reset-achievements)
     - [Am I the only one with an issue?](#am-i-the-only-one-with-an-issue)
 - [What's considered cheating (for HARDCORE)? What if I find evidence of a cheater?](#whats-considered-cheating-for-hardcore-what-if-i-find-evidence-of-a-cheater)
 - [I want to make achievements!](#i-want-to-make-achievements)
@@ -302,10 +303,19 @@ They are __not__ indented for, and will not be awarded to players who have playe
 
 ### What if I got an achievement I didn't earn?
 
-Same with not getting it when you should in most cases you'll want to [create a ticket report](#how-do-i-report-a-broken-achievement), leaving an explanation of what went wrong. You'll also want to remove these achievements from your account so you can get the satisfaction of truly earning them.
+Same with not getting it when you should in most cases you'll want to [create a ticket report](#how-do-i-report-a-broken-achievement), leaving an explanation of what went wrong. You'll also want to reset these achievements from your earn history so you can get the satisfaction of truly earning them.
 
-![Reset Achievement](https://i.imgur.com/zI3VD8w.gif)  
-Resetting unearned achievements
+### How do I reset achievements?
+
+There are three ways to do this:
+* On the achievement page:<br>
+![reset-achievements-1](https://user-images.githubusercontent.com/45054151/113181800-cc095980-9217-11eb-8553-0f7a882d1b3e.png)
+
+* On the game page (when you want or need to reset all earns in a game):<br>
+![reset-achievements-2](https://user-images.githubusercontent.com/45054151/113181807-cd3a8680-9217-11eb-9f14-b6dad7077332.png)
+
+* Near the bottom of your user settings page:<br>
+![reset-achievements-3](https://user-images.githubusercontent.com/45054151/113181815-cf044a00-9217-11eb-8825-c327a35fa47c.PNG)
 
 
 ### Am I the only one with an issue?
