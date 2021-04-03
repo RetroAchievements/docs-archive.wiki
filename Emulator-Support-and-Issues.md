@@ -36,14 +36,13 @@
 |49|PC-FX| |Mednafen PC-FX|Yes||
 |51|Atari 7800| |ProSystem|Yes|   |
 |53|• WonderSwan<br>• WonderSwan Color| |Mednafen Cygne|Yes|   |
-
+|63|Watara Supervision| |Potator|Yes|   |
 
 ## Supported But Not Validated
 
 |Console ID|Console Name|Standalones|Cores|RALib Support|Notes|
 |---|---|---|---|---|---|
 |56|Neo Geo CD| |NeoCD|   |Appears fully functional. Needs hashing method|
-|63|Watara Supervision| |Potator| |Appears fully functional.|
 
 
 ## Unsupported Consoles
@@ -78,9 +77,9 @@
 |60|Game & Watch| |gw| |Doesn't expose memory|
 |61|Nokia N-Gage| |   |   |   |
 |62|Nintendo 3DS| |Citra| |Core doesn't load at all.|
-|64|Sharp X1| |X1 Millennium| |Untested with proper BIOS.|
-|65|TIC-80| |TIC-80|   |Untested|
-|66|Thomson TO8/TO8D| |Theodore| |Untested|
+|64|Sharp X1| |X1 Millennium| |• Does not expose memory<br>• [Crashes RALibretro](https://github.com/r-type/xmil-libretro/issues/3)<br>• Uncertain how core handles writing to disk/tape - may affect hashing|
+|65|TIC-80| |TIC-80|   |Doesn't expose memory correctly (only see 8 bytes)|
+|66|Thomson TO8/TO8D| |Theodore| |Seems to work. Uncertain how core handles writing to disk/tape - may affect hashing|
 
 ## Does Not Have Console ID
 
