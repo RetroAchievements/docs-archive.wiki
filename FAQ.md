@@ -308,6 +308,7 @@ Same with not getting it when you should in most cases you'll want to [create a 
 ### How do I reset achievements?
 
 There are three ways to do this:
+
 * On the achievement page:<br>
 ![reset-achievements-1](https://user-images.githubusercontent.com/45054151/113181800-cc095980-9217-11eb-8553-0f7a882d1b3e.png)
 
