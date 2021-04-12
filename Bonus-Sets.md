@@ -23,19 +23,19 @@ If a junior developer wants to publish a bonus set alongside a core set, they ne
 
 In their current state, bonus sets require a patch to modify the ROM. This ensures that the hash will be different so it can be linked to a separate entry. You should not use existing patches or alternate versions of the ROM since this can flag the hash when ran against existing DATs. In other words, the hash needs to be **unique**. 
 
-If you do not know how to create one of these patches, you can contact [RAdmin](http://retroachievements.org/user/RAdmin) and request for one to be made. 
+If you do not know how to create one of these patches, you can contact [RAdmin](https://retroachievements.org/user/RAdmin) and request for one to be made. 
 
 ### **Step 1** - Create a copy of the original game ROM
 This will be the file you will be editing to become the bonus set ROM
 
 ### **Step 2** - Grab a hex editor or sprite-hacking tool.
 
-You can skip this if you already have one. Several games already special ROM hacking tool chains.  A lot of them are available on GitHub, but there's a plethora of them on ROMHacking.net that make the task easier. You'll need to use a more generic tool for a game that doesn't have one. The edit needs to be enough to create a new hash for the ROM file. Tools to edit your ROM can be found on [ROMHacking.net's Utilities Page](http://www.romhacking.net/utilities/). 
+You can skip this if you already have one. Several games already special ROM hacking tool chains.  A lot of them are available on GitHub, but there's a plethora of them on ROMHacking.net that make the task easier. You'll need to use a more generic tool for a game that doesn't have one. The edit needs to be enough to create a new hash for the ROM file. Tools to edit your ROM can be found on [ROMHacking.net's Utilities Page](https://www.romhacking.net/utilities/). 
 
 Here are some narrowed searches which may help:
 
-- Sprite Hacking tools - [ROMHacking.net Filtered Search](http://www.romhacking.net/?page=utilities&category=10&platform=25&game=&author=&os=&level=&perpage=20&title=&desc=&utilsearch=Go)
-- Text and text table hex editors - [ROMHacking.net Filtered Search](http://www.romhacking.net/?page=utilities&category=13&platform=&game=&author=&os=&level=&perpage=20&title=&desc=&utilsearch=Go)
+- Sprite Hacking tools - [ROMHacking.net Filtered Search](https://www.romhacking.net/?page=utilities&category=10&platform=25&game=&author=&os=&level=&perpage=20&title=&desc=&utilsearch=Go)
+- Text and text table hex editors - [ROMHacking.net Filtered Search](https://www.romhacking.net/?page=utilities&category=13&platform=&game=&author=&os=&level=&perpage=20&title=&desc=&utilsearch=Go)
 
 ### **Step 3** - Create a BPS Patch for the [RAPatches Repository](https://github.com/RetroAchievements/RAPatches)
 
@@ -50,3 +50,4 @@ Linking the hash is no different than any other game. Be sure to provide the has
 ### **Step 5** - Create achievements for the set, announce, and release.
 
 Again, just like any other set. Make sure the patch is linked in the forum so players are able to use it! Also, **remember that it is against the rules to release the patched ROM itself! You must release the patch by itself to meet with guidelines on not publicly releasing copyrighted content on RetroAchievements).**
+
