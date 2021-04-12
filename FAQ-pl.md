@@ -48,7 +48,7 @@ aktualnie możesz zdobyć osiągnięcia za pomocy Retroarcha na podanych platfor
 - Playstation Vita (musi być zhackowany za pomocy [HENkaku](https://henkaku.xyz)
 - Playstation 3
 - Wii U
-- Raspberry PI (zalecane systemy: [RetroPie](https://retropie.org.uk), [lakka](lakka.tv), [RecalBox](https://www.recalbox.com))
+- Raspberry PI (zalecane systemy: [RetroPie](https://retropie.org.uk), [lakka](https://lakka.tv), [RecalBox](https://www.recalbox.com))
 
 **Możesz zdobyć RetroArch na podanych linkach:**
 
