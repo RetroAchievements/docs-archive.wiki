@@ -67,7 +67,7 @@
 |41|PlayStation Portable| |PPSSPP|Needs Work|• Runs too fast, but speed seems to normalize [when the PSP UI is brought up](https://youtu.be/2xmSzYtFzbU?t=26), or in one case, [the in-game menu](https://youtu.be/46Efc1qQewE). Might need a frame-limiter.<br>• Memory is exposed and shows 32MB of RAM, but the mapping may require some work. In one game, [the address 0xbe86b4 shows up in the inspector's memory map as 0xbe86b04](https://i1.lensdump.com/i/0TyFec.png).|
 |42|Philips CD-I| |   | |Untested|
 |48|PC-9800| |np2kai|Needs Work|• Memory is not exposed. Ran all 10 games tested.|
-|50|Atari 5200| |Atari800|Needs Work|Appears to work fine, the core itself is a bit of a headache, though.|
+|50|Atari 5200| |Atari800|Needs Work|Appears to work fine, but the core itself is a bit of a headache. The BIOS has to be configured within the core (F1 > Emulator Configuration > System ROM settings). Couldn't figure out controls - does Joystick also need to be configured within the core?|
 |52|Sharp X68K| |px68k|   |Untested with proper BIOS|
 |54|Cassette Vision| |   |   |   |
 |55|Super Cassette Vision| |   |   |Currently only playable in MAME, which is unsupported.|
