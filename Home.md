@@ -1,6 +1,4 @@
----
 [![ra_logo_large](https://retroachievements.github.io/assets/images/retroachievements-logo-large.png)](https://retroachievements.org)
----
 
 Welcome to the [RetroAchievements documentation](https://docs.retroachievements.org/)!
 
@@ -34,5 +32,4 @@ You can help to improve these docs by editing/creating the pages at [RetroAchiev
 
 - [Portuguese](Home-pt_BR)
 - [Spanish](Home-es)
-- [French](Home-fr)
 
