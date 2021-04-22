@@ -23,6 +23,6 @@ It can be combined with other flags like [[Delta|Delta Values]].
 BitCount Mem 0x1234 != BitCount Delta 0x1234
 ```
 
-If you just want to make sure all the bits are set and don't need to worry about some subset of bits being set, you should check for concrete values (i.e. `Eight Bit 0x1234 = 0xFF` or `Lower4 Bit 0x1234 = 0x0F`).
+If you just want to make sure all the bits are set and don't need to worry about some subset of bits being set, you should check for concrete values (i.e. `Eight Bit 0x1234 = 0xFF` or `Lower4 0x1234 = 0x0F`).
 
 **WARNING**: BitCount always counts all eight bits in a byte. If you only need 6 or 7 bits, you should use the AddSource chain in case the other bits are used for something else.
