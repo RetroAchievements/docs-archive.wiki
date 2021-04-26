@@ -2,7 +2,7 @@
 
 **Este é o Manifesto RetroAchievements e todo membro desta comunidade DEVE estar ciente disso.**
 
-Desde os primórdios do RetroAchievements, isto é o que temos no nosso [FAQ](https://docs.retroachievements.org/FAQ/) como resposta para [O que é o RetroAchievements.org?](https://docs.retroachievements.org/FAQ/#what-is-retroachievementsorg)
+Desde os primórdios do RetroAchievements, isto é o que temos no nosso [FAQ](FAQ-pt_BR) como resposta para [O que é o RetroAchievements.org?](FAQ-pt_BR#o-que-e-o-retroachievementsorg)
 
 > RetroAchievements.org é uma comunidade sem fins lucrativos que colabora e compete para ganhar conquistas personalizadas em jogos clássicos através de emulação. As conquistas são criadas pela e para a comunidade. (...)
 
