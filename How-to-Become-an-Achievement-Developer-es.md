@@ -27,8 +27,8 @@ Cualquier aspirante a desarrollador tiene que demostrar seguir y entender los si
 - Comparadores en la logica de los Logros mas allá de ``=``, por ejemplo ``>``, ``<``, ``!=``
 - [Añadir badges/medallas a un logro](How-to-contribute-if-you-are-not-a-developer-es#make-badges-for-achievements)
 - [Crear descripciones certeras en los logros](Developers-Code-of-Conduct-es#Reglamento-de-Diseño-Basico-de-Logros)
-- Añadir las [protecciones](Getting-Started-as-an-Achievement-Developer-es/#important-tips) adecuadas
-- Hacer un [set de logros estable](Getting-Started-as-an-Achievement-Developer-es/#important-tips)
+- Añadir las [protecciones](Getting-Started-as-an-Achievement-Developer-es#important-tips) adecuadas
+- Hacer un [set de logros estable](Getting-Started-as-an-Achievement-Developer-es#important-tips)
 
 **Nota**: Tu no necesitas el dominio total de todos estos conceptos para tener un set publicado, pero si los necesitas para obtener un rol como desarrollador completo.
 
@@ -45,7 +45,7 @@ Aquí hay una lista de algunos conceptos/técnicas. **No son requisito para conv
 - Las banderas [AddSource](AddSource-Flag-es) y [SubSource](SubSource-Flag-es)
 - [Bandera AddHits](AddHits-Flag-es)
 - [Incrementar contador (`Valor en Memoria > Valor Delta` Contador)](Using-Delta-Values-and-Hit-Counts-to-Detect-an-Increment-es)
-- [Contador de Hits Delta, técnica de pausado](Achievement-Templates-es/#check-for-a-specific-value-changing-to-another-specific-value-ten-times)
+- [Contador de Hits Delta, técnica de pausado](Achievement-Templates-es#check-for-a-specific-value-changing-to-another-specific-value-ten-times)
 - [Little endianness](Memory-Inspector-Overview-es#endianness)
 - Tamaño de Memoria: [Lower4, Upper4](Memory-Inspector-Overview-es#upper4-and-lower4), y [16-bit, 32-bit](Memory-Inspector-Overview-es#1632-bit-mode)
 - [Rich Presence](Rich-Presence-es) dinámico
