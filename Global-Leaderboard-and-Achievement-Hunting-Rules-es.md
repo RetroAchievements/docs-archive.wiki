@@ -73,7 +73,7 @@ Así que, si quieres disfrutar de RetroAchievements pero no quieres competir en 
 
 Incluso si "tu tuviste" que haber conseguido ese logro. Incluso si el juego estaba buggeado. Incluso si el logro esta completamente roto o removido. Cuando esto es detectado es muy probable que tu cuenta se pase a **[Untracked](#no-trackeadountracked)**.
 
-En los casos en que el logro tuvo que haberse desbloqueado pero no paso o no se registro en el sitio debido a un problema de red, deberás de [seguir los pasos descritos en el FAQ para solicitar un desbloqueo manual](FAQ-es/#completé-un-logro-difícil-pero-no-se-activó-se-me-puede-desbloquear-manualmente).
+En los casos en que el logro tuvo que haberse desbloqueado pero no paso o no se registro en el sitio debido a un problema de red, deberás de [seguir los pasos descritos en el FAQ para solicitar un desbloqueo manual](FAQ-es#completé-un-logro-difícil-pero-no-se-activó-se-me-puede-desbloquear-manualmente).
 
 **NOTA**: percatate de utilizar la ultima versión disponible para ese emulador.
 
