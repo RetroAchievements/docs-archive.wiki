@@ -62,7 +62,7 @@ Here is a list of some advanced concepts/techniques. **They are not required to 
 - [AddSource](AddSource-Flag) and [SubSource](SubSource-Flag) Flags
 - [AddHits Flag](AddHits-Flag)
 - [Increment counter (`Mem > Delta` Counter)](Using-Delta-Values-and-Hit-Counts-to-Detect-an-Increment)
-- [Delta Hit Counter, pause technique](Achievement-Templates/#check-for-a-specific-value-changing-to-another-specific-value-ten-times)
+- [Delta Hit Counter, pause technique](Achievement-Templates#check-for-a-specific-value-changing-to-another-specific-value-ten-times)
 - [Little endianness](Memory-Inspector-Overview#endianness)
 - Memory size: [Lower4, Upper4](Memory-Inspector-Overview#upper4-and-lower4), and [16-bit, 32-bit](Memory-Inspector-Overview#1632-bit-mode)
 - Dynamic [Rich Presence](Rich-Presence)
