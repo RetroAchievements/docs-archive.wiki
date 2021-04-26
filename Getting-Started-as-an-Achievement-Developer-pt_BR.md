@@ -4,7 +4,7 @@ __Link para o texto em inglês:__ [Getting Started as an Achievement Developer](
 
 ---
 
-**Bem-vindo ao mundo do desenvolvimento de conquistas!**
+**Bem-vindo ao mundo do desenvolvimento de conquisttas!**
 
 ## Conceitos básicos
 
@@ -75,7 +75,7 @@ Cada vez que você executa 3 e 4, o número de possibilidades ou 'candidatos' di
 
 Quando você encontrou um endereço com o qual você está feliz, você pode escrever uma nota curta para o que é e clicar em Salvar nota, isso irá armazená-lo no banco de dados e será restaurado automaticamente na próxima vez que você carregar o visor de memória para isso jogo onde quer que esteja! Note que depois de clicar em "Salvar nota", a nota será armazenada automaticamente no banco de dados, e compartilhada para que todos os desenvolvedores compartilhem o acesso a essas notas de memória. Todos serão baixados de novo quando você carregar uma ROM. Se você tentar substituir uma nota, verificará com você primeiro antes de enviar.
 
-Você pode encontrar [Dicas de Escavação de Memória aqui](Tips-and-Tricks/#memory-digging-tips).
+Você pode encontrar [Dicas de Escavação de Memória aqui](Tips-and-Tricks#memory-digging-tips).
 
 
 ## Achievement Sets
@@ -128,7 +128,7 @@ Em seguida, alteraremos esses valores para o seguinte:
 
 Com esse conjunto, não temos mais condições para adicionar, então retornamos à caixa de diálogo **Achievements**. Para estar seguro, devemos salvar nosso progresso ao clicar em **Save Local**! Isso salva tudo para arquivar localmente para garantir que não perderemos nenhum progresso.
 
-- **Nota**: geralmente as conquistas têm mais de um requisito para evitar que ele acione em um momento errado (ou seja, jogando o modo de demonstração). Neste exemplo, estamos usando apenas um requisito apenas para simplificar a explicação. Veja mais dicas de [Achievement Creation Tips here](Tips-and-Tricks/#achivement-creation-tips).
+- **Nota**: geralmente as conquistas têm mais de um requisito para evitar que ele acione em um momento errado (ou seja, jogando o modo de demonstração). Neste exemplo, estamos usando apenas um requisito apenas para simplificar a explicação. Veja mais dicas de [criação de conquistas aqui](Tips-and-Tricks#achivement-creation-tips).
 
 
 ## Testando a conquista
