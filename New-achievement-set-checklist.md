@@ -30,7 +30,7 @@ Look deeper. Often there are multiple entries in the database for the same game 
 
 ### 4. Is another developer working on the game?
 
-To be sure if there's another dev working on a game, check the game's official forum topic (that's the official way to [reserve a game to work on](Developers-Code-of-Conduct/#reserving-a-game-for-achievement-development)). This is needed to avoid conflicts between multiple devs working on the same game.
+To be sure if there's another dev working on a game, check the game's official forum topic (that's the official way to [reserve a game to work on](Developers-Code-of-Conduct#reserving-a-game-for-achievement-development)). This is needed to avoid conflicts between multiple devs working on the same game.
 
 #### Yes
 
