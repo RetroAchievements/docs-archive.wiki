@@ -109,7 +109,7 @@ La sección de submit checa si en el frame actual se encuentra la bandera de 'en
 
 ### Interpretador de Valores
 
-También mira: [Código Binario Formateado en Decimal](Rich-Presence-es/#codigo-binario-formateado-en-decimal)
+También mira: [Código Binario Formateado en Decimal](Rich-Presence-es#codigo-binario-formateado-en-decimal)
 
 **VAL**: `0xhfe24*1_0xhfe25*60_0xhfe22*3600`
 
