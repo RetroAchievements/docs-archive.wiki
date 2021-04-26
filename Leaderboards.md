@@ -113,7 +113,7 @@ The submit section checks if the current frame has the 'endlevel' flag set to tr
 
 ### Value Interpreter
 
-See also: [Binary Coded Decimal](Rich-Presence/#binary-coded-decimal-bcd)
+See also: [Binary Coded Decimal](Rich-Presence#binary-coded-decimal-bcd)
 
 **VAL**: `0xhfe24*1_0xhfe25*60_0xhfe22*3600`
 
