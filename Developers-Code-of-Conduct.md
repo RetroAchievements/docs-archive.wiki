@@ -30,7 +30,7 @@ Before you begin working on a new achievement set go through the [new achievemen
 ## Reserving a game for achievement development
 
 #### 1. How to Reserve
-The only way to reserve a game is by clearly stating your goal to create achievements in the official forum topic of the game on a new post.
+The only way to reserve a game is by clearly stating your goal to create achievements in the official forum topic of the game on a new post exclusive for that purpose.
 
 - No other declarations, plans or lists posted anywhere else are to be considered in this.
 - Code notes do not reserve a game (if you have added notes but not reserved the game in the forum, any other developer is free to work on it).
