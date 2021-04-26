@@ -44,8 +44,8 @@ Any aspiring dev must demonstrate understanding of the following concepts:
 - Achievement logic comparisons besides ``=``, such as ``>``, ``<``, ``!=``
 - [Adding badges to an achievment](How-to-contribute-if-you-are-not-a-developer#make-badges-for-achievements)
 - [Creating accurate descriptions for achievements](Developers-Code-of-Conduct#basic-achievement-design-guidelines)
-- Add appropriate [protections](Getting-Started-as-an-Achievement-Developer/#important-tips)
-- Make a [stable achievement set](Getting-Started-as-an-Achievement-Developer/#important-tips)
+- Add appropriate [protections](Getting-Started-as-an-Achievement-Developer#important-tips)
+- Make a [stable achievement set](Getting-Started-as-an-Achievement-Developer#important-tips)
 
 **Note**: You do not need mastery of all these concepts to have a set published, but you do need them to have the full Developer role.
 
