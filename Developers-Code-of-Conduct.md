@@ -14,8 +14,8 @@ This document covers developers' rights, responsibilities, and rules for fair pl
 
 ## Developers must do the following to keep in good standing:
 
-- When planning to work on a new game, reserve it by [announcing your plan to work on it](#reserving-a-game-for-achievement-development) in a new post.
-- Only announce new plans when you are [free of tickets](#handling-tickets).
+- When planning to work on a new game, reserve it by [announcing your plan to work on it](#reserving-a-game-for-achievement-development) in a new post specific for that purpose.
+- Only announce new plans when you are [free of unaddressed tickets](#handling-tickets).
 - Keep your work free from [unwelcome concepts](#unwelcome-concepts).
 - Use [protective code](#every-achievement-set-must-have), preventing potential cheating and exploits.
 - Leave accurate [code notes](#code-notes) for each achievement condition you use.
