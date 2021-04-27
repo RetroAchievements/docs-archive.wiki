@@ -52,7 +52,7 @@ As in the maximum number of achievement sets one developer can have reserved at 
 
 #### 4. Reservation Renewals
 
-You can renew your reservation every three months (+/- two weeks) if you have not finished your set.
+You can renew your reservation every three months if you have not finished your set.
 
 - To renew a reservation, simply state that you are still working on a game in the its official forum topic. This must be a new post; editing your previous declaration is not a valid renewal.
 - After renewing a reservation for a third time, a detailed progress report will be requested for each subsequent renewal. 
