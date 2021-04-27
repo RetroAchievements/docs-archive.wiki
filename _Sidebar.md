@@ -57,7 +57,7 @@
   - [Simple Example of How to Avoid Load State Abusing](Simple-Example-of-How-to-Avoid-Load-State-Abusing)
   - [Circumvent the Problem of a Counter Incrementing Twice in the Same Frame](Circumvent-the-Problem-of-a-Counter-Incrementing-Twice-in-the-Same-Frame)
   - [Creating a Timer with ResetIf Hits based on the Speed of the Game](Creating-a-Timer-with-ResetIf-Hits-based-on-the-Speed-of-the-Game)
-  - [Using Add Source and Deltas for Collectables and Similar Achievements](Using-Add-Source-and-Deltas-for-Collectables-or-Similar-Achievements)
+  - [Using Add Source and Deltas for Collectibles and Similar Achievements](Using-Add-Source-and-Deltas-for-Collectables-or-Similar-Achievements)
 - [Achievement Templates](Achievement-Templates)
 - [Tips and Tricks](Tips-and-Tricks)
 - [Difficulty Scale and Balance](Difficulty-Scale-and-Balance)
