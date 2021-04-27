@@ -56,6 +56,8 @@ You can renew your reservation every three months (+/- two weeks) if you have no
 
 - To renew a reservation, simply state that you are still working on a game in the its official forum topic. This must be a new post; editing your previous declaration is not a valid renewal.
 - Avoid locking down a set indefinitely. If it appears a developer continues to delay development on a set with little or no progress, staff may intervene.
+- After renewing a reservation for a third time, a detailed progress report will be requested for each subsequent renewal. 
+- If the staff considers that repeated renewals without consistent progress are causing a set to be locked, renewal of the reservation will not be authorized for a period of 3 months. After this period, the developer will be allowed to reserve the set again if it is available.
 - Once a reservation has expired, the set is not available to be claimed by another developer until an admin has stated in the forum topic that the set is open for development. If you feel the declaration was overlooked, please contact [RAdmin](https://retroachievements.org/user/RAdmin). 
 
 #### 5. Respecting Reservations
@@ -75,7 +77,7 @@ Upon reserving a set, wait at least 24 hours before promoting it to core. This a
 #### Collaboration
 
 - Let others know if you welcome collaborators.
-- If you've recently reserved a set and someone else voices desire to work on a set that you've reserved within the last 72 hours (beyond suggesting ideas), consider ways in which you can collaborate with them.
+- If you've recently reserved a set and someone else voices desire to work on a set that you've reserved within the last 24 hours (beyond suggesting ideas), consider ways in which you can collaborate with them.
 - If someone reserved a game you're interested in before you, don't get frustrated. You are encouraged to request collaboration. You can post your desire to collaborate in the forum or send them a message to get permission from them to publish your contributions. You can also wait and go through an [Achievement Set Revision](Achievement-Set-Revisions) after the set is published.
 
 ## Basic Achievement Design Guidelines
@@ -165,7 +167,7 @@ You're expected to keep your work bug free by appropriately resolving tickets. R
 
 While resolving tickets, leave a brief summary of what you did. If you have an indication of false report leave a message showing what conclusions you've made, and then close the ticket. **Closing/Resolving a ticket without leaving any comments is an unwelcome attitude.**
 
-Do not declare your plans to work on a game if you have open tickets.
+Do not declare your plans to work on a game if you have unaddressed tickets. A ticket is considered as addressed when the developer acknowledeged the ticket, commented on it explaning the situation but is unable to resolve the problem immediately due to reasons such as waiting for saves states or more information from the reporter.
 
 If you want to resolve tickets or fix bugs on achievements made by another developer, it's always a good practice to try to contact them and check if they are still active before changing their work. **An inactive developers is someone who have have 10 or more open tickets that are older than two months** (you can see their open tickets from the Ticket Manager).
 
@@ -175,7 +177,7 @@ If the developer is inactive you can freely resolve their tickets. However you'r
 
 ## Developer Status Extended Inactivity
 
-If a developer is inactive for two years or longer, meaning within two years they have not created any new achievements or resolved any incoming tickets, their developer status will expire.
+If a developer is inactive for six months or longer, meaning within six months they have not created any new achievements or resolved any incoming tickets, their developer status will expire.
 
 If this happens to you, you are very welcome to come back to the scene if you want to create new content for our community. First you'll want to review and understand this document (the Developer Code of Conduct). When you feel ready to adhere to it, message us to user [RAdmin](http://retroachievements.org/createmessage.php?t=RAdmin) (a shared admin mail account) here on site or speak to the admin or mod users on the [RetroAchievements Discord server](https://discord.gg/dq2E4hE) to check how to get your developer status back.
 
