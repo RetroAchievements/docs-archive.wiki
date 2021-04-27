@@ -55,9 +55,8 @@ As in the maximum number of achievement sets one developer can have reserved at 
 You can renew your reservation every three months (+/- two weeks) if you have not finished your set.
 
 - To renew a reservation, simply state that you are still working on a game in the its official forum topic. This must be a new post; editing your previous declaration is not a valid renewal.
-- Avoid locking down a set indefinitely. If it appears a developer continues to delay development on a set with little or no progress, staff may intervene.
 - After renewing a reservation for a third time, a detailed progress report will be requested for each subsequent renewal. 
-- If the staff considers that repeated renewals without consistent progress are causing a set to be locked, renewal of the reservation will not be authorized for a period of 3 months. After this period, the developer will be allowed to reserve the set again if it is available.
+- Avoid locking down a set indefinitely. If it appears a developer continues to delay development on a set with little or no progress, staff may intervene. If that happens the renewal of the reservation will not be authorized for a period of 3 months. After this period, the developer will be allowed to reserve the set again if it is available.
 - Once a reservation has expired, the set is not available to be claimed by another developer until an admin has stated in the forum topic that the set is open for development. If you feel the declaration was overlooked, please contact [RAdmin](https://retroachievements.org/user/RAdmin). 
 
 #### 5. Respecting Reservations
