@@ -20,5 +20,5 @@ Sometimes it's useful to know when a feature was added/changed and the implicati
 | Trigger | 0.79<br>(TBD) | TBD |
 | SubHits | 0.79<br>(TBD) | TBD |
 | ResetNextIf | 0.79<br>(TBD) | TBD |
-| Ranges in rich presence script | 0.79<br>(TBD) | TBD |
+| Ranges in rich presence lookups | 0.79<br>(TBD) | TBD |
 | Maxof($) for Measured leaderboard values | 0.79<br>(TBD) | TBD |
