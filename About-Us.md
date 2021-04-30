@@ -1,3 +1,111 @@
+## RA Staff
+
+The RetroAchievements project started as a personal project of [Scott Davies](http://scottdavies.info/) and in the early days the project had only administrators, achievement creators, and regular users (and it's still like that on the website). At that time administrators were responsible to do things like:
+
+- keep an eye on the quality of achievements
+- keep an eye if someone is changing other people's achievements (accidentally or intentionally)
+- welcome new achievement creators and show them the information they need to start contributing
+- review the work of new achievement creators
+- get rid of trolls
+- get rid of cheaters
+- avoid legal problems related to piracy
+- sometimes host gaming events
+- besides all those chores, RAdmins also have interest in playing old games, you know...
+
+As the community continues to grow, the amount of work, time, and energy required to keep it running also grows. In order to assure the project thrives, without administrators having burnouts and ragequitting the project, various roles with specific tasks were created.
+
+These roles are not really visible in the website, but they are on discord and here in this page we list the roles and their responsibilities.
+
+- [Root](#root)
+- [Administrators](#administrators)
+- [Moderators](#moderators)
+- [Quality Assurance Team](#quality-assurance-team)
+- [Tech Team](#tech-team)
+- [Other Staff Members](#other-staff-members)
+
+
+### Root
+
+Members who have direct access to the webserver.
+
+- [luchaos](https://retroachievements.org/user/luchaos)
+- [meleu](https://retroachievements.org/user/meleu)
+- [Scott](https://retroachievements.org/user/Scott)
+
+
+### Administrators
+
+A group of dedicated and trusted users with varied responsibilities, the heaviest being decision-making regarding the direction of the project and community.
+
+- [Flara](https://retroachievements.org/user/Flara)
+- [Hotscrock](https://retroachievements.org/user/Hotscrock)
+- [Jamiras](https://retroachievements.org/user/Jamiras)
+- [Keltron3030](https://retroachievements.org/user/Keltron3030)
+- [KickMeElmo](https://retroachievements.org/user/KickMeElmo)
+- [luchaos](https://retroachievements.org/user/luchaos)
+- [meleu](https://retroachievements.org/user/meleu)
+- [MrOwnership](https://retroachievements.org/user/MrOwnership)
+- [Scott](https://retroachievements.org/user/Scott)
+- [televandalist](https://retroachievements.org/user/televandalist)
+- [wilhitewarrior](https://retroachievements.org/user/wilhitewarrior)
+
+
+### Moderators
+
+The team responsible to keep the this community a healthy place (at least for those who adhere to the [User's Code of Conduct](https://docs.retroachievements.org/Users-Code-of-Conduct) and agree with the [RetroAchievements Manifesto](https://docs.retroachievements.org/RetroAchievements-Manifesto)).
+
+- [BahamutVoid](https://retroachievements.org/user/BahamutVoid)
+- [Flara](https://retroachievements.org/user/Flara)
+- [Hotscrock](https://retroachievements.org/user/Hotscrock)
+- [ikki5](https://retroachievements.org/user/ikki5)
+- [KickMeElmo](https://retroachievements.org/user/KickMeElmo)
+- [SporyTike](https://retroachievements.org/user/SporyTike)
+
+
+
+### Quality Assurance Team
+
+The team responsible for the [Developer's Code of Conduct](https://docs.retroachievements.org/Developers-Code-of-Conduct) compliance.
+
+- [Hotscrock](https://retroachievements.org/user/Hotscrock)
+- [Keltron3030](https://retroachievements.org/user/Keltron3030)
+- [MrOwnership](https://retroachievements.org/user/MrOwnership)
+- [psyduck](https://retroachievements.org/user/psyduck)
+- [SlashTangent](https://retroachievements.org/user/SlashTangent)
+- [SporyTike](https://retroachievements.org/user/SporyTike)
+- [televandalist](https://retroachievements.org/user/televandalist)
+
+
+### Tech Team
+
+A bunch of nerdy people who usually deal with the emulators and how they interact with the webserver.
+
+- [gde](https://retroachievements.org/user/gde)
+- [Jamiras](https://retroachievements.org/user/Jamiras)
+- [KickMeElmo](https://retroachievements.org/user/KickMeElmo)
+- [luchaos](https://retroachievements.org/user/luchaos)
+- [meleu](https://retroachievements.org/user/meleu)
+- [MrOwnership](https://retroachievements.org/user/MrOwnership)
+- [Xymjak](https://retroachievements.org/user/Xymjak)
+
+
+### Other Staff Members
+
+Here's a group of people who are responsible for maintaining various other aspects of RA that wasn't listed above.
+
+NOTE: All members listed above are also staff members, but they're not repeated here.
+
+- [Bendyhuman](https://retroachievements.org/user/Bendyhuman)
+- [DanielARP](https://retroachievements.org/user/DanielARP)
+- [Draco655](https://retroachievements.org/user/Draco655)
+- [dude1286](https://retroachievements.org/user/dude1286)
+- [KingS1zzle](https://retroachievements.org/user/KingS1zzle)
+- [LootusMaximus](https://retroachievements.org/user/LootusMaximus)
+- [Shootzy](https://retroachievements.org/user/Shootzy)
+
+
+
+
 ## Short History
 
 The RetroAchievements project was created by **[Scott Davies](http://scottdavies.info/)** in [2012](https://web.archive.org/web/20121121150009/http://www.retroachievements.org/). He hacked some open source emulators to add the RetroAchievements feature and coded all the backend/website mostly alone.
