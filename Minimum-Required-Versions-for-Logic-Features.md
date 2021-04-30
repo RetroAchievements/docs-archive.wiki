@@ -13,6 +13,12 @@ Sometimes it's useful to know when a feature was added/changed and the implicati
 | AddAddress | 0.77<br>(30-Nov-2019) | 1.8.2<br>(25-Dec-2019) |
 | Measured | 0.77<br>(30-Nov-2019) | 1.8.2<br>(25-Dec-2019) |
 | 24-bit read | 0.77<br>(30-Nov-2019) | 1.8.2<br>(25-Dec-2019) |
+| Measured syntax for leaderboard values | 0.77<br>(30-Nov-2019) | 1.8.2<br>(25-Dec-2019) |
 | OrNext | 0.78<br>(18-May-2020) | 1.8.7<br>(17-May 2020) |
 | BitCount | 0.78<br>(18-May-2020) | 1.8.7<br>(17-May 2020) |
 | MeasuredIf | 0.78<br>(18-May-2020) | 1.8.7<br>(17-May 2020) |
+| Trigger | 0.79<br>(TBD) | TBD |
+| SubHits | 0.79<br>(TBD) | TBD |
+| ResetNextIf | 0.79<br>(TBD) | TBD |
+| Ranges in rich presence script | 0.79<br>(TBD) | TBD |
+| Maxof($) for Measured leaderboard values | 0.79<br>(TBD) | TBD |
