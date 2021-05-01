@@ -60,7 +60,7 @@ Here is a list of some advanced concepts/techniques. **They are not required to 
 - [ResetIf with Hitcount](ResetIf-Flag#resetif-with-hit-counts)
 - [PauseIf with Hitcount](PauseIf-Flag#pauseif-with-hit-counts)
 - [AddSource](AddSource-Flag) and [SubSource](SubSource-Flag) Flags
-- [AddHits Flag](AddHits-Flag)
+- [AddHits and SubHits Flag](AddHits-and-SubHits-Flag)
 - [Increment counter (`Mem > Delta` Counter)](Using-Delta-Values-and-Hit-Counts-to-Detect-an-Increment)
 - [Delta Hit Counter, pause technique](Achievement-Templates#check-for-a-specific-value-changing-to-another-specific-value-ten-times)
 - [Little endianness](Memory-Inspector-Overview#endianness)
