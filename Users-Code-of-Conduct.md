@@ -71,13 +71,12 @@ The moderators will step in to cool things down if arguments start getting out o
 
 ### Freedom of Speech
 
-We are always open to criticism, but be sure to be civil when expressing your opinions.
+If you just want to rant or dump derogatory comments about how we run things here, you're free to do that. But, as it's demotivating and wastes a lot of volunteers' time, we don't want it on our forums or Discord Server. There are plenty of options where you can do it around the Internet.
 
-Keep in mind that...
+Keep in mind that RetroAchievements.org is NOT a bastion of freedom of speech.
 
-**RetroAchievements.org is NOT a bastion of freedom of speech.**
+If you have constructive criticism, you're very welcome to reach us by sending a message to the [RAdmin](http://retroachievements.org/createmessage.php?t=RAdmin) account.
 
-If you want to rant or dump derogatory comments about how we run things here, you're free to do that. But, as it's demotivating and wastes a lot of volunteers' time, we don't want it on our forums or Discord Server. There are plenty of options where you can do it around the Internet.
 
 
 ## How Moderation Works
