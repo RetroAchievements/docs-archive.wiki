@@ -26,8 +26,9 @@ This short version should be enough for most people:
 1. Don't be a jerk or generally obnoxious - nobody likes trolls.
 2. Don't use our website or Discord server to share copyrighted material or information about where they can be downloaded.
 3. Keep the Discord channels and forum threads on-topic (we do have a section for off-topic chatting, though).
-4. When in doubt, ask a @mod in Discord or send a message to [RAdmin](http://retroachievements.org/createmessage.php?t=RAdmin) on the website.
-5. When a moderator/admin asks you to stop, you should stop.
+4. When a moderator/admin asks you to stop, you should stop.
+5. When in doubt, ask a @mod in Discord or send a message to [RAdmin](http://retroachievements.org/createmessage.php?t=RAdmin) on the website.
+
 
 
 ### Long Version
