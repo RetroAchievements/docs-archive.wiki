@@ -75,7 +75,7 @@ If you just want to rant or dump derogatory comments about how we run things her
 
 Keep in mind that RetroAchievements.org is NOT a bastion of freedom of speech.
 
-If you have constructive criticism, you're very welcome to reach us by sending a message to the [RAdmin](http://retroachievements.org/createmessage.php?t=RAdmin) account.
+If you have criticism, you're very welcome to say it, just be sure to be civil.
 
 
 
