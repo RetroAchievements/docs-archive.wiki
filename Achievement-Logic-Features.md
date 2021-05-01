@@ -21,7 +21,7 @@ Here is the list of features available:
 - <a name="subsource"></a>[`SubSource` Flag](SubSource-Flag)
     - <a name="checking-for-a-negative-result"></a>[Checking for a negative result](SubSource-Flag#checking-for-a-negative-result)
 
-- <a name="addhits"></a>[`AddHits` Flag](AddHits-Flag)
+- <a name="addhits"></a>[`AddHits` and `SubHits` Flag](AddHits-and-SubHits-Flag)
 
 - <a name="combining-flags"></a>[Combining Flags](Combining-Flags)
 
