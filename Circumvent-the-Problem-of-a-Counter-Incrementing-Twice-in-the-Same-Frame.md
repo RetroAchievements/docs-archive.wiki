@@ -1,4 +1,4 @@
-In this example you'll see how to circumvent the problem of a counter incrementing twice in the same frame by combining [SubSource](SubSource-Flag) and [AddHits](AddHits-Flag).
+In this example you'll see how to circumvent the problem of a counter incrementing twice in the same frame by combining [SubSource](SubSource-Flag) and [AddHits](AddHits-and-SubHits-Flag).
 
 In the Game Boy Advance library there's a Christmas platformer game called [Santa Claus Jr. Advance](http://retroachievements.org/Game/7152). There are some achievements for collecting all candy canes in each one of the bonus stages.
 
