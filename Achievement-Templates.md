@@ -176,7 +176,7 @@ In the [Collecting an Item N times](#collecting-an-item-n-times) we are counting
 The technique used here relies on two other ones:
 
 - [using `SubSource` to count specific increments](SubSource-Flag#using-subsource-to-count-increments)
-- [`AddHits` Flag](AddHits-Flag)
+- [`AddHits` Flag](AddHits-and-SubHits-Flag)
 
 Here's the trick:
 
