@@ -7,6 +7,18 @@ Logging things to be mentioned in the next "year in review" article.
 - Added Intellivision support (credits? Jamiras?).
 - RAPatches repository - televandalist
 
+### April
+
+- Watara Supervision support
+- QA Team created
+- Any admin can deploy documentation website
+
+
+### May
+
+- Updated Code of Conduct
+- Server comments logging changes in the Leaderboards - Searo
+
 
 ## Previous Years
 
