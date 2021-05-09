@@ -82,9 +82,6 @@ Some achievement sets can be rescored without going through the voting process:
 
 - If a co-author you collaborated with on an achievement set gives you their blessing to do a rescore and no other developer has rescored it. 
 
-- If an achievement set was published before June 2019, has **NOT** been rescored yet, and has an inactive dev. Afterwards, these sets will need to go through the approval process. 
-
-
 ## Icon Gauntlet
 
 The Icon Gauntlet is used to vote for new game icons or new badges for a set. With the vote it is checked which version is preferred by the community.
