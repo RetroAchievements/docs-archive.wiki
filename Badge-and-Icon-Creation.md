@@ -73,7 +73,7 @@ Icons are stored on the site in the following manner and place: `i.retroachievem
 
 Badges are the user created images for individual achievements of a game.
 
-* _Sonic the Hedgehog's first Badge - #00199)_ ![newbie collector Badge](http://i.retroachievements.org/Badge/00199.png)
+* _Sonic the Hedgehog's first Badge - #00199)_ ![Amateur Collector Badge](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/00199.png)
 
 
 ### Badge creation guidelines and tips
@@ -106,8 +106,8 @@ Badges are the user created images for individual achievements of a game.
 ![Super Mario World Bonus, 2](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/47077.png)
 ![Tails Adventure](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/62326.png)
 ![Sonic the Hedgehog Chaos](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/64969.png)
-![Kirby's Dream Land 3, 1](http://i.retroachievements.org/Badge/60799.png)
-![Kirby's Dream Land 3, 2](http://i.retroachievements.org/Badge/60800.png)
+![Kirby's Dream Land 3, 1](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/60799.png)
+![Kirby's Dream Land 3, 2](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/60800.png)
 
 - Here's a [forum topic](http://retroachievements.org/viewtopic.php?t=4282&o=5) full of great tips. 
 - In the cases of low-resolution games' achievements, it can be hard to get a Badge looking good without it looking _blocky_ or _blurry_, in these cases the _blocky_ look is often preferable, so that the images have a _retro_ feel to them.
