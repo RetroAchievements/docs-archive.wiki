@@ -40,9 +40,8 @@ The only way to reserve a game is by clearly stating your goal to create achieve
 
 As in the maximum number of achievement sets one developer can have reserved at once.
 
-- **Junior Developer**: 1.
-- **Developer**: 4.
-- **Veteran Developer**: 8 (a Veteran Developer is someone who has Developer status for at least 18 months *and* has published at least 20 achievement sets).
+- **Junior Developer**: 1
+- **Developer**: 4
 - *Note:* Joining another developer in a cooperative effort does not reduce from this total.
 
 #### 3. Reservation Timing
