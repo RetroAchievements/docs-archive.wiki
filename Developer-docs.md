@@ -38,7 +38,7 @@ Now a brief description some pages you'll see in this section.
 
 17. [Working with the Right ROM](Working-with-the-Right-ROM): information on using correct ROMs and hashes.
 
-18. [Game-Identification](Game-Identification): details on the hashing methods used for each system.
+18. [Game Identification](Game-Identification): details on the hashing methods used for each system.
 
 19. [Emulator Support and Issues](Emulator-Support-and-Issues): details on both supported and unsupported cores, testing progress, etc.
 
