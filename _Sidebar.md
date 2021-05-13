@@ -30,7 +30,7 @@
 - [Developer's Code of Conduct](Developers-Code-of-Conduct)
 - [How to Become an Achievement Developer](How-to-Become-an-Achievement-Developer)
 - [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
-- [New achievement set checklist](New-achievement-set-checklist)
+- [New Achievement Set Checklist](New-Achievement-Set-Checklist)
 - [Achievement Scoring](Achievement-Scoring)
 - [Memory Inspector Overview](Memory-Inspector-Overview)
 - Achievement Logic Features
