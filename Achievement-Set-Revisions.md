@@ -137,7 +137,9 @@ Discord only embeds 4 images at maximum in a single post (current icon vs. 3 con
 
 3. The new icon/badge(s) display the same content, but are of better quality.
 
-5. You are the existing set's sole developer and no other developer has changed the icon/badge(s).
+4. You are the existing set's sole developer and no other developer has changed the icon/badge(s).
+
+5. You are one of the existing set's original developers as part of a collaborative set, all parties agree to the change, and no other developer has changed the icon/badge(s).
 
 ## Voting and Discussion
 
