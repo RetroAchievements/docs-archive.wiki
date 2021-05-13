@@ -108,15 +108,18 @@ Any user wanting to change the game icon or badges of a set need to:
 
 4. Post links to the old icon/badges and their contenders in the `#revision-voting` channel on Discord by using the following template:
 
-     <details>
-      <summary>Discord Template</summary>
-      @icon-gauntlet<br>
-      :bar_chart: [Game Name] [Console]<br>
-      [Game URL]<br>
-      :regional_indicator_a: Current: [Old Image URL]<br>
-      :regional_indicator_b: Contender: [New Image URL]<br>
-      <br>
-     </details>
+<details>
+<summary>Discord Templates</summary>
+📊 1 vs. 1 proposal:<br>
+`?quickpoll (game/hub page link) | Current (current icon/badges link) | Contender (contender icon/badges link)`<br>
+<br>
+📊 1 vs. 2 or 3 proposal:<br>
+`?quickpoll (game/hub page link) | Current (current icon link) | Contender 1 (contender 1 icon link) | Contender 2 (contender 2 icon link) | Contender 3 (contender 3 icon link)`<br>
+<br>
+Discord only embeds 4 images at maximum in a single post (current icon vs. 3 contenders), so if there's at least 5 images required (current icon vs. 4+ contenders), you'll have to do a montage with all icons:<br><br>
+📊 1 vs. 4+ proposal:<br>
+`?quickpoll (game/hub page link) | Current | Contender 1 | Contender 2 | Contender 3 | Contender 4 | Contender 5 | Contender 6 (single image montage link with all icons)`<br>
+</details>
 
 5. Voting will be active for 24 hours. If the voting passes, a developer can replace the Icon/Badges.
 
