@@ -36,7 +36,7 @@ Now a brief description some pages you'll see in this section.
 
 16. [Rich Presence](Rich-Presence): how to write Rich Presence Scripts.
 
-17. [Working with the Right ROM)(Working-with-the-Right-ROM): information on using correct ROMs and hashes.
+17. [Working with the Right ROM](Working-with-the-Right-ROM): information on using correct ROMs and hashes.
 
 18. [Game-Identification](Game-Identification): details on the hashing methods used for each system.
 
