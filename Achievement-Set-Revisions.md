@@ -58,6 +58,10 @@ Any developer wanting to revise a set need to:
 
 In the event that a revision includes merging two sets together (e.g. the Pokemon Red/Blue merge), the developer who does the revision needs to keep track of achievements in the demoted set and their equivalent achievements in the set it is being merged with. If the revision vote passes, this information must be sent to an admin so the achievements from the merged set can be manually awarded to the earners of the demoted set.
 
+### Respecting Revision Plans
+
+If you are one of or *the* original set developer(s) for a set that is currently undergoing a revision, you must communicate with the developer carrying out the revision before making changes to the set. This is to prevent potential extra work for the revision, overlapping or redundant changes, etc. 
+***
 ## Rescores
 
 Up until June 2019, RetroAchievements sets had a cap of 400 points, with no restrictions on individual achievements. The set cap was removed to focus less on overall set totals and more on the achievements themselves. This initiative was also meant to eliminate the misconception that a set worth 400 points is a "complete" set, but is also an ongoing community effort to promote fairness across the board. Information on the scoring process can be found [here](https://docs.retroachievements.org/Achievement-Scoring/).
@@ -81,7 +85,7 @@ Some achievement sets can be rescored without going through the voting process:
 - If you are the only credited author of an achievement set being rescored and no other developer has rescored it. 
 
 - If a co-author you collaborated with on an achievement set gives you their blessing to do a rescore and no other developer has rescored it. 
-
+***
 ## Icon Gauntlet
 
 The Icon Gauntlet is used to vote for new game icons or new badges for a set. With the vote it is checked which version is preferred by the community.
