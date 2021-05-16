@@ -71,7 +71,7 @@ So, if you want to enjoy the RetroAchievements but not compete in the global lea
 
 ### <a name="not-allowed-1"></a>1. Do not use methods that circumvent achievement code to instantly unlock achievements.
 
-Even if you "should have" unlocked the achievement. Even if the game is bugged. Even if the achievement is removed or broken entirely. When it's detected it will most likely lead the account to be **[Untracked](#untracked)**.
+Even if you "should have" unlocked the achievement. Even if the game is bugged. Even if the achievement is removed or broken entirely. When it's detected it will lead the account to be **[Untracked](#untracked)**.
 
 In the cases where you should have unlocked the achievement but it didn't triggered or it didn't get registered in the site due to a network problem, you should [follow the steps described in FAQ to request a manual unlock](FAQ#i-completed-a-hard-cheevo-but-it-didnt-trigger-can-it-be-manually-awarded-to-me).
 
@@ -244,6 +244,8 @@ Upon cheating being detected, the account will be set as [Untracked](#untracked-
 
 The fastest way: Reset all your points. If you've been previously **untracked** and would like it reversed please inform RAdmin of your action.
 
+**WARNING**: unlocking achievements using methods outside supported emulators results in having your account set as untracked. When this happens, the only way to be on the global leaderboard again is by doing a full reset of all achievements on your profile. There are no exceptions and no appeals.
+
 If you have ways to prove you played without cheating, send a message to RAdmin, but keep in mind that RA staff are all volunteers and it can take time to judge your case.
 
 If you wish to come forward and admit cheating, this will be greatly appreciated and taken into consideration during your appeal.
@@ -263,3 +265,4 @@ These rules will be amended from time to time as needed.
 This document is heavily based on the [100Pals Unified Achievement Hunting Rules](https://100pals.co/rules). This version is trimmed down and tailored with topics that are relevant to the RetroAchievements context.
 
 The [100Pals](https://100pals.co/) is a community with experienced achievement hunters that exist since achievements were first released on Steam in 2007.
+
