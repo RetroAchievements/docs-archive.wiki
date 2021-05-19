@@ -32,7 +32,7 @@
 |44|ColecoVision|RAMeka|blueMSX|Yes|   |
 |45|Intellivision| |FreeIntV|Needs Work|• Controls are much better than they were<br>• Crashes if game is reset<br>• Some crashes that might be related to Intellivoice|
 |46|Vectrex| |VecX|Yes|   |
-|47|• PC-6001<br>• PC-8001<br>• PC-8801|RAQUASI88|QUASI88|No|• QUASI88 crashes RALib [when loading core](https://github.com/libretro/quasi88-libretro/issues/35). Core [writes over dsk file when emulator writes to dsk](https://github.com/libretro/quasi88-libretro/issues/44) - this breaks hashing|
+|47|• PC-8001<br>• PC-8801|RAQUASI88|QUASI88|No|• QUASI88 crashes RALib [when loading core](https://github.com/libretro/quasi88-libretro/issues/35). Core [writes over dsk file when emulator writes to dsk](https://github.com/libretro/quasi88-libretro/issues/44) - this breaks hashing|
 |49|PC-FX| |Beetle PC-FX|Yes|   |
 |51|Atari 7800| |ProSystem|Yes|   |
 |53|• WonderSwan<br>• WonderSwan Color| |Beetle WonderSwan|Yes|   |
