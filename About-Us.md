@@ -73,6 +73,7 @@ The team responsible for the [Developer's Code of Conduct](https://docs.retroach
 - [psyduck](https://retroachievements.org/user/psyduck)
 - [SlashTangent](https://retroachievements.org/user/SlashTangent)
 - [SporyTike](https://retroachievements.org/user/SporyTike)
+- [StingX2](https://retroachievements.org/user/StingX2)
 - [televandalist](https://retroachievements.org/user/televandalist)
 
 
