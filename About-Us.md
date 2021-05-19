@@ -97,6 +97,7 @@ Here's a group of people who are responsible for maintaining various other aspec
 
 NOTE: All members listed above are also staff members, but they're not repeated here.
 
+- [Alena](https://retroachievements.org/user/Alena)
 - [Bendyhuman](https://retroachievements.org/user/Bendyhuman)
 - [DanielARP](https://retroachievements.org/user/DanielARP)
 - [Draco655](https://retroachievements.org/user/Draco655)
