@@ -87,6 +87,7 @@ A bunch of nerdy people who usually deal with the emulators and how they interac
 - [luchaos](https://retroachievements.org/user/luchaos)
 - [meleu](https://retroachievements.org/user/meleu)
 - [MrOwnership](https://retroachievements.org/user/MrOwnership)
+- [Searo](https://retroachievements.org/user/Searo)
 - [Xymjak](https://retroachievements.org/user/Xymjak)
 
 
