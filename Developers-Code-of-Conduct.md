@@ -25,7 +25,7 @@ This document covers developers' rights, responsibilities, and rules for fair pl
 
 ## Developing a new achievement set
 
-Before you begin working on a new achievement set go through the [new achievement set checklist](New-achievement-set-checklist).
+Before you begin working on a new achievement set go through the [new achievement set checklist](New-Achievement-Set-Checklist).
 
 ## Reserving a game for achievement development
 
