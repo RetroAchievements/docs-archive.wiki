@@ -59,6 +59,7 @@ The team responsible to keep the this community a healthy place (at least for th
 - [Hotscrock](https://retroachievements.org/user/Hotscrock)
 - [ikki5](https://retroachievements.org/user/ikki5)
 - [KickMeElmo](https://retroachievements.org/user/KickMeElmo)
+- [meleu](https://retroachievements.org/user/meleu)
 - [SporyTike](https://retroachievements.org/user/SporyTike)
 
 
