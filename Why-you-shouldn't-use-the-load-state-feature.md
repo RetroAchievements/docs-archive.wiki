@@ -1,4 +1,4 @@
-**Note**: currently the issue described here happens only on DuckStation and RetroArch versions older than 1.9.1.
+**Note**: currently the issue described here happens only on DuckStation standalone and RetroArch versions older than 1.9.1.
 
 ## Hardcore/Softcore
 
