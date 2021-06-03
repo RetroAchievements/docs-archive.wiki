@@ -18,8 +18,8 @@ Sometimes it's useful to know when a feature was added/changed and the implicati
 | BitCount | 0.78<br>(18-May-2020) | 1.8.7<br>(17-May 2020) |
 | MeasuredIf | 0.78<br>(18-May-2020) | 1.8.7<br>(17-May 2020) |
 | Trigger | 0.79<br>(22-May-2021) | 1.8.7<br>(17-May 2020) |
-| SubHits | 0.79<br>(22-May-2021) | 1.9.4<br>(29-May 2020) |
-| ResetNextIf | 0.79<br>(22-May-2021) | 1.9.4<br>(29-May 2020) |
-| Ranges in rich presence lookups | 0.79<br>(22-May-2021) | 1.9.4<br>(29-May 2020) |
-| Maxof($) for Measured leaderboard values | 0.79<br>(22-May-2021) | 1.9.4<br>(29-May 2020) |
-| ResetIf/PauseIf support for Measured leaderboard values | 0.79<br>(22-May-2021) | 1.9.4<br>(29-May 2020) |
+| SubHits | 0.79<br>(22-May-2021) | 1.9.4<br>(29-May 2021) |
+| ResetNextIf | 0.79<br>(22-May-2021) | 1.9.4<br>(29-May 2021) |
+| Ranges in rich presence lookups | 0.79<br>(22-May-2021) | 1.9.4<br>(29-May 2021) |
+| Maxof($) for Measured leaderboard values | 0.79<br>(22-May-2021) | 1.9.4<br>(29-May 2021) |
+| ResetIf/PauseIf support for Measured leaderboard values | 0.79<br>(22-May-2021) | 1.9.4<br>(29-May 2021) |
