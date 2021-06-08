@@ -12,14 +12,14 @@ Here's a brief explanation of each field of a single Leaderboard:
 
 - **Title**: the leaderboard's title.
 - **Description**: the leaderboard's description.
-- **Format**: it can be `Score`, `Time (Frames)`, `Time (Milliseconds)` or `Value`. It's used to distinguish what sort of leaderboard this is (we'll go into this below).
-- **"LowerIsBetter" checkbox**: when checked, it means that a lower value is a better thing. It's usually the case for time based leaderboards, whereas a larger score generally is better.
+- **Format**: specifies how the value should be displayed.
+- **"LowerIsBetter" checkbox**: determines how the list should be sorted. When checked, lower value appear as higher ranks in the leaderboard. Time-based leaderboards usually honor faster times (lower), whereas score-based leaderboards favor higher values.
 - **Start**: start conditions, aka **STA**.
 - **Cancel**: cancel conditions, aka **CAN**.
 - **Submit**: submit conditions, aka **SUB**.
 - **Value**: a value interpreter, aka **VAL**.
 
-**Note**: A valid leaderboard MUST have all four of these conditions.
+**Note**: A valid leaderboard MUST have all four of these conditions, even if they're set to always be true (`1=1`) or always be false (`0=1`).
 
 Those last 4 fields are really important and *LOTS* of care must be taken over the entry of any characters into these strings. That's why they deserve a further explanation:
 
@@ -32,6 +32,8 @@ If the **Submit** (**SUB**) condition is true, then the leaderboard score will b
 Finally, the **Value** (**VAL**) is a special case, and will be taken from memory using the formula stated in the memory box. This is the score that gets displayed while the leaderboard is active, and the value that's submitted if **SUB** is true.
 
 NOTE: Once an active leaderboard is cancelled or submitted, it cannot be reactivated until the **Start** condition becomes false, then true again. This prevents the leaderboard from immediately reactivating after submission/cancel.
+
+**Pro-tip:** **STA**, **CAN**, and **SUB** support all logic available in the [achievement editor](Achievement-Logic-Features). The easiest way to make sure you get them written correctly is to create local achievements that capture the events, then use the `Copy Def` button to copy the achievement definition to the clipboard so you can paste it into the editor on the website.
 
 ## Address Format
 
@@ -62,7 +64,7 @@ The best place to start is to look at one of the existing leaderboards [https://
 
 The **Title/Description** fields are quite obvious.
 
-The **Type** is "Time (Frames)". In Sonic every 60 frames is 1 second, then we'll monitor the time using the frames.
+The **Type** is "Time (Frames)". The value we're tracking updates once a frame, and the Genesis runs at 60 frames per second. (see not below for systems that run at other speeds)
 
 The **Lower Is Better** flag is checked, then the one who makes the shortest time will be the #1.
 
@@ -88,8 +90,6 @@ This might seem daunting, because we don't know what these addresses mean. That'
 
 **Tip**: the most common mistake when creating leaderboards is forgetting the `h` when trying to reference an 8-bit memory address.
 
-**Pro-tip:** **STA**, **CAN**, and **SUB** support all logic available in the [achievement editor](Achievement-Logic-Features). The easiest way to make sure you get them written correctly is to create local achievements that capture the events, then extract the serialized values from the "XXX-User.txt" file associated to the game you're working on.
-
 **Note**: You can use HitCounts in the Start/Submit/Cancel triggers, but you are responsible for resetting them. These triggers are evaluated every frame, and the state of the leaderboard is dependent on which ones are true. As such, the HitCount will increment even when the leaderboard is not active unless you have an explicit ResetIf condition.
 
 ### Cancel Conditions
@@ -111,45 +111,38 @@ The submit section checks if the current frame has the 'endlevel' flag set to tr
 **Tip**: it can be useful to watch these values in memory to see how they perform, and what sort of values they end up at in different circumstances.
 
 
-### Value Interpreter
+### Value
 
-See also: [Binary Coded Decimal](Rich-Presence#binary-coded-decimal-bcd)
-
-**VAL**: `0xhfe24*1_0xhfe25*60_0xhfe22*3600`
-
-Finally, value. Once the player has reached the start condition, they will be shown a popup which remains on-screen, showing their progress so far. If it's a time leaderboard, it will be a clock, and if it's a score, it will just be the value. If they fulfill the cancel condition, they will be told that they have failed, and the popup will be removed. If they successfully reach the submit condition, the current value will be taken and submitted as their score, and on successful submission, an ingame popup will inform the player of the leaderboard so far, and their position in the leaderboard.
-
-The value condition is special in a few ways. It is evaluated constantly and shown on-screen all the time when the leaderboard is active. It doesn't work like the other conditions, it expects addresses in the following way:
-
-`address*modifier` (address times modifier)
-
-and it uses the `_` underscore operator as a 'plus'. The `*` asterisk signifies 'multiply', so in the value
-
-`0xhfe24*1_0xhfe25*60_0xhfe22*3600`
-
-represents:
-
-8-bit 0xfe24 times 1, PLUS
-8-bit 0xfe25 times 60, PLUS
-8-bit 0xfe22 times 3600
-
-The reason for this is that the values in each of these addresses signifies frames, seconds, and minutes respectively. When we add these values together, we get a grand total in frames that we submit to the database.
-
-Remember that 'Format' field that can be either **Score**, **Time (Frames)**, **Time (Milliseconds)** or **Value**? **Time (Frames)** is the most common one, and represents 'frames'. **Time (Milliseconds)** expects a value that we can convert directly into millisecs (Super Mario Kart uses this). However to convert a value in frames into a human-readible format, we should divide the value by 60 to get an accurate representation of seconds, and a value in millisecs should be divided by 100 to get the number of seconds. This is used both on the website and in the app to display the value properly, and is important to distinguish so we can be sure we get the most accurate value out of the emulator, by using whatever format they use to record time.
-
-There is also a symbol which only works in this field. Connecting two value conditions with `$` will cause only the one with the highest value to be used.
+Finally, value. Once the player has reached the start condition, they will be shown a popup which remains on-screen, showing their progress so far. If it's a time leaderboard, it will be a clock, and if it's a score, it will just be the value. If they fulfill the cancel condition, they will be told that they have failed, and the popup will be removed. If they successfully reach the submit condition, the current value will be taken and submitted as their score, and on successful submission, an in game popup will inform the player of the leaderboard so far, and their position in the leaderboard.
 
 **NOTE**: The value calculation is performed using 32-bit signed integers. As such, the maximum value is 2147483647 and the minimum value is -2147483648. Values above the maximum will wrap around and register as very negative numbers. 
 
-**NOTE**: **Time (Milliseconds)** is actually hundredths of a second, not thousandths of a second. i.e. a Value of 6234 would be 62.34 seconds, not 6.234 seconds.
+The value condition is special in a few ways. It is evaluated constantly and shown on-screen all the time when the leaderboard is active. 
 
-**Tip**: modifier is a decimal value, so if you need to divide by two, you can multiply by 0.5: `0xhfe24*0.5`
+There is also a symbol which only works in this field. Connecting two value conditions with `$` will cause only the one with the highest value to be used.
 
-### Value from HitCount
+Many games use [Binary Coded Decimal](Rich-Presence#binary-coded-decimal-bcd) to encode scores. You can have the runtime decode BCD values by putting a `b` prefix in front of the memory reference (i.e. `b0xW1234`)
 
-Starting with the 0.77 DLL (and RetroArch 1.8.2), you can use the Measured flag to count the number of times something happens and submit that as the value. To do so, your Value field should look like a trigger that only has one Measured condition. You can use AddHits, AddSource, SubSource, AddAddress, and AndNext in conditions leading up to the Measured condition for more complex measurements. 
+#### Value from Measured
 
-The HitCount on the condition will automatically be set to 0 when the leaderboard starts, and the HitCount will be submitted as the Value when the leaderboard submit trigger activates. Do not include an explicit Hit target, or that will be the maximum value that can be submitted.
+Starting with the 0.77 DLL (and RetroArch 1.8.2), you can use the Measured flag to generate a Value. This supports all logic supported by the achievement editor, but every condition must have a flag that somehow influences the Measured value (i.e. AddSource, AddAddress).
+
+**VAL**: `A:0xhfe24_A:0xhfe25*60_M:0xhfe22*3600`
+
+The example provided above reads:
+```
+AddSource 8-bit 0xfe24
+AddSource 8-bit 0xfe25 * Value 60
+Measured  8-bit 0xfe22 * Value 3600
+```
+
+The addresses represent frames, seconds, and minutes respectively, and are individually multiplied and then added together to create a total number of frames that can be submitted to the database.
+
+#### Value from HitCount
+
+Sometimes you want to count the number of times something happens and submit that as the value. You can also do this using Measured syntax. Just add a comparison to your final condition. Do not include an explicit Hit target, or that will be the maximum value that can be submitted.
+
+The HitCount on the condition will automatically be set to 0 when the leaderboard starts, and the HitCount will be submitted as the Value when the leaderboard submit trigger activates. You can use PauseIf and ResetIf within the Value conditions to further control the behavior.
 
 For example:
 ```
@@ -161,7 +154,35 @@ N:0xH1234!=20_M:0xH1234!=d0xH1234
 ```
 Would submit the number of times the byte at $1234 changed to something other than 20 while the leaderboard was active.
 
-Since this is trigger syntax, you cannot use multiplication or any of the other value-specific flags mentioned in the previous section.
+#### Legacy Syntax:
+
+**VAL**: `0xhfe24*1_0xhfe25*60_0xhfe22*3600`
+
+Before the introduction of the Measured flag, Values were written using their own syntax. Some people still prefer this syntax as it's generally easier to do by hand. A legacy value is the sum of a collection of memory values multiplied by modifiers.
+
+`address*modifier` (address times modifier)
+
+The `_` underscore operator separates the individual values and acts as 'plus'. So the example above represents:
+
+```
+8-bit 0xfe24 times 1, PLUS
+8-bit 0xfe25 times 60, PLUS
+8-bit 0xfe22 times 3600
+```
+
+The addresses represent frames, seconds, and minutes respectively, and are individually multiplied and then added together to create a total number of frames that can be submitted to the database.
+
+To add a constant, use `_vN` where N is the constant in decimal (i.e. `_v10`) will add 10 to the result. You can also use negative values for N (i.e. `_v-10` will subtract 10 from the result.
+
+**Tip**: modifier can be a non-integer value, so if you need to divide by two, you can multiply by 0.5: `0xhfe24*0.5`
+
+### Value Format
+
+'Format' can be any of the available [formats](Rich-Presence#format), but the editor currently only provides **Score**, **Time (Frames)**, **Time (Milliseconds)** and **Value**. **Time (Frames)** is the most common one, and represents a time derived from a value that increments every frame. It does this by multiplying by 100 (to convert to hundredths of a second) and dividing by 60 (the number of frames per second).
+
+**NOTE**: If you're using a system that doesn't run at 60Hz, you have to use "Time (millisecs)" and multiply by some value to do the conversion yourself (50Hz = `*2` [100/50], 60Hz = `*1.666666` [100/60], 75Hz =`*1.333333` [100/75]).
+
+**NOTE**: **Time (Milliseconds)** is actually hundredths of a second, not thousandths of a second. i.e. a Value of 6234 would be 62.34 seconds, not 6.234 seconds.
 
 
 ## Further help
