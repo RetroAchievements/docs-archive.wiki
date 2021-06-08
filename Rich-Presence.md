@@ -81,11 +81,23 @@ It breaks down into a series of Lookup objects, Format objects and one Display o
 Lookups are defined like this: 
 ```
 Lookup:NameOfLookup
-Value1=Text When This Value
-Value2=Text When Another Value
+1=Text When 1
+2=Text When 2
 ...
 ``` 
-We give the Lookup a value, consisting of a series of memory addresses and modifiers. More about this later. 
+When a Display string references a Lookup, it's Value will be located in the table and the associated text will be displayed.
+
+**NOTE**: Values in the Lookup should be in decimal. If you want to use hex values, include a `0x` prefix. (i.e. `0x12=Eighteen`)
+
+You can also specify multiple values for a single text string:
+```
+1-5,10=Text When These Values
+*=Text For All Other Values
+```
+In this example, the values 1, 2, 3, 4, 5, and 10 all map to the first text string.
+
+Anything that doesn't match an item defined in the lookup table will return the text associated with `*`. If `*` does not appear in the lookup table, no text will be returned if a value doesn't have an entry.
+
 
 ## Format 
 
@@ -95,24 +107,30 @@ Format:Score
 FormatType=VALUE
 ```
 
-Begin with `Format:`, then the name of the format type. On the next line, give `FormatType=`, then one of the following: `VALUE`, `SCORE` (or `POINTS`), `TIME` (or `FRAMES`), `SECS`, `MILLISECS`, or `OTHER`. 
+Begin with `Format:`, then the name of the Format converter. On the next line, give `FormatType=`, then one of the following:
 
 - `VALUE`: generic value, no leading zeroes. 
 - `SCORE`/`POINTS`: generic value, padded with leading 0s to 6 digits.
-- `TIME`/`FRAMES`: value describes the number of frames elapsed, and will be turned into 00:00.00 
-- `SECS`: value describes the number of seconds elapsed, and will be turned into 00:00 
+- `TIME`/`FRAMES`: value describes the number of frames elapsed, and will be turned into 00:00.00 by multiplying by 100 (hundredths of a second) and dividing by 60 (frames per second). If your system runs at something other than 60 fps, you'll have to do the conversion yourself and use `MILLISECS`.
 - `MILLISECS`: value describes the number of hundredths of a second elapsed, and will be turned into 00:00.00 
+- `SECS`: value describes the number of seconds elapsed, and will be turned into 00:00 
 - `MINUTES`: value describes the number of minutes elapsed, and will be turned into 0h00
 - `SECS_AS_MINS`: value describes the number of seconds elapsed, and will be turned into 0h00
 
 
 ## Display
 
-Display will be a string that gets shown in the 'Active Players' box on the front page. It refers to the previously defined Lookup and Format objects using a single '@'. It then specifies a name for the lookup or format (case sensitive!), and immediately after, in brackets, a series of memory values specifying what to send to that lookup or format object.
+Display is a string that gets shown in the 'Active Players' box on the front page and the 'Last Seen In' section of the player's profile.
 
-`@Powerup(0xh756)` 
+It is built by replacing any macros in the display string with text from a Lookup or formatted values from a Format converter. Each macro is identified by a single '@', which is followed by the name for the Lookup or Format (case sensitive!), and immediately after, in parenthesis, a value specifying what to send to that Lookup or Format object.
 
-This means use the Lookup or Format that's called `Powerup`, and give it whatever value is in 0xh756. 
+`Using @Powerup(0xh756)!` 
+
+This means use the Lookup or Format that's called `Powerup`, and give it whatever 8-bit value is in the address 0x756. After converting, put the result in between "Using " and "!".
+
+**NOTE**: Lookup/Format names are case sensitive and must exactly match the usage in the Display string: `@test(0x1234)` will not find `Format:Test`
+
+**NOTE**: Lookup/Format definitions cannot contain spaces before or after the name. `@test(0x1234)` will not find `Format:test   ` or `Format:   test`
 
 ### Example Lookup Breakdown
 
@@ -201,6 +219,8 @@ The conditional phrase supports all of the previously mentioned address accessor
 
     if the 8-bit value at $1234 is 32 _and_ the 8-bit value at $5678 is 33 _and_ the 8-bit value at $2345 is 1 _or_ 2, display `and/or example`
 
+**Pro-tip:** Conditions can be created using the [achievement editor](Achievement-Logic-Features). Once you have your condition defined, use the `Copy Def` button to copy the achievement definition to the clipboard so you can paste it into the rich presence script.
+
 
 ## Binary Coded Decimal (BCD)
 
@@ -220,44 +240,28 @@ This is most commonly used for score and time, but often other types of display 
 - 255 character limit for what is displayed  
 - Unicode characters are allowed, some use more characters than 1
 
-## Syntax Details
-
-- Lookup keys are decimal by default and hex if you place the prefix of `0x`. This mean `1` == `0x1`, `2` == `0x2`, `9` == `0x9`, `10` == `0xa`, `100` == `0x64`, etc.  
-- Lookup/Format names are case specific and must exactly match the usage in the Display string: `@test(0x1234)` will not find "Format:Test"
-- Lookup/Format cannot contain spaces before or after the lookup name. `@test(0x1234)` will not find "Format:test   " or "Format:   test"
-- If your Lookup/Format cannot be found, nothing will be displayed. `This is a @test(0x1234).` will result in `This is a .` if `test` cannot be found.
-- Comments can be added anywhere in the script. A double slash (`//`) indicates the remaining portion of the line should be ignored when processing the script. Note: comments still apply toward the script size limit.
-
-
 ## Tips and Tricks
 
+- Comments can be added anywhere in the script. A double slash (`//`) indicates the remaining portion of the line should be ignored when processing the script. Note: comments still apply toward the script size limit.
 - Lookup names can be as short as a single character if you need to squeeze in a few extra characters.
 - Leading zeros can be removed from addresses (`0xh0001` can be shortened to `0xh1`).
 - Turning all your values from hex into decimal will take up less characters.
 - Unicode characters don't always "take up less space" they often take up to four system characters.
-- If a lookup doesn't contain a mapping for a value, it will result in a blank (no space) value. You can change this behavior by adding a single line to the lookup mapping '*' to the desired fallback value.
 - Each `Lookup` or `Format` named mapping can be referenced multiple times with the same or different addresses. You can define a single `Format:Number FormatType=VALUE` instead of defining individual ones for Lives, Score, Level, etc.
-- Putting spaces in your lookups sometimes before or after can allow you to hide certain lookups when they are not needed, like how `@Pause`, `@Star`, `@Swimming`, and @Mode do. 
+- Putting spaces in your Lookups sometimes before or after can allow you to hide certain lookups when they are not needed, like how `@Pause`, `@Star`, `@Swimming`, and @Mode do. 
 
 
 ### Value Properties
 
-When using lookup and format objects `@object()` it's possible to combine and perform calculations. This can be used to correctly display a score, in game time, etc. or make more advanced lookups.
+When using lookup and format objects `@object()` it's possible to combine and perform calculations. Macro values support everything that [leaderboard values](Leaderboards#value) support, so you can use multiplication, addition, and even some logic to generate values that aren't directly available in memory.
 
 **Example**
-`@Score(0x28*10_0x29*1000_0x26*100000) points` 
+`@Score(0xh28*10_0xh29*1000_0xh26*100000) points` 
 
 This means use the Lookup or Format `Score`, and give it the sum of:  
-- 0x28 times 10, ADD  
-- 0x29 times 1000, ADD  
-- 0x26 times 100000  
-
-- `_` adds the addresses together.  
-- Or you can add a static value `0x28_v10`. This adds 10 to your total, as in whatever the value of `0x28` + 10 will be displayed. You can also subtract `0x28_v-10.`  
-- If you'd like to subtract an address you need to multiply the address by -1. `0x29*-1`. `0x29` is now negative.  
-- If you'd like to perform division you'll need to multiply by a decimal.  `0x26*.5`. `0x26` will output 1/2 of the value at `0x26`.  
-- And you can string everything together: `0x28*10_0x29*-1_0x26*.625_v-10`.
-- You can also add addresses together to give you lookups based on the sums of various addresses. This is used in the example in @Star. It's looking up sum the 6 lowest bits of the address 0xh79f. The way this address works is that so long as there is a value there Mario is invincible star mario and it counts down from hex value 0x23 (35 decimal) to 0. 23 in binary is 0010 0011 meaning the max sum of these bits could 5 during 0001 1111 when the count down reaches hex value 0x1f (31 decimal).
+- the 8-bit value at 0x28 times 10, ADD  
+- the 8-bit value at 0x29 times 1000, ADD  
+- the 8-bit value at 0x26 times 100000  
 
 ## Unicode Standard Symbols
 You can without doubt use these symbols in rich presence.
