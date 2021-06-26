@@ -24,7 +24,7 @@
 |25|Atari 2600| |Stella|Yes|   |
 |27|Arcade| |FinalBurn Neo|Yes|•  Needs Updated Board List<br>• Some boards may not be fully exposed|
 |28|Virtual Boy| |Beetle VB|Yes|   |
-|29|MSX| |blueMSX|Yes|• Hash relies on dsk file not being modified|
+|29|MSX/MSX2| |blueMSX|Yes|• Hash relies on dsk file not being modified<br>• .DSK files appear to be unsupported if they also require a cartridge (typically a "sound" cartridge, which was the case with SD Snatcher). There is a core option for this, but it doesn't seem to function properly.|
 |33|SG-1000|RAMeka|Genesis Plus GX<br>blueMSX|Yes|   |
 |38|Apple II|RAppleWin| |No|   |
 |39|Saturn| |Beetle Saturn<br>Yabause|Yes|   |
