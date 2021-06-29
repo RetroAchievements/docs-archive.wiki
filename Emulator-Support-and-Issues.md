@@ -88,6 +88,7 @@
 |   |PocketStation| |pockystation| |Core doesn't seem functional even in Retroarch|
 |   |Sega PICO| |Picodrive|   |Can't be controlled fully, needs controls related to turning pages in attached books|
 |   |PC-6001| | | | |
+|   |Zeebo| | | | |
 
 ***
 
