@@ -4,12 +4,14 @@ When all conditions that must be true for the achievement to trigger are true ex
 
 This functionality allows putting indicators on the screen to help players know when a challenge is active, or more importantly, when they fail the challenge. 
 
-A prime example would be for a damageless boss fight. The `Trigger` flag would be put on the "boss is dead" condition. When all other conditions are true (in boss fight, boss at full hp ([HitCount](Hit-Counts) 1), not demo), the challenge indicator would be displayed. If the player takes damage, the HitCount on the "boss at full hp" condition would get reset, and the challenge indicator would go away.
+A prime example would be for a damageless boss fight. The `Trigger` flag would be put on the "boss is dead" condition. When all other conditions are true (ex: in boss fight, boss at full hp ([HitCount](Hit-Counts) 1), not demo), the challenge indicator would be displayed. If the player takes damage, the HitCount on the "boss at full hp" condition would get reset, and the challenge indicator would go away.
+
+Up to eight challenge indicators can be shown at one time (though rarely more than one or two should be). If indicators and leaderboard trackers are both visible, the tracker will appear above the indicators.
 
 ### Interaction with PauseIf
 
-If the achievement is Paused while Primed, the indicator will remain on screen even if the other non-Trigger conditions become false.
+If the achievement is Paused while Primed, the indicator will become hidden.
 
-If it is Paused before it is Primed, the indicator will not be shown until the achievement in unpaused.
+If it is Paused before it is Primed, the indicator will not be shown at all until the achievement is unpaused.
 
 When the achievement becomes unpaused, the indicator may be displayed or hidden depending on the state of the non-Trigger conditions.
