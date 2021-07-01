@@ -1,6 +1,6 @@
 ## Game Icons
 
-Icons are **user uploaded** images that are used throughout the site to represent a game. Due to their prominence on game and user pages they are worth special attention.
+Icons are **user uploaded** images that are used throughout the site to represent a game. Due to their prominence on game and user pages they are worth special attention. These icons should be representative of the game and its common themes, and therefore should be instantly recognizable.
 
 * _Sonic the Hedgehog's game Icon_  
 
