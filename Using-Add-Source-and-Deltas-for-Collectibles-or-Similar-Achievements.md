@@ -8,7 +8,7 @@ First, we'll look at an achievement from [Suikoden (PlayStation)](https://retroa
 - `0x1b8245`: bit0 is a treasure at the Dragon Den, bit1-bit5 are treasures at Seek Valley, and bit6-7 are treasures in Kalekka.
 - `0x1b824b`: bit0-bit1 are treasures at the Village of the Hidden Rune, bit2 is unused, bit3-4 are treasures at the Dragon Knights' Fortress, bit5-6 are treasures in Teien, and bit7 is a treasure at Luiken's House. 
 
-![addsource-example1](https://i1.lensdump.com/i/0niTax.png)
+![addsource-example1](https://u.cubeupload.com/televandalist/docssuikotreasure.png)
 
 This particular achievement only requires treasures from Dragon Knights' Fortress, Dragon Den, and Seek Valley; therefore, we only need bit6-7 from `0x1b8244`, bit0-bit5 from `0x1b8245`, and bit3-bit4 from `0x1b824b`. 
 
