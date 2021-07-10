@@ -94,7 +94,7 @@ Any user wanting to change the game icon or badges of a set need to:
 
 1. Create the game icon or new badges. For more info, see [Badge and Icon Creation](http://docs.retroachievements.org/Badge-and-Icon-Creation/).
 
-2. Upload the work on an image sharing site (e.g. https://imgur.com/, http://lensdump.org, etc.)
+2. Upload the work on an image sharing site.
 
 3. Post your images in [the correct forum topic](https://retroachievements.org/viewtopic.php?t=8064). 
 
@@ -102,9 +102,9 @@ Any user wanting to change the game icon or badges of a set need to:
 
     - Add the `[img=http://YourImageURL.png]` tag and insert the URL from your image into it along side the one which should be replaced and mark which of them is the new one.
 
-    - An example of a typical game icon vote can be seen [here](https://i.lensdump.com/i/jmYiMQ.png).
+    - An example of a typical game icon vote can be seen [here](https://u.cubeupload.com/televandalist/docsrevisionvote.png).
 
-    - An example of a typical badge vote can be seen [here](https://i.lensdump.com/i/jmYgbx.png).
+    - An example of a typical badge vote can be seen [here](https://u.cubeupload.com/televandalist/docsicongauntlet.png).
 
 4. Post links to the old icon/badges and their contenders in the `#revision-voting` channel on Discord by using the following template:
 
