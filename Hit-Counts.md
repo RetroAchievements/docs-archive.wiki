@@ -1,4 +1,5 @@
 In the Achievement Editor, the field on the far right side is Hit Count.
+
 ![image](https://user-images.githubusercontent.com/32706333/48969526-38774c80-efbd-11e8-98ec-9d6c16dba022.png)
 
 
@@ -15,3 +16,11 @@ In the [Real Examples](Real-Examples) section there are two examples good exampl
 - [Using Hit Counts as a Timer](Using-Hit-Counts-as-a-Timer)
 - [Using Delta Values and Hit Counts to Detect an Increment](Using-Delta-Values-and-Hit-Counts-to-Detect-an-Increment)
 - [Simple Example of How to Avoid Load State Abusing](Simple-Example-of-How-to-Avoid-Load-State-Abusing)
+
+### Effect of Resetting the emulator
+
+When the emulator is reset, all hits are immediately zeroed out and the achievement is set back to Waiting. However, an emulator reset does not clear out memory, so it's possible for the hits to reaccumulate before the game reinitializes the memory. As such, you should not rely on the hits being cleared out by the emulator reset.
+
+Similarly, when the emulator first "powers on", the state of memory is not guaranteed to be consistent as true hardware does not initialize its memory. Instead, the software sets some initial state when it claims portions of memory. Some games actually rely on the random nature of the uninitialized memory to seed their random number generators.
+
+For both cases, you should have an explicit reset for some piece of knowable logic, like the player being on the title screen.
