@@ -18,7 +18,7 @@
 |14|• Neo Geo Pocket<br>• Neo Geo Pocket Color| |Beetle NeoPop|Yes|   |
 |15|Game Gear|RAMeka|Genesis Plus GX<br>Gearsystem|Yes|   |
 |17|Atari Jaguar| |Virtual Jaguar|Yes|• No savestate support<br> • [Many issues with the emulation](https://github.com/libretro/virtualjaguar-libretro/issues/38)|
-|18|Nintendo DS| |DeSmuME|Yes|• No Microphone Support<br>• No DSi support|
+|18|Nintendo DS| |DeSmuME<br>MelonDS|Yes|• Limited Microphone Support<br>• No DSi support|
 |23|Magnavox Odyssey 2||O2EM|Yes|   |
 |24|Pokemon Mini| |PokeMini|Yes|   |
 |25|Atari 2600| |Stella|Yes|   |
@@ -55,15 +55,15 @@
 |21|PlayStation 2| |Play<br>PCSX2|   |Low compatibility with most commercial games; black screen with stuttering sound<br>PCSX2 is still in an alpha state, does not yet expose memory.|
 |22|Xbox| |   |   |   |
 |26|DOS| |   |Needs work|Needs a reliable hashing method|
-|30|Commodore 64| |vice|Needs Work|• Cannot find save disk for games like Bard's Tale and Maniac Mansion<br>• Uncertain how core handles writing to disk - may affect hashing<br>• How to handle multi-disk games that come in a zip _without an m3u_|
+|30|Commodore 64| |vice|Needs Work|• Cannot find save disk for games like Bard's Tale and Maniac Mansion<br>• Uncertain how core handles writing to disk - may affect hashing<br>• How to handle multi-disk games that come in a zip _without an m3u_?|
 |31|ZX81| |EightyOne|Needs Work|• Memory not exposed.|
 |32|Oric| |   |   |   |
 |34|Vic-20| |   |Needs Work|Untested with proper BIOS.|
 |35|Amiga| |P-UAE|Needs Work|• Seems to run fine if zips are loaded. Memory is not exposed.|
 |36|Atari ST| |Hatari|Needs Work|• Memory not exposed. Games seem to run fine.|
-|37|Amstrad CPC| |Cap32|Needs Work|• Memory is exposed<br>• Has 'maching-gun' audio bug in several games depending on machine selected.|
+|37|Amstrad CPC| |Cap32|Needs Work|• Memory is exposed<br>• Has "machine gun" audio bug in several games depending on machine selected.|
 |37|Amstrad CPC| |CrocoDS|Needs Work|• Memory is NOT exposed. Seems to run fine. Several games tested.|
-|40|Dreamcast| |flycast|Needs Work|runs too fast; crashes when unloading core|
+|40|Dreamcast| |flycast|Needs Work|Runs too fast<br>Crashes when unloading core|
 |41|PlayStation Portable| |PPSSPP|Needs Work|• Runs too fast, but speed seems to normalize [when the PSP UI is brought up](https://youtu.be/2xmSzYtFzbU?t=26), or in one case, [the in-game menu](https://youtu.be/46Efc1qQewE). Very few games seem to run normally so we might need a frame-limiter.<br>
 |42|Philips CD-I| |   | |Untested|
 |48|PC-9800| |np2kai|Needs Work|• Memory is not exposed. Ran all 10 games tested.|
@@ -89,6 +89,7 @@
 |   |Sega PICO| |Picodrive|   |Can't be controlled fully, needs controls related to turning pages in attached books|
 |   |PC-6001| | | | |
 |   |Zeebo| | | | |
+|   |J2ME| |freej2me| |Untested |
 
 ***
 
