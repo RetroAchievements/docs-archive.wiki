@@ -39,7 +39,13 @@ AddAddress 16-bit Mem 0x1234
 ```
 Would read a 16-bit number from 0x1234 and read the single byte that is that many bytes after 0x4567.
 
-NOTE: _Scaling an array index is not currently supported_. The intent is that the first line would become `AddAddress 16-bit Mem 0x1234 * 4` to indicate that each time 0x1234 is incremented by 1, the offset past 0x4567 would be incremented by 4. Attempting to call `AddAddress` four times to simulate the multiplication won't work because each line of the chain is a separate lookup.
+To scale an array index, click on the space in the Cmp column for the array index address and select the `*` symbol. Then enter the size of each array item in the second mem/val column. For example:
+
+```
+AddAddress 16-bit Mem 0x1234 * Value 4
+           8-bit  Mem 0x4567
+```
+Would read a 16-bit number from 0x1234, multiply it by 4, and read the single byte that is that many bytes after 0x4567.
 
 ## Chaining Pointers
 
