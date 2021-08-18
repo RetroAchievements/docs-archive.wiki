@@ -64,7 +64,7 @@
 |37|Amstrad CPC| |Cap32|Needs Work|• Memory is exposed<br>• Has "machine gun" audio bug in several games depending on machine selected.|
 |37|Amstrad CPC| |CrocoDS|Needs Work|• Memory is NOT exposed. Seems to run fine. Several games tested.|
 |40|Dreamcast| |flycast|Needs Work|Runs too fast<br>Crashes when unloading core|
-|41|PlayStation Portable| |PPSSPP|Needs Work|• Runs too fast, but speed seems to normalize [when the PSP UI is brought up](https://youtu.be/2xmSzYtFzbU?t=26), or in one case, [the in-game menu](https://youtu.be/46Efc1qQewE). Very few games seem to run normally so we might need a frame-limiter.<br>
+|41|PlayStation Portable| |PPSSPP|Needs Work|• Inconsistent framerates. Needs frame limiter.<br>
 |42|Philips CD-I| |   | |Untested|
 |48|PC-9800| |np2kai|Needs Work|• Memory is not exposed. Ran all 10 games tested.|
 |50|Atari 5200| |Atari800|Needs Work|• Appears to work fine, but the core itself is a bit of a headache. The BIOS has to be configured within the core (F1 > Emulator Configuration > System ROM settings).<br>• Couldn't figure out controls - does Joystick also need to be configured within the core?<br>• Currently allows loading arbitrary files from the internal menu, bypassing hashing. Can't be supported in hardcore unless that can somehow be blocked.|
