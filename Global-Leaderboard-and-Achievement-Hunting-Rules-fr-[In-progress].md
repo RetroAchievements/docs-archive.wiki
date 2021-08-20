@@ -15,15 +15,15 @@ Ces règles ont été conçues pour maintenir une compétition dans le [Classeme
 
 ## Table des matières
 
-- [Global Leaderboard](#global-leaderboard)
-- [Hardcore mode](#hardcore-mode)
-- [Untracked](#untracked)
-- [Not Allowed](#not-allowed)
-- [Allowed](#allowed)
-- [Penalties for Cheating](#penalties-for-cheating)
+- [Classement global](#classement-global)
+- [Mode Hardcore](#hardcore-mode)
+- [Non classé](#untracked)
+- [Interdit](#not-allowed)
+- [Autorisé](#allowed)
+- [Sanctions pour tricherie](#penalties-for-cheating)
 - [How to Clean and Appeal Cheating](#how-to-clean-and-appeal-cheating)
-- [If You Need Help](#if-you-need-help)
-- [Special Thanks](#special-thanks)
+- [Si vous avez besoin d'aide](#if-you-need-help)
+- [Remerciements spéciaux](#special-thanks)
 
 
 ## Classement global
@@ -57,7 +57,8 @@ So, if you want to enjoy the RetroAchievements but not compete in the global lea
 
 ## Interdit
 
-1. [Do not use methods that circumvent achievement code to instantly unlock achievements.](#not-allowed-1)
+1. [Ne pas utiliser de méthode qui contournerait le code du succès afin de le débloquer instantanément.
+.](#not-allowed-1)
 2. [Do not earn achievements in a way that is unintended by the achievement developer.](#not-allowed-2)
 3. [Do not use save files or passwords that are not your own or were made by under other conditions of play.](#not-allowed-3)
 4. [Do not modify the game's file(s) or memory by any means.](#not-allowed-4)
