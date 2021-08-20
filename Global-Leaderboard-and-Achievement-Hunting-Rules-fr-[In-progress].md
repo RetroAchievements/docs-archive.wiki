@@ -11,7 +11,7 @@ De manière générale, un joueur doit débloquer des succès :
 5. sans utiliser la sauvegarde d'un autre joueur ou des mots-de-passe, et ;
 6. sans utiliser de logiciels tiers de tricherie.
 
-Ces règles ont été conçues pour maintenir une compétition dans le [Classement général] (#global-leaderboard) dont l'objectif est de maintenir une honnêteté envers soi-même et ses capacités de jeu et envers tous les autres joueurs.
+Ces règles ont été conçues pour maintenir une compétition dans le [Classement global](#classement-global) dont l'objectif est de maintenir une honnêteté envers soi-même et ses capacités de jeu et envers tous les autres joueurs.
 
 ## Table des matières
 
