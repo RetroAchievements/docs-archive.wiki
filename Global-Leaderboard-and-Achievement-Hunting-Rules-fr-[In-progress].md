@@ -21,7 +21,7 @@ Ces règles ont été conçues pour maintenir une compétition dans le [Classeme
 - [Interdit](#not-allowed)
 - [Autorisé](#allowed)
 - [Sanctions pour tricherie](#penalties-for-cheating)
-- [How to Clean and Appeal Cheating](#how-to-clean-and-appeal-cheating)
+- [Comment repartir de 0 ou faire appel après tricherie](#how-to-clean-and-appeal-cheating)
 - [Si vous avez besoin d'aide](#if-you-need-help)
 - [Remerciements spéciaux](#special-thanks)
 
