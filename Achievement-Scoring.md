@@ -20,27 +20,33 @@ As with revisions and aesthetic changes, a rescore typically requires community 
 
 ## Factors to Consider While Scoring Achievements
 
-### Difficulty 
+### Difficulty
+
 Consider for the whole set:
+
 - What percent of players earned the achievement?
 - How hard were the achievements for you?
 - What is the current score compared to others achievements?
 - How much time, effort and practice does it take to learn the necessary skills to complete the achievement, game and entire set?
 
 ### Significance
- How important is the achievement to the game?
+
+How important is the achievement to the game?
+
 - Beating the game is major significance.
 - Defeating a boss is intermediate significance.
 - Collecting a powerup is minor significance.
 
 ### Achievement Spread
- Imagine you had two versions of the same set, with the same difficulty:
+
+Imagine you had two versions of the same set, with the same difficulty:
+
 - If the set has many similar achievements they should each be scored lower.
 - If it has few they should be scored higher.
 
 ### Game Length
+
 - For long games achievements should be scored somewhat higher than short games.
 - RPGs are often much longer than other genres. Game length should be a factor in scoring but is lesser than the other three.
-
 
 [Examples](https://retroachievements.org/viewtopic.php?t=9050&c=47755).
