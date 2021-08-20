@@ -1,20 +1,19 @@
-## TL;DR - Golden Rules
+## TL;PL - Règles d'or
 
-Participants of the [Global Leaderboard](#global-leaderboard) are required to earn their achievements fairly and legitimately.
+Les participants du [Classement global](#global-leaderboard) doivent gagner leurs succès de manière légitime et dans les règles.
 
-In general, a player must unlock achievements:
+De manière générale, un joueur doit débloquer des succès :
 
-1. using the latest release version of an approved supported emulator;
-2. inside of a game by in-game actions;
-3. by their own control;
-4. without outside-modifying game files or game code;
-5. without using another player’s save files or passwords, and;
-6. without using outside cheat programs.
+1. en utilisant la dernière version en date de l'émulateur approuvé ;
+2. en jouant à un jeu directement ;
+3. par ses propres moyens ;
+4. sans utiliser de fichiers tiers ou de codes permettant de modifier le jeu ;
+5. sans utiliser la sauvegarde d'un autre joueur ou des mots-de-passe, et ;
+6. sans utiliser de logiciels tiers de tricherie.
 
-These rules are designed to keep players honest in their gameplay and honest towards each other in [Global Leaderboard](#global-leaderboard) competition.
+Ces règles ont été conçues pour maintenir une compétition dans le [Classement général] (#global-leaderboard) dont l'objectif est de maintenir une honnêteté envers soi-même et ses capacités de jeu et envers tous les autres joueurs.
 
-
-## Table of Contents
+## Table des matières
 
 - [Global Leaderboard](#global-leaderboard)
 - [Hardcore mode](#hardcore-mode)
@@ -27,7 +26,7 @@ These rules are designed to keep players honest in their gameplay and honest tow
 - [Special Thanks](#special-thanks)
 
 
-## Global Leaderboard
+## Classement global
 
 The RetroAchievements global leaderboard is the main official community competition. This includes a unique site rank based on the sum of achievement points earned in comparison with every other ranked player. Each account with points greater than 0 is ranked by default.
 
