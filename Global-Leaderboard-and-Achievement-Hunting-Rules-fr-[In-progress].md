@@ -1,6 +1,6 @@
 ## TL;PL - Règles d'or
 
-Les participants du [Classement global](#global-leaderboard) doivent gagner leurs succès de manière légitime et dans les règles.
+Les participants du [Classement global](#classement-global) doivent gagner leurs succès de manière légitime et dans les règles.
 
 De manière générale, un joueur doit débloquer des succès :
 
