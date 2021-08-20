@@ -4,7 +4,7 @@ Les participants du [Classement global](#classement-global) doivent gagner leurs
 
 De manière générale, un joueur doit débloquer des succès :
 
-1. en utilisant la dernière version en date de l'émulateur approuvé ;
+1. en utilisant la dernière version en date d'un émulateur approuvé ;
 2. en jouant à un jeu directement ;
 3. par ses propres moyens ;
 4. sans utiliser de fichiers tiers ou de codes permettant de modifier le jeu ;
@@ -234,9 +234,8 @@ In cases where there is any more complex scripting than repeating the same butto
 
 
 
-## Penalties for Cheating
-
-Upon cheating being detected, the account will be set as [Untracked](#untracked-status). There are some cases where the account will be banned.
+## Sanctions pour tricherie
+Aussitôt qu'une tricherie aura été détectée, le compte sera basculé dans la catégorie [Non classé](#untracked-status). Dans certains cas, le compte sera banni.
 
 
 
@@ -260,9 +259,9 @@ These rules will be amended from time to time as needed.
 
 
 
-## Special Thanks
+## Remerciements spéciaux
 
-This document is heavily based on the [100Pals Unified Achievement Hunting Rules](https://100pals.co/rules). This version is trimmed down and tailored with topics that are relevant to the RetroAchievements context.
+Ce document est fortement inspiré de [100Pals Unified Achievement Hunting Rules](https://100pals.co/rules). This version is trimmed down and tailored with topics that are relevant to the RetroAchievements context.
 
 The [100Pals](https://100pals.co/) is a community with experienced achievement hunters that exist since achievements were first released on Steam in 2007.
 
