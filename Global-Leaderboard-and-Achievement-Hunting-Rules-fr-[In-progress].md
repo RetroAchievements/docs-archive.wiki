@@ -33,9 +33,9 @@ The RetroAchievements global leaderboard is the main official community competit
 What is considered fair and legitimate play versus unfair (cheating) on the global leaderboard has been shaped continually by the community since it's inception. The rules below are what we expect from every player who would like to participate in the ranking system. Any indication of a player's failure to follow the rules herein may lose use of the global leaderboard, also known as **[Untracked](#untracked)** status.
 
 
-## Hardcore mode
+## Mode Hardcore
 
-Hardcore mode is a feature where the emulator disables **all** savestate ability, rewind and the slow motion. The [fast-forward feature is the only accepted exception](#allowed-1).
+Le mode Hardcore est une fonctionnalité qui permet à l'émulateur de désactiver **TOUS** les retours en arrières, ralentissement et sauvegardes d'état. The [fast-forward feature is the only accepted exception](#allowed-1).
 
 When playing in hardcore mode the points you earn worth double the achievement's points. So if the achievement set worths 400 points and you complete it in hardcore mode you'll get 800 points.
 
