@@ -166,7 +166,7 @@ The other side of the coin for [allowed 2](#allowed-2). Cheat codes and debug mo
 
 ## Allowed
 
-1. [Fast-forward is allowed.](#allowed-1)
+1. [L'accélération du jeu est permise.](#allowed-1)
 2. [*When explicitly said in achievement's description*, in-game cheat codes/modes and in-game debug tools are allowed.](#allowed-2)
 3. [Making use of in-game glitches, in-game exploits, and "cheesy" tactics are allowed.](#allowed-3)
 4. [Using online guides/walkthroughs is allowed.](#allowed-4)
@@ -174,7 +174,7 @@ The other side of the coin for [allowed 2](#allowed-2). Cheat codes and debug mo
 6. [Turbo is allowed.](#allowed-6)
 
 
-### <a name="allowed-1"></a>1. Fast-forward is allowed.
+### <a name="allowed-1"></a>1. L'accélération du jeu est permise.
 
 Even in hardcore mode fast-forward is allowed, as a modern convenience. It's ~~almost~~ a consensus that fast-forward offers no risk to the fairplay and then it's available for everyone to use it.
 
