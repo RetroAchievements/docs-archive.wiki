@@ -35,13 +35,13 @@ Au sein du classement global, ce qui est considéré comme légitime et dans les
 
 ## Mode Hardcore
 
-Le mode Hardcore est une fonctionnalité qui permet à l'émulateur de désactiver **TOUS** les retours en arrières, ralentissements et sauvegardes d'état. The [fast-forward feature is the only accepted exception](#allowed-1).
+Le mode Hardcore est une fonctionnalité qui permet à l'émulateur de désactiver **TOUS** les retours en arrières, ralentissements et sauvegardes d'état. [La fonctionnalité d'accélération est la seule exception acceptée](#allowed-1).
 
-When playing in hardcore mode the points you earn worth double the achievement's points. So if the achievement set worths 400 points and you complete it in hardcore mode you'll get 800 points.
+Lorsque vous jouez en mode Hardcore, vous gagnez le double des points initialement prévus pour le succès. Donc si une série de succès vaut 400 points et que vous la complétez en mode Hardcore, vous gagnerez 800 points.
 
-Users who take the global leaderboard seriously will most likely earn achievements in hardcore mode to get more points.
+Les joueurs qui prennent le classement global au sérieux complèteront sans aucun doute les séries de succès en mode Hardcore pour obtenir plus de points.
 
-**NOTE**: when playing with hardcore mode disabled (also known as "softcore"), expect to have some issues. Read in [this link Why you shouldn't use the load state feature](Why-you-shouldn't-use-the-load-state-feature).
+**NOTE**: si vous désactivez le mode Hardcore (ce qu'on appelle le mode "softcore"), attendez-vous à avoir des problèmes.Consultez le lien :  [Pourquoi il ne faut pas utiliser le chargement d'état](Why-you-shouldn't-use-the-load-state-feature).
 
 
 
