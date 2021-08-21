@@ -47,12 +47,12 @@ Les joueurs qui prennent le classement global au sérieux complèteront sans auc
 
 ## Non classés
 
-An **untracked** account doesn't appear in the global ranking, its activities do not appear in the feed, it's no longer listed among all other earners of each achievement (on the achievement page) and their entries on specific leaderboards will not be publicly visible.
+Un compte **non classé** n'apparaît plus dans le classement global, son activité disparaît du fil et il n'est plus listé parmi les joueurs ayant acquis chaque succès (sur la page du succès). Tout ce qui le concerne n'est plus public.
 
-However an **untracked** account still can enjoy the RetroAchievements and get the badges for completing games.
+Cependant, un compte **non classé** peut encore profiter de RetroAchievements et gagner des badges pour avoir complété des jeux.
 
-This status was created so people can do whatever they want with their accounts (like cheating or sharing the account between friends/family) without messing with the fair competitive aspect of the global leaderboards.
-So, if you want to enjoy the RetroAchievements but not compete in the global leaderboard you can ask to have your account untracked. Just send a message to RAdmin requesting that.
+Ce status a été créé pour que chacun puisse faire ce qu'il veut avec son compte (comme tricher, partage son compte avec des amis ou de la famille) sans pour autant fausser l'aspect compétitif du classement global.
+Donc, si vous appréciez RetroAchievements mais ne souhaitez pas participer à la compétition du classement global, vous pouvez demander à basculer votre compte en non classé. Il suffit d'envoyer un message à [RAdmin](http://retroachievements.org/createmessage.php?t=RAdmin).
 
 
 ## Interdit
