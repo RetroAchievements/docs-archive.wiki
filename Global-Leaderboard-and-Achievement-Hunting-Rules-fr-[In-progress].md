@@ -30,7 +30,7 @@ Ces règles ont été conçues pour maintenir une compétition dans le [Classeme
 
 Le classement global de RetroAchievements est la compétition officielle à laquelle participe toute la communauté. Cela se traduit sur le site par un unique rang au sein de la communauté basé sur la somme des points des succès acquis. Chaque compte dont les points sont supérieurs à 0 est concerné.
 
-Sur le classement global, ce qui est considéré comme légitime et dans les règles par opposition à illégitime (tricherie)a été façonné continuellement par la communauté depuis les origines. Il est attendu que les règles ci-dessous doivent être respectées par tous les joueurs souhaitant participer au système de classement global. Tout indice menant à la conclusion qu'un joueur n'aurait pas respecté ces règles entraînera la bascule du compte parmi les **[Non classés](#untracked)**.
+Au sein du classement global, ce qui est considéré comme légitime et dans les règles par opposition à illégitime (tricherie) a été façonné continuellement par la communauté depuis les origines. Il est attendu que les règles ci-dessous doivent être respectées par tous les joueurs souhaitant participer au système de classement global. Tout indice menant à la conclusion qu'un joueur n'aurait pas respecté ces règles entraînera la bascule du compte parmi les **[Non classés](#untracked)**.
 
 
 ## Mode Hardcore
@@ -45,7 +45,7 @@ Users who take the global leaderboard seriously will most likely earn achievemen
 
 
 
-## Untracked
+## Non classé
 
 An **untracked** account doesn't appear in the global ranking, its activities do not appear in the feed, it's no longer listed among all other earners of each achievement (on the achievement page) and their entries on specific leaderboards will not be publicly visible.
 
