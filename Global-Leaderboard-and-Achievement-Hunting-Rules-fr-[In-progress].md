@@ -28,14 +28,14 @@ Ces règles ont été conçues pour maintenir une compétition dans le [Classeme
 
 ## Classement global
 
-The RetroAchievements global leaderboard is the main official community competition. This includes a unique site rank based on the sum of achievement points earned in comparison with every other ranked player. Each account with points greater than 0 is ranked by default.
+Le classement global de RetroAchievements est la compétition officielle à laquelle participe toute la communauté. Cela se traduit sur le site par un unique rang au sein de la communauté basé sur la somme des points des succès acquis. Chaque compte dont les points sont supérieurs à 0 est concerné.
 
-What is considered fair and legitimate play versus unfair (cheating) on the global leaderboard has been shaped continually by the community since it's inception. The rules below are what we expect from every player who would like to participate in the ranking system. Any indication of a player's failure to follow the rules herein may lose use of the global leaderboard, also known as **[Untracked](#untracked)** status.
+Sur le classement global, ce qui est considéré comme légitime et dans les règles par opposition à illégitime (tricherie)a été façonné continuellement par la communauté depuis les origines. Il est attendu que les règles ci-dessous doivent être respectées par tous les joueurs souhaitant participer au système de classement global. Tout indice menant à la conclusion qu'un joueur n'aurait pas respecté ces règles entraînera la bascule du compte parmi les **[Non classés](#untracked)**.
 
 
 ## Mode Hardcore
 
-Le mode Hardcore est une fonctionnalité qui permet à l'émulateur de désactiver **TOUS** les retours en arrières, ralentissement et sauvegardes d'état. The [fast-forward feature is the only accepted exception](#allowed-1).
+Le mode Hardcore est une fonctionnalité qui permet à l'émulateur de désactiver **TOUS** les retours en arrières, ralentissements et sauvegardes d'état. The [fast-forward feature is the only accepted exception](#allowed-1).
 
 When playing in hardcore mode the points you earn worth double the achievement's points. So if the achievement set worths 400 points and you complete it in hardcore mode you'll get 800 points.
 
