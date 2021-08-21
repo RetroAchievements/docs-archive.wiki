@@ -16,7 +16,7 @@ Ces règles ont été conçues pour maintenir une compétition dans le [Classeme
 ## Table des matières
 
 - [Classement global](#classement-global)
-- [Mode Hardcore](#hardcore-mode)
+- [Mode Hardcore](#mode-hardcore)
 - [Non classés](#non-classés)
 - [Interdit](#not-allowed)
 - [Autorisé](#allowed)
