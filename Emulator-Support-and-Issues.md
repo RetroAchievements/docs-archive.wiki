@@ -30,7 +30,7 @@
 |39|Saturn| |Beetle Saturn<br>Yabause|Yes|   |
 |43|3DO Interactive Multiplayer| |Opera|Yes|   |
 |44|ColecoVision|RAMeka|blueMSX|Yes|   |
-|45|Intellivision| |FreeIntV|Needs Work|• Controls are much better than they were<br>• Crashes if game is reset<br>• Some crashes that might be related to Intellivoice|
+|45|Intellivision| |FreeIntV|Yes|• Controls are much better than they were<br>• Crashes if game is reset<br>• Some crashes that might be related to Intellivoice|
 |46|Vectrex| |VecX|Yes|   |
 |47|• PC-8001<br>• PC-8801|RAQUASI88|QUASI88|No|• QUASI88 crashes RALib [when loading core](https://github.com/libretro/quasi88-libretro/issues/35). Core [writes over dsk file when emulator writes to dsk](https://github.com/libretro/quasi88-libretro/issues/44) - this breaks hashing<br>• PC-88VA not supported|
 |49|PC-FX| |Beetle PC-FX|Yes|   |
@@ -43,7 +43,7 @@
 |Console ID|Console Name|Standalones|Cores|RALib Support|Notes|
 |---|---|---|---|---|---|
 |56|Neo Geo CD| |NeoCD|   |Appears fully functional. Needs hashing method|
-
+|41|PlayStation Portable| |PPSSPP|Test Build|Appears fully functional for most games|
 
 ## Unsupported Consoles
 
@@ -64,7 +64,6 @@
 |37|Amstrad CPC| |Cap32|Needs Work|• Memory is exposed<br>• Has "machine gun" audio bug in several games depending on machine selected.|
 |37|Amstrad CPC| |CrocoDS|Needs Work|• Memory is NOT exposed. Seems to run fine. Several games tested.|
 |40|Dreamcast| |flycast|Needs Work|Runs too fast<br>Crashes when unloading core|
-|41|PlayStation Portable| |PPSSPP|Needs Work|• Inconsistent framerates. Needs frame limiter.<br>
 |42|Philips CD-I| |   | |Untested|
 |48|PC-9800| |np2kai|Needs Work|• Memory is not exposed. Ran all 10 games tested.|
 |50|Atari 5200| |Atari800|Needs Work|• Appears to work fine, but the core itself is a bit of a headache. The BIOS has to be configured within the core (F1 > Emulator Configuration > System ROM settings).<br>• Couldn't figure out controls - does Joystick also need to be configured within the core?<br>• Currently allows loading arbitrary files from the internal menu, bypassing hashing. Can't be supported in hardcore unless that can somehow be blocked.|
