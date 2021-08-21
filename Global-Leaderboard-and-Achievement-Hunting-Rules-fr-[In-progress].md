@@ -17,7 +17,7 @@ Ces règles ont été conçues pour maintenir une compétition dans le [Classeme
 
 - [Classement global](#classement-global)
 - [Mode Hardcore](#hardcore-mode)
-- [Non classé](#untracked)
+- [Non classés](#non-classé)
 - [Interdit](#not-allowed)
 - [Autorisé](#allowed)
 - [Sanctions pour tricherie](#penalties-for-cheating)
