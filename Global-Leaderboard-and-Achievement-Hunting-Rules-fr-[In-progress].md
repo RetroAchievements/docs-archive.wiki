@@ -69,7 +69,7 @@ Donc, si vous appréciez RetroAchievements mais ne souhaitez pas participer à l
 9. [Do not create or share cheating methods.](#not-allowed-9)
 10. [Do not use in-game cheat codes unless it is specified as allowed by the developer.](#not-allowed-10)
 
-### <a name="Interdit-1"></a>1. Ne pas utiliser de méthode qui contournerait le code du succès afin de le débloquer instantanément.
+### <a name="Not-allowed-1"></a>1. Ne pas utiliser de méthode qui contournerait le code du succès afin de le débloquer instantanément.
 
 Même si vous "auriez dû" le débloquer. Même si le jeu est bogué. Même si le succès est retiré ou qu'il ne fonctionne plus. Lorsque c'est détecté, le compte incriminé bascule dans les comptes **[Non classés](#untracked)**.
 
@@ -77,17 +77,17 @@ Si vous deviez débloquer un succès, mais que ça n'a pas été le cas, ou que 
 
 **NOTE**: Assurez-vous de bien utiliser la dernière version en date de l'émulateur approuvé.
 
-### <a name="not-allowed-2"></a>2. Do not earn achievements in a way that is unintended by the achievement developer.
+### <a name="not-allowed-2"></a>2. Ne pas gagner le succès d'une manière qui n'a pas été prévue par le développeur de succès.
 
-If you discover a back-door to an achievement this is a bug. Please report this bug using a ticket report.
+Si vous découvrez une porte dérobée pour accomplir un succès, signalez-la en envoyant un rapport.
 
-See also the [allowed rule 2](#allowed-2).
+Consultez aussi [Ce qui est permis 2](#allowed-2).
 
-**Examples:** 
+**Exemples:** 
 
-- You unlock achievements for finishing levels via a level select cheat code, it's a bug and must be reported/fixed.
-- You notice that if you go back and forth between two rooms you unlock achievements intended for progressing though the game.
-- You've found a method of earning a damageless boss achievements while taking damage during the fights.
+- Vous débloquez un succès pour avoir fini un niveau en utilisant un code de tricherie de sélection de niveau. C'est un bogue qui doit être rapporté et corrigé.
+- Vous déclenchez un succès de progression de niveau en revenant en arrière puis en avant entre deux salles.
+- Vous découvrez un moyen de faire un succès 0 dommages sur un boss alors que vous en prenez.
 
 
 ### <a name="not-allowed-3"></a>3. Do not use save files or passwords that are not your own or were made by under other conditions of play.
