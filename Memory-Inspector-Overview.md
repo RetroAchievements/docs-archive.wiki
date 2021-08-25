@@ -24,6 +24,7 @@ Filters the memory state in an attempt to locate a specific memory address.
 The first drop down allows you to specify the comparison to use. The second drop down is what you're comparing against. Most of the time you're going to be filtering on `!= Last Value`, which eliminates any results where the memory has changed.
 
 The available comparisons are:
+
 * `Constant` - comparison is made against the value entered in the field below the drop down.
 * `Last Value` - comparison is made against the value captured by the last applied filter, or the initial value if no filter has been applied
 * `Last Value Plus` - comparison is made against the Last Value plus the value entered in the field below the drop down. If the value were 3, the comparison would me made against a number which is three higher than the Last Value for each value captured by the last applied filter.
@@ -46,7 +47,8 @@ Below the result information are two buttons. The first allows you to manually r
 
 The items in the result set show the address of the match, the current value, and a brief description of the memory at the address. If a code note exists for the address, it will be shown. Otherwise, a general classification of the address will be shown.
 
-Additionally, items in the result set can be colored. 
+Additionally, items in the result set can be colored.
+
 * Red - the item does not currently match the filter
 * Grey - the item does currently match the filter, but at some point since the filter was applied it did not match.
 * Green - the item is bookmarked
