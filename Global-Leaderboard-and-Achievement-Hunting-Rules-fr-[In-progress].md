@@ -66,7 +66,7 @@ Donc, si vous appréciez RetroAchievements mais ne souhaitez pas participer à l
 6. [Ne pas utiliser de TAS (tool-assisted speedrunning), bots, ou scripts complexe pour débloquer des succès.](#not-allowed-6)
 7. [Ne pas partager son compte pour que d'autres débloquent des succès à votre place.](#not-allowed-7)
 8. [Ne soyez pas insultant avec les développeurs.](#not-allowed-8)
-9. [Do not create or share cheating methods.](#not-allowed-9)
+9. [Ne créez et partagez aucune méthode de tricherie.](#not-allowed-9)
 10. [Do not use in-game cheat codes unless it is specified as allowed by the developer.](#not-allowed-10)
 
 ### <a name="Not-allowed-1"></a>1. Ne pas utiliser de méthode qui contournerait le code du succès afin de le débloquer instantanément.
@@ -149,15 +149,15 @@ Via forums, MPs, discord, courriel, etc. Vous n'êtes pas autorisé à vous plai
 
 **Exemples**: Poster des menaces ou des insultes flagrante envers un développeur pour avoir ajouter à un jeu un succès que vous n'aimez pas. Faire preuve d'incivilité en demandant à un développeur de retirer ou modifier un succès, etc.
 
-### <a name="not-allowed-9"></a>9. Do not create or share cheating methods.
+### <a name="not-allowed-9"></a>9. Ne créez et partagez aucune méthode de tricherie.
 
-**Examples**:
+**Exemples**:
 
-- Teaching someone how to use memory hacking tools.
-- Posting on the forums to promote an egregious game file edit method.
-- Sending someone a link to memory hacking tools or a trainer programs.
-- Teaching someone how to hide cheating.
-- Creating a non-allowed complex script and sharing it around even if you never use it yourself.
+- Enseigner à quelqu'un comment utiliser des outils de piratage de mémoire.
+- Poster sur le forum pour promovoir une méthode flagrante d'édition.
+- Envoyer à quelqu'un un lien vers des outils de piratage de mémoire ou un programme "trainers".
+- Apprendre à quelqu'un comment tricher et s'en cacher.
+- Créer un script complexe non autorisé et le partager même si vous ne l'avez jamais utilisé vous-même.
 
 ### <a name="not-allowed-10"></a>10. Do not use in-game cheat codes unless it is specified as allowed by the developer.
 
