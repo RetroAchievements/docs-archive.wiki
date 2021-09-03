@@ -123,7 +123,7 @@ Les logiciels qui peuvent augmenter votre puissance en jeu, débloquer les modes
 
 ### <a name="not-allowed-6"></a>6. Ne pas utiliser de TAS (tool-assisted speedrunning), bots, ou scripts complexe pour débloquer des succès.
 
-Il s'agit de scripts avancés pour le jeu qui vont bien au-delà de la simple fonction (parfois liée à l'horloge interne) qui permettent de maintenir une activité complexe et unique en jeu sans interraction humaine et qui ne suivent pas un schéma réccurent.
+Il s'agit de scripts avancés pour le jeu qui vont bien au-delà de la simple fonction (parfois liée à l'horloge interne) qui permettent de maintenir une activité complexe et unique en jeu sans interaction humaine et qui ne suivent pas un schéma récurrent.
 
 **Exemples**:
 
