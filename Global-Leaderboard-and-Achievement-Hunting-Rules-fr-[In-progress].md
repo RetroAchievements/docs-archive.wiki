@@ -65,7 +65,7 @@ Donc, si vous appréciez RetroAchievements mais ne souhaitez pas participer à l
 5. [Ne pas utiliser de fichiers de jeu ou de logiciels connus comme étant des "trainers".](#not-allowed-5)
 6. [Ne pas utiliser de TAS (tool-assisted speedrunning), bots, ou scripts complexe pour débloquer des succès.](#not-allowed-6)
 7. [Ne pas partager son compte pour que d'autres débloquent des succès à votre place.](#not-allowed-7)
-8. [Do not be abusive to developers.](#not-allowed-8)
+8. [Ne soyez pas insultant avec les développeurs.](#not-allowed-8)
 9. [Do not create or share cheating methods.](#not-allowed-9)
 10. [Do not use in-game cheat codes unless it is specified as allowed by the developer.](#not-allowed-10)
 
@@ -143,12 +143,11 @@ Même votre "petit frère" ou votre "cousin". Vous devez débloquer les succès 
 - Laisser votre petit frère s'occuper du farm d'un succès.
 
 
-### <a name="not-allowed-8"></a>8. Do not be abusive to developers
+### <a name="not-allowed-8"></a>8. Ne soyez pas insultant avec les développeurs.
 
-Via forums, PMs, discord, email, etc. You’re allowed to complain, ask for changes, leave negative reviews/comments and other such respectful criticisms, but you give all of us in the achievement hunting community a really bad name when you harass/attack developers because of what they did to their game’s achievements.
+Via forums, MPs, discord, courriel, etc. Vous n'êtes pas autorisé à vous plaindre, solliciter des changements, poster des analyses ou commentaires négatifs ou tout autre critique irrespectueuse. En attaquant, harcelant les développeurs au sujet de leur travail sur les succès, c'est notre image au sein de la communauté des chasseurs de succès que vous salissez.
 
-**Examples**: Issuing threats or flagrant insults to devs because they added achievements to their game that you do not like; using extreme/excessive rudeness while demanding a developer remove or change achievements; etc.
-
+**Exemples**: Poster des menaces ou des insultes flagrante envers un développeur pour avoir ajouter à un jeu un succès que vous n'aimez pas. Faire preuve d'incivilité en demandant à un développeur de retirer ou modifier un succès, etc.
 
 ### <a name="not-allowed-9"></a>9. Do not create or share cheating methods.
 
