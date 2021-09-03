@@ -64,7 +64,7 @@ Donc, si vous appréciez RetroAchievements mais ne souhaitez pas participer à l
 4. [Ne pas modifier les fichiers du jeu ou la mémoire par quelque moyen que ce soit.](#not-allowed-4)
 5. [Ne pas utiliser de fichiers de jeu ou de logiciels connus comme étant des "trainers".](#not-allowed-5)
 6. [Ne pas utiliser de TAS (tool-assisted speedrunning), bots, ou scripts complexe pour débloquer des succès.](#not-allowed-6)
-7. [Do not allow other people to access your account and earn achievements for you.](#not-allowed-7)
+7. [Ne pas partager son compte pour que d'autres débloquent des succès à votre place.](#not-allowed-7)
 8. [Do not be abusive to developers.](#not-allowed-8)
 9. [Do not create or share cheating methods.](#not-allowed-9)
 10. [Do not use in-game cheat codes unless it is specified as allowed by the developer.](#not-allowed-10)
@@ -132,15 +132,15 @@ Il s'agit de scripts avancés pour le jeu qui vont bien au-delà de la simple fo
 - utiliser un script complexe impliquant des actions uniques qui finit de larges portions du jeu voire le jeu complètement sans intervention humaine.
 
 
-### <a name="not-allowed-7"></a>7. Do not allow other users to access your account and earn achievements for you.
+### <a name="not-allowed-7"></a>7. Ne pas partager son compte pour que d'autres débloquent des succès à votre place.
 
-Including your "little brother" or your "cousin". You must earn your achievements yourself. Letting people earn achievements on your account is not allowed in general and if anyone cheats or breaks the rules on your account, you will still be held accountable.
+Même votre "petit frère" ou votre "cousin". Vous devez débloquer les succès par vous-même. Laisser d'autres personnes débloquer des succès sur votre compte n'est pas permis et si quelqu'un d'autre que vous triche ou enfreint les règles sur votre compte, c'est vous qui serez tenu pour responsable.
 
-**Examples**:
+**Exemples**:
 
-- Having a friend who is more skilled at a game complete a difficult section for you in a single-player game.
-- Letting someone log into your RA account to beat a difficult part of a game for you.
-- Letting your little brother work on a grindy achievement for you.
+- Un ami plus talentueux débloque une partie difficile du jeu.
+- Laisser quelqu'un se connecter à votre compte pour compléter une partie difficile d'un jeu.
+- Laisser votre petit frère s'occuper du farm d'un succès.
 
 
 ### <a name="not-allowed-8"></a>8. Do not be abusive to developers
