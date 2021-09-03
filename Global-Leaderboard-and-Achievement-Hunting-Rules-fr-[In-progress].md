@@ -59,7 +59,7 @@ Donc, si vous appréciez RetroAchievements mais ne souhaitez pas participer à l
 
 1. [Ne pas utiliser de méthode qui contournerait le code du succès afin de le débloquer instantanément.
 .](#not-allowed-1)
-2. [Do not earn achievements in a way that is unintended by the achievement developer.](#not-allowed-2)
+2. [Ne pas gagner le succès d'une manière qui n'a pas été prévue par le développeur de succès.](#not-allowed-2)
 3. [Do not use save files or passwords that are not your own or were made by under other conditions of play.](#not-allowed-3)
 4. [Do not modify the game's file(s) or memory by any means.](#not-allowed-4)
 5. [Do not use game files or programs known as "trainers".](#not-allowed-5)
@@ -90,16 +90,16 @@ Consultez aussi [Ce qui est permis 2](#allowed-2).
 - Vous découvrez un moyen de faire un succès 0 dommages sur un boss alors que vous en prenez.
 
 
-### <a name="not-allowed-3"></a>3. Do not use save files or passwords that are not your own or were made by under other conditions of play.
+### <a name="not-allowed-3"></a>3. Ne pas utiliser de sauvegardes ou mots de passe fourni par un autre joueur ou issus de conditions de jeu différentes.
 
-Occasionally a developer might provide a save file or password for you to use to earn certain achievements. This is appropriate according to the judgement of the set developer.
+À l'occasion, un développeur peut éventuellement fournir une sauvegarde ou un mot de passe afin de débloquer un succès. C'est approprié dans le sens où c'est le développeur qui l'a décidé ainsi.
 
-**Examples**:
+**Exemples**:
 
-- Downloading a clicker game save online.
-- Begging a friend to send you his save file because your house burned down and you lost all your PC files.
-- Loading a save file for Hardcore you created in a while playing on a non-RA emulator.
-- Loading a save file for Hardcore you created in Softcore in order to gain Hardcore points.
+- Télécharger une sauvegarde d'un jeu à clics.
+- Supplier un ami pour qu'il vous envoie sa sauvegarde car votre maison a brûlé et vous avez perdu tous vos fichiers.
+- Utiliser une sauvegarde en Hardcore que vous avez créée sur un émulateur non supporté par RA.
+- Utiliser une sauvegarde en Hardcore créée en Softcore pour gagner des points supplémentaires.
 
 ### <a name="not-allowed-4"></a>4. Do not modify the game's file(s) or memory by any means.
 
