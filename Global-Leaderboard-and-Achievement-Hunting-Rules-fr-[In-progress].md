@@ -60,8 +60,8 @@ Donc, si vous appréciez RetroAchievements mais ne souhaitez pas participer à l
 1. [Ne pas utiliser de méthode qui contournerait le code du succès afin de le débloquer instantanément.
 .](#not-allowed-1)
 2. [Ne pas gagner le succès d'une manière qui n'a pas été prévue par le développeur de succès.](#not-allowed-2)
-3. [Do not use save files or passwords that are not your own or were made by under other conditions of play.](#not-allowed-3)
-4. [Do not modify the game's file(s) or memory by any means.](#not-allowed-4)
+3. [Ne pas utiliser de sauvegardes ou mots de passe fourni par un autre joueur ou issus de conditions de jeu différentes.](#not-allowed-3)
+4. [Ne pas modifier les fichiers du jeu ou la mémoire par quelque moyen que ce soit.](#not-allowed-4)
 5. [Do not use game files or programs known as "trainers".](#not-allowed-5)
 6. [Do not use TAS (tool-assisted speedrunning), bots, or complex scripting to gain achievements.](#not-allowed-6)
 7. [Do not allow other people to access your account and earn achievements for you.](#not-allowed-7)
@@ -101,12 +101,12 @@ Consultez aussi [Ce qui est permis 2](#allowed-2).
 - Utiliser une sauvegarde en Hardcore que vous avez créée sur un émulateur non supporté par RA.
 - Utiliser une sauvegarde en Hardcore créée en Softcore pour gagner des points supplémentaires.
 
-### <a name="not-allowed-4"></a>4. Do not modify the game's file(s) or memory by any means.
+### <a name="not-allowed-4"></a>4. Ne pas modifier les fichiers du jeu ou la mémoire par quelque moyen que ce soit.
 
-**Examples**:
+**Exemples**:
 
-- Opening up specific game files with a text/hex editor and changing values to what you want; editing properties such as "read-only" for game files; etc. 
-- Editing the stats or unlocks in a game, and then saving the data.
+- Ouvrir les fichiers d'un jeu avec un éditeur de texte ou hexadécimal et changer une valeur pour obtenir ce que l'on veut, changer les propriétés d'un fichier et notamment "lecture seule", etc. 
+- Modifier dans un jeu les statistiques ou l'avancement et sauvegarder les données.
 
 
 ### <a name="not-allowed-5"></a>5. Do not use game files or programs known as "trainers".
