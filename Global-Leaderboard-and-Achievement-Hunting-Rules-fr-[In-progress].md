@@ -62,7 +62,7 @@ Donc, si vous appréciez RetroAchievements mais ne souhaitez pas participer à l
 2. [Ne pas gagner le succès d'une manière qui n'a pas été prévue par le développeur de succès.](#not-allowed-2)
 3. [Ne pas utiliser de sauvegardes ou mots de passe fourni par un autre joueur ou issus de conditions de jeu différentes.](#not-allowed-3)
 4. [Ne pas modifier les fichiers du jeu ou la mémoire par quelque moyen que ce soit.](#not-allowed-4)
-5. [Do not use game files or programs known as "trainers".](#not-allowed-5)
+5. [Ne pas utiliser de fichiers de jeu ou de logiciels connus comme étant des "trainers".](#not-allowed-5)
 6. [Do not use TAS (tool-assisted speedrunning), bots, or complex scripting to gain achievements.](#not-allowed-6)
 7. [Do not allow other people to access your account and earn achievements for you.](#not-allowed-7)
 8. [Do not be abusive to developers.](#not-allowed-8)
@@ -109,16 +109,16 @@ Consultez aussi [Ce qui est permis 2](#allowed-2).
 - Modifier dans un jeu les statistiques ou l'avancement et sauvegarder les données.
 
 
-### <a name="not-allowed-5"></a>5. Do not use game files or programs known as "trainers".
+### <a name="not-allowed-5"></a>5. Ne pas utiliser de fichiers de jeu ou de logiciels connus comme étant des "trainers".
 
-Programs which can boost your powers in games, unlock debug modes, speed the game up, modify game code, etc.
+Les logiciels qui peuvent augmenter votre puissance en jeu, débloquer les modes débogage, accélérer le jeu, modifier le code du jeu, etc.
 
-**Examples**:
+**Exemples**:
 
-- Using a trainer program for anything.
-- Using trained ROMs for any game (they will not be linked).
-- Using unofficial/old mods/emulators that act as trainers or debug/cheat toolsets.
-- Game Genie / Action Replay and other such similar cheat tools.
+- Utiliser un logiciel "trainer" pour quoi que ce soit.
+- Utiliser une ROM modifiée ("trainer") qu'importe le jeu (il sera pas associé à la série de succès).
+- Utiliser un émulateur non officiel, un vieu mod qui agit comme un "trainer" ou comme outil de débogage ou de tricherie.
+- Game Genie / Action Replay et tout autre outil similaire de tricherie.
 
 
 ### <a name="not-allowed-6"></a>6. Do not use TAS (tool-assisted speedrunning), bots, or complex scripting to gain achievements.
