@@ -63,7 +63,7 @@ Donc, si vous appréciez RetroAchievements mais ne souhaitez pas participer à l
 3. [Ne pas utiliser de sauvegardes ou mots de passe fourni par un autre joueur ou issus de conditions de jeu différentes.](#not-allowed-3)
 4. [Ne pas modifier les fichiers du jeu ou la mémoire par quelque moyen que ce soit.](#not-allowed-4)
 5. [Ne pas utiliser de fichiers de jeu ou de logiciels connus comme étant des "trainers".](#not-allowed-5)
-6. [Do not use TAS (tool-assisted speedrunning), bots, or complex scripting to gain achievements.](#not-allowed-6)
+6. [Ne pas utiliser de TAS (tool-assisted speedrunning), bots, ou scripts complexe pour débloquer des succès.](#not-allowed-6)
 7. [Do not allow other people to access your account and earn achievements for you.](#not-allowed-7)
 8. [Do not be abusive to developers.](#not-allowed-8)
 9. [Do not create or share cheating methods.](#not-allowed-9)
@@ -121,9 +121,9 @@ Les logiciels qui peuvent augmenter votre puissance en jeu, débloquer les modes
 - Game Genie / Action Replay et tout autre outil similaire de tricherie.
 
 
-### <a name="not-allowed-6"></a>6. Do not use TAS (tool-assisted speedrunning), bots, or complex scripting to gain achievements.
+### <a name="not-allowed-6"></a>6. Ne pas utiliser de TAS (tool-assisted speedrunning), bots, ou scripts complexe pour débloquer des succès.
 
-These are all advanced scripting of a game far beyond simple tasks (sometimes even synced to clockspeed) to allow complex, unique, and/or non-monotonous/non-repetitive sections of a game to be played without human interaction.
+Il s'agit de scripts avancés pour le jeu qui vont bien au-delà de la simple fonction (parfois liée à l'horloge interne) qui permettent de maintenir une activité complexe et unique en jeu sans interraction humaine et qui ne suivent pas un schéma réccurent.
 
 **Exemples**:
 
