@@ -246,11 +246,11 @@ Si vous avez des preuves que vous avez joué sans tricher, envoyez un message à
 
 Si vous voulez aller de l'avant et admettre d'avoir triché, un tel comportement sera grandement apprécié et nous en tiendrons compte pour la décision.
 
-## If You Need Help
+## Besoin d'aide
 
-If you ever have a question, comment, or suggestions - feel welcome to contact RAdmin or the RA staff (@mods and @admins) on our discord server.
+Si vous avez des questions, un commentaire, des suggestions n'hésitez pas à contacter RAdmin ou l'équipe RA (@mods and @admins) sur notre serveur Discord.
 
-These rules will be amended from time to time as needed.
+Ces règles seront modifiées à l'occasion quand le besoin s'en fera sentir.
 
 
 
