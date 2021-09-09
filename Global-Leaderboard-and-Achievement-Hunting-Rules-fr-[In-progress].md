@@ -236,17 +236,15 @@ Aussitôt qu'une tricherie aura été détectée, le compte sera basculé dans l
 
 
 
-## How to Clean and Appeal Cheating
+## Comment effacer l'ardoise ou faire appel de tricherie
 
-The fastest way: Reset all your points. If you've been previously **untracked** and would like it reversed please inform RAdmin of your action.
+Le moyen le plus rapide : remise à 0 de tous vos points. Si votre compte a été basculé dans les **non classés** et que vous souhhaitez l'annuler, merci d'informer Radmin de votre action.
 
-**WARNING**: unlocking achievements using methods outside supported emulators results in having your account set as untracked. When this happens, the only way to be on the global leaderboard again is by doing a full reset of all achievements on your profile. There are no exceptions and no appeals.
+**ATTENTION**: débloquer des succès en utilisant des méthodes non supportées par l'émulateur entraîne le basculement du compte dans les non classés. Quand cela arrive, la seule solution pour revenir dans le classement global est de supprimer l'intégralité des succès de votre compte. Il n'y aura pas ni recours ni exceptions.
 
-If you have ways to prove you played without cheating, send a message to RAdmin, but keep in mind that RA staff are all volunteers and it can take time to judge your case.
+Si vous avez des preuves que vous avez joué sans tricher, envoyez un message à RAdmin, mais gardez à l'esprit que l'équipe RA sont tous volontaires et que cela peut prendre du temps pour que votre situation soit étudiée.
 
-If you wish to come forward and admit cheating, this will be greatly appreciated and taken into consideration during your appeal.
-
-
+Si vous voulez aller de l'avant et admettre d'avoir triché, un tel comportement sera grandement apprécié et nous en tiendrons compte pour la décision.
 
 ## If You Need Help
 
