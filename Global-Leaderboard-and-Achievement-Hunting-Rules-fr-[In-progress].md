@@ -67,7 +67,7 @@ Donc, si vous appréciez RetroAchievements mais ne souhaitez pas participer à l
 7. [Ne pas partager son compte pour que d'autres débloquent des succès à votre place.](#not-allowed-7)
 8. [Ne soyez pas insultant avec les développeurs.](#not-allowed-8)
 9. [Ne créez et partagez aucune méthode de tricherie.](#not-allowed-9)
-10. [Do not use in-game cheat codes unless it is specified as allowed by the developer.](#not-allowed-10)
+10. [N'utilisez pas de code de tricherie à moins que ce ne soit spécifiquement permis par le développeur.](#not-allowed-10)
 
 ### <a name="Not-allowed-1"></a>1. Ne pas utiliser de méthode qui contournerait le code du succès afin de le débloquer instantanément.
 
@@ -117,7 +117,7 @@ Les logiciels qui peuvent augmenter votre puissance en jeu, débloquer les modes
 
 - Utiliser un logiciel "trainer" pour quoi que ce soit.
 - Utiliser une ROM modifiée ("trainer") qu'importe le jeu (il sera pas associé à la série de succès).
-- Utiliser un émulateur non officiel, un vieu mod qui agit comme un "trainer" ou comme outil de débogage ou de tricherie.
+- Utiliser un émulateur non officiel, un vieux mod qui agit comme un "trainer" ou comme outil de débogage ou de tricherie.
 - Game Genie / Action Replay et tout autre outil similaire de tricherie.
 
 
@@ -154,16 +154,16 @@ Via forums, MPs, discord, courriel, etc. Vous n'êtes pas autorisé à vous plai
 **Exemples**:
 
 - Enseigner à quelqu'un comment utiliser des outils de piratage de mémoire.
-- Poster sur le forum pour promovoir une méthode flagrante d'édition.
+- Poster sur le forum pour promouvoir une méthode flagrante d'édition.
 - Envoyer à quelqu'un un lien vers des outils de piratage de mémoire ou un programme "trainers".
 - Apprendre à quelqu'un comment tricher et s'en cacher.
 - Créer un script complexe non autorisé et le partager même si vous ne l'avez jamais utilisé vous-même.
 
-### <a name="not-allowed-10"></a>10. Do not use in-game cheat codes unless it is specified as allowed by the developer.
+### <a name="not-allowed-10"></a>10. N'utilisez pas de code de tricherie à moins que ce ne soit spécifiquement permis par le développeur.
 
-The other side of the coin for [allowed 2](#allowed-2). Cheat codes and debug modes are not allowed unless the developer has made note of which and when it is allowed. Even if the achievements are earnable with cheat codes this is usually unintended behavior, considered cheating if done intentionally, and should be reported as a bug via the ticket system.
+Le côté face de [Ce qui est permis 2](#allowed-2). Les codes de tricherie et les modes de débogage ne sont pas permis à moins que le développeur n'ait indiqué le contraire et dans quelles conditions. Même si les succès sont déblocables via un code de tricherie, il ne s'agit pas d'un comportement attendu et considéré comme de la tricherie si intentionnel. Cela doit être signalé en tant que bogue via le système de signalement.
 
-## Allowed
+## Ce qui est permis
 
 1. [L'accélération du jeu est permise.](#allowed-1)
 2. [*When explicitly said in achievement's description*, in-game cheat codes/modes and in-game debug tools are allowed.](#allowed-2)
