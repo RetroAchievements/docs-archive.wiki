@@ -19,7 +19,7 @@ Ces règles ont été conçues pour maintenir une compétition dans le [Classeme
 - [Mode Hardcore](#mode-hardcore)
 - [Non classés](#non-classés)
 - [Interdit](#interdit)
-- [Autorisé](#allowed)
+- [Ce qui est permis](#ce-qui-est-permis)
 - [Sanctions pour tricherie](#penalties-for-cheating)
 - [Comment repartir de 0 ou faire appel après tricherie](#how-to-clean-and-appeal-cheating)
 - [Si vous avez besoin d'aide](#if-you-need-help)
