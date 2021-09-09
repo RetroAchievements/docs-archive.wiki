@@ -195,19 +195,18 @@ Les développeurs de succès ont pour instruction de [protéger leur travail de 
 
 ### <a name="allowed-3"></a>3. Utiliser des glitchs, exploits ou des stratégies non prévues mais efficaces est permis.
 
-In-game glitches/exploits/cheesy tactics are allowed, *however developers can code their achievements to disallow them programatically.* It's usually mentioned in the achievement's description.
+Utiliser des glitchs, exploits ou des stratégies non prévues mais efficaces est permis, *cependant les développeurs peuvent l'empêcher dans le code.* C'est généralement indiqué dans la description du succès.
 
-This does not include when there are flaws in the achievement developer's code. In such cases, please create a ticket report, and earn the achievement as intended by the developer. See also [not allowed rule 2](#not-allowed-2).
+Cette règle n'est pas valable dans le cas de présence de failles dans le code du développeur. Dans ce cas précis, procédez à un signalement et débloquez le succès comme prévu initialement par le développeur. Consultez aussi [Interdit 2](#not-allowed-2).
 
-**Examples**:
+**Exemples**:
 
-- Breaking out out of normal bounds to avoid enemies.
-- Doing something strange inside of a game to "bug a game out" so you become invincible.
-- Accessing powerful items earlier than intended.
-- Standing somewhere enemies can’t hit you.
+- Franchir les limites permises par le jeu pour éviter des ennemis.
+- Faire quelque chose d'étrange dans un jeu afin de le faire buguer et devenir invincible.
+- Obtenir des objets puissant plus tôt que prévu.
+- Se positionner hors de portée des ennemis tout en pouvant les toucher.
 
-**Examples where developers disallow it**: Megaman (NES) - beat bosses damageless without using the pause glitch.
-
+**Exemple pour lequel les développeurs l'empêchent**: Megaman (NES) - battre les boss sans prendre de dégâts sans utiliser le glitch de la pause.
 
 ### <a name="allowed-4"></a>4. Using online guides/walkthroughs is allowed.
 
