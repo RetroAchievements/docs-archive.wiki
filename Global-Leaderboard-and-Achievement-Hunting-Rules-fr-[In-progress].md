@@ -168,7 +168,7 @@ Le côté face de [Ce qui est permis 2](#allowed-2). Les codes de tricherie et l
 1. [L'accélération du jeu est permise.](#allowed-1)
 2. [*Lorsque la description du succès l'indique explicitement*, les codes/modes de tricherie et les outils de débogage sont autorisés.](#allowed-2)
 3. [Utiliser des glitchs, exploits ou des stratégies non prévues mais efficaces est permis.](#allowed-3)
-4. [Using online guides/walkthroughs is allowed.](#allowed-4)
+4. [Utiliser un guide en ligne est permis.](#allowed-4)
 5. [Playing co-op/competitive games with another player or players is allowed.](#allowed-5)
 6. [Turbo is allowed.](#allowed-6)
 
@@ -208,11 +208,11 @@ Cette règle n'est pas valable dans le cas de présence de failles dans le code 
 
 **Exemple pour lequel les développeurs l'empêchent**: Megaman (NES) - battre les boss sans prendre de dégâts sans utiliser le glitch de la pause.
 
-### <a name="allowed-4"></a>4. Using online guides/walkthroughs is allowed.
+### <a name="allowed-4"></a>4. Utiliser un guide en ligne est permis..
 
-**Examples**: youtube video guides; GameFAQs; puzzle solutions; collectible lists; etc.
+**Exemples**: guides vidéo sur Youtube; GameFAQs; solutions d'enigmes; listes d'objets à collectionner.
 
-**A note on honesty**: Using solvers for sudoku/picross is considered cheating.  Unenforceable tolerated cheating but cheating nonetheless.
+**Précision d'honnêteté**: Utiliser un résolveur pour sudoku/picross est considéré comme de la tricherie. De la tricherie qu'on ne peut punir et donc tolérée mais de la tricherie tout de même.
 
 ### <a name="allowed-5"></a>5. Playing co-op/competitive games with another player or players is allowed.
 
