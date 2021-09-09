@@ -116,7 +116,7 @@ Les logiciels qui peuvent augmenter votre puissance en jeu, débloquer les modes
 **Exemples** :
 
 - Utiliser un logiciel "trainer" pour quoi que ce soit.
-- Utiliser une ROM modifiée ("trainer") qu'importe le jeu (il sera pas associé à la série de succès).
+- Utiliser une ROM modifiée ("trainer") qu'importe le jeu (elle ne sera pas associée à la série de succès).
 - Utiliser un émulateur non officiel, un vieux mod qui agit comme un "trainer" ou comme outil de débogage ou de tricherie.
 - Game Genie / Action Replay et tout autre outil similaire de tricherie.
 
