@@ -71,7 +71,7 @@ Donc, si vous appréciez RetroAchievements mais ne souhaitez pas participer à l
 
 ### <a name="Not-allowed-1"></a>1. Ne pas utiliser de méthode qui contournerait le code du succès afin de le débloquer instantanément.
 
-Même si vous "auriez dû" le débloquer. Même si le jeu est bogué. Même si le succès est retiré ou qu'il ne fonctionne plus. Lorsque c'est détecté, le compte incriminé bascule dans les comptes **[Non classés](#untracked)**.
+Même si vous "auriez dû" le débloquer. Même si le jeu est bogué. Même si le succès est retiré ou qu'il ne fonctionne plus. Lorsque c'est détecté, le compte incriminé bascule dans les comptes **[Non classés](#non-classés)**.
 
 Si vous deviez débloquer un succès, mais que ça n'a pas été le cas, ou que l'enregistrement sur le site Internet n'a pas eu lieu à cause de problème réseau, vous devez [suivre la procédure décrite dans la FAQ pour débloquer un succès manuellement](FAQ#i-completed-a-hard-cheevo-but-it-didnt-trigger-can-it-be-manually-awarded-to-me).
 
