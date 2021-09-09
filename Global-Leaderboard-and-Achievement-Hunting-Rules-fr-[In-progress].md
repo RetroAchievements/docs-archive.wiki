@@ -170,7 +170,7 @@ Le côté face de [Ce qui est permis 2](#allowed-2). Les codes de tricherie et l
 3. [Utiliser des glitchs, exploits ou des stratégies non prévues mais efficaces est permis.](#allowed-3)
 4. [Utiliser un guide en ligne est permis.](#allowed-4)
 5. [Jouer à un jeu compétitif/co-op avec un ou plusieurs joueurs est autorisé.](#allowed-5)
-6. [Turbo is allowed.](#allowed-6)
+6. [Le Turbo est autorisé.](#allowed-6)
 
 
 ### <a name="allowed-1"></a>1. L'accélération du jeu est permise.
@@ -223,11 +223,11 @@ Consultez aussi [Interdit 2](#not-allowed-2).
 **Exemples**: un ami talentueux qui joue à Streets of Rage ou Goof Troop avec vous; etc.
 
 
-### <a name="allowed-6"></a>6. Turbo is allowed.
+### <a name="allowed-6"></a>6. Le Turbo est autorisé.
 
-Turbo is where you hold a single button down and the button is automatically re-pressed again and again quickly. Turbo is either built into controllers, or into emulation software. In either case it is allowed.
+Le Turbo, c'est quand vous pressez un bouton et qu'il est automatiquement pressé de nouveau de manière répétitive et rapide. Le Turbo est soit inclus avec une manette soit logiciel avec l'émulateur. Dans les deux cas, c'est autorisé.
 
-In cases where there is any more complex scripting than repeating the same button in quick succession, this is not allowed. See [Not allowed 6](#not-allowed-6).
+Dans le cas où un script plus complexe (plus qu'un bouton) est répété, ce n'est pas autorisé. Consultez [Interdit 6](#not-allowed-6).
 
 
 
