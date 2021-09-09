@@ -75,7 +75,7 @@ Même si vous "auriez dû" le débloquer. Même si le jeu est bogué. Même si l
 
 Si vous deviez débloquer un succès, mais que ça n'a pas été le cas, ou que l'enregistrement sur le site Internet n'a pas eu lieu à cause de problème réseau, vous devez [suivre la procédure décrite dans la FAQ pour débloquer un succès manuellement](FAQ#i-completed-a-hard-cheevo-but-it-didnt-trigger-can-it-be-manually-awarded-to-me).
 
-**NOTE**: Assurez-vous de bien utiliser la dernière version en date de l'émulateur approuvé.
+**NOTE** : Assurez-vous de bien utiliser la dernière version en date de l'émulateur approuvé.
 
 ### <a name="not-allowed-2"></a>2. Ne pas gagner le succès d'une manière qui n'a pas été prévue par le développeur de succès.
 
@@ -83,7 +83,7 @@ Si vous découvrez une porte dérobée pour accomplir un succès, signalez-la en
 
 Consultez aussi [Ce qui est permis 2](#allowed-2).
 
-**Exemples:** 
+**Exemples** : 
 
 - Vous débloquez un succès pour avoir fini un niveau en utilisant un code de tricherie de sélection de niveau. C'est un bogue qui doit être rapporté et corrigé.
 - Vous déclenchez un succès de progression de niveau en revenant en arrière puis en avant entre deux salles.
@@ -94,7 +94,7 @@ Consultez aussi [Ce qui est permis 2](#allowed-2).
 
 À l'occasion, un développeur peut éventuellement fournir une sauvegarde ou un mot de passe afin de débloquer un succès. C'est approprié dans le sens où c'est le développeur qui l'a décidé ainsi.
 
-**Exemples**:
+**Exemples** :
 
 - Télécharger une sauvegarde d'un jeu à clics.
 - Supplier un ami pour qu'il vous envoie sa sauvegarde car votre maison a brûlé et vous avez perdu tous vos fichiers.
@@ -103,7 +103,7 @@ Consultez aussi [Ce qui est permis 2](#allowed-2).
 
 ### <a name="not-allowed-4"></a>4. Ne pas modifier les fichiers du jeu ou la mémoire par quelque moyen que ce soit.
 
-**Exemples**:
+**Exemples** :
 
 - Ouvrir les fichiers d'un jeu avec un éditeur de texte ou hexadécimal et changer une valeur pour obtenir ce que l'on veut, changer les propriétés d'un fichier et notamment "lecture seule", etc. 
 - Modifier dans un jeu les statistiques ou l'avancement et sauvegarder les données.
@@ -113,7 +113,7 @@ Consultez aussi [Ce qui est permis 2](#allowed-2).
 
 Les logiciels qui peuvent augmenter votre puissance en jeu, débloquer les modes débogage, accélérer le jeu, modifier le code du jeu, etc.
 
-**Exemples**:
+**Exemples** :
 
 - Utiliser un logiciel "trainer" pour quoi que ce soit.
 - Utiliser une ROM modifiée ("trainer") qu'importe le jeu (il sera pas associé à la série de succès).
@@ -125,7 +125,7 @@ Les logiciels qui peuvent augmenter votre puissance en jeu, débloquer les modes
 
 Il s'agit de scripts avancés pour le jeu qui vont bien au-delà de la simple fonction (parfois liée à l'horloge interne) qui permettent de maintenir une activité complexe et unique en jeu sans interaction humaine et qui ne suivent pas un schéma récurrent.
 
-**Exemples**:
+**Exemples** :
 
 - utiliser un TAS pour accomplir un speedrun difficile ou un succès 0 mort.
 - utiliser un script complexe avec des fonctionnalités avancées.
@@ -136,7 +136,7 @@ Il s'agit de scripts avancés pour le jeu qui vont bien au-delà de la simple fo
 
 Même votre "petit frère" ou votre "cousin". Vous devez débloquer les succès par vous-même. Laisser d'autres personnes débloquer des succès sur votre compte n'est pas permis et si quelqu'un d'autre que vous triche ou enfreint les règles sur votre compte, c'est vous qui serez tenu pour responsable.
 
-**Exemples**:
+**Exemples** :
 
 - Un ami plus talentueux débloque une partie difficile du jeu.
 - Laisser quelqu'un se connecter à votre compte pour compléter une partie difficile d'un jeu.
@@ -147,11 +147,11 @@ Même votre "petit frère" ou votre "cousin". Vous devez débloquer les succès 
 
 Via forums, MPs, discord, courriel, etc. Vous n'êtes pas autorisé à vous plaindre, solliciter des changements, poster des analyses ou commentaires négatifs ou tout autre critique irrespectueuse. En attaquant, harcelant les développeurs au sujet de leur travail sur les succès, c'est notre image au sein de la communauté des chasseurs de succès que vous salissez.
 
-**Exemples**: Poster des menaces ou des insultes flagrante envers un développeur pour avoir ajouter à un jeu un succès que vous n'aimez pas. Faire preuve d'incivilité en demandant à un développeur de retirer ou modifier un succès, etc.
+**Exemples** : Poster des menaces ou des insultes flagrante envers un développeur pour avoir ajouter à un jeu un succès que vous n'aimez pas. Faire preuve d'incivilité en demandant à un développeur de retirer ou modifier un succès, etc.
 
 ### <a name="not-allowed-9"></a>9. Ne créez et partagez aucune méthode de tricherie.
 
-**Exemples**:
+**Exemples** :
 
 - Enseigner à quelqu'un comment utiliser des outils de piratage de mémoire.
 - Poster sur le forum pour promouvoir une méthode flagrante d'édition.
@@ -177,7 +177,7 @@ Le côté face de [Ce qui est permis 2](#allowed-2). Les codes de tricherie et l
 
 Même en mode hardcore, l'accélération du jeu est autorisée en tant que commodité moderne. Il est ~~communément~~ admis que l'accélération ne présente pas de risque de fausser le classement. Elle est donc disponible pour tous.
 
-**NOTE**: en mode *softcore* les sauvegardes d'état, les retours en arrière et les ralentissements sont autorisés, mais attendez vous à des problèmes. Read in [this link Why you shouldn't use the load state feature](Why-you-shouldn't-use-the-load-state-feature).
+**NOTE** : en mode *softcore* les sauvegardes d'état, les retours en arrière et les ralentissements sont autorisés, mais attendez vous à des problèmes. Read in [this link Why you shouldn't use the load state feature](Why-you-shouldn't-use-the-load-state-feature).
 
 
 ### <a name="allowed-2"></a>2. *Lorsque la description du succès l'indique explicitement*, les codes/modes de tricherie et les outils de débogage sont autorisés.
@@ -188,7 +188,7 @@ Les développeurs de succès ont pour instruction de [protéger leur travail de 
 
 **NOTE**: si vous découvrez qu'un succès est déblocable en trichant sans que ce soit indiqué dans son descriptif, procédez à un signalement.
 
-**Examples**:
+**Examples** :
 
 - Dans [Tetris (Game Boy)](http://retroachievements.org/game/508) vous pouvez activer la tricherie d'accélération pour débloquer le succès [Challenge of the Gods](http://retroachievements.org/achievement/46820), pour lequel vous devez nettoyer 20 lignes à la vitesse 19.
 - Dans [Guerrilla War (NES)](http://retroachievements.org/game/1727) vous êtes autorisés à utiliser l'écran de sélection des niveaux et de difficulté pour débloquer le succès pour lequel vous devez finir des niveaux sans tuer d'otages.
@@ -199,7 +199,7 @@ Utiliser des glitchs, exploits ou des stratégies non prévues mais efficaces es
 
 Cette règle n'est pas valable dans le cas de présence de failles dans le code du développeur. Dans ce cas précis, procédez à un signalement et débloquez le succès comme prévu initialement par le développeur. Consultez aussi [Interdit 2](#not-allowed-2).
 
-**Exemples**:
+**Exemples** :
 
 - Franchir les limites permises par le jeu pour éviter des ennemis.
 - Faire quelque chose d'étrange dans un jeu afin de le faire buguer et devenir invincible.
@@ -220,7 +220,7 @@ Jouer à un jeu en co-op est autorisé. *Cependant, les développeurs peuvent l'
 
 Consultez aussi [Interdit 2](#not-allowed-2).
 
-**Exemples**: un ami talentueux qui joue à Streets of Rage ou Goof Troop avec vous; etc.
+**Exemples** : un ami talentueux qui joue à Streets of Rage ou Goof Troop avec vous; etc.
 
 
 ### <a name="allowed-6"></a>6. Le Turbo est autorisé.
@@ -240,7 +240,7 @@ Aussitôt qu'une tricherie aura été détectée, le compte sera basculé dans l
 
 Le moyen le plus rapide : remise à 0 de tous vos points. Si votre compte a été basculé dans les **non classés** et que vous souhhaitez l'annuler, merci d'informer Radmin de votre action.
 
-**ATTENTION**: débloquer des succès en utilisant des méthodes non supportées par l'émulateur entraîne le basculement du compte dans les non classés. Quand cela arrive, la seule solution pour revenir dans le classement global est de supprimer l'intégralité des succès de votre compte. Il n'y aura pas ni recours ni exceptions.
+**ATTENTION** : débloquer des succès en utilisant des méthodes non supportées par l'émulateur entraîne le basculement du compte dans les non classés. Quand cela arrive, la seule solution pour revenir dans le classement global est de supprimer l'intégralité des succès de votre compte. Il n'y aura pas ni recours ni exceptions.
 
 Si vous avez des preuves que vous avez joué sans tricher, envoyez un message à RAdmin, mais gardez à l'esprit que l'équipe RA sont tous volontaires et que cela peut prendre du temps pour que votre situation soit étudiée.
 
