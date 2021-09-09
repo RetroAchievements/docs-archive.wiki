@@ -60,7 +60,7 @@ Donc, si vous appréciez RetroAchievements mais ne souhaitez pas participer à l
 1. [Ne pas utiliser de méthode qui contournerait le code du succès afin de le débloquer instantanément.
 .](#not-allowed-1)
 2. [Ne pas gagner le succès d'une manière qui n'a pas été prévue par le développeur de succès.](#not-allowed-2)
-3. [Ne pas utiliser de sauvegardes ou mots de passe fourni par un autre joueur ou issus de conditions de jeu différentes.](#not-allowed-3)
+3. [Ne pas utiliser de sauvegardes ou mots de passe fournis par un autre joueur ou issus de conditions de jeu différentes.](#not-allowed-3)
 4. [Ne pas modifier les fichiers du jeu ou la mémoire par quelque moyen que ce soit.](#not-allowed-4)
 5. [Ne pas utiliser de fichiers de jeu ou de logiciels connus comme étant des "trainers".](#not-allowed-5)
 6. [Ne pas utiliser de TAS (tool-assisted speedrunning), bots, ou scripts complexe pour débloquer des succès.](#not-allowed-6)
@@ -90,7 +90,7 @@ Consultez aussi [Ce qui est permis 2](#allowed-2).
 - Vous découvrez un moyen de faire un succès 0 dommages sur un boss alors que vous en prenez.
 
 
-### <a name="not-allowed-3"></a>3. Ne pas utiliser de sauvegardes ou mots de passe fourni par un autre joueur ou issus de conditions de jeu différentes.
+### <a name="not-allowed-3"></a>3. Ne pas utiliser de sauvegardes ou mots de passe fournis par un autre joueur ou issus de conditions de jeu différentes.
 
 À l'occasion, un développeur peut éventuellement fournir une sauvegarde ou un mot de passe afin de débloquer un succès. C'est approprié dans le sens où c'est le développeur qui l'a décidé ainsi.
 
