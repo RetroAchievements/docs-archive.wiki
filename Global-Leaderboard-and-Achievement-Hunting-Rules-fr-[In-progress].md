@@ -256,7 +256,7 @@ Ces règles seront modifiées à l'occasion quand le besoin s'en fera sentir.
 
 ## Remerciements spéciaux
 
-Ce document est fortement inspiré de [100Pals Unified Achievement Hunting Rules](https://100pals.co/rules). This version is trimmed down and tailored with topics that are relevant to the RetroAchievements context.
+Ce document est fortement inspiré de [100Pals Unified Achievement Hunting Rules](https://100pals.co/rules). Cette version a été adaptée au contenu de RetroAchievements.
 
-The [100Pals](https://100pals.co/) is a community with experienced achievement hunters that exist since achievements were first released on Steam in 2007.
+[100Pals](https://100pals.co/) est une communauté de chasseurs de succès expérimentés qui existe depuis la sortie des premiers succès sur Steam en 2007.
 
