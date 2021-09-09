@@ -169,7 +169,7 @@ Le côté face de [Ce qui est permis 2](#allowed-2). Les codes de tricherie et l
 2. [*Lorsque la description du succès l'indique explicitement*, les codes/modes de tricherie et les outils de débogage sont autorisés.](#allowed-2)
 3. [Utiliser des glitchs, exploits ou des stratégies non prévues mais efficaces est permis.](#allowed-3)
 4. [Utiliser un guide en ligne est permis.](#allowed-4)
-5. [Playing co-op/competitive games with another player or players is allowed.](#allowed-5)
+5. [Jouer à un jeu compétitif/co-op avec un ou plusieurs joueurs est autorisé.](#allowed-5)
 6. [Turbo is allowed.](#allowed-6)
 
 
@@ -214,13 +214,13 @@ Cette règle n'est pas valable dans le cas de présence de failles dans le code 
 
 **Précision d'honnêteté**: Utiliser un résolveur pour sudoku/picross est considéré comme de la tricherie. De la tricherie qu'on ne peut punir et donc tolérée mais de la tricherie tout de même.
 
-### <a name="allowed-5"></a>5. Playing co-op/competitive games with another player or players is allowed.
+### <a name="allowed-5"></a>5. Jouer à un jeu compétitif/co-op avec un ou plusieurs joueurs est autorisé.
 
-Playing co-op is allowed, *however developers can code their achievements to disallow them programatically.* It's usually mentioned in the achievement's description.
+Jouer à un jeu en co-op est autorisé. *Cependant, les développeurs peuvent l'empêcher dans le code du succès.* C'est généralement indiqué dans la description du succès.
 
-See also [not allowed rule 2](#not-allowed-2).
+Consultez aussi [Interdit 2](#not-allowed-2).
 
-**Examples**: a skilled friend playing Streets of Rage or Goof Troop with you; etc.
+**Exemples**: un ami talentueux qui joue à Streets of Rage ou Goof Troop avec vous; etc.
 
 
 ### <a name="allowed-6"></a>6. Turbo is allowed.
