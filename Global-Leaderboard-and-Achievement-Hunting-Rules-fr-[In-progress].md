@@ -51,7 +51,7 @@ Un compte **non classé** n'apparaît plus dans le classement global, son activi
 
 Cependant, un compte **non classé** peut encore profiter de RetroAchievements et gagner des badges pour avoir complété des jeux.
 
-Ce statut a été créé pour que chacun puisse faire ce qu'il veut avec son compte (comme tricher, partage son compte avec des amis ou de la famille) sans pour autant fausser l'aspect compétitif du classement global.
+Ce statut a été créé pour que chacun puisse faire ce qu'il veut avec son compte (comme tricher, partager son compte avec des amis ou de la famille) sans pour autant fausser l'aspect compétitif du classement global.
 Donc, si vous appréciez RetroAchievements mais ne souhaitez pas participer à la compétition du classement global, vous pouvez demander à basculer votre compte en non classé. Il suffit d'envoyer un message à [RAdmin](http://retroachievements.org/createmessage.php?t=RAdmin).
 
 
