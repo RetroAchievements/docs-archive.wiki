@@ -166,7 +166,7 @@ Le côté face de [Ce qui est permis 2](#allowed-2). Les codes de tricherie et l
 ## Ce qui est permis
 
 1. [L'accélération du jeu est permise.](#allowed-1)
-2. [*When explicitly said in achievement's description*, in-game cheat codes/modes and in-game debug tools are allowed.](#allowed-2)
+2. [*Lorsque la description du succès l'indique explicitement*, les codes/modes de tricherie et les outils de débogage sont autorisés.](#allowed-2)
 3. [Making use of in-game glitches, in-game exploits, and "cheesy" tactics are allowed.](#allowed-3)
 4. [Using online guides/walkthroughs is allowed.](#allowed-4)
 5. [Playing co-op/competitive games with another player or players is allowed.](#allowed-5)
@@ -175,12 +175,12 @@ Le côté face de [Ce qui est permis 2](#allowed-2). Les codes de tricherie et l
 
 ### <a name="allowed-1"></a>1. L'accélération du jeu est permise.
 
-Even in hardcore mode fast-forward is allowed, as a modern convenience. It's ~~almost~~ a consensus that fast-forward offers no risk to the fairplay and then it's available for everyone to use it.
+Même en mode hardcore, l'accélération du jeu est autorisée en tant que commodité moderne. Il est ~~communément~~ admis que l'accélération ne présente pas de risque de fausser le classement. Elle est donc disponible pour tous.
 
-**NOTE**: in *softcore* mode savestates, rewind and slow motion are also allowed, but expect to have some issues. Read in [this link Why you shouldn't use the load state feature](Why-you-shouldn't-use-the-load-state-feature).
+**NOTE**: en mode *softcore* les sauvegardes d'état, les retours en arrière et les ralentissements sont autorisés, mais attendez vous à des problèmes. Read in [this link Why you shouldn't use the load state feature](Why-you-shouldn't-use-the-load-state-feature).
 
 
-### <a name="allowed-2"></a>2. *When explicitly said in achievement's description*, in-game cheat codes/modes and in-game debug tools are allowed.
+### <a name="allowed-2"></a>2. *Lorsque la description du succès l'indique explicitement*, les codes/modes de tricherie et les outils de débogage sont autorisés.
 
 This is a complement to the [not allowed rule 2](#not-allowed-2).
 
