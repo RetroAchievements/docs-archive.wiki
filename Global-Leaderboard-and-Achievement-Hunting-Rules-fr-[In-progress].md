@@ -22,7 +22,7 @@ Ces règles ont été conçues pour maintenir une compétition dans le [Classeme
 - [Ce qui est permis](#ce-qui-est-permis)
 - [Sanctions pour tricherie](#sanctions-pour-tricherie)
 - [Comment effacer l'ardoise ou faire appel de tricherie](#comment-effacer-lardoise-ou-faire-appel-de-tricherie)
-- [Si vous avez besoin d'aide](#if-you-need-help)
+- [Si vous avez besoin d'aide](#besoin-daide)
 - [Remerciements spéciaux](#special-thanks)
 
 
