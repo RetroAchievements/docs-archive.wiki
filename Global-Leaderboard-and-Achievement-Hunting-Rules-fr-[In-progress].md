@@ -59,7 +59,7 @@ Donc, si vous appréciez RetroAchievements mais ne souhaitez pas participer à l
 
 1. [Ne pas utiliser de méthode qui contournerait le code du succès afin de le débloquer instantanément.
 .](#not-allowed-1)
-2. [Gagner le succès d'une manière qui n'a pas été prévue par le développeur de succès.](#not-allowed-2)
+2. [Ne pas gagner le succès d'une manière qui n'a pas été prévue par le développeur de succès.](#not-allowed-2)
 3. [Ne pas utiliser de sauvegardes ou mots de passe fourni par un autre joueur ou issus de conditions de jeu différentes.](#not-allowed-3)
 4. [Ne pas modifier les fichiers du jeu ou la mémoire par quelque moyen que ce soit.](#not-allowed-4)
 5. [Ne pas utiliser de fichiers de jeu ou de logiciels connus comme étant des "trainers".](#not-allowed-5)
@@ -77,7 +77,7 @@ Si vous deviez débloquer un succès, mais que ça n'a pas été le cas, ou que 
 
 **NOTE** : Assurez-vous de bien utiliser la dernière version en date de l'émulateur approuvé.
 
-### <a name="not-allowed-2"></a>2. Gagner le succès d'une manière qui n'a pas été prévue par le développeur de succès.
+### <a name="not-allowed-2"></a>2. Ne pas gagner le succès d'une manière qui n'a pas été prévue par le développeur de succès.
 
 Si vous découvrez une porte dérobée pour accomplir un succès, signalez-la en envoyant un rapport.
 
