@@ -167,7 +167,7 @@ Le côté face de [Ce qui est permis 2](#allowed-2). Les codes de tricherie et l
 
 1. [L'accélération du jeu est permise.](#allowed-1)
 2. [*Lorsque la description du succès l'indique explicitement*, les codes/modes de tricherie et les outils de débogage sont autorisés.](#allowed-2)
-3. [Making use of in-game glitches, in-game exploits, and "cheesy" tactics are allowed.](#allowed-3)
+3. [Utiliser des glitchs, exploits ou des stratégies non prévues mais efficaces est permis.](#allowed-3)
 4. [Using online guides/walkthroughs is allowed.](#allowed-4)
 5. [Playing co-op/competitive games with another player or players is allowed.](#allowed-5)
 6. [Turbo is allowed.](#allowed-6)
@@ -182,19 +182,18 @@ Même en mode hardcore, l'accélération du jeu est autorisée en tant que commo
 
 ### <a name="allowed-2"></a>2. *Lorsque la description du succès l'indique explicitement*, les codes/modes de tricherie et les outils de débogage sont autorisés.
 
-This is a complement to the [not allowed rule 2](#not-allowed-2).
+Vient en complément de [Interdit 2](#not-allowed-2).
 
-The achievement developer's are instructed to [protect their work so the achievements can't be unlocked easily by simply using a cheat code](Developers-Code-of-Conduct#every-achievement-set-must-have). However, some cool and fun challenges can be created taking advantage of some cheats. In these specific cases, using in-game cheats are allowed.
+Les développeurs de succès ont pour instruction de [protéger leur travail de telle sorte que le succès ne puisse être simplement débloqué par un code de tricherie](Developers-Code-of-Conduct#every-achievement-set-must-have). Toutefois, quelques challenges cools et funs peuvent être créés en exploitant des méthodes de tricherie. Dans ce cas particulier, les méthodes de tricherie sont autorisées.
 
-**NOTE**: if you find achievements unlockable by using in-game cheats with no pertinent description, consider opening a ticket and reporting it.
+**NOTE**: si vous découvrez qu'un succès est déblocable en trichant sans que ce soit indiqué dans son descriptif, procédez à un signalement.
 
 **Examples**:
 
-- In [Tetris (Game Boy)](http://retroachievements.org/game/508) you should activate the speed cheat to earn the [Challenge of the Gods](http://retroachievements.org/achievement/46820) achievement, where you have to clear 20 lines on speed 19.
-- In [Guerrilla War (NES)](http://retroachievements.org/game/1727) you're allowed to use the "level and difficulty select screen" cheat to earn the achievements where you have to beat the stages without killing any hostages.
+- Dans [Tetris (Game Boy)](http://retroachievements.org/game/508) vous pouvez activer la tricherie d'accélération pour débloquer le succès [Challenge of the Gods](http://retroachievements.org/achievement/46820), pour lequel vous devez nettoyer 20 lignes à la vitesse 19.
+- Dans [Guerrilla War (NES)](http://retroachievements.org/game/1727) vous êtes autorisés à utiliser l'écran de sélection des niveaux et de difficulté pour débloquer le succès pour lequel vous devez finir des niveaux sans tuer d'otages.
 
-
-### <a name="allowed-3"></a>3. Making use of in-game glitches, in-game exploits, and "cheesy" tactics are allowed.
+### <a name="allowed-3"></a>3. Utiliser des glitchs, exploits ou des stratégies non prévues mais efficaces est permis.
 
 In-game glitches/exploits/cheesy tactics are allowed, *however developers can code their achievements to disallow them programatically.* It's usually mentioned in the achievement's description.
 
