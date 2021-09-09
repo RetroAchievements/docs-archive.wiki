@@ -41,7 +41,7 @@ Lorsque vous jouez en mode Hardcore, vous gagnez le double des points initialeme
 
 Les joueurs qui prennent le classement global au sérieux complèteront sans aucun doute les séries de succès en mode Hardcore pour obtenir plus de points.
 
-**NOTE**: si vous désactivez le mode Hardcore (ce qu'on appelle le mode "softcore"), attendez-vous à avoir des problèmes.Consultez le lien :  [Pourquoi il ne faut pas utiliser le chargement d'état](Why-you-shouldn't-use-the-load-state-feature).
+**NOTE** : si vous désactivez le mode Hardcore (ce qu'on appelle le mode "softcore"), attendez-vous à avoir des problèmes. Consultez le lien :  [Pourquoi il ne faut pas utiliser le chargement d'état](Why-you-shouldn't-use-the-load-state-feature).
 
 
 
