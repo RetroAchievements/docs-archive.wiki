@@ -27,7 +27,7 @@
 |29|MSX/MSX2| |blueMSX|Yes|• Hash relies on dsk file not being modified<br>• .DSK files appear to be unsupported if they also require a cartridge (typically a "sound" cartridge, which was the case with SD Snatcher). There is a core option for this, but it doesn't seem to function properly.|
 |33|SG-1000|RAMeka|Genesis Plus GX<br>blueMSX|Yes|   |
 |38|Apple II|RAppleWin| |No|   |
-|39|Saturn| |Beetle Saturn<br>Yabause|Yes|   |
+|39|Saturn| |Beetle Saturn<br>Yabause<br>Kronos|Yes|* Saving or Loading states in Kronos often locks up the UI in RALibretro|
 |43|3DO Interactive Multiplayer| |Opera|Yes|   |
 |44|ColecoVision|RAMeka|blueMSX|Yes|   |
 |45|Intellivision| |FreeIntV|Yes|• Controls are much better than they were<br>• Crashes if game is reset<br>• Some crashes that might be related to Intellivoice|
