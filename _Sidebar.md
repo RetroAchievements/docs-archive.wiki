@@ -12,6 +12,7 @@
 - [Why you shouldn't use the load state feature](Why-you-shouldn't-use-the-load-state-feature)
 - [A message for Achievement Hunters and Completionists about revisions](A-message-for-Achievement-Hunters-and-Completionists-about-revisions)
 - [Multi-Disc Games Tutorial](Multi-Disc-Games-Tutorial)
+- [Working with DLC for the PlayStation Portable](Working-with-DLC-for-the-PlayStation-Portable)
 - [How to configure OBS Studio to see the popups](How-to-configure-OBS-Studio-to-see-the-popups)
 - [RABot, the RA Discord Robot](RABot,-the-RA-Discord-Robot)
 - [Badge and Icon Creation](Badge-and-Icon-Creation)
