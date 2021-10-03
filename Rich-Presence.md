@@ -297,7 +297,7 @@ If you make changes to the `XXX-Rich.txt` file, and reselect the menu option, it
 |Code|Enum|Description|
 |----|----|-----------|
 |-2|`INVALID_MEMORY_OPERAND`|A memory operand was expected and not found. Memory operands start with `0x`, then a size indicator. The most common causes of this are forgetting the `0x` or having an `_S` or `__` in the script.|
-|-3|`INVALID_CONST_OPERAND`|A lookup key could not be evaluated. The most common cause of this is using hex without the `0x` prefix|
+|-3|`INVALID_CONST_OPERAND`|A lookup key could not be evaluated. The most common cause of this is using hex without the `0x` prefix. This may also occur on older versions of RetroArch when using CSV or range keys for lookups.|
 |-6|`INVALID_OPERATOR`|An unknown operator was encountered. The most common cause of this is using `!` instead of `!=`|
 |-16|`MISSING_VALUE`|A macro was encountered without providing a value (i.e. `@Points` instead of `@Points(0xh1234)`)|
 |-18|`MISSING_DISPLAY_STRING`|The rich presence script did not contain a `Display:` element, or contained only conditional display strings|
