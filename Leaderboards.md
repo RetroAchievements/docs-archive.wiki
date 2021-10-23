@@ -125,15 +125,16 @@ Many games use [Binary Coded Decimal](Rich-Presence#binary-coded-decimal-bcd) to
 
 #### Value from Measured
 
-Starting with the 0.77 DLL (and RetroArch 1.8.2), you can use the Measured flag to generate a Value. This supports all logic supported by the achievement editor, but every condition must have a flag that somehow influences the Measured value (i.e. AddSource, AddAddress).
+Starting with the 0.77 DLL (and RetroArch 1.8.2), you can use the Measured flag to generate a Value. This supports all logic supported by the achievement editor, but every condition must have a flag that somehow influences the Measured value (i.e. AddSource, AddAddress). Note that the Measured condition cannot have a multiplier directly on it. If the final clause needs to be multiplied, use an additional AddSource and Measure 0.
 
-**VAL**: `A:0xhfe24_A:0xhfe25*60_M:0xhfe22*3600`
+**VAL**: `A:0xhfe24_A:0xhfe25*60_A:0xhfe22*3600_M:0`
 
 The example provided above reads:
 ```
 AddSource 8-bit 0xfe24
 AddSource 8-bit 0xfe25 * Value 60
-Measured  8-bit 0xfe22 * Value 3600
+AddSource 8-bit 0xfe22 * Value 3600
+Measured  Value 0
 ```
 
 The addresses represent frames, seconds, and minutes respectively, and are individually multiplied and then added together to create a total number of frames that can be submitted to the database.
