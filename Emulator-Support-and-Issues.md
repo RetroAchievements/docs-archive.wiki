@@ -75,7 +75,7 @@
 |59|ZX Spectrum| |FUSE| |• Requires rcheevos memory map to leverage memory descriptors<br>• Requires ability to map keyboard to port 3 (RALibretro)<br>• Uncertain about save support; cannot seem to insert save disk|
 |60|Game & Watch| |gw| |Doesn't expose memory yet|
 |61|Nokia N-Gage| |   |   |   |
-|62|Nintendo 3DS| |Citra| |Core doesn't load at all.|
+|62|Nintendo 3DS| |Citra| |Only exposes 64MB of memory - documentation suggests there should be 128MB. Does not support save states|
 |64|Sharp X1| |X1 Millennium| |• Does not expose memory<br>• [Crashes RALibretro](https://github.com/r-type/xmil-libretro/issues/3)<br>• Uncertain how core handles writing to disk/tape - may affect hashing|
 |65|TIC-80| |TIC-80|   |Doesn't expose memory correctly (only see 8 bytes)|
 |66|Thomson TO8/TO8D| |Theodore| |Seems to work. Uncertain how core handles writing to disk/tape - may affect hashing|
