@@ -1,4 +1,4 @@
-**Note**: most likely this technique is not needed for simple games. So, it's not mandatory for jr-devs.
+_**Note**: most likely this technique is not needed for simple games. So, it's not mandatory for jr-devs._
 
 The `AddSource` can be chosen in the Flag column of the Achievement Editor
 
