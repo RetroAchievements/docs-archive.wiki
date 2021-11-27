@@ -2,20 +2,70 @@
 
 The `AddSource` can be chosen in the Flag column of the Achievement Editor
 
-When a condition has the `Add Source` flag, the value on that memory address is added to the value of the address on the condition right below, and the comparison is made on the condition below the one with the `Add Source` flag. It may sound a bit confusing, but the example below will clarify how this works:
+When a condition has the `Add Source` flag, the value on that memory address is added to the accumulator. When a condition is reached that does not modify the accumulator, the accumulator is added to value of the address on that condition before the comparison is made, and the accumulator will be reset to 0. It may sound a bit confusing, but the example below will clarify how this works:
 
-![Add Source Example](https://user-images.githubusercontent.com/8508804/42702176-169aaf44-869f-11e8-979c-487a040e0145.png)
+#### Simple example
 
-In this example the value in `0x8010` will be added to the value in `0x8020` and the comparison is if this sum is greater than zero.
+| ID | Flag      | Type  | Size   | Memory | Cmp | Type  | Size   | Mem/Val | Hits  |
+| -- | --------- | ----- | ------ | ------ | --- | ----- | ------ | ------- | ----- |
+|  1 | AddSource | Mem   | 8-bit  | 0x8010 |     |       |        |         |       |
+|  2 |           | Mem   | 8-bit  | 0x8020 | >   | Value |        | 0x04    | 0 (0) |
 
-If the value in `0x8010` is `1` and the value in `0x8020` is `2`, the comparison will be `1 + 2 > 0`, or `3 > 0`.
+In this example the value in `0x8010` will be added to the value in `0x8020` and the comparison Will check is if this sum is greater than zero.
 
-**Note**:  All the comparison fields on the condition with the `Add Source` flag are ignored.
+If the value in `0x8010` is `1` and the value in `0x8020` is `2`, the comparison will be `1 + 2 > 4`, or `3 > 4`.
 
 Trying to summarize the explanation in an image:
 
 ![Add Source Explained](https://user-images.githubusercontent.com/8508804/42702180-1712bca0-869f-11e8-9949-11021fa891bb.png)
 
-**Note**: you can use the `Add Source` flag to sum more addresses, like in the example below:
+#### Chaining
 
-![addsource1](https://user-images.githubusercontent.com/8508804/42702178-16c6d97a-869f-11e8-9c0d-84ef42ec4867.png)
+You can use the `Add Source` flag to sum more addresses, like in the example below:
+
+| ID | Flag      | Type  | Size   | Memory | Cmp | Type  | Size   | Mem/Val | Hits  |
+| -- | --------- | ----- | ------ | ------ | --- | ----- | ------ | ------- | ----- |
+|  1 | AddSource | Mem   | 8-bit  | 0x8010 |     |       |        |         |       |
+|  2 | AddSource | Mem   | 8-bit  | 0x8011 |     |       |        |         |       |
+|  3 |           | Mem   | 8-bit  | 0x8020 | >   | Value |        | 0x04    | 0 (0) |
+
+This represents `value(0x8010) + value(0x8011) + value(0x8020) > 4`.
+
+#### Independence
+
+The accumulator is reset after its used, so you can have multiple `AddSource` chains in one trigger without having to worry about them interfering with each other.
+
+| ID | Flag      | Type  | Size   | Memory | Cmp | Type  | Size   | Mem/Val | Hits  |
+| -- | --------- | ----- | ------ | ------ | --- | ----- | ------ | ------- | ----- |
+|  1 | AddSource | Mem   | 8-bit  | 0x8010 |     |       |        |         |       |
+|  2 |           | Mem   | 8-bit  | 0x8020 | >   | Value |        | 0x04    | 0 (0) |
+|  3 | AddSource | Mem   | 8-bit  | 0x8030 |     |       |        |         |       |
+|  4 |           | Mem   | 8-bit  | 0x8040 | <   | Value |        | 0x80    | 0 (0) |
+
+This represents `value(0x8010) + value(0x8020) > 4 AND value(0x8030) + value(0x8040) < 0x80`.
+
+#### Overflow
+
+The accumulator and all logic being performed in limited to 32-bits. If the total value exceeds 0xFFFFFFFF, there will be an overflow and only the 32 least significant bits will be used in the comparison.
+
+| ID | Flag      | Type  | Size   | Memory | Cmp | Type  | Size   | Mem/Val    | Hits  |
+| -- | --------- | ----- | ------ | ------ | --- | ----- | ------ | ---------- | ----- |
+|  1 | AddSource | Mem   | 32-bit | 0x8010 |     |       |        |            |       |
+|  2 |           | Mem   | 32-bit | 0x8020 | >   | Value |        | 0x30000000 | 0 (0) |
+
+If 0x8010 is 0xC0000000 and 0x8020 is 0x54321ABC, then the total will be 0x114321ABC, which is more than 32-bits and will be truncated to 0x14321ABC, which is not more then 0x30000000, so the logic will evaluate false.
+
+### Using Modifiers
+
+Additionally, you can use AddSource to modify a value. By clicking on the "Cmp" column, a dropdown will open with three operators: `*`, `/`, and `&`. This allows you to modify the value before adding it to the accumulator.
+
+`*`: Multiply the left side by the right side.
+  - `AddSource 8-bit Mem 0x8010 * Value 0x14` would read the 8-bit value from $8010, multiply it by 20 (0x14 hex) and then add that to the accumulator.
+
+`/`: Divide the left side by the right side.
+  - `AddSource 8-bit Mem 0x8010 / Value 0x14` would read the 8-bit value from $8010, divide by 20 (rounding down) and then add that to the accumulator.
+
+`&`: Bitwise-mask the left side with the right side.
+  - `AddSource 8-bit Mem 0x8010 & Value 0x3f` would read the 8-bit value from $8010, discard bits 6 and 7 (0x3f is 00111111 in binary) and then add that to the accumulator.
+
+You can use memory references on the right side as well. `AddSource 8-bit Mem 0x8010 * 8-bit Mem 0x8011` would read the two 8-bit values, multiply them together, and add that to the accumulator.
