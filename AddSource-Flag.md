@@ -11,7 +11,7 @@ When a condition has the `Add Source` flag, the value on that memory address is 
 |  1 | AddSource | Mem   | 8-bit  | 0x8010 |     |       |        |         |       |
 |  2 |           | Mem   | 8-bit  | 0x8020 | >   | Value |        | 0x04    | 0 (0) |
 
-In this example the value in `0x8010` will be added to the value in `0x8020` and the comparison Will check is if this sum is greater than zero.
+In this example the value in `0x8010` will be added to the value in `0x8020` and the comparison will check is if this sum is greater than four.
 
 If the value in `0x8010` is `1` and the value in `0x8020` is `2`, the comparison will be `1 + 2 > 4`, or `3 > 4`.
 
