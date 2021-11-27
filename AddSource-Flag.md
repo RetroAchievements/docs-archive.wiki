@@ -46,7 +46,7 @@ This represents `value(0x8010) + value(0x8020) > 4 AND value(0x8030) + value(0x8
 
 #### Overflow
 
-The accumulator and all logic being performed in limited to 32-bits. If the total value exceeds 0xFFFFFFFF, there will be an overflow and only the 32 least significant bits will be used in the comparison.
+The accumulator and all logic being performed is limited to 32-bits. If the total value exceeds 0xFFFFFFFF, there will be an overflow and only the 32 least significant bits will be used in the comparison.
 
 | ID | Flag      | Type  | Size   | Memory | Cmp | Type  | Size   | Mem/Val    | Hits  |
 | -- | --------- | ----- | ------ | ------ | --- | ----- | ------ | ---------- | ----- |
