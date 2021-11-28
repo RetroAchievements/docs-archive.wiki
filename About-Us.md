@@ -28,8 +28,9 @@ These roles are not really visible in the website, but they are on discord and h
 
 Members who have direct access to the webserver.
 
+- [KickMeElmo](https://retroachievements.org/user/KickMeElmo)
 - [luchaos](https://retroachievements.org/user/luchaos)
-- [meleu](https://retroachievements.org/user/meleu)
+- [MrOwnership](https://retroachievements.org/user/MrOwnership)
 - [Scott](https://retroachievements.org/user/Scott)
 
 
@@ -43,9 +44,9 @@ A group of dedicated and trusted users with varied responsibilities, the heavies
 - [Keltron3030](https://retroachievements.org/user/Keltron3030)
 - [KickMeElmo](https://retroachievements.org/user/KickMeElmo)
 - [luchaos](https://retroachievements.org/user/luchaos)
-- [meleu](https://retroachievements.org/user/meleu)
 - [MrOwnership](https://retroachievements.org/user/MrOwnership)
 - [Scott](https://retroachievements.org/user/Scott)
+- [SporyTike](https://retroachievements.org/user/SporyTike)
 - [televandalist](https://retroachievements.org/user/televandalist)
 - [wilhitewarrior](https://retroachievements.org/user/wilhitewarrior)
 
@@ -57,9 +58,10 @@ The team responsible to keep the this community a healthy place (at least for th
 - [BahamutVoid](https://retroachievements.org/user/BahamutVoid)
 - [Flara](https://retroachievements.org/user/Flara)
 - [Hotscrock](https://retroachievements.org/user/Hotscrock)
-- [ikki5](https://retroachievements.org/user/ikki5)
+- [Keltron3030](https://retroachievements.org/user/Keltron3030)
 - [KickMeElmo](https://retroachievements.org/user/KickMeElmo)
-- [meleu](https://retroachievements.org/user/meleu)
+- [pinguupinguu](https://retroachievements.org/user/pinguupinguu)
+- [SnowPin](https://retroachievements.org/user/SnowPin)
 - [SporyTike](https://retroachievements.org/user/SporyTike)
 
 
@@ -68,26 +70,29 @@ The team responsible to keep the this community a healthy place (at least for th
 
 The team responsible for the [Developer's Code of Conduct](https://docs.retroachievements.org/Developers-Code-of-Conduct) compliance.
 
+- [blendedsea](https://retroachievements.org/user/blendedsea)
 - [Hotscrock](https://retroachievements.org/user/Hotscrock)
-- [Keltron3030](https://retroachievements.org/user/Keltron3030)
+- [Mekevin255](https://retroachievements.org/user/Mekevin255)
 - [MrOwnership](https://retroachievements.org/user/MrOwnership)
 - [psyduck](https://retroachievements.org/user/psyduck)
 - [SlashTangent](https://retroachievements.org/user/SlashTangent)
 - [SnowPin](https://retroachievements.org/user/SnowPin)
 - [SporyTike](https://retroachievements.org/user/SporyTike)
-- [StingX2](https://retroachievements.org/user/StingX2)
 - [televandalist](https://retroachievements.org/user/televandalist)
 
 
-### Tech Team
+### Tech and Web Team
 
-A bunch of nerdy people who usually deal with the emulators and how they interact with the webserver.
+A bunch of nerdy people who usually deal with the emulators, how they interact with the webserver, and the website itself.
 
+- [AlmightyXor](https://retroachievements.org/user/AlmightyXor)
 - [gde](https://retroachievements.org/user/gde)
 - [Jamiras](https://retroachievements.org/user/Jamiras)
+- [JeffJenkins](https://retroachievements.org/user/JeffJenkins)
 - [KickMeElmo](https://retroachievements.org/user/KickMeElmo)
+- [Krylan](https://retroachievements.org/user/Krylan)
 - [luchaos](https://retroachievements.org/user/luchaos)
-- [meleu](https://retroachievements.org/user/meleu)
+- [mosquitobird11](https://retroachievements.org/user/mosquitobird11)
 - [MrOwnership](https://retroachievements.org/user/MrOwnership)
 - [Searo](https://retroachievements.org/user/Searo)
 - [Xymjak](https://retroachievements.org/user/Xymjak)
@@ -101,11 +106,14 @@ NOTE: All members listed above are also staff members, but they're not repeated 
 
 - [Alena](https://retroachievements.org/user/Alena)
 - [Bendyhuman](https://retroachievements.org/user/Bendyhuman)
+- [BigWeedSmokerMan](https://retroachievements.org/user/BigWeedSmokerMan)
+- [CobaltZeroni](https://retroachievements.org/user/CobaltZeroni)
 - [DanielARP](https://retroachievements.org/user/DanielARP)
 - [Draco655](https://retroachievements.org/user/Draco655)
 - [dude1286](https://retroachievements.org/user/dude1286)
-- [KingS1zzle](https://retroachievements.org/user/KingS1zzle)
 - [LootusMaximus](https://retroachievements.org/user/LootusMaximus)
+- [MrGauss](https://retroachievements.org/user/MrGauss)
+- [Nydaxn](https://retroachievements.org/user/Nydaxn)
 - [Shootzy](https://retroachievements.org/user/Shootzy)
 
 
