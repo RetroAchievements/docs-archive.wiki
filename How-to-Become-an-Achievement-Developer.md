@@ -2,7 +2,7 @@ This document describes all the steps that any aspiring achievement developer mu
 
 **Anyone can become a RetroAchievements developer if they put in the effort.**
 
-**Strongly recommended**: join our Discord server so you can get in contact with other achievement developers who can show you the ropes and help you along. If you already know what game you want to work on, go ahead and ask for the `jr-dev` role. This gives you access to the `#jr-devs` channel, where you can talk to code reviewers and ask any development related questions.
+**Strongly recommended**: join our Discord server so you can get in contact with other achievement developers who can show you the ropes and help you along. If you already know what game you want to work on, go ahead and ask for the `jr-dev` role in `#help-me` by pinging `@QA-Team` (Make sure to first get your account verified by following instructions in `#welcome` if you haven't already). This gives you access to the `#jr-devs` channel, where you can talk to code reviewers and ask any development related questions.
 ## Finding a Game to Work on
 
 Follow the [guidelines on the Developer's Code of Conduct](Developers-Code-of-Conduct#working-on-empty-sets) to find a game to work on achievements for it. The basics are that you must declare you plans to work on the game on in the forum, and then as you work on the game, add your plans for the game in the forum.
