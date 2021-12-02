@@ -79,15 +79,16 @@
 |64|Sharp X1| |X1 Millennium| |• Does not expose memory<br>• [Crashes RALibretro](https://github.com/r-type/xmil-libretro/issues/3)<br>• Uncertain how core handles writing to disk/tape - may affect hashing|
 |65|TIC-80| |TIC-80|   |• Doesn't expose memory correctly (only see 8 bytes)|
 |66|Thomson TO8/TO8D| |Theodore| |Seems to work. Uncertain how core handles writing to disk/tape - may affect hashing|
+|67|PC-6001| |N/A| | |
+|68|Sega PICO| |Picodrive|   |Can't be controlled fully, needs controls related to turning pages in attached books|
+|69|Mega Duck| |N/A | | |
+|70|Zeebo| |N/A | | |
 
 ## Does Not Have Console ID
 
 |Console ID|Console Name|Standalones|Cores|RALib Support|Notes|
 |---|---|---|---|---|---|
 |   |PocketStation| |pockystation| |Core doesn't seem functional even in Retroarch|
-|   |Sega PICO| |Picodrive|   |Can't be controlled fully, needs controls related to turning pages in attached books|
-|   |PC-6001| | | | |
-|   |Zeebo| | | | |
 |   |J2ME| |freej2me| |Untested |
 
 ***
