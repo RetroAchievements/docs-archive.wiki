@@ -63,7 +63,7 @@
 |36|Atari ST| |Hatari|Needs Work|• Memory not exposed. Games seem to run fine.|
 |37|Amstrad CPC| |Cap32|Needs Work|• Memory is exposed<br>• Has "machine gun" audio bug in several games depending on machine selected.|
 |37|Amstrad CPC| |CrocoDS|Needs Work|• Memory is NOT exposed. Seems to run fine. Several games tested.|
-|40|Dreamcast| |flycast|Needs Work|• Must display threaded rendering to use save states<br>• No keyboard support|
+|40|Dreamcast| |flycast|Needs Work|• Must disable threaded rendering to use save states<br>• No keyboard support|
 |42|Philips CD-I| |   | |Untested|
 |48|PC-9800| |np2kai|Needs Work|• Memory is not exposed. Ran all 10 games tested.|
 |50|Atari 5200| |Atari800|Needs Work|• Appears to work fine, but the core itself is a bit of a headache. The BIOS has to be configured within the core (F1 > Emulator Configuration > System ROM settings).<br>• Couldn't figure out controls - does Joystick also need to be configured within the core?<br>• Currently allows loading arbitrary files from the internal menu, bypassing hashing. Can't be supported in hardcore unless that can somehow be blocked.|
