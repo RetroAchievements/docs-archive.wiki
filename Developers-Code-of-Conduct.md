@@ -173,7 +173,7 @@ If you want to resolve tickets or fix bugs on achievements made by another devel
 
 If the developer is active, you can assist them in the resolution.
 
-If the developer is inactive you can freely resolve their tickets. However you're only allowed to fix the achievement to match the description; **do not change the intention of the achievement without going through the revision process**.
+If the developer is inactive you can freely resolve their tickets. If necessary, you may change the achievement description in order to clarify the objective or to match the logic that is present. However, do not deviate from an achievement's concept or objective in any way without an approved revision vote.
 
 If a fellow developer has already started to handle a ticket thru action that can be proved with comment of intent, leave it to them. The user would be given a time of 7 days to handle the ticket after comment. Example: If `USERA` was fixing a ticket (having left a comment of intent) and then `USERX` came to undo the work or interrupt the work in progress this would be an issue.
 
