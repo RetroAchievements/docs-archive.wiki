@@ -19,7 +19,7 @@ If the value in `0x8010` is `1` and the value in `0x8020` is `2`, the comparison
 
 ## Using SubSource to Count Specific Increments
 
-`SubSource` can also be used to track specific increases in addresses. The conditions below states that the current value in address `0x80dc` less the value in the previous frame in the same address must be equal `2`. Effectively, this means that the condition is true whenever the value in address `0x80dc` increases by exactly two.
+`SubSource` can also be used to track specific increases in addresses. The conditions below states that the current value in address `0x80dc` minus the value in the previous frame in the same address must be equal `2`. Effectively, this means that the condition is true whenever the value in address `0x80dc` increases by exactly two.
 
 | ID | Flag      | Type  | Size   | Memory | Cmp | Type  | Size   | Mem/Val | Hits  |
 | -- | --------- | ----- | ------ | ------ | --- | ----- | ------ | ------- | ----- |
