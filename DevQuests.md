@@ -6,7 +6,7 @@ They're achievement development-related quests that developers can take part in 
 - All work done for for DevQuests must adhere to the Developer CoC. 
 - Put effort into what you do. Submitting shoddy work for the sake of getting a badge ASAP will result in penalties that could lead to disqualifications. 
 - All sets submitted for DevQuest must be full sets. No progression only.
-- Be respectful and responsible. The overall point to DevQuests is to generate new content and improve existing work so let's stay true to that. 
+- Be respectful and responsible. The overall point to DevQuests is to improve existing work as well as generate new content. Let's stick to that.
 - DevQuests do not stack with each other, but may stack with other events such as The Unwanted, Challenge League, or Daily DistRActions. So far, the only exception is DevQuest 004 - Veteran Developer.
 
 ## Reporting
