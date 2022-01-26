@@ -156,7 +156,7 @@ This means use the Lookup or Format that's called `Powerup`, and give it whateve
 
 ### Address size
 
-To specify what size of address you are are checking there are various characters used. (capitalization is ignored)
+To specify what size of address you are checking there are various characters used. (capitalization is ignored)
 
 - A 16bit address is default and has no character designation. At 0x10 the address is two bytes - 16 bits.
 - An 8bit address's character is `h` (or `H`). At 0xh10 the address is one byte - 8 bits. `xxxx xxxx`  
