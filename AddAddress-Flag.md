@@ -80,6 +80,46 @@ Frame N+3: Mem[0] = 1 (delta[0] = 1), B = Mem[deltaA] = Mem[1] = 2 (delta B = 2)
 ```
 Not only does it take two extra frames for delta C to be correct, it has two intermediate values that are not correct. The value went from 0 to 4 in a single frame and never was 1 or 2. 
 
+## Calculating your offset
+
+Once you think that you've found your data and something that points at (or near) your data, you need to calculate the offset to use to read that data.
+* 32-bit data at `0x821448` (RetroAchievements address)
+* Pointer at `0xA1CA14` (RetroAchievements address) (value is `0x8C821440`)
+
+First, determine how much of the pointer you need. For a system with 16MB of RAM, you need 24-bits to address it all (2^24 = 16777216). For 32MB, you'd need 25-bits. For 8MB, you'd only need 23-bits.
+
+For the data provided above, we have 16MB of memory, so we only need 24-bits of the pointer (`0x8C821440` & `0x00FFFFFF` = `0x821440`)
+
+Then, subtract that value from the data address to calculate the offset: `0x821448` - `0x821440` = `0x000008`
+
+Now, you can construct the logic. Place the pointer address and size/mask in the `AddAddress` condition and the offset/logic in the second line:
+```
+AddAddress Mem 24-bit 0x00A1CA14
+           Mem 32-bit 0x00000008 < 1000
+```
+Executing this example with the provided data:
+* Read 24-bit data at `0x00A1CA14`: `0x00821440`
+* Add the offset: `0x00821440` + `0x00000008 ` = `0x00821448`
+* Read 32-bit data at new address (`0x00821448`)
+
+#### Second example
+* 16-bit data at `0x1B385E0` (RetroAchievements address)
+* Pointer at `0xE7B054` (RetroAchievements address) (value is `0x09B42F0C`)
+* System has 32MB of RAM (25 bits needed) `0x09B42F0C` & `0x01FFFFFF` = `0x1B42F0C`
+* Calculate offset: `0x1B385E0` - `0x1B42F0C` = `0xFFFFFFFFFFFF56D4` (truncate to 32-bits: `0xFFFF56D4`)
+* Construct the logic:
+  ```
+  AddAddress Mem 32-bit 0x00E7B054 & 0x1FFFFFF
+             Mem 16-bit 0xFFFF56D4 = 0x0E
+  ```
+
+In this case, the pointer is actually pointing backwards, so the offset is a really big number. That's how computers represent negative values. Due to the rules of [twos-compliment](https://en.wikipedia.org/wiki/Two's_complement) and overflow, you can add the really big number to perform subtraction. Executing this example with the provided data:
+* Read 32-bit data at `0x00E7B054`: `0x09B42F0C`
+* Mask off 25-bits: `0x09B42F0C` & `0x01FFFFFF` = `0x01B42F0C`
+* Add the offset: `0x1B42F0C` + `0xFFFF56D4` = `0x101B385E0` (truncated to 32-bits: `0x01B385E0`)
+* Read 16-bit data at new address (`0x01B385E0`)
+
+
 ## Video Tutorial
 
 The experienced achievement creator [wilhitewarrior](https://retroachievements.org/User/wilhitewarrior) made a nice video showing how to work with pointers and AddAddress flag.
