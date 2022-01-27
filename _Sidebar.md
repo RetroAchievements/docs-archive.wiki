@@ -71,12 +71,13 @@
 - [Leaderboards](Leaderboards)
 - [Rich Presence](Rich-Presence)
 - [Working with the Right ROM](Working-with-the-Right-ROM)
-- [Game Identification](Game-Identification)
-- [Emulator Support and Issues](Emulator-Support-and-Issues)
-  - [libretro core support](libretro-core-support)
-- [Bonus Set Guide](Bonus-Sets)
 - [Achievements for ROM hacks](Achievements-for-ROM-hacks)
-- [Console Specific Tips](Console-Specific-Tips)
+- [Bonus Set Guide](Bonus-Sets)
+- Supported Systems
+  - [Console Specific Tips](Console-Specific-Tips)
+  - [Game Identification](Game-Identification)
+  - [Emulator Support and Issues](Emulator-Support-and-Issues)
+  - [libretro core support](libretro-core-support)
 
 
 ---
