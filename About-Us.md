@@ -38,6 +38,7 @@ Members who have direct access to the webserver.
 
 A group of dedicated and trusted users with varied responsibilities, the heaviest being decision-making regarding the direction of the project and community.
 
+- [RAdmin](https://retroachievements.org/user/RAdmin) (shared account)
 - [Flara](https://retroachievements.org/user/Flara)
 - [Hotscrock](https://retroachievements.org/user/Hotscrock)
 - [Jamiras](https://retroachievements.org/user/Jamiras)
@@ -65,11 +66,11 @@ The team responsible to keep the this community a healthy place (at least for th
 - [SporyTike](https://retroachievements.org/user/SporyTike)
 
 
-
 ### Quality Assurance Team
 
 The team responsible for the [Developer's Code of Conduct](https://docs.retroachievements.org/Developers-Code-of-Conduct) compliance.
 
+- [QATeam](https://retroachievements.org/user/QATeam) (shared account)
 - [blendedsea](https://retroachievements.org/user/blendedsea)
 - [Hotscrock](https://retroachievements.org/user/Hotscrock)
 - [Mekevin255](https://retroachievements.org/user/Mekevin255)
