@@ -121,7 +121,7 @@ You can (and should) be as creative as you can, but there are some concepts that
 ### Recommended but not required
 
 - Basic [Rich Presence](Rich-Presence) (only available for full-devs).
-- Leaderboards for scores and time challenges (only available for full-devs).
+- Leaderboards for scores and time challenges.
 - Missable achievements flagged, especially for RPGs and long games. 
     - Use `[m]` in the end of achievement's title to flag it as missable.
 - An achievement guide. Guides can be created and posted [here](https://github.com/RetroAchievements/guides/wiki). 
