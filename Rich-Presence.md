@@ -120,7 +120,26 @@ Begin with `Format:`, then the name of the Format converter. On the next line, g
 - `SECS`: value describes the number of seconds elapsed, and will be turned into 00:00 
 - `MINUTES`: value describes the number of minutes elapsed, and will be turned into 0h00
 - `SECS_AS_MINS`: value describes the number of seconds elapsed, and will be turned into 0h00
+- `FLOAT1`-`FLOAT6`: formats a floating point number with the specified number of digits after the decimal
 
+### Built-in macros
+As of the 1.0 version of the DLL, you can use predefined macros for the most common formats. The following macros are now implicit:
+
+| Macro | Format | Description |
+|:-----:|:------:| ----------- |
+| `@Number()` | `VALUE` | A generic value with no leading zeroes |
+| `@Score()` | `SCORE` | A generic value, padded with leading zeroes to six digits |
+| `@Centisecs()` | `MILLISECS` | The number of hundreths of a second elapsed, and will be formatted as `00:00.00` |
+| `@Seconds()` | `SECS` | The number of seconds elapsed, and will be formatted as `00:00` |
+| `@Minutes()` | `MINUTES` | The number of minutes elapsed, and will be formatted as `0h00` |
+| `@Float1()` | `FLOAT1` | A floating point number, formatted with one digit after the decimal |
+| `@Float2()` | `FLOAT2` | A floating point number, formatted with two digits after the decimal |
+| `@Float3()` | `FLOAT3` | A floating point number, formatted with three digits after the decimal |
+| `@Float4()` | `FLOAT4` | A floating point number, formatted with four digits after the decimal |
+| `@Float5()` | `FLOAT5` | A floating point number, formatted with five digits after the decimal |
+| `@Float6()` | `FLOAT6` | A floating point number, formatted with six digits after the decimal |
+| `@ASCIIChar()` | n/a | Converts a value from 0x20-0x7F into a character using the ASCII character map. Other values will be converted to `?` |
+| `@UnicodeChar()` | n/a | Converts a value into a character using the 16-bit Unicode character map. Unknown values will be converted to `�` |
 
 ## Display
 
