@@ -115,67 +115,9 @@ The submit section checks if the current frame has the 'endlevel' flag set to tr
 
 Finally, value. Once the player has reached the start condition, they will be shown a popup which remains on-screen, showing their progress so far. If it's a time leaderboard, it will be a clock, and if it's a score, it will just be the value. If they fulfill the cancel condition, they will be told that they have failed, and the popup will be removed. If they successfully reach the submit condition, the current value will be taken and submitted as their score, and on successful submission, an in game popup will inform the player of the leaderboard so far, and their position in the leaderboard.
 
+For more information on the value format, see [Value Definition](Value-Definition).
+
 **NOTE**: The value calculation is performed using 32-bit signed integers. As such, the maximum value is 2147483647 and the minimum value is -2147483648. Values above the maximum will wrap around and register as very negative numbers. 
-
-The value condition is special in a few ways. It is evaluated constantly and shown on-screen all the time when the leaderboard is active. 
-
-There is also a symbol which only works in this field. Connecting two value conditions with `$` will cause only the one with the highest value to be used.
-
-Many games use [Binary Coded Decimal](Rich-Presence#binary-coded-decimal-bcd) to encode scores. You can have the runtime decode BCD values by putting a `b` prefix in front of the memory reference (i.e. `b0xW1234`)
-
-#### Value from Measured
-
-Starting with the 0.77 DLL (and RetroArch 1.8.2), you can use the Measured flag to generate a Value. This supports all logic supported by the achievement editor, but every condition must have a flag that somehow influences the Measured value (i.e. AddSource, AddAddress). Note that the Measured condition cannot have a multiplier directly on it. If the final clause needs to be multiplied, use an additional AddSource and Measure 0.
-
-**VAL**: `A:0xhfe24_A:0xhfe25*60_A:0xhfe22*3600_M:0`
-
-The example provided above reads:
-```
-AddSource 8-bit 0xfe24
-AddSource 8-bit 0xfe25 * Value 60
-AddSource 8-bit 0xfe22 * Value 3600
-Measured  Value 0
-```
-
-The addresses represent frames, seconds, and minutes respectively, and are individually multiplied and then added together to create a total number of frames that can be submitted to the database.
-
-#### Value from HitCount
-
-Sometimes you want to count the number of times something happens and submit that as the value. You can also do this using Measured syntax. Just add a comparison to your final condition. Do not include an explicit Hit target, or that will be the maximum value that can be submitted.
-
-The HitCount on the condition will automatically be set to 0 when the leaderboard starts, and the HitCount will be submitted as the Value when the leaderboard submit trigger activates. You can use PauseIf and ResetIf within the Value conditions to further control the behavior.
-
-For example:
-```
-M:0xH1234!=d0xH1234
-```
-Would submit the number of times the byte at $1234 changed while the leaderboard was active.
-```
-N:0xH1234!=20_M:0xH1234!=d0xH1234
-```
-Would submit the number of times the byte at $1234 changed to something other than 20 while the leaderboard was active.
-
-#### Legacy Syntax:
-
-**VAL**: `0xhfe24*1_0xhfe25*60_0xhfe22*3600`
-
-Before the introduction of the Measured flag, Values were written using their own syntax. Some people still prefer this syntax as it's generally easier to do by hand. A legacy value is the sum of a collection of memory values multiplied by modifiers.
-
-`address*modifier` (address times modifier)
-
-The `_` underscore operator separates the individual values and acts as 'plus'. So the example above represents:
-
-```
-8-bit 0xfe24 times 1, PLUS
-8-bit 0xfe25 times 60, PLUS
-8-bit 0xfe22 times 3600
-```
-
-The addresses represent frames, seconds, and minutes respectively, and are individually multiplied and then added together to create a total number of frames that can be submitted to the database.
-
-To add a constant, use `_vN` where N is the constant in decimal (i.e. `_v10`) will add 10 to the result. You can also use negative values for N (i.e. `_v-10` will subtract 10 from the result.
-
-**Tip**: modifier can be a non-integer value, so if you need to divide by two, you can multiply by 0.5: `0xhfe24*0.5`
 
 ### Value Format
 
