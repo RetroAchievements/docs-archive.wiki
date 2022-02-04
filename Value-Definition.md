@@ -74,4 +74,6 @@ Typically, this is used to conditionally add or subtract a value:
 
 #### Binary Coded Decimal
 
-Many games use [Binary Coded Decimal](Rich-Presence#binary-coded-decimal-bcd) to encode scores. You can have the runtime decode BCD values by putting a `b` prefix in front of the memory reference (i.e. `b0xW1234`)
+Binary Coded Decimal (BCD) is when a values in memory is stored as decimal digits in each hex digit location. For example, if the memory inspector shows 86 at a byte in memory, it would normally represent the decimal value 134 (0x86 hex = 134 decimal). BCD decoding the value keeps the individual decimal numbers and the result is 86 (0x86 hex = 86 BCD).
+
+You can have the runtime decode BCD values by putting a `b` prefix in front of the memory reference (i.e. `b0xW1234`). You still need to specify the size of the BCD memory address. b0x1234 reads a 16-bit value. b0xh1234 reads an 8-bit value and b0xX1234 reads a 32-bit value. NOTE: Support for 16-bit and 32-bit BCD decoding is a feature of the 0.075 toolkit.
