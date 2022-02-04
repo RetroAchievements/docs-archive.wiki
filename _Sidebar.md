@@ -52,6 +52,7 @@
     - [Trigger Flag](Trigger-Flag)
   - [BitCount Size](BitCount-Size)
   - [Alt Groups](Alt-Groups)
+  - [Value Definition](Value-Definition)
   - [Minimum Required Versions for Logic Features](Minimum-Required-Versions-for-Logic-Features)
 - Real Examples
   - [Intro](Real-Examples)
