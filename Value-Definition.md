@@ -1,5 +1,7 @@
 Value definitions are used for [leaderboards](Leaderboards#value) and [rich presence](Rich-Presence#value-properties).
 
+A value is calculated by evaluating one or more [memory reads](Condition-Syntax). Read values can be scaled (multiplication) or summed (addition) to arrive at the final value.
+
 **NOTE**: Value calculations are performed using 32-bit signed integers. As such, the maximum value is 2147483647 and the minimum value is -2147483648. Values above the maximum will wrap around and register as very negative numbers. 
 
 ### Value from Measured
