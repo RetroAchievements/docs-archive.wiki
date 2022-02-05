@@ -31,30 +31,11 @@ If the **Submit** (**SUB**) condition is true, then the leaderboard score will b
 
 Finally, the **Value** (**VAL**) is a special case, and will be taken from memory using the formula stated in the memory box. This is the score that gets displayed while the leaderboard is active, and the value that's submitted if **SUB** is true.
 
+Memory addresses for STA/CAN/SUB/VAL have the format defined [here](Condition-Syntax).
+
 NOTE: Once an active leaderboard is cancelled or submitted, it cannot be reactivated until the **Start** condition becomes false, then true again. This prevents the leaderboard from immediately reactivating after submission/cancel.
 
 **Pro-tip:** **STA**, **CAN**, and **SUB** support all logic available in the [achievement editor](Achievement-Logic-Features). The easiest way to make sure you get them written correctly is to create local achievements that capture the events, then use the `Copy Def` button to copy the achievement definition to the clipboard so you can paste it into the editor on the website.
-
-## Address Format
-
-The memory addresses for STA/CAN/SUB/VAL have the following format:
-
-location/size | prefix (the letters can be in lower case) | example
-:------------:|:-----------------------------------------:|:---------:
-bit0          | `0xM`  | `0xM01234`
-bit1          | `0xN`  | `0xN01234`
-bit2          | `0xO`  | `0xO01234`
-bit3          | `0xP`  | `0xP01234`
-bit4          | `0xQ`  | `0xQ01234`
-bit5          | `0xR`  | `0xR01234`
-bit6          | `0xS`  | `0xS01234`
-bit7          | `0xT`  | `0xT01234`
-Lower4        | `0xL`  | `0xL01234`
-Upper4        | `0xU`  | `0xU01234`
-8bit          | `0xH`  | `0xH01234`
-16bit         | `0x`   | `0x01234`
-24bit         | `0xW`  | `0xW01234`
-32bit         | `0xX`  | `0xX01234`
 
 ## Example
 
