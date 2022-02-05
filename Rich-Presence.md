@@ -1,6 +1,8 @@
 ## Introduction
 
-Rich Presence **(RP)** is brief overview of what active players are currently doing in their game. To have RP in a game you need a Rich Presence Script **(RPS)** which is created by Developers. The Script checks the player's game memory and as programmed reports the values of certain addresses with definitions assigned by the Developer such as which stage the player is on, how many lives they have, if the game is paused, what game mode they are playing, what the player has accomplished, etc. This information is reported back to the website. 
+Rich Presence (RP) is **brief** overview of what active players are currently doing in their game. To have RP in a game you need a Rich Presence script, which is created by Developers. The script checks the player's game memory and reports the values of certain addresses with definitions assigned by the Developer such as which stage the player is on, how many lives they have, if the game is paused, what game mode they are playing, what the player has accomplished, etc. This information is reported back to the website once every two minutes.
+
+A good rich presence should inform other users how far into the game you are (level/ town/dungeon), and give an overall sense of how the player is doing (score/remaining lives/character level). Additional details may be useful, depending on their context within the game. Try not to go overboard with the detail though. Other players don't care what you named your dog, or need to know how many bullets you have left, especially since it only updates every two minutes. Additionally, the more fluff you add to a rich presence display, the more diluted the important information becomes.
 
 **Example of RP in action:**
 
@@ -80,7 +82,13 @@ Display:
 ```
 It breaks down into a series of Lookup objects, Format objects and one Display object. 
 
-## Lookups 
+## Macros
+
+A macro converts a value into a user-friendly string. Macros are placed within a display string and will be replaced when the display string is evaluated. A macro starts with an `@`, then the name of the macro, an opening parenthesis, the [value](Value-Definition) to evaluate, and a closing parenthesis.
+
+`@Macro(0xh1234)` says read the byte at $1234, transform it using the `Macro` macro, and place the result in the display string where the macro had been.
+
+### Lookups
 
 Lookups are defined like this: 
 ```
@@ -89,7 +97,7 @@ Lookup:NameOfLookup
 2=Text When 2
 ...
 ``` 
-When a Display string references a Lookup, it's Value will be located in the table and the associated text will be displayed.
+When a display string references a Lookup, it's value will be located in the table and the associated text will be displayed.
 
 **NOTE**: Values in the Lookup should be in decimal. If you want to use hex values, include a `0x` prefix. (i.e. `0x12=Eighteen`)
 
@@ -103,7 +111,7 @@ In this example, the values 1, 2, 3, 4, 5, and 10 all map to the first text stri
 Anything that doesn't match an item defined in the lookup table will return the text associated with `*`. If `*` does not appear in the lookup table, no text will be returned if a value doesn't have an entry.
 
 
-## Format 
+### Format 
 
 Format tables are defined like this:
 ```
@@ -123,6 +131,7 @@ Begin with `Format:`, then the name of the Format converter. On the next line, g
 - `FLOAT1`-`FLOAT6`: formats a floating point number with the specified number of digits after the decimal
 
 ### Built-in macros
+
 As of the 1.0 version of the DLL, you can use predefined macros for the most common formats. The following macros are now implicit:
 
 | Macro | Format | Description |
@@ -141,7 +150,7 @@ As of the 1.0 version of the DLL, you can use predefined macros for the most com
 | `@ASCIIChar()` | n/a | Converts a value from 0x20-0x7F into a character using the ASCII character map. Other values will be converted to `?` |
 | `@UnicodeChar()` | n/a | Converts a value into a character using the 16-bit Unicode character map. Unknown values will be converted to `�` |
 
-## Display
+### Display
 
 Display is a string that gets shown in the 'Active Players' box on the front page and the 'Last Seen In' section of the player's profile.
 
@@ -244,24 +253,11 @@ The conditional phrase supports all of the previously mentioned address accessor
 
 **Pro-tip:** Conditions can be created using the [achievement editor](Achievement-Logic-Features). Once you have your condition defined, use the `Copy Def` button to copy the achievement definition to the clipboard so you can paste it into the rich presence script.
 
-
-## Binary Coded Decimal (BCD)
-
-BCD is when the values are store in an address from as 0-9 (one digit) or 0-99 (two digits). Keep in mind that most often values are stored in hexidecimal, but sometime games will store them in this way and here's the best way to handle these addresses in your display.
-
-BCD decoding treats each hex character as a decimal digit. If the memory inspector shows 86 (in hex), the result of BCD decoding the value would be 86 (in decimal).
-
-For value objects you can use the BCD prefix, as in `b0xh1234`. This also works with [leaderboard values](Leaderboards#value-interpreter).
-Note that you still need to specify the size of the BCD memory address. `b0x1234` reads a 16-bit value. `b0xh1234` reads an 8-bit value and `b0xX1234` reads a 32-bit value.
-_NOTE_: Support for 16-bit and 32-bit BCD decoding is a feature of the 0.075 toolkit.
-
-This is most commonly used for score and time, but often other types of display values.
-
 ## Limits
 
 - 65,535 character limit for script  
 - 255 character limit for what is displayed  
-- Unicode characters are allowed, some use more characters than 1
+- Unicode characters are allowed, but use count as more than 1 character towards the specified limits.
 
 ## Tips and Tricks
 
@@ -276,7 +272,7 @@ This is most commonly used for score and time, but often other types of display 
 
 ### Value Properties
 
-When using lookup and format objects `@object()` it's possible to combine and perform calculations. Macro values support everything that [leaderboard values](Leaderboards#value) support, so you can use multiplication, addition, and even some logic to generate values that aren't directly available in memory.
+When using lookup and format objects `@object()` it's possible to combine and perform calculations. Macro parameters are [value definitions](Value-Definition), so you can use multiplication, addition, and even some logic to generate values that aren't directly available in memory.
 
 **Example**
 `@Score(0xh28*10_0xh29*1000_0xh26*100000) points` 
@@ -298,11 +294,12 @@ You can without doubt use these symbols in rich presence.
 💰=Money  
 🚩=Level/Stage   
 
-While making Rich Presence devs need to be careful that they are communicating clearly. If you are using non-standard symbols they will make sense to you but could be entirely confusing to others. **When using non-standard symbols, check them with someone else** or a few people to see if the symbols you use make sense. If they don't, use better symbols, use text or use symbols alongside of text.
+While making Rich Presence, devs need to be careful that they are communicating clearly. If you are using non-standard symbols they will make sense to you but could be entirely confusing to others. **When using non-standard symbols, check them with someone else** or a few people to see if the symbols you use make sense. If they don't, use better symbols, use text or use symbols alongside of text.
 
 For custom unicode/emoji [ShapeCatcher](http://shapecatcher.com/) is an excellent resource, you can draw what you're looking for and an AI will find similar matches. Just be careful to not use unicode that *too obscure*, as they don't all display on all systems.
 
 Take note of community display preference:
+
 ![image](https://user-images.githubusercontent.com/32706333/56547116-a65a7c80-6539-11e9-951c-83b4f9930b3e.png)
 
 ## Developing Rich Presence
