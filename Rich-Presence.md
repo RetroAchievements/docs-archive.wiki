@@ -84,9 +84,11 @@ It breaks down into a series of Lookup objects, Format objects and one Display o
 
 ## Macros
 
-A macro converts a value into a user-friendly string. Macros are placed within a display string and will be replaced when the display string is evaluated. A macro starts with an `@`, then the name of the macro, an opening parenthesis, the [value](Value-Definition) to evaluate, and a closing parenthesis.
+A macro converts a value into a user-friendly string. Macros are placed within a display string and will be replaced when the display string is evaluated. A macro starts with an `@`, then the name of the macro, an opening parenthesis, the value to evaluate, and a closing parenthesis.
 
 `@Macro(0xh1234)` says read the byte at $1234, transform it using the `Macro` macro, and place the result in the display string where the macro had been.
+
+Parameters for each macro are constructed using a [value definition](Value-Definition).
 
 ### Lookups
 
@@ -181,44 +183,6 @@ This means use the Lookup or Format that's called `Powerup`, and give it whateve
 - `, ` - Static text.  
 - `@Quest(0xh7fc)` A lookup to see if the player is in normal or on the 2nd quest, hardmode.  
 - ` Quest` - Static Text.  
-
-### Address size
-
-To specify what size of address you are checking there are various characters used. (capitalization is ignored)
-
-- A 16bit address is default and has no character designation. At 0x10 the address is two bytes - 16 bits.
-- An 8bit address's character is `h` (or `H`). At 0xh10 the address is one byte - 8 bits. `xxxx xxxx`  
-- An upper4 address's character is `u` (or `U`). At 0xu10 the address is one nibble - 4 bits. `xxxx 0000`  
-- A lower4 address's character is `l` (or `L`). At 0xl10 the address is one nibble - 4 bits. `0000 xxxx`  
-- A bit0 address's character is `m` (or `M`). At 0xm10 the address is one bit, the lowest bit: `0000 000x`  
-- A bit1 address's character is `n` (or `N`). At 0xn10 the address is one bit, the second bit: `0000 00x0`  
-- A bit2 address's character is `o` (or `O`). At 0xo10 the address is one bit, the third bit: `0000 0x00`  
-- A bit3 address's character is `p` (or `P`). At 0xp10 the address is one bit, the fourth bit: `0000 x000`  
-- A bit4 address's character is `q` (or `Q`). At 0xq10 the address is one bit, the fifth bit: `000x 0000`  
-- A bit5 address's character is `r` (or `R`). At 0xr10 the address is one bit, the sixth bit: `00x0 0000`  
-- A bit6 address's character is `s` (or `S`). At 0xs10 the address is one bit, the seventh bit: `0x00 0000`  
-- A bit7 address's character is `t` (or `T`). At 0xt10 the address is one bit, the top bit: `x000 0000`  
-- A 32bit address's character is `x` (or `X`). At 0xx10 the address is four bytes and 32 bits.
-- A 24bit address's character is `w` (or `W`). At 0xW10 the address three bytes and 24 bits.
-
-Summarizing on a table:
-
-location/size | prefix (the letters can be in lower case) | example
-:------------:|:-----------------------------------------:|:---------:
-bit0          | `0xM`  | `0xM01234`
-bit1          | `0xN`  | `0xN01234`
-bit2          | `0xO`  | `0xO01234`
-bit3          | `0xP`  | `0xP01234`
-bit4          | `0xQ`  | `0xQ01234`
-bit5          | `0xR`  | `0xR01234`
-bit6          | `0xS`  | `0xS01234`
-bit7          | `0xT`  | `0xT01234`
-Lower4        | `0xL`  | `0xL01234`
-Upper4        | `0xU`  | `0xU01234`
-8bit          | `0xH`  | `0xH01234`
-16bit         | `0x`   | `0x01234`
-24bit         | `0xW`  | `0xW123`
-32bit         | `0xX`  | `0xX01234`
 
 ### Conditional Display Strings
 
