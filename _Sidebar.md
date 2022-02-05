@@ -36,7 +36,6 @@
 - [Memory Inspector Overview](Memory-Inspector-Overview)
 - Achievement Logic Features
   - [Intro](Achievement-Logic-Features)
-  - [Condition Syntax](Condition-Syntax)
   - [Hit Counts](Hit-Counts)
   - [Delta Values](Delta-Values)
   - [Prior Values](Prior-Values)
@@ -54,6 +53,7 @@
   - [BitCount Size](BitCount-Size)
   - [Alt Groups](Alt-Groups)
   - [Value Definition](Value-Definition)
+  - [Condition Syntax](Condition-Syntax)
   - [Minimum Required Versions for Logic Features](Minimum-Required-Versions-for-Logic-Features)
 - Real Examples
   - [Intro](Real-Examples)
