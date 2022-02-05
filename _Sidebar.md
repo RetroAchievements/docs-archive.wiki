@@ -36,6 +36,7 @@
 - [Memory Inspector Overview](Memory-Inspector-Overview)
 - Achievement Logic Features
   - [Intro](Achievement-Logic-Features)
+  - [Condition Syntax](Condition-Syntax)
   - [Hit Counts](Hit-Counts)
   - [Delta Values](Delta-Values)
   - [Prior Values](Prior-Values)
