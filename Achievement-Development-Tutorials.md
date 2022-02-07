@@ -124,6 +124,7 @@ Page is heavily WIP, but the goal is to dive deep into achievement creation. Wil
   - Using BitCount for collectables
   - Using Add Source with `Mem / Mem` comparisons
   - Creating a Timer with Reset If hits based on the speed of the game
+  - Using `bit0` to include or exclude odd-numbered values
 
 ## Lesser-Known Features
   - Double-Clicking bitflags while in 8-bit view
@@ -146,3 +147,4 @@ Page is heavily WIP, but the goal is to dive deep into achievement creation. Wil
   - Leaderboards
   - RATools
   - Making Tutorial Videos
+  - Syntax Table
