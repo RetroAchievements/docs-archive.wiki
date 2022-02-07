@@ -14,7 +14,7 @@
 
 [Logic Tips and Tricks](#logic-tips-and-tricks)<br>
 
-[Lesser-Known Features](#lesser--known-features)<br>
+[Lesser-Known Features](#lesser-known-features)<br>
 
 [Workflow Tips](#workflow-tips)<br>
 
