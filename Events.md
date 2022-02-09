@@ -4,7 +4,7 @@
 |Achievement of the Week|Flara<br>ikki5|||
 |Challenge League 4|BahamutVoid|||
 |Daily DistRActions|Bendyhuman|||
-|DevQuests|Various||Developer Event (Series)|
+|[DevQuests](https://github.com/RetroAchievements/docs/wiki/DevQuests)|Various||Developer Event (Series)|
 |Leaderboard of the Month|Searo|||
 |Peak Streak|Bendyhuman|||
 |RetroAchievements Roulette (RAWR)|StingX2|||
