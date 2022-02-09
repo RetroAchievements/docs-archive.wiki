@@ -9,6 +9,7 @@
 |Peak Streak|Bendyhuman|||
 |RetroAchievements Roulette (RAWR)|StingX2|||
 |Retro Game Show|Thoreau|||
+|[Rollouts](https://github.com/RetroAchievements/docs/wiki/Rollouts)|||
 |Simple Monthly Master|Hotscrock|||
 |The Unwanted|televandalist|||
 |UserQuests(?)|Various||Player Event (Series)|
