@@ -1,0 +1,112 @@
+- [Disclaimer](#disclaimer)
+- [What are Subsets?](#what-are-subsets)
+- [Types of Subsets](#types-of-subsets)
+    - [Bonus Sets](#bonus-sets)
+    - [Multi Sets](#multi-sets)
+    - [Challenge Runs](#challenge-runs)
+    - [DLC and Expansions](#dlc-and-expansions)
+- [Getting Approval](#getting-approval)
+- [Claiming a Subset](#claiming-a-subset)
+- [How Do I Create a Subset?](#how-do-i-create-a-subset)
+- [Naming Scheme](#naming-scheme)
+- [Subset Icons](#subset-icons)
+- [To Do](#to-do)
+
+## Disclaimer
+With the exception of `[Subset - Multi]` and glitches being exclusive to `[Subset - Bonus]`, all Subsets are **entirely optional**. If you, as a developer, feel that certain challenges should be in a base set, then by all means include them. Subsets are simply an option. However, please remember that due to the revision process, you may see achievements in base sets be moved to Subsets and vice versa! 
+
+## What are Subsets?
+When browsing the [list of games](http://retroachievements.org/gameList.php), you will see that some games have a `[Subset]` tag in the title. Each of these contain achievements that for some reason or another, are not available in a game's base set. Subsets are typically home to specific types of challenge runs. They have also inherited what have been known simply as `[Bonus]` and `[Multi]` sets. 
+
+**Note:** The methods to create a bonus set and means to play them will change once they become a more integrated feature. As of now, they require a patch to generate a unique hash and are separate entries from the core set, so achievements must be obtained separately as well.
+
+## Types of Subsets
+### Bonus Sets
+While Bonus sets are subject to debate amongst both players and achievement creators, the overall purpose of a bonus set is for achievements that were not fit for the core set to have a home and still be obtainable by a devoted player. Think of them as "deluxe" challenges. The following types of achievements are the most suitable for Bonus Sets:
+- **Extreme Challenges**: If it's generally voiced a challenge is **too difficult**, it's a prime candidate for a Bonus set.  However, just because the achievement(s) are possible to code does not mean they are possible to obtain; therefore, the achievement must still be obtainable. A good example of this is the infamous [Mr. Perfect from Mega Man (NES)](https://retroachievements.org/achievement/53290), which requires the player to complete the *entire* game without taking damage.
+
+- **Showcasing of or Abuse of Glitches**: Glitching can have unpredictable effects in a game's memory, which can result in unwanted behavior for some achievements, thus making them not suitable for a core set. Some examples of this are [Replica from Final Fantasy VII (PlayStation)](https://retroachievements.org/achievement/83776) and [Rare Candy Addiction from Pokemon - Red and Blue Versions (Game Boy](https://retroachievements.org/achievement/57643).
+
+- **Grind Sessions**: If overly long and frustrating grinds that have no meaningful purpose aside from just being able to say you did it, they're better suited for bonus sets. These include leveling characters to the maximum level, maxing out stats, performing a task an absurd amount of times, etc. when none of those things award the player. A good example of something grindy that awards the player, thus making it suitable for core, is [One of a Kind from Final Fantasy IV (SNES)](https://retroachievements.org/achievement/108720), which requires a highly RNG-reliant grind for an item to trade for said armor.
+
+### Multi Sets
+This one is simple. If an achievement **requires** input from more than one player in order to unlock it, then it cannot be in the main set. 
+
+### Challenge Runs
+While many base sets include plenty of challenges, developers have the option to add challenges that last the duration of a game's playthrough to a Subset. These are typically self-imposed challenges that go against how a game is normally played. Examples:
+- [Chrono Trigger - No Level Up](https://retroachievements.org/game/9966) - requires players to complete the game without ever leveling up their characters. 
+- [EarthBound - Rare Drops](https://retroachievements.org/game/18280) - requires players to obtain all the rare drops from enemies.
+- [Final Fantasy - Solo Class](https://retroachievements.org/game/17996) - requires players to complete the game using only one character class, but they need to do it with every class to master the set.
+- [Pokemon - Professor Oak Challenge](https://retroachievements.org/searchresults.php?s=Professor+Oak+Challenge) - There are several of these so far! This challenge requires players to catch and/or evolve every Pokemon possible between major story points in the game.
+- [Trails in the Sky FC - NG Nightmare](https://retroachievements.org/game/11115) - requires players to obtain 100% completion in a single, NG (New Game) playthrough on the Nightmare difficulty setting, as opposed to doing it on NG+ with carryovers. 
+
+### DLC and Expansions
+Not very common, but will become more common as our console support expands. Achievements in these sets are exclusive to a game's downloadable content or expansion pack(s).
+Examples:
+- [Arc the Lad 2 - Arc Arena: Monster Tournament](https://retroachievements.org/game/17001) - released as a bonus disc in the Arc the Lad Collection, this requires save data from Arc the Lad 2 in order to play.
+- [F-Zero X - Expansion Kit](https://retroachievements.org/game/10962) - achievements are for content exclusive to the 64DD expansion of the game.
+- [Return Fire - Maps o' Death](https://retroachievements.org/game/16851) - a separate release that provides additional maps to the game. It requires save data from the original game in order to play.
+
+## Getting Approval
+Due to how broad the Subset category is as a whole, some will need to be approved. These are the approval methods for each type:
+- `[Subset - Bonus]` - Unless published alongside the base set, all bonus sets will need to be approved via revision voting. 
+- `[Subset - Multi]` - Do not need approval because the criteria is very specific.
+- `[Subset - Challenge Runs]` - For now, requires approval from [QATeam](https://retroachievements.org/user/QATeam). At this time, the only exceptions to this are `[Subset - Professor Oak Challenge]` sets. There will be more added later.
+- `[Subset - DLC and Expansions]` - For now, require approval from [QATeam](https://retroachievements.org/user/QATeam).
+- `[Subset - Other]` - Do you have an idea that doesn't quite fit any of the other criteria? Feel free to pitch it to [QATeam](https://retroachievements.org/user/QATeam)!
+
+**Note:** Even if you don't plan to develop a Subset yourself, you can still pitch them to [QATeam](https://retroachievements.org/user/QATeam) to see if they would be approved. Any approved Subset ideas will show up in the `[Meta|QA - Approved Subsets]` hub found [here](https://retroachievements.org/game/2917).
+
+## Claiming a Subset
+If a developer has a set claimed, they may publish a Subset alongside the base set without any need to claim the Subset separately. This also makes it so the base set and Subset count as a single claim. This only applies to when the base set and Subset are published simultaneously. Outside of this scenario, Subsets are treated the same as revisions; therefore, they require a detailed plan and a vote via #revision-voting.
+
+If a junior developer wants to publish a Subset alongside a base set, they need to have their plan approved by code reviewers. 
+
+## How Do I Create a Subset?
+In their current state, Subsets require a patch to modify the ROM. This ensures that the hash will be different so it can be linked to a separate entry. You should not use existing patches or alternate versions of the ROM since this can flag the hash when ran against existing DATs. In other words, the hash needs to be **unique**. 
+
+If you do not know how to create one of these patches, you can contact [RAdmin](https://retroachievements.org/user/RAdmin) and request for one to be made. 
+
+### **Step 1** - Create a copy of the original game ROM
+This will be the file you will be editing to become the bonus set ROM
+
+### **Step 2** - Grab a hex editor or sprite-hacking tool.
+
+You can skip this if you already have one. Several games already special ROM hacking tool chains.  A lot of them are available on GitHub, but there's a plethora of them on ROMHacking.net that make the task easier. You'll need to use a more generic tool for a game that doesn't have one. The edit needs to be enough to create a new hash for the ROM file. Tools to edit your ROM can be found on [ROMHacking.net's Utilities Page](https://www.romhacking.net/utilities/). 
+
+Here are some narrowed searches which may help:
+
+- Sprite Hacking tools - [ROMHacking.net Filtered Search](https://www.romhacking.net/?page=utilities&category=10&platform=25&game=&author=&os=&level=&perpage=20&title=&desc=&utilsearch=Go)
+- Text and text table hex editors - [ROMHacking.net Filtered Search](https://www.romhacking.net/?page=utilities&category=13&platform=&game=&author=&os=&level=&perpage=20&title=&desc=&utilsearch=Go)
+
+### **Step 3** - Create a BPS Patch for the [RAPatches Repository](https://github.com/RetroAchievements/RAPatches)
+
+The easiest way to do this is with [Floating IPS](https://www.romhacking.net/utilities/1040/); all you do is click "Create Patch,", select the unmodified ROM then modified ROM, and save a BPS patch. Providing this patch is a **must** as it ensures players will be able to play the bonus set.
+
+You can put the patch in the RAPatches repository by opening a pull request to add it to appropriate directory. If for any reason, you are not able to or are not comfortable doing so, you can contact [RAdmin](https//retroachievements.org/user/RAdmin) to make sure the patch finds its way into the repository. 
+
+### **Step 4** - Link the Hash to the Subset Entry
+
+Linking the hash is no different than any other game. Be sure to provide the hash information in #hash-links-log on the RetroAchievements Discord or in the game's forum topic. Make sure all necessary information in the Subset's game entry is filled out.
+
+### **Step 5** - Create achievements for the set, announce, and release.
+
+Again, just like any other set. Make sure the patch is linked in the forum so players are able to use it! Also, **remember that it is against the rules to release the patched ROM itself! You must release the patch by itself to meet with guidelines on not publicly releasing copyrighted content on RetroAchievements)!**
+
+## Naming Scheme
+To prevent players from getting confused, there is a specific naming scheme required for all Subsets:
+- **Bonus Sets**: Must have `[Subset - Bonus]` following the base game title. For example: `Castlevania [Subset - Bonus]` and `Darkwing Duck [Subset - Bonus]`.
+- **Multi Sets**: Must have `[Subset - Bonus]` following the base game title. For example: `Contra [Subset - Multi]` and `Kirby 64: THe Crystal Shards [Subset - Multi]`.
+- **Challenge Runs**: Must have `[Subset - Challenge Name/Type]` following the base game title. For example: `Chrono Trigger [Subset - No Level Up]` and `Pocket Monsters Midori [Subset - Monotype Challenge]`.
+- **DLC and Expansions**: Must have `[Subset - DLC/Expansion Name]` following the base game title. For example: `Return Fire - [Subset - Maps o' Death]` and `F-Zero X [Subset - Expansion Kit]`
+
+## Subset Icons
+Going to add this later... sorry! Will include the Bonus and Multi templates.
+
+## TO DO
+- Console-specific patch instructions, especially PS1 and PSP since they have serials that are easy to edit.
+- Add more links to relevant info. 
+- Expand on Multi section.
+- Finish Subset Icons section
+- Check consistency since this was mostly writing over the bonus set page. Need to make sure I refer to Subsets instead of Bonus where applicable.
+- I don't know. I'm tired.<br><br>
