@@ -4,6 +4,20 @@ This document covers developers' rights, responsibilities, and rules for fair pl
   
 **See Also**: [Users Code of Conduct](Users-Code-of-Conduct).
 
+- [Golden Rules](#golden-rules)
+- [Developers must do the following to keep in good standing](#developers-must-do-the-following-to-keep-in-good-standing)
+- [Developing a new achievement set](#developing-a-new-achievement-set)
+- [Reserving a game for achievement development](#reserving-a-game-for-achievement-development)
+- [Basic Achievement Design Guidelines](#basic-achievement-design-guidelines)
+- [Revisions - Working on Sets with Existing Achievements](#revisions---working-on-sets-with-existing-achievements)
+- [Code Notes](#code-notes)
+- [Handling Tickets](#handling-tickets)
+- [Editing Leaderboards](#editing-leaderboards)
+- [Expiration of Developer Status](#expiration-of-developer-status)
+- [Achievement Ownership](#achievement-ownership)
+- [Feedback about the Developer Code of Conduct](#feedback-about-the-developer-code-of-conduct)
+
+
 ## Golden Rules
 
 1. Respect your fellow developer and communicate through any issues you have civilly.
@@ -198,11 +212,35 @@ If a fellow developer has already started to handle a ticket thru action that ca
 6. A Jr. Developer may only change, add, or remove a leaderboard with a code-reviewer that goes through the revision process with them.
 
 
-## Developer Status Extended Inactivity
+## Expiration of Developer Status
 
-If a developer is inactive for six months or longer, meaning within six months they have not created any new achievements or resolved any incoming tickets, their developer status will expire.
+### Inactivity
 
-If this happens to you, you are very welcome to come back to the scene if you want to create new content for our community. First you'll want to review and understand this document (the Developer Code of Conduct). When you feel ready to adhere to it, message us to user [RAdmin](http://retroachievements.org/createmessage.php?t=RAdmin) (a shared admin mail account) here on site or speak to the admin or mod users on the [RetroAchievements Discord server](https://discord.gg/dq2E4hE) to check how to get your developer status back.
+If a user is inactive as a developer for 6 months or inactive overall for 3 months, their developer status will expire and their account type will be set to `[Registered]`. It is important for developers to remember that this is **NOT** a punishment and is only done for security reasons!
+
+If **all of the following** are true for at least 6 months, then a user will be considered inactive as a developer:
+- Has not made or renewed a set claim.
+- Has not created new achievements.
+- Has not performed maintenance on existing sets (revisions, rescores, badge changes, etc.)
+- Has not resolved, closed, or otherwise addressed any open tickets, theirs or otherwise.
+
+### Negligence
+
+Alternatively, developer status will be removed if the developer has 10 or more tickets that are at least 2 months old. If the developer has any active claims during this period, they will be given an additional 30 days or until the earliest claim renewal (whichever comes first) to resolve all 10 tickets. Not doing so will result in the developer falling into inactive status and the claim(s) being released.
+
+### Reinstatement
+
+If a user's developer status was removed due to inactivity and they wish to have it reinstated, they must contact QATeam. However, before doing so, it is recommended to review any changes that were made to the Developer Code of Conduct, updates to the achievement creation tools, and have a plan to address open tickets for their achievements, if applicable.
+
+The steps involved in reinstatement will vary from user to user depending on the following:
+- The amount of time elapsed since developer status was removed.
+- The amount of tickets that may have been opened on their achievements. 
+- Other QA issues that may have come up since developer status was removed.
+- Moderation warnings or actions the user may have received.
+
+A user may be required to submit work to code reviewers if more than a year has passed since their developer status was removed or if they initially obtained developer status before the junior developer program existed (Jully 2018) and did not retroactively obtain the Junior Developer badge.
+
+*Note: Achievements edited by other developers will not count against a user seeking reinstatement.*
 
 ## Achievement Ownership
 
