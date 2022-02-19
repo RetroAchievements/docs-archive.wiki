@@ -42,7 +42,7 @@ Now a brief description some pages you'll see in this section.
 
 19. [Emulator Support and Issues](Emulator-Support-and-Issues): details on both supported and unsupported cores, testing progress, etc.
 
-20. [Bonus Set Guide](Bonus-Sets): an advanced topic on creating special challenge sets and how to release them.
+20. [Subsets](Subsets): an advanced topic on creating special challenge sets and how to release them.
 
 21. [Achievements for ROM Hacks](Achievements-for-ROM-hacks):  a detailed guide for developers on the proper inclusion (and approval) of ROM Hacks.
 
