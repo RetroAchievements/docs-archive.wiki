@@ -73,7 +73,7 @@
 - [Rich Presence](Rich-Presence)
 - [Working with the Right ROM](Working-with-the-Right-ROM)
 - [Achievements for ROM hacks](Achievements-for-ROM-hacks)
-- [Bonus Set Guide](Bonus-Sets)
+- [Subsets](Subsets)
 - Supported Systems
   - [Console Specific Tips](Console-Specific-Tips)
   - [Game Identification](Game-Identification)
