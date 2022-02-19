@@ -6,6 +6,7 @@
 - [Users Code of Conduct](Users-Code-of-Conduct)
 - [FAQ](FAQ)
 - [Global Leaderboard and Achievement Hunting Rules](Global-Leaderboard-and-Achievement-Hunting-Rules)
+- [Events](Events)
 - [My game is not loading achievements](My-game-is-not-loading-achievements)
 - [How to contribute if you are not a developer](How-to-contribute-if-you-are-not-a-developer)
 - [System X wen](System-X-wen)
