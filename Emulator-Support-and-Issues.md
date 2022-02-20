@@ -28,6 +28,7 @@
 |33|SG-1000|RAMeka|Genesis Plus GX<br>blueMSX|Yes|   |
 |38|Apple II|RAppleWin| |No|   |
 |39|Saturn| |Beetle Saturn<br>Yabause<br>Kronos|Yes|• Saving or Loading states in Kronos often locks up the UI in RALibretro|
+|40|Dreamcast| |flycast| Yes |• Must disable threaded rendering to use save states|
 |41|PlayStation Portable| |PPSSPP|Yes|• Loading save states too fast can cause it to crash<br>• Some games have various graphical issues|
 |43|3DO Interactive Multiplayer| |Opera|Yes|   |
 |44|ColecoVision|RAMeka|blueMSX|Yes|   |
@@ -43,10 +44,9 @@
 
 |Console ID|Console Name|Standalones|Cores|RALib Support|Notes|
 |---|---|---|---|---|---|
-|37|Amstrad CPC| |Cap32|Needs Work|• Updates seem to have made it fully functional<br>• Uncertain how core handles writing to disk - may affect hashing|
-|40|Dreamcast| |flycast| |• Must disable threaded rendering to use save states|
+|37|Amstrad CPC| |Cap32|Needs Work|• Updates seem to have made it fully functional<br>• Uncertain how core handles writing to disk - may affect hashing<br>• Loading state disconnects exposed memory|
 |56|Neo Geo CD| |NeoCD| |• Appears fully functional<br>• Needs hashing method|
-|69|Mega Duck| |SameDuck| |• Appears fully functional<br>|
+|69|Mega Duck| |SameDuck| |• Appears fully functional|
 
 ## Unsupported Consoles
 
@@ -59,7 +59,7 @@
 |21|PlayStation 2| |PCSX2| |PCSX2 is still in an alpha state, does not yet expose memory|
 |22|Xbox| |   |   |   |
 |26|DOS| |dosbox-pure|Needs work|• Needs a reliable hashing method<br>• Needs a way to prevent launching with user-specified command-line parameters<br>• Needs a way to prevent TSRs|
-|30|Commodore 64| |vice|Needs Work|• Cannot find save disk for games like Bard's Tale and Maniac Mansion<br>• Uncertain how core handles writing to disk - may affect hashing<br>• How to handle multi-disk games that come in a zip _without an m3u_?|
+|30|Commodore 64| |vice_x64|Needs Work|• Save disks are generated with a virtual command (`#SAVEDISK:`) in the m3u (how to ignore for hashing?)<br>• How to handle multi-disk games that come in a zip _without an m3u_?|
 |31|ZX81| |EightyOne|Needs Work|• Memory not exposed.|
 |32|Oric| |   |   |   |
 |34|Vic-20| |   |Needs Work|Untested with proper BIOS.|
