@@ -1,14 +1,14 @@
 _Advanced Developer Topic_
 
-[What are Subsets?](#what-are-subsets)
-[Types of Subsets](#types-of-subsets)
-- [Bonus Sets](#bonus-sets)
-- [Multi Sets](#multi-sets)
-- [Challenge Runs](#challenge-runs)
-- [DLC and Expansions](#dlc-and-expansions)
-[Naming Schemes](#naming-schemes)
-[Claiming a Subset](#claiming-a-subset)
-[How Do I Create a Subset?](#how-do-i-create-a-subset)
+- [What are Subsets?](#what-are-subsets)
+- [Types of Subsets](#types-of-subsets)
+  - [Bonus Sets](#bonus-sets)
+  - [Multi Sets](#multi-sets)
+  - [Challenge Runs](#challenge-runs)
+  - [DLC and Expansions](#dlc-and-expansions)
+- [Naming Schemes](#naming-schemes)
+- [Claiming a Subset](#claiming-a-subset)
+- [How Do I Create a Subset?](#how-do-i-create-a-subset)
 
 
 ## What are Subsets?
