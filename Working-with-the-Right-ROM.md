@@ -1,8 +1,8 @@
-**Related:** [Achievements for ROM hacks](Achievements-for-ROM-hacks), [Bonus Sets](Bonus-Sets)
+**Related:** [Achievements for ROM hacks](Achievements-for-ROM-hacks), [Subsets](Subsets)
 
 Only one achievement set is allowed per game per console. This is true in cases of existing official revisions (ex. Rev 1), official and unofficial fix patches, and alternate regions.
 
-[Bonus Sets](Bonus-Sets) and Multi sets are an exception to this rule, but are considered an extension to a standard set and follow different rules for what types of achievements are allowed.
+[Subsets](Subsets) are an exception to this rule, but are considered an extension to a standard set and follow different rules for what types of achievements are allowed.
 
 Regional exceptions may exist -rarely- when regional variations massively change the game.
 
@@ -34,6 +34,62 @@ _**Example:**  Diddy Kong Racing (USA) (En,Fr) (Rev 1)_
 [TOSEC](https://www.tosecdev.org/) is another less restrictive preservation group. Their hashes often will match Redump for discs, but will frequently contain less thoroughly verified dumps. For floppy discs, cassettes, and less well-known systems where No-Intro and/or Redump verification aren't avaliable, TOSEC is a good fallback choice.
 
 You can verify that your ROM checksum matches the databases of No-Intro, Redump, or TOSEC either by using a rom manager with a dat provided by the preferred group or by verifying checksum manually and searching the dat for it in a text editor. Bear in mind that unlike a manual check, the rom manager may be able to skip over external headers to accurately verify integrity. Standard choices are [clrmamepro](https://mamedev.emulab.it/clrmamepro/) and [Romulus](https://romulus.cc/).
+
+## Preferred Groups Per Console
+
+|Console ID|Console Name|Preferred Group|
+|:-:|---|:-:|
+|01|Genesis<br>Mega Drive|No Intro|
+|02|Nintendo 64|No Intro|
+|03|Super Nintendo<br>Super Famicom|No Intro|
+|03|Sufami Turbo|No Intro|
+|03|Satellaview|No Intro|
+|04|Game Boy|No Intro|
+|05|Game Boy Advance|No Intro|
+|06|Game Boy Color|No Intro|
+|07|NES<br>Famicom|No Intro|
+|07|Famicom Disk System|No Intro|
+|08|TurboGrafx-16<br>PC Engine|No Intro|
+|08|SuperGrafx|No Intro|
+|08|TurboGrafx-CD<br>PC Engine CD|Redump|
+|09|Sega CD<br>Mega CD|Redump|
+|10|Sega 32X|No Intro|
+|11|Master System<br>Mark III|No Intro|
+|12|PlayStation|Redump|
+|13|Atari Lynx|No Intro|
+|14|Neo Geo Pocket|No Intro|
+|14|Neo Geo Pocket Color|No Intro|
+|15|Game Gear|No Intro|
+|17|Atari Jaguar|No Intro|
+|18|Nintendo DS|No Intro|
+|23|Magnavox Odyssey 2|No Intro|
+|24|Pokemon Mini|No Intro|
+|25|Atari 2600|No Intro|
+|27|Arcade|Final Burn Neo|
+|28|Virtual Boy|No Intro|
+|29|MSX (Cartridges)|No Intro|
+|29|MSX (Disks)|TOSEC|
+|29|MSX2 (Cartridges)|No Intro|
+|29|MSX2 (Disks)|TOSEC|
+|33|SG-1000|No Intro|
+|38|Apple II|TOSEC|
+|39|Sega Saturn|Redump|
+|40|Sega Dreamcast|Redump|
+|41|PlayStation Portable|Redump|
+|41|PlayStation Portable|No Intro|
+|43|3DO|Redump|
+|44|ColecoVision|No Intro|
+|45|Intellivision|No Intro|
+|46|Vectrex|No Intro|
+|47|NEC PC-8001|Neo Kobe|
+|47|NEC PC-8001|TOSEC|
+|47|NEC PC-8801|Neo Kobe|
+|47|NEC PC-8801|TOSEC|
+|49|NEC PC-FX|Redump|
+|51|Atari 7800|No Intro|
+|53|WonderSwan|No Intro|
+|53|WonderSwan Color|No Intro|
+|63|Watara Supervision|No Intro|
 
 ## Translation patches
 
