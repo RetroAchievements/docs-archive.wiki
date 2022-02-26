@@ -44,9 +44,10 @@
 
 |Console ID|Console Name|Standalones|Cores|RALib Support|Notes|
 |---|---|---|---|---|---|
-|37|Amstrad CPC| |Cap32|Needs Work|• Updates seem to have made it fully functional<br>• Uncertain how core handles writing to disk - may affect hashing<br>• Loading state disconnects exposed memory|
+|37|Amstrad CPC| |Cap32|Needs Work|• Updates seem to have made it fully functional<br>• Uncertain how core handles writing to disk - may affect hashing|
 |56|Neo Geo CD| |NeoCD| |• Appears fully functional<br>• Needs hashing method|
 |69|Mega Duck| |SameDuck| |• Appears fully functional|
+|??|Arduboy| |Arduous| |• Appears fully functional<br>• Needs hashing method|
 
 ## Unsupported Consoles
 
