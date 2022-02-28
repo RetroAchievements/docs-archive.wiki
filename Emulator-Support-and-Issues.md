@@ -66,7 +66,7 @@
 |34|Vic-20| |   |Needs Work|Untested with proper BIOS.|
 |35|Amiga| |P-UAE|Needs Work|• Seems to run fine if zips are loaded. Memory is not exposed.|
 |36|Atari ST| |Hatari|Needs Work|• Memory not exposed. Games seem to run fine.|
-|42|Philips CD-I| |   | |Untested|
+|42|Philips CD-I| |SAME CDi| |Untested|
 |48|PC-9800| |np2kai|Needs Work|• Memory is not exposed. It *appears* to be exposed in some games depending on the RAM size selected, but it seems like it's machine RAM and not actually related to the game(s).<br>Performance wise, all games tested run without issues.|
 |50|Atari 5200| |Atari800|Needs Work|• Appears to work fine, but the core itself is a bit of a headache. The BIOS has to be configured within the core (F1 > Emulator Configuration > System ROM settings).<br>• Couldn't figure out controls - does Joystick also need to be configured within the core?<br>• Currently allows loading arbitrary files from the internal menu, bypassing hashing. Can't be supported in hardcore unless that can somehow be blocked.|
 |52|Sharp X68K| |px68k|   |Crashes RALib upon loading a game|
@@ -90,6 +90,7 @@
 |Console ID|Console Name|Standalones|Cores|RALib Support|Notes|
 |---|---|---|---|---|---|
 |   |PocketStation| |pockystation| |Core doesn't seem functional even in Retroarch|
+|   |VMU| |VeMUlator| |Untested |
 |   |J2ME| |freej2me| |Untested |
 
 ***
