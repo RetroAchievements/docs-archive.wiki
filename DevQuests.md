@@ -8,7 +8,7 @@ They're achievement development-related quests that developers can take part in 
 - All sets submitted for DevQuest must be full sets. **No progression-only!**
 - By default, hacks, homebrews, prototypes, unlicensed, and subsets do not count. Exceptions vary per DevQuest and will be explicitly stated.
 - Be respectful and responsible. The overall point to DevQuests is to improve existing work as well as generate new content. Let's stick to that.
-- DevQuests do not stack with each other, but may stack with other events such as The Unwanted, Challenge League, or Daily DistRActions. So far, the only exception is DevQuest 004 - Veteran Developer.
+- DevQuests do not stack with each other, but may stack with other events such as The Unwanted, Challenge League, or Daily DistRActions. So far, the only exceptions are DevQuest 004 - Veteran Developer and DevQuest 015 - Console Conqueror.
 
 ## Reporting
 - DevQuests that involve making new sets are generally reported by contacting QATeam on site or on Discord. 
