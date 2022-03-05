@@ -16,9 +16,9 @@ Upper4        | `0xU`  | `0xU01234`
 16bit         | `0x `  | `0x 01234`
 24bit         | `0xW`  | `0xW01234`
 32bit         | `0xX`  | `0xX01234`
-16bit BE      | `0xI`  | `0x 01234`
-24bit BE      | `0xJ`  | `0xW01234`
-32bit BE      | `0xG`  | `0xX01234`
+16bit BE      | `0xI`  | `0xI01234`
+24bit BE      | `0xJ`  | `0xJ01234`
+32bit BE      | `0xG`  | `0xG01234`
 [BitCount](BitCount-Size) | `0xK`  | `0xK01234`
 Float         | `fF`   | `fF01234`
 MBF32         | `fM`   | `fM01234`
