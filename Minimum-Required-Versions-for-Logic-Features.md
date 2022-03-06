@@ -27,5 +27,5 @@ Sometimes it's useful to know when a feature was added/changed and the implicati
 | ResetIf/PauseIf support for Measured leaderboard values | 0.79<br>(22 May 2021) | 1.9.4<br>(29 May 2021) | 10.0<br>(15 May 2021) |
 | Big Endian memory reads | 1.0<br>(29 Jan 2022) | 1.9.9<br>(5 Sep 2021) | 10.2<br>(27 Aug 2021) |
 | Measured raw/percent flag | 1.0<br>(29 Jan 2022) | 1.9.9<br>(5 Sep 2021) | 10.2<br>(27 Aug 2021) |
-| Floating point memory reads | 1.0<br>(29 Jan 2022) | TBD | 10.3<br>(14 Jan 2022) |
-| Built-in macros for rich presence | 1.0<br>(29 Jan 2022) | TBD | 10.3<br>(14 Jan 2022) |
+| Floating point memory reads | 1.0<br>(29 Jan 2022) | 1.10.1<br>(6 Mar 2022) | 10.3<br>(14 Jan 2022) |
+| Built-in macros for rich presence | 1.0<br>(29 Jan 2022) | 1.10.1<br>(6 Mar 2022) | 10.3<br>(14 Jan 2022) |
