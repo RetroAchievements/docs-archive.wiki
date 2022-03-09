@@ -59,7 +59,7 @@ So, if you want to enjoy the RetroAchievements but not compete in the global lea
 ## Not Allowed
 
 1. [Do not use methods that circumvent achievement code to instantly unlock achievements.](#not-allowed-1)
-2. [Do not earn achievements in a way that is unintended by the achievement developer.](#not-allowed-2)
+2. [Do not earn achievements in a way that is opposite of what the description asks.](#not-allowed-2)
 3. [Do not use save files or passwords that are not your own or were made by under other conditions of play.](#not-allowed-3)
 4. [Do not modify the game's file(s) or memory by any means.](#not-allowed-4)
 5. [Do not use game files or programs known as "trainers".](#not-allowed-5)
@@ -77,7 +77,7 @@ In the cases where you should have unlocked the achievement but it didn't trigge
 
 **NOTE**: be sure you are using the latest release version of an approved supported emulator.
 
-### <a name="not-allowed-2"></a>2. Do not earn achievements in a way that is unintended by the achievement developer.
+### <a name="not-allowed-2"></a>2. Do not earn achievements in a way that is opposite of what the description asks.
 
 If you discover a back-door to an achievement this is a bug. Please report this bug using a ticket report.
 
