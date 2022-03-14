@@ -46,7 +46,6 @@
 |---|---|---|---|---|---|
 |37|Amstrad CPC| |Cap32|Needs Work|• Updates seem to have made it fully functional<br>• Uncertain how core handles writing to disk - may affect hashing|
 |56|Neo Geo CD| |NeoCD| |• Appears fully functional<br>• Needs hashing method|
-|69|Mega Duck| |SameDuck| |• Appears fully functional|
 |71|Arduboy| |Arduous| |• Appears fully functional<br>• Needs hashing method|
 
 ## Unsupported Consoles
@@ -83,6 +82,7 @@
 |66|Thomson TO8/TO8D| |Theodore| |Seems to work. Uncertain how core handles writing to disk/tape - may affect hashing|
 |67|PC-6001| |N/A| | |
 |68|Sega PICO| |Picodrive|   |Can't be controlled fully, needs controls related to turning pages in attached books|
+|69|Mega Duck| |SameDuck| |• Shares SameBoy's issue of reinitializing memory |
 |70|Zeebo| |N/A | | |
 
 ## Does Not Have Console ID
