@@ -4,12 +4,12 @@
 |Achievement of the Week|Flara<br>ikki5|||
 |Challenge League 4|BahamutVoid|||
 |Daily DistRActions|Bendyhuman|||
-|[DevQuests](https://github.com/RetroAchievements/docs/wiki/DevQuests)|Various||Developer Event (Series)|
+|[DevQuests](https://docs.retroAchievements.org/DevQuests)|Various||Developer Event (Series)|
 |Leaderboard of the Month|Searo|||
 |Peak Streak|Bendyhuman|||
 |RetroAchievements Roulette (RAWR)|StingX2|||
 |Retro Game Show|Thoreau|||
-|[Rollouts](https://github.com/RetroAchievements/docs/wiki/Rollouts)|||
+|[Rollouts](https://docs.retroachievements.org/Rollouts)|||
 |Simple Monthly Master|Hotscrock|||
 |The Unwanted|televandalist|||
 |UserQuests(?)|Various||Player Event (Series)|
