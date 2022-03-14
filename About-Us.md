@@ -42,7 +42,6 @@ A group of dedicated and trusted users with varied responsibilities, the heavies
 - [Flara](https://retroachievements.org/user/Flara)
 - [Hotscrock](https://retroachievements.org/user/Hotscrock)
 - [Jamiras](https://retroachievements.org/user/Jamiras)
-- [Keltron3030](https://retroachievements.org/user/Keltron3030)
 - [KickMeElmo](https://retroachievements.org/user/KickMeElmo)
 - [luchaos](https://retroachievements.org/user/luchaos)
 - [MrOwnership](https://retroachievements.org/user/MrOwnership)
@@ -59,7 +58,6 @@ The team responsible to keep the this community a healthy place (at least for th
 - [BahamutVoid](https://retroachievements.org/user/BahamutVoid)
 - [Flara](https://retroachievements.org/user/Flara)
 - [Hotscrock](https://retroachievements.org/user/Hotscrock)
-- [Keltron3030](https://retroachievements.org/user/Keltron3030)
 - [KickMeElmo](https://retroachievements.org/user/KickMeElmo)
 - [pinguupinguu](https://retroachievements.org/user/pinguupinguu)
 - [SnowPin](https://retroachievements.org/user/SnowPin)
@@ -71,12 +69,10 @@ The team responsible to keep the this community a healthy place (at least for th
 The team responsible for the [Developer's Code of Conduct](https://docs.retroachievements.org/Developers-Code-of-Conduct) compliance.
 
 - [QATeam](https://retroachievements.org/user/QATeam) (shared account)
-- [blendedsea](https://retroachievements.org/user/blendedsea)
 - [Hotscrock](https://retroachievements.org/user/Hotscrock)
-- [Mekevin255](https://retroachievements.org/user/Mekevin255)
+- [Infernox](https://retroachievements.org/user/Infernox)
 - [MrOwnership](https://retroachievements.org/user/MrOwnership)
 - [psyduck](https://retroachievements.org/user/psyduck)
-- [SlashTangent](https://retroachievements.org/user/SlashTangent)
 - [SnowPin](https://retroachievements.org/user/SnowPin)
 - [SporyTike](https://retroachievements.org/user/SporyTike)
 - [televandalist](https://retroachievements.org/user/televandalist)
@@ -105,9 +101,7 @@ Here's a group of people who are responsible for maintaining various other aspec
 
 NOTE: All members listed above are also staff members, but they're not repeated here.
 
-- [Alena](https://retroachievements.org/user/Alena)
 - [Bendyhuman](https://retroachievements.org/user/Bendyhuman)
-- [BigWeedSmokerMan](https://retroachievements.org/user/BigWeedSmokerMan)
 - [CobaltZeroni](https://retroachievements.org/user/CobaltZeroni)
 - [DanielARP](https://retroachievements.org/user/DanielARP)
 - [Draco655](https://retroachievements.org/user/Draco655)
