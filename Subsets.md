@@ -11,7 +11,7 @@ _Advanced Developer Topic_
 - [Claims](#claims)
 - [Approval](#approval)
 - [How Do I Create a Subset?](#how-do-i-create-a-subset)
-
+- [To Do](#to-do)
 
 ## What are Subsets?
 When browsing the [list of games](http://retroachievements.org/gameList.php), you will see that some games have a `[Subset]` tag in the title. Each of these contain achievements that for some reason or another, are not available in a game's base set. 
@@ -103,4 +103,7 @@ Linking the hash is no different than any other game. Be sure to provide the has
 ### **Step 5** - Create achievements for the set, announce, and release.
 
 Again, just like any other set. Make sure the patch is linked in the forum so players are able to use it! Also, **remember that it is against the rules to release the patched ROM itself! You must release the patch by itself to meet with guidelines on not publicly releasing copyrighted content on RetroAchievements).**
+
+## To Do
+- Game Icon guidelines for Subsets + include the border templates for Bonus and Multi icons.
 
