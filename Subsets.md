@@ -14,21 +14,21 @@ _Advanced Developer Topic_
 
 
 ## What are Subsets?
-When browsing the [list of games](http://retroachievements.org/gameList.php), you will see that some games have a `[Subset]` tag in the title. Each of these contain achievements that for some reason or another, are not available in a game's main set. 
+When browsing the [list of games](http://retroachievements.org/gameList.php), you will see that some games have a `[Subset]` tag in the title. Each of these contain achievements that for some reason or another, are not available in a game's base set. 
 Subsets are typically home to specific types of challenge runs. They have also inherited what have been known simply as `[Bonus]` and `[Multi]` sets. 
 
-**Note:** The methods to create a Subset and means to play them will change once they become a more integrated feature. As of now, they require a patch to generate a unique hash and are separate entries from the core set, so achievements must be obtained separately as well.
+The methods to create a Subset and means to play them will change once they become a more integrated feature. As of now, they require a patch to generate a unique hash and are separate entries from the base set, so achievements must be obtained separately as well.
 
 ## Types of Subsets
 ### Bonus Sets
-While Bonus sets are subject to debate amongst both players and achievement creators, the overall purpose of a bonus set is for achievements that were not fit for the core set to have a home and still be obtainable by a devoted player. Think of them as "deluxe" challenges. The following types of achievements are the most suitable for Bonus Sets:<br><br>
+While Bonus sets are subject to debate amongst both players and achievement creators, the overall purpose of a bonus set is for achievements that were not fit for the base set to have a home and still be obtainable by a devoted player. Think of them as "deluxe" challenges. The following types of achievements are the most suitable for Bonus Sets:<br><br>
 - **Extreme Challenges**: If it's generally voiced a challenge is **too difficult**, it's a prime candidate for a Bonus set.  However, just because the achievement(s) are possible to code does not mean they are possible to obtain; therefore, the achievement must still be obtainable. A good example of this is the infamous [Mr. Perfect from Mega Man (NES)](https://retroachievements.org/achievement/53290), which requires the player to complete the *entire* game without taking damage.<br>
-- **Grind Sessions**: If overly long and frustrating grinds that have no meaningful purpose aside from just being able to say you did it, they're better suited for bonus sets. These include leveling characters to the maximum level, maxing out stats, performing a task an absurd amount of times, etc. when none of those things award the player. A good example of something grindy that awards the player, thus making it suitable for core, is [One of a Kind from Final Fantasy IV (SNES)](https://retroachievements.org/achievement/108720), which requires a highly RNG-reliant grind for an item to trade for said armor.<br>
-- **Variety Packs** - Want to do a mixture of subset ideas all within one set because you don't want to do several different subsets? Then do it and throw it in a Bonus set.<br>
-- **Showcasing of or Abuse of Glitches**: Glitching can have unpredictable effects in a game's memory, which can result in unwanted behavior for some achievements, thus making them not suitable for a core set. Some examples of this are [Replica from Final Fantasy VII (PlayStation)](https://retroachievements.org/achievement/83776) and [Rare Candy Addiction from Pokemon - Red and Blue Versions (Game Boy](https://retroachievements.org/achievement/57643).<br>
+- **Grind Sessions**: If achievements involve overly long and frustrating grinds that have no meaningful purpose, they're better suited for Bonus sets. These include leveling characters to the maximum level, maxing out stats, performing a task an absurd amount of times, etc. when none of those things award the player. A good example of something grindy that awards the player, thus making it suitable for a base set, is [One of a Kind from Final Fantasy IV (SNES)](https://retroachievements.org/achievement/108720), which requires a highly RNG-reliant grind for an item to trade for said armor.<br>
+- **Variety Packs** - Want to do a mixture of Subset ideas all within one set because you don't want to do several different Subsets? Then do it and throw it in a Bonus set.<br>
+- **Showcasing of or Abuse of Glitches**: Glitching can have unpredictable effects in a game's memory, which can result in unwanted behavior for some achievements, thus making them not suitable for a base set. Some examples of this are [Replica from Final Fantasy VII (PlayStation)](https://retroachievements.org/achievement/83776) and [Rare Candy Addiction from Pokemon - Red and Blue Versions (Game Boy](https://retroachievements.org/achievement/57643).<br>
 
 ### Multi Sets
-This one is simple. If an achievement **requires** input from more than one player in order to unlock it, then it cannot be in the base set. 
+This one is simple. If an achievement *requires* input from more than one player in order to unlock it, then it cannot be in the base set. 
 
 ### Challenge Runs
 While many base sets include plenty of challenges, developers have the option to add challenges that last the duration of a game's playthrough to a Subset. These are typically self-imposed challenges that go against how a game is normally played. Examples:<br><br>
@@ -45,12 +45,12 @@ Not very common, but will become more common as our console support expands. Ach
 - [Return Fire - Maps o' Death](https://retroachievements.org/game/16851) - a separate release that provides additional maps to the game. It requires save data from the original game in order to play.<br>
 
 ### Regional Differences
- If a regional variant of a game does not have enough differences to warrant a "full" set, but you don't want to include it with the base set due to interference with base challenges, you can make a subset to showcase the differences. 
+If a regional variant of a game does not have enough differences to warrant a "full" set, but you don't want to include it with the base set due to interference with base challenges, you can make a Subset to showcase the differences. 
 
 ## Naming Scheme
 To prevent players from getting confused, there is a specific naming scheme required for all Subsets:<br><br>
 - **Bonus Sets**: Must have `[Subset - Bonus]` following the base game title. For example: `Castlevania [Subset - Bonus]` and `Darkwing Duck [Subset - Bonus]`.<br>
-- **Multi Sets**: Must have `[Subset - Bonus]` following the base game title. For example: `Contra [Subset - Multi]` and `Kirby 64: THe Crystal Shards [Subset - Multi]`.<br>
+- **Multi Sets**: Must have `[Subset - Multi]` following the base game title. For example: `Contra [Subset - Multi]` and `Kirby 64: THe Crystal Shards [Subset - Multi]`.<br>
 - **Challenge Runs**: Must have `[Subset - Challenge Name/Type]` following the base game title. For example: `Chrono Trigger [Subset - No Level Up]` and `Pocket Monsters Midori [Subset - Monotype Challenge]`.<br>
 - **DLC and Expansions**: Must have `[Subset - DLC/Expansion Name` following the base game title. For example: `Return Fire - [Subset - Maps o' Death]` and `F-Zero X [Subset - Expansion Kit]`<br>
 
@@ -71,7 +71,7 @@ The following are types of Subsets that are approved by default:<br><br>
 - Challenge Run: Checkpoint Challenges, such as Professor Oak Challenges<br>
 - Challenge Run: Perma-Death Challenges, such as Nuzlocke Challenges<br>
 
-Subsets that deviate from the above list will need to be approved.
+Subsets that deviate from the above list, such as Rare Drops, will need to be approved by QA, which in turn may require a revision vote.
 
 ## How Do I Create a Subset?
 In their current state, Subsets require a patch to modify the ROM. This ensures that the hash will be different so it can be linked to a separate entry. You should not use existing patches or alternate versions of the ROM since this can flag the hash when ran against existing DATs. In other words, the hash needs to be **unique**. 
