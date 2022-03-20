@@ -19,7 +19,7 @@ Subsets are typically home to specific types of challenge runs. They have also i
 
 ## Types of Subsets
 ### Bonus Sets
-While Bonus sets are subject to debate amongst both players and achievement creators, the overall purpose of a bonus set is for achievements that were not fit for the core set to have a home and still be obtainable by a devoted player. Think of them as "deluxe" challenges. The following types of achievements are the most suitable for Bonus Sets:
+While Bonus sets are subject to debate amongst both players and achievement creators, the overall purpose of a bonus set is for achievements that were not fit for the core set to have a home and still be obtainable by a devoted player. Think of them as "deluxe" challenges. The following types of achievements are the most suitable for Bonus Sets:<br>
 - **Extreme Challenges**: If it's generally voiced a challenge is **too difficult**, it's a prime candidate for a Bonus set.  However, just because the achievement(s) are possible to code does not mean they are possible to obtain; therefore, the achievement must still be obtainable. A good example of this is the infamous [Mr. Perfect from Mega Man (NES)](https://retroachievements.org/achievement/53290), which requires the player to complete the *entire* game without taking damage.
 
 - **Showcasing of or Abuse of Glitches**: Glitching can have unpredictable effects in a game's memory, which can result in unwanted behavior for some achievements, thus making them not suitable for a core set. Some examples of this are [Replica from Final Fantasy VII (PlayStation)](https://retroachievements.org/achievement/83776) and [Rare Candy Addiction from Pokemon - Red and Blue Versions (Game Boy](https://retroachievements.org/achievement/57643).
@@ -30,26 +30,25 @@ While Bonus sets are subject to debate amongst both players and achievement crea
 This one is simple. If an achievement **requires** input from more than one player in order to unlock it, then it cannot be in the main set. 
 
 ### Challenge Runs
-While many base sets include plenty of challenges, developers have the option to add challenges that last the duration of a game's playthrough to a Subset. These are typically self-imposed challenges that go against how a game is normally played. Examples:
-- [Chrono Trigger - No Level Up](https://retroachievements.org/game/9966) - requires players to complete the game without ever leveling up their characters. 
-- [EarthBound - Rare Drops](https://retroachievements.org/game/18280) - requires players to obtain all the rare drops from enemies.
-- [Final Fantasy - Solo Class](https://retroachievements.org/game/17996) - requires players to complete the game using only one character class, but they need to do it with every class to master the set.
-- [Pokemon - Professor Oak Challenge](https://retroachievements.org/searchresults.php?s=Professor+Oak+Challenge) - There are several of these so far! This challenge requires players to catch and/or evolve every Pokemon possible between major story points in the game.
-- [Trails in the Sky FC - NG Nightmare](https://retroachievements.org/game/11115) - requires players to obtain 100% completion in a single, NG (New Game) playthrough on the Nightmare difficulty setting, as opposed to doing it on NG+ with carryovers. 
+While many base sets include plenty of challenges, developers have the option to add challenges that last the duration of a game's playthrough to a Subset. These are typically self-imposed challenges that go against how a game is normally played. Examples:<br>
+- [Chrono Trigger - No Level Up](https://retroachievements.org/game/9966) - requires players to complete the game without ever leveling up their characters. <br>
+- [EarthBound - Rare Drops](https://retroachievements.org/game/18280) - requires players to obtain all the rare drops from enemies.<br>
+- [Final Fantasy - Solo Class](https://retroachievements.org/game/17996) - requires players to complete the game using only one character class, but they need to do it with every class to master the set.<br>
+- [Pokemon - Professor Oak Challenge](https://retroachievements.org/searchresults.php?s=Professor+Oak+Challenge) - There are several of these so far! This challenge requires players to catch and/or evolve every Pokemon possible between major story points in the game.<br>
+- [Trails in the Sky FC - NG Nightmare](https://retroachievements.org/game/11115) - requires players to obtain 100% completion in a single, NG (New Game) playthrough on the Nightmare difficulty setting, as opposed to doing it on NG+ with carryovers. <br>
 
 ### DLC and Expansions
-Not very common, but will become more common as our console support expands. Achievements in these sets are exclusive to a game's downloadable content or expansion pack(s).
-Examples:
-- [Arc the Lad 2 - Arc Arena: Monster Tournament](https://retroachievements.org/game/17001) - released as a bonus disc in the Arc the Lad Collection, this requires save data from Arc the Lad 2 in order to play.
-- [F-Zero X - Expansion Kit](https://retroachievements.org/game/10962) - achievements are for content exclusive to the 64DD expansion of the game.
-- [Return Fire - Maps o' Death](https://retroachievements.org/game/16851) - a separate release that provides additional maps to the game. It requires save data from the original game in order to play.
+Not very common, but will become more common as our console support expands. Achievements in these sets are exclusive to a game's downloadable content or expansion pack(s). Examples:<br>
+- [Arc the Lad 2 - Arc Arena: Monster Tournament](https://retroachievements.org/game/17001) - released as a bonus disc in the Arc the Lad Collection, this requires save data from Arc the Lad 2 in order to play.<br>
+- [F-Zero X - Expansion Kit](https://retroachievements.org/game/10962) - achievements are for content exclusive to the 64DD expansion of the game.<br>
+- [Return Fire - Maps o' Death](https://retroachievements.org/game/16851) - a separate release that provides additional maps to the game. It requires save data from the original game in order to play.<br>
 
 ## Naming Scheme
-To prevent players from getting confused, there is a specific naming scheme required for all Subsets:
-- **Bonus Sets**: Must have `[Subset - Bonus]` following the base game title. For example: `Castlevania [Subset - Bonus]` and `Darkwing Duck [Subset - Bonus]`.
-- **Multi Sets**: Must have `[Subset - Bonus]` following the base game title. For example: `Contra [Subset - Multi]` and `Kirby 64: THe Crystal Shards [Subset - Multi]`.
-- **Challenge Runs**: Must have `[Subset - Challenge Name/Type]` following the base game title. For example: `Chrono Trigger [Subset - No Level Up]` and `Pocket Monsters Midori [Subset - Monotype Challenge]`.
-- **DLC and Expansions**: Must have `[Subset - DLC/Expansion Name` following the base game title. For example: `Return Fire - [Subset - Maps o' Death]` and `F-Zero X [Subset - Expansion Kit]`
+To prevent players from getting confused, there is a specific naming scheme required for all Subsets:<br>
+- **Bonus Sets**: Must have `[Subset - Bonus]` following the base game title. For example: `Castlevania [Subset - Bonus]` and `Darkwing Duck [Subset - Bonus]`.<br>
+- **Multi Sets**: Must have `[Subset - Bonus]` following the base game title. For example: `Contra [Subset - Multi]` and `Kirby 64: THe Crystal Shards [Subset - Multi]`.<br>
+- **Challenge Runs**: Must have `[Subset - Challenge Name/Type]` following the base game title. For example: `Chrono Trigger [Subset - No Level Up]` and `Pocket Monsters Midori [Subset - Monotype Challenge]`.<br>
+- **DLC and Expansions**: Must have `[Subset - DLC/Expansion Name` following the base game title. For example: `Return Fire - [Subset - Maps o' Death]` and `F-Zero X [Subset - Expansion Kit]`<br>
 
 ## Claiming a Subset
 If a developer has a set claimed, they may publish a Subset alongside the core set without any need to claim the Subset separately. This only applies to when the core set and Subset are published simultaneously. Outside of this scenario, Subsets are treated the same as revisions; therefore, they require a detailed plan and a vote via #revision-voting.
