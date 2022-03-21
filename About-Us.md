@@ -1,6 +1,6 @@
 ## RA Staff
 
-The RetroAchievements project started as a personal project of [Scott Davies](http://scottdavies.info/) and in the early days the project had only administrators, achievement creators, and regular users (and it's still like that on the website). At that time administrators were responsible to do things like:
+The RetroAchievements project started as a personal project of [Scott Breen](http://scottbreen.info/) and in the early days the project had only administrators, achievement creators, and regular users (and it's still like that on the website). At that time administrators were responsible to do things like:
 
 - keep an eye on the quality of achievements
 - keep an eye if someone is changing other people's achievements (accidentally or intentionally)
@@ -116,7 +116,7 @@ NOTE: All members listed above are also staff members, but they're not repeated 
 
 ## Short History
 
-The RetroAchievements project was created by **[Scott Davies](http://scottdavies.info/)** in [2012](https://web.archive.org/web/20121121150009/http://www.retroachievements.org/). He hacked some open source emulators to add the RetroAchievements feature and coded all the backend/website mostly alone.
+The RetroAchievements project was created by **[Scott Breen](http://scottbreen.info/)** in [2012](https://web.archive.org/web/20121121150009/http://www.retroachievements.org/). He hacked some open source emulators to add the RetroAchievements feature and coded all the backend/website mostly alone.
 
 By January 2014, there were 4 RA emulators, over 5000 achievements to earn (thanks to the devotion of many [passionate achievement developers](http://retroachievements.org/developerstats.php)) and over 1000 players registered. After a couple of years Scott was called by the real life the website development went into a period of hiatus with just a few sporadic improvements (the achievement developers were continually working on more and more games, though).
 
