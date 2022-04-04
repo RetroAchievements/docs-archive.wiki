@@ -26,6 +26,7 @@
 |28|Virtual Boy| |Beetle VB|Yes|   |
 |29|MSX/MSX2| |blueMSX|Yes|• Hash relies on dsk file not being modified<br>• .DSK files appear to be unsupported if they also require a cartridge (typically a "sound" cartridge, which was the case with SD Snatcher). There is a core option for this, but it doesn't seem to function properly.|
 |33|SG-1000|RAMeka|Genesis Plus GX<br>blueMSX|Yes|   |
+|37|Amstrad CPC| |Cap32|Yes|• Core does not currently support writing to disk - may affect hashing when implemented|
 |38|Apple II|RAppleWin| |No|   |
 |39|Saturn| |Beetle Saturn<br>Yabause<br>Kronos|Yes|• Saving or Loading states in Kronos often locks up the UI in RALibretro|
 |40|Dreamcast| |flycast| Yes |• Must disable threaded rendering to use save states|
@@ -44,9 +45,8 @@
 
 |Console ID|Console Name|Standalones|Cores|RALib Support|Notes|
 |---|---|---|---|---|---|
-|37|Amstrad CPC| |Cap32|Needs Work|• Updates seem to have made it fully functional<br>• Uncertain how core handles writing to disk - may affect hashing|
 |56|Neo Geo CD| |NeoCD| |• Appears fully functional<br>• Needs hashing method|
-|71|Arduboy| |Arduous| |• Appears fully functional<br>• Needs hashing method|
+|71|Arduboy| |Arduous| |• Appears fully functional|
 
 ## Unsupported Consoles
 
@@ -68,6 +68,7 @@
 |42|Philips CD-I| |SAME CDi| |Untested|
 |48|PC-9800| |np2kai|Needs Work|• Memory is not exposed. It *appears* to be exposed in some games depending on the RAM size selected, but it seems like it's machine RAM and not actually related to the game(s).<br>Performance wise, all games tested run without issues.|
 |50|Atari 5200| |Atari800|Needs Work|• Appears to work fine, but the core itself is a bit of a headache. The BIOS has to be configured within the core (F1 > Emulator Configuration > System ROM settings).<br>• Couldn't figure out controls - does Joystick also need to be configured within the core?<br>• Currently allows loading arbitrary files from the internal menu, bypassing hashing. Can't be supported in hardcore unless that can somehow be blocked.|
+|50|Atari 5200| |a5200| |• Doesn't expose memory yet|
 |52|Sharp X68K| |px68k|   |Crashes RALib upon loading a game|
 |54|Cassette Vision| |   |   |   |
 |55|Super Cassette Vision| |   |   |Currently only playable in MAME, which cannot be supported|
@@ -92,6 +93,7 @@
 |   |PocketStation| |pockystation| |Core doesn't seem functional even in Retroarch|
 |   |VMU| |VeMUlator| |Untested |
 |   |J2ME| |freej2me| |Untested |
+|   |WASM-4| |wasm4| |• Needs multi-touch fix in RALibretro<br/>• Needs console ID and hashing support |
 
 ***
 
