@@ -63,7 +63,7 @@
 |31|ZX81| |EightyOne|Needs Work|• Memory not exposed.|
 |32|Oric| |   |   |   |
 |34|Vic-20| |   |Needs Work|Untested with proper BIOS.|
-|35|Amiga| |P-UAE|Needs Work|• Seems to run fine if zips are loaded. Memory is not exposed.|
+|35|Amiga| |P-UAE|Needs Work|• Needs memory map to see exposed memory.<br/>• Locks disk files so they can't be opened for hashing<br/>• hard disk support?|
 |36|Atari ST| |Hatari|Needs Work|• Memory not exposed. Games seem to run fine.|
 |42|Philips CD-I| |SAME CDi| |Untested|
 |48|PC-9800| |np2kai|Needs Work|• Memory is not exposed. It *appears* to be exposed in some games depending on the RAM size selected, but it seems like it's machine RAM and not actually related to the game(s).<br>Performance wise, all games tested run without issues.|
