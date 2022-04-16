@@ -83,16 +83,13 @@ The team responsible for the [Developer's Code of Conduct](https://docs.retroach
 A bunch of nerdy people who usually deal with the emulators, how they interact with the webserver, and the website itself.
 
 - [AlmightyXor](https://retroachievements.org/user/AlmightyXor)
-- [gde](https://retroachievements.org/user/gde)
 - [Jamiras](https://retroachievements.org/user/Jamiras)
-- [JeffJenkins](https://retroachievements.org/user/JeffJenkins)
 - [KickMeElmo](https://retroachievements.org/user/KickMeElmo)
 - [Krylan](https://retroachievements.org/user/Krylan)
 - [luchaos](https://retroachievements.org/user/luchaos)
 - [mosquitobird11](https://retroachievements.org/user/mosquitobird11)
 - [MrOwnership](https://retroachievements.org/user/MrOwnership)
 - [Searo](https://retroachievements.org/user/Searo)
-- [Xymjak](https://retroachievements.org/user/Xymjak)
 
 
 ### Other Staff Members
@@ -107,9 +104,7 @@ NOTE: All members listed above are also staff members, but they're not repeated 
 - [Draco655](https://retroachievements.org/user/Draco655)
 - [dude1286](https://retroachievements.org/user/dude1286)
 - [LootusMaximus](https://retroachievements.org/user/LootusMaximus)
-- [MrGauss](https://retroachievements.org/user/MrGauss)
 - [Nydaxn](https://retroachievements.org/user/Nydaxn)
-- [Shootzy](https://retroachievements.org/user/Shootzy)
 
 
 
