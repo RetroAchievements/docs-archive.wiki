@@ -35,7 +35,7 @@
 |44|ColecoVision|RAMeka|blueMSX|Yes|   |
 |45|Intellivision| |FreeIntV|Yes|• Controls are much better than they were<br>• Crashes if game is reset<br>• Some crashes that might be related to Intellivoice|
 |46|Vectrex| |VecX|Yes|   |
-|47|• PC-8001<br>• PC-8801|RAQUASI88|QUASI88|No|• QUASI88 crashes RALib [when loading core](https://github.com/libretro/quasi88-libretro/issues/35). Core [writes over dsk file when emulator writes to dsk](https://github.com/libretro/quasi88-libretro/issues/44) - this breaks hashing<br>• PC-88VA not supported|
+|47|• PC-8001<br>• PC-8801|RAQUASI88|QUASI88|No|16 Apr 2022: Cannot load m3u. Hash fails because core locks disk file<br>16 Apr 2022: Attempting to load single disk game in RAlibretro just goes to "How many disks?" prompt. Seems to work in RetroArch<br>16 Apr 2022: RAlibretro does not provide subsystem interface for loading multi-disk games<br> ????: PC-88VA not supported|
 |49|PC-FX| |Beetle PC-FX|Yes|   |
 |51|Atari 7800| |ProSystem|Yes|   |
 |53|• WonderSwan<br>• WonderSwan Color| |Beetle WonderSwan|Yes|   |
@@ -59,7 +59,7 @@
 |21|PlayStation 2| |PCSX2| |PCSX2 is still in an alpha state, does not yet expose memory|
 |22|Xbox| |   |   |   |
 |26|DOS| |dosbox-pure|Needs work|• Needs a reliable hashing method<br>• Needs a way to prevent launching with user-specified command-line parameters<br>• Needs a way to prevent TSRs|
-|30|Commodore 64| |vice_x64|Needs Work|• Save disks are generated with a virtual command (`#SAVEDISK:`) in the m3u (how to ignore for hashing?)<br>• How to handle multi-disk games that come in a zip _without an m3u_?|
+|30|Commodore 64| |vice_x64|Needs Work|• How to handle multi-disk games that come in a zip _without an m3u_?|
 |31|ZX81| |EightyOne|Needs Work|• Memory not exposed.|
 |32|Oric| |   |   |   |
 |34|Vic-20| |   |Needs Work|Untested with proper BIOS.|
@@ -72,13 +72,13 @@
 |52|Sharp X68K| |px68k|   |Crashes RALib upon loading a game|
 |54|Cassette Vision| |   |   |   |
 |55|Super Cassette Vision| |   |   |Currently only playable in MAME, which cannot be supported|
-|57|Fairchild Channel-F| |FreeChaF<br>FBNeo|   |FreeChaF exposes memory, but has some control issues<br>FBNeo appears fine|
+|57|Fairchild Channel-F| |FreeChaF|   |16 Apr 2022: Must press Select to switch P2/P1 in RALibreo (RetroArch maps both controllers?)<br>16 Apr 2022: System only has 2KB of RAM, core exposes 64KB, of which the only populated memory is the ROM data starting at $0800.<br>16 Apr 2022: Memory does not update when game is active (probably related to previous bullet point)|
 |58|FM Towns| |   |   |   |
 |59|ZX Spectrum| |FUSE| |• Requires rcheevos memory map to leverage memory descriptors<br>• Requires ability to map keyboard to port 3 (RALibretro)<br>• Uncertain about save support; cannot seem to insert save disk|
 |60|Game & Watch| |gw| |• Doesn't expose memory yet|
 |61|Nokia N-Gage| |   |   |   |
 |62|Nintendo 3DS| |Citra| |• Only exposes 64MB of memory - documentation suggests there should be 128MB.<br>• Does not support save states|
-|64|Sharp X1| |X1 Millennium| |• Does not expose memory<br>• [Crashes RALibretro](https://github.com/r-type/xmil-libretro/issues/3)<br>• Uncertain how core handles writing to disk/tape - may affect hashing|
+|64|Sharp X1| |X1 Millennium| |16 Apr 2022: Disk writes modify source media - breaks hashing|
 |65|TIC-80| |TIC-80|   |• Doesn't expose memory correctly (only see 8 bytes)|
 |66|Thomson TO8/TO8D| |Theodore| |Seems to work. Uncertain how core handles writing to disk/tape - may affect hashing|
 |67|PC-6001| |N/A| | |
@@ -94,6 +94,7 @@
 |   |VMU| |VeMUlator| |Untested |
 |   |J2ME| |freej2me| |Untested |
 |   |WASM-4| |wasm4| |• Needs multi-touch fix in RALibretro<br/>• Needs console ID and hashing support |
-
+|   |Uzebox| |uzem| |16 Apr 2022: Just needs console ID and hashing support|
+|   |CHIP-8| |jaxe| |16 Apr 2022: Just needs console ID and hashing support; may need settings blacklist to prevent lowering speed|
 ***
 
