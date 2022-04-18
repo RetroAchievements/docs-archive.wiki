@@ -74,9 +74,9 @@ Most likely the conditions to be met in a frame to make this achievement trigger
 2. if the player takes any damage, forget they entered the boss room.
 3. beat the boss.
 
-In other words: to get this achievement the emulator must "know" that you entered the boss room, didn't get any damage, and beat the boss.
+In other words: to get this achievement the emulator must "know" that you entered the boss room, didn't take any damage, and beat the boss.
 
-The important detail to pay attention to here: when you get any damage, the emulator "forgets" that you entered the boss room. Then even if you load a state to a point where you didn't take any damage but already entered the room, the emulator won't detect that you entered the room. And then the achievement won't trigger.
+The important detail to pay attention to here: when you take any damage, the emulator "forgets" that you entered the boss room. Then even if you load a state to a point where you didn't take any damage but already entered the room, the emulator won't detect that you entered the room. And then the achievement won't trigger.
 
 
 ## Final Words
