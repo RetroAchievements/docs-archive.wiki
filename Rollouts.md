@@ -33,7 +33,8 @@ It's worth noting that these are general guidelines that apply to all rollouts. 
 |:-:|:-:|:-:|
 |PlayStation|24|[Launch Post](https://retroachievements.org/viewtopic.php?t=9302)|
 |PlayStation Portable|38|[Launch Post](https://retroachievements.org/viewtopic.php?t=14016)|
-|Dreamcast|34(?)|Launch Post Pending|
+|Dreamcast|34|[Launch Post](https://retroachievements.org/viewtopic.php?t=15276)|
+|Amstrad CPC|30|[Launch Post](https://retroachievements.org/viewtopic.php?t=15835)|
 
 ## Future Rollouts
 
@@ -42,7 +43,6 @@ Please note that there are no guarantees on when the following consoles will rec
 |Console|Number of Interested Developers|
 |:-:|:-:|
 |Amiga| 15 |
-|Amstrad CPC | 13 |
 |Atari 5200| 12 |
 |Atari ST| 13 |
 |Cassette Vision| 7 |
