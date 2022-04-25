@@ -47,6 +47,7 @@
 |---|---|---|---|---|---|
 |56|Neo Geo CD| |NeoCD| |• Appears fully functional<br>• Needs hashing method|
 |71|Arduboy| |Arduous| |• Appears fully functional|
+|72|WASM-4| |wasm4| |• Needs multi-touch fix in RALibretro|
 
 ## Unsupported Consoles
 
