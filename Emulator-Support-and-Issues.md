@@ -93,7 +93,6 @@
 |   |PocketStation| |pockystation| |Core doesn't seem functional even in Retroarch|
 |   |VMU| |VeMUlator| |Untested |
 |   |J2ME| |freej2me| |Untested |
-|   |WASM-4| |wasm4| |• Needs multi-touch fix in RALibretro<br/>• Needs console ID and hashing support |
 |   |Uzebox| |uzem| |16 Apr 2022: Just needs console ID and hashing support|
 |   |CHIP-8| |jaxe| |16 Apr 2022: Just needs console ID and hashing support; may need settings blacklist to prevent lowering speed|
 ***
