@@ -56,6 +56,7 @@
 |16|GameCube| |Dolphin|Needs work|Generates sound but not video in RALibretro|
 |19|Wii| |Dolphin|Needs work|Crashes RALib when testing|
 |20|Wii U| |   |   |Untested|
+|21|PlayStation 2|PCSX2|||Standalone with RA support is in active development|
 |21|PlayStation 2| |Play!|   |Low compatibility with most commercial games; black screen with stuttering sound|
 |21|PlayStation 2| |PCSX2| |PCSX2 is still in an alpha state, does not yet expose memory|
 |22|Xbox| |   |   |   |
