@@ -11,7 +11,7 @@ They're achievement development-related quests that developers can take part in 
 - DevQuests do not stack with each other, but may stack with other events such as The Unwanted, Challenge League, or Daily DistRActions. So far, the only exceptions are DevQuest 004 - Veteran Developer and DevQuest 015 - Console Conqueror.
 
 ## Reporting
-- DevQuests that involve making new sets are generally reported by contacting QATeam on site or on Discord. 
+- DevQuests that involve making new sets are generally reported by contacting the DevQuest team on site or on Discord. 
 - If a DevQuest has a specific contact point, they will be stated. 
 
 ## Schedule and Announcements
@@ -40,9 +40,8 @@ They're achievement development-related quests that developers can take part in 
 
 
 ## Suggestions
-- If you have suggestions for a DevQuest, send a message to QATeam with the following info:
+- If you have suggestions for a DevQuest, send a message to the DevQuest account with the following info:
   - **Quest Name**
-  - **Point of Contact** - QATeam are the default contact for all DevQuests, but if you'd like to handle submissions for your suggestion, let them know.
   - **Award Type** - If there is one specific goal then you would want a badge-based award. If there are multiple goals then you would want an achievement-based award. 
   - **Game Type** - State whether hacks, homebrews, prototypes, unlicensed, and/or subsets are allowed.
   - **Goal(s)** - A brief description of the DevQuest. Examples: "Develop a set for such-and-such console," "Develop a Holiday-Themed Set," "Create Dynamic Rich Presence for 10 Games," etc.
