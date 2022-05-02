@@ -74,7 +74,7 @@ The [Real Examples](Real-Examples) and [Achievement Templates](Achievement-Templ
 
 ## Code Notes
 
-Non-devs can create and delete code notes that they have created, but they cannot delete or edit any notes created by others. Developers CAN edit and remove notes by other users, and these changes are site-wide.
+Junior developers can create and delete code notes that they have created, but they cannot delete or edit any notes created by others. Developers CAN edit and remove notes by other users, and these changes are site-wide.
 
 
 ## Practicing
