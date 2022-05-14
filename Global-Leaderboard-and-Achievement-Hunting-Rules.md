@@ -36,9 +36,9 @@ What is considered fair and legitimate play versus unfair (cheating) on the glob
 
 ## Hardcore mode
 
-Hardcore mode is a feature where the emulator disables **all** savestate ability, rewind and the slow motion. The [fast-forward feature is the only accepted exception](#allowed-1).
+Hardcore mode is a feature where the emulator disables **all** savestate ability, rewind and slow motion. The [fast-forward feature is the only accepted exception](#allowed-1).
 
-When playing in hardcore mode the points you earn worth double the achievement's points. So if the achievement set worths 400 points and you complete it in hardcore mode you'll get 800 points.
+When playing in hardcore mode, the points you earn are worth double the achievement's points. So if the achievement set is worth 400 points and you complete it in hardcore mode, you'll get 800 points.
 
 Users who take the global leaderboard seriously will most likely earn achievements in hardcore mode to get more points.
 
@@ -53,13 +53,13 @@ An **untracked** account doesn't appear in the global ranking, its activities do
 However an **untracked** account still can enjoy the RetroAchievements and get the badges for completing games.
 
 This status was created so people can do whatever they want with their accounts (like cheating or sharing the account between friends/family) without messing with the fair competitive aspect of the global leaderboards.
-So, if you want to enjoy the RetroAchievements but not compete in the global leaderboard you can ask to have your account untracked. Just send a message to RAdmin requesting that.
+So, if you want to enjoy RetroAchievements but not compete in the global leaderboard, you can ask to have your account untracked. Just send a message to RAdmin requesting that.
 
 
 ## Not Allowed
 
 1. [Do not use methods that circumvent achievement code to instantly unlock achievements.](#not-allowed-1)
-2. [Do not earn achievements in a way that is opposite of what the description asks.](#not-allowed-2)
+2. [Do not earn achievements in a way that contradicts what the description asks.](#not-allowed-2)
 3. [Do not use save files or passwords that are not your own or were made by under other conditions of play.](#not-allowed-3)
 4. [Do not modify the game's file(s) or memory by any means.](#not-allowed-4)
 5. [Do not use game files or programs known as "trainers".](#not-allowed-5)
@@ -71,26 +71,26 @@ So, if you want to enjoy the RetroAchievements but not compete in the global lea
 
 ### <a name="not-allowed-1"></a>1. Do not use methods that circumvent achievement code to instantly unlock achievements.
 
-Even if you "should have" unlocked the achievement. Even if the game is bugged. Even if the achievement is removed or broken entirely. When it's detected it will lead the account to be **[Untracked](#untracked)**.
+Even if you "should have" unlocked the achievement. Even if the game is bugged. Even if the achievement is removed or broken entirely. When it's detected, it will lead the account to be **[Untracked](#untracked)**.
 
-In the cases where you should have unlocked the achievement but it didn't triggered or it didn't get registered in the site due to a network problem, you should [follow the steps described in FAQ to request a manual unlock](FAQ#i-completed-a-hard-cheevo-but-it-didnt-trigger-can-it-be-manually-awarded-to-me).
+In the cases where you should have unlocked the achievement but it didn't trigger or it didn't get registered in the site due to a network problem, you should [follow the steps described in FAQ to request a manual unlock](FAQ#i-completed-a-hard-cheevo-but-it-didnt-trigger-can-it-be-manually-awarded-to-me).
 
-**NOTE**: be sure you are using the latest release version of an approved supported emulator.
+**NOTE**: make sure you are using the latest release version of an approved supported emulator.
 
-### <a name="not-allowed-2"></a>2. Do not earn achievements in a way that is opposite of what the description asks.
+### <a name="not-allowed-2"></a>2. Do not earn achievements in a way that contradicts what the description asks.
 
-If you discover a back-door to an achievement this is a bug. Please report this bug using a ticket report.
+If you discover a back-door to an achievement, it is a bug. Please report this bug using a ticket report.
 
 See also the [allowed rule 2](#allowed-2).
 
 **Examples:** 
 
-- You unlock achievements for finishing levels via a level select cheat code, it's a bug and must be reported/fixed.
-- You notice that if you go back and forth between two rooms you unlock achievements intended for progressing though the game.
-- You've found a method of earning a damageless boss achievements while taking damage during the fights.
+- You unlock achievements for finishing levels via a level select cheat code; it's a bug and must be reported/fixed.
+- You notice that if you go back and forth between two rooms, you unlock achievements intended for progressing though the game.
+- You've found a method of earning damageless boss achievements while taking damage during the fights.
 
 
-### <a name="not-allowed-3"></a>3. Do not use save files or passwords that are not your own or were made by under other conditions of play.
+### <a name="not-allowed-3"></a>3. Do not use save files or passwords that are not your own or were made under other conditions of play.
 
 Occasionally a developer might provide a save file or password for you to use to earn certain achievements. This is appropriate according to the judgement of the set developer.
 
@@ -98,7 +98,7 @@ Occasionally a developer might provide a save file or password for you to use to
 
 - Downloading a clicker game save online.
 - Begging a friend to send you his save file because your house burned down and you lost all your PC files.
-- Loading a save file for Hardcore you created in a while playing on a non-RA emulator.
+- Loading a save file for Hardcore you created while playing on a non-RA emulator.
 - Loading a save file for Hardcore you created in Softcore in order to gain Hardcore points.
 
 ### <a name="not-allowed-4"></a>4. Do not modify the game's file(s) or memory by any means.
@@ -118,7 +118,7 @@ Programs which can boost your powers in games, unlock debug modes, speed the gam
 - Using a trainer program for anything.
 - Using trained ROMs for any game (they will not be linked).
 - Using unofficial/old mods/emulators that act as trainers or debug/cheat toolsets.
-- Game Genie / Action Replay and other such similar cheat tools.
+- Game Genie / Action Replay and other similar cheat tools.
 
 
 ### <a name="not-allowed-6"></a>6. Do not use TAS (tool-assisted speedrunning), bots, or complex scripting to gain achievements.
@@ -158,11 +158,11 @@ Via forums, PMs, discord, email, etc. You’re allowed to complain, ask for chan
 - Posting on the forums to promote an egregious game file edit method.
 - Sending someone a link to memory hacking tools or a trainer programs.
 - Teaching someone how to hide cheating.
-- Creating a non-allowed complex script and sharing it around even if you never use it yourself.
+- Creating a non-allowed complex script and sharing it around, even if you never use it yourself.
 
 ### <a name="not-allowed-10"></a>10. Do not use in-game cheat codes unless it is specified as allowed by the developer.
 
-The other side of the coin for [allowed 2](#allowed-2). Cheat codes and debug modes are not allowed unless the developer has made note of which and when it is allowed. Even if the achievements are earnable with cheat codes this is usually unintended behavior, considered cheating if done intentionally, and should be reported as a bug via the ticket system.
+The other side of the coin for [allowed 2](#allowed-2). Cheat codes and debug modes are not allowed unless the developer has made note of which and when it is allowed. Even if the achievements are earnable with cheat codes, this is usually unintended behavior, considered cheating if done intentionally, and should be reported as a bug via the ticket system.
 
 ## Allowed
 
@@ -185,7 +185,7 @@ Even in hardcore mode fast-forward is allowed, as a modern convenience. It's ~~a
 
 This is a complement to the [not allowed rule 2](#not-allowed-2).
 
-The achievement developer's are instructed to [protect their work so the achievements can't be unlocked easily by simply using a cheat code](Developers-Code-of-Conduct#every-achievement-set-must-have). However, some cool and fun challenges can be created taking advantage of some cheats. In these specific cases, using in-game cheats are allowed.
+The achievement developers are instructed to [protect their work so the achievements can't be unlocked easily by simply using a cheat code](Developers-Code-of-Conduct#every-achievement-set-must-have). However, some cool and fun challenges can be created taking advantage of some cheats. In these specific cases, using in-game cheats are allowed.
 
 **NOTE**: if you find achievements unlockable by using in-game cheats with no pertinent description, consider opening a ticket and reporting it.
 
@@ -215,11 +215,11 @@ This does not include when there are flaws in the achievement developer's code. 
 
 **Examples**: youtube video guides; GameFAQs; puzzle solutions; collectible lists; etc.
 
-**A note on honesty**: Using solvers for sudoku/picross is considered cheating.  Unenforceable tolerated cheating but cheating nonetheless.
+**A note on honesty**: Using solvers for sudoku/picross is considered cheating. Unenforceable tolerated cheating but cheating nonetheless.
 
 ### <a name="allowed-5"></a>5. Playing co-op/competitive games with another player or players is allowed.
 
-Playing co-op is allowed, *however developers can code their achievements to disallow them programatically.* It's usually mentioned in the achievement's description.
+Playing co-op is allowed, *however developers can code their achievements to disallow it programatically.* It's usually mentioned in the achievement's description.
 
 See also [not allowed rule 2](#not-allowed-2).
 
@@ -242,7 +242,7 @@ Upon cheating being detected, the account will be set as [Untracked](#untracked-
 
 ## How to Clean and Appeal Cheating
 
-The fastest way: Reset all your points. If you've been previously **untracked** and would like it reversed please inform RAdmin of your action.
+The fastest way: Reset all your points. If you've been previously **untracked** and would like it reversed, please inform RAdmin of your action.
 
 **WARNING**: unlocking achievements using methods outside supported emulators results in having your account set as untracked. When this happens, the only way to be on the global leaderboard again is by doing a full reset of all achievements on your profile. There are no exceptions and no appeals.
 
