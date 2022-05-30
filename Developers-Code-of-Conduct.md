@@ -48,7 +48,7 @@ The only way to reserve a game is by clearly stating your goal to create achieve
 
 - No other declarations, plans or lists posted anywhere else are to be considered in this.
 - Code notes do not reserve a game (if you have added notes but not reserved the game in the forum, any other developer is free to work on it).
-- It is recommended that post a list of planned achievements, so the community can review your work and give you feedback.
+- It is recommended that you post a list of planned achievements, so the community can review your work and give you feedback.
 
 #### 2. Concurrent Reservations Limit
 
