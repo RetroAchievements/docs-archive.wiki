@@ -1,5 +1,3 @@
-Currently Leaderboards can be edited by developers on the website. It's a pretty hefty interface and a difficult job to get a leaderboard working just right. It genuinely takes some care and attention to get a good leaderboard working, so in this doc we'll try to understand how it works.
-
 ## Overview
 
 This is how a game's Leaderboard List looks like on the website:
@@ -7,6 +5,11 @@ This is how a game's Leaderboard List looks like on the website:
 ![leaderboard_list](https://user-images.githubusercontent.com/8508804/33172797-ad9b2f22-d038-11e7-97fe-09116181ddfa.png)
 
 In the center you can see every already made Leaderboard, and in the right column you can see the **Code Notes** for the game. The Code Notes are here to help with some conditions we'll see below.
+
+And now you can also create and edit Leaderboards through the GUI just like achievements by selecting Leaderboards from the Assets List:
+
+![image](https://user-images.githubusercontent.com/4047771/171059865-e8562b7e-225b-490e-a1b8-49945dac6483.png)
+
 
 Here's a brief explanation of each field of a single Leaderboard:
 
@@ -18,6 +21,7 @@ Here's a brief explanation of each field of a single Leaderboard:
 - **Cancel**: cancel conditions, aka **CAN**.
 - **Submit**: submit conditions, aka **SUB**.
 - **Value**: a value interpreter, aka **VAL**.
+- **Dsiplay Order**: The order leaderboards appear and also used for hiding them from view if set to -1. This can only be edited from the site editor.
 
 **Note**: A valid leaderboard MUST have all four of these conditions, even if they're set to always be true (`1=1`) or always be false (`0=1`).
 
@@ -35,11 +39,9 @@ Memory addresses for STA/CAN/SUB/VAL have the format defined [here](Condition-Sy
 
 NOTE: Once an active leaderboard is cancelled or submitted, it cannot be reactivated until the **Start** condition becomes false, then true again. This prevents the leaderboard from immediately reactivating after submission/cancel.
 
-**Pro-tip:** **STA**, **CAN**, and **SUB** support all logic available in the [achievement editor](Achievement-Logic-Features). The easiest way to make sure you get them written correctly is to create local achievements that capture the events, then use the `Copy Def` button to copy the achievement definition to the clipboard so you can paste it into the editor on the website.
-
 ## Example
 
-The best place to start is to look at one of the existing leaderboards [https://retroachievements.org/leaderboardList.php](https://retroachievements.org/leaderboardList.php) and break it down to see how it works. We're going to use the [Green Hill Act 1 (Sonic the Hedgehog) Leaderboard](https://retroachievements.org/leaderboardinfo.php?i=2) for this purpose. Then let's see how it looks:
+The best place to start is to look at existing leaderboards and break it down to see how it works. We're going to use the [Green Hill Act 1 (Sonic the Hedgehog) Leaderboard](https://retroachievements.org/leaderboardinfo.php?i=2) for this purpose. Then let's see how it looks:
 
 ![new_leaderboard2](https://user-images.githubusercontent.com/8508804/33169120-90ddd7b2-d02a-11e7-8667-a659c980e7e5.png)
 
@@ -55,6 +57,8 @@ Now we're going to break down the most important parts.
 
 **STA**: `0xfe10=h0000_0xhf601=h0c_d0xhf601!=h0c_0xfff0=0`
 
+![image](https://user-images.githubusercontent.com/4047771/171060330-82259da9-f1d8-4f6e-a86f-30c6a3bb6cb0.png)
+
 - `0xfe10=h0000`: If 16-bit RAM address 0xfe10 is equivalent to hex 0000,
 - `_`: AND,
 - `0xhf601=h0c`: If 8-bit RAM address 0xf601 is equivalent to hex 0c,
@@ -69,13 +73,16 @@ This might seem daunting, because we don't know what these addresses mean. That'
 - `0xf601` is an 8-bit memory address, and we use the prefix `0xh` instead of `0x` to signify this. The `0xf601` is the screen mode. The second and third parts of the start statement are saying "the current mode should be *ingame* (`0c`), and the mode on the previous frame should NOT be *ingame*". **Note**: that `d` prefix on the address represents delta, or "the previous frame's value". **Summing up:** trigger this if we've JUST arrived in a level (the start of the level, when we want to start testing their time).
 - Finally we also expect `0xfff0` to be equivalent to `0`, because this address is used for demo mode, and we don't want to award a leaderboard entry when the demo is active!
 
-**Tip**: the most common mistake when creating leaderboards is forgetting the `h` when trying to reference an 8-bit memory address.
+**Tip**: the most common mistake when creating leaderboards through the site editor is forgetting the `h` when trying to reference an 8-bit memory address.
 
 **Note**: You can use HitCounts in the Start/Submit/Cancel triggers, but you are responsible for resetting them. These triggers are evaluated every frame, and the state of the leaderboard is dependent on which ones are true. As such, the HitCount will increment even when the leaderboard is not active unless you have an explicit ResetIf condition.
 
 ### Cancel Conditions
 
 **CAN**: `0xhfe13<d0xhfe13`
+
+![image](https://user-images.githubusercontent.com/4047771/171060309-97a86189-dcb7-4d13-90a1-6492094f195a.png)
+
 
 - 0xfe13 is the number of lives.
 
@@ -84,6 +91,8 @@ The cancel section checks if the player's LIVES counter ever becomes lower. Lite
 ### Submit Conditions
 
 **SUB**: `0xf7cc!=0_d0xf7cc=0`
+
+![image](https://user-images.githubusercontent.com/4047771/171060353-de03952b-ed25-4310-835a-aab059a5bffb.png)
 
 - 0xf7cc is the endlevel flag, non-interactive.
 
@@ -108,11 +117,44 @@ For more information on the value format, see [Value Definition](Value-Definitio
 
 **NOTE**: **Time (Milliseconds)** is actually hundredths of a second, not thousandths of a second. i.e. a Value of 6234 would be 62.34 seconds, not 6.234 seconds.
 
+## Design Tips
+Leaderboards can sometimes get pretty spammy and take up a lot of screen space when starting or depending on how many are active at once. It is generally good practice to try and eliminate this as much as possible when you can.
+
+If a game tracks a score or time that you are using to directly call for your value then consider starting and submitting the leaderboard on the same frame so that only one popup is called (for the submission) and the screen won't have extra clutter. There are still cases where it can be useful for players to have the values up on display if they are hidden in menus so use your best judgement. 
+
+This generally won't apply to leaderboards that you use measured hit counts in that need to start to begin tracking.
+
+In games where levels are short and retries are quick you really don't want to have it start/cancel/submit repeatedly after each start/retry when you can help it as the popups can start stacking together and clutter the screen well past the actual attempts are over. These are a prime candidate for starting and submitting when possible.
+
+## Score Wrapping
+In games where the high score wraps around back to 0 it is actually possible to account for this and keep your leaderboard tracking the score! You can do this by using Alt Groups combined with MeasuredIf to track which loop you are on and will use one Alt per loop.
+
+As an example lets take a look at Balloon Fight on NES where the score wraps around after 999,990. Here is the original leaderboard:
+
+![image](https://user-images.githubusercontent.com/4047771/171064242-361165b4-cb69-4e3a-afac-8f5644146e4e.png)
+
+And an updated version which will continue tracking after each loop:
+Core needs to have a Measured statement in it so just put something that is never true and also a ResetIf for resetting the MeasuredIf statements in the Alt Groups when needed (in this case on the title screen)
+
+![image](https://user-images.githubusercontent.com/4047771/171063958-dc6ffa27-ed0f-4005-8b76-3e8708b5629f.png)
+
+The first Alt will contain the normal logic for high score
+
+![image](https://user-images.githubusercontent.com/4047771/171063915-b0216659-c441-4b43-8577-37161213a2d3.png)
+
+The next Alt will contain a MeasuredIf that is true after the first loop which will allow this value to be used. You will also add an extra condition to AddSource in the total score from the first loop which will be 1,000,000 in this case. This value will now be used since MeasuredIf is true and the value is the highest of the Alt Groups
+
+![image](https://user-images.githubusercontent.com/4047771/171063993-04267eec-c4db-47cd-b15a-e8255b1c3f50.png)
+
+For the next Alt we increment the number of hits used in the loop detection as well as the value we multiply the total score added by for each loop
+
+![image](https://user-images.githubusercontent.com/4047771/171064115-5680050d-e9d9-477f-9070-d45b7a353dc2.png)
+
 
 ## Further help
 
 There are unfortunately *MANY* ways to get this process wrong, so if you are having any trouble feel free to ask for help in our [Discord server](https://discord.gg/dq2E4hE).
 
-If you want to practice, it's highly recommended to create your own leaderboard and attempting something on a new game, rather than using an existing leaderboard.
+If you want to practice, it's highly recommended to create your own leaderboard and attempting something on a new game, rather than using an existing leaderboard. Just remember to clean up any test leaderboards that you push to the site afterwards.
 
 Please remember that these files are pulled directly into someone's game if they decide to play it, and a badly formed memory address or string could cause their emulator to crash, so please test your leaderboard code!
