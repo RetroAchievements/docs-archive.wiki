@@ -19,7 +19,9 @@ These roles are not really visible in the website, but they are on discord and h
 - [Root](#root)
 - [Administrators](#administrators)
 - [Moderators](#moderators)
+- [Developer Compliance Team](#developer-compliance-team)
 - [Quality Assurance Team](#quality-assurance-team)
+- [Code Reviewer Team](#code-reviewer-team)
 - [Tech Team](#tech-team)
 - [Other Staff Members](#other-staff-members)
 
@@ -46,6 +48,7 @@ A group of dedicated and trusted users with varied responsibilities, the heavies
 - [luchaos](https://retroachievements.org/user/luchaos)
 - [MrOwnership](https://retroachievements.org/user/MrOwnership)
 - [Scott](https://retroachievements.org/user/Scott)
+- [SnowPin](https://retroachievements.org/user/SnowPin)
 - [SporyTike](https://retroachievements.org/user/SporyTike)
 - [televandalist](https://retroachievements.org/user/televandalist)
 - [wilhitewarrior](https://retroachievements.org/user/wilhitewarrior)
@@ -62,20 +65,65 @@ The team responsible to keep the this community a healthy place (at least for th
 - [pinguupinguu](https://retroachievements.org/user/pinguupinguu)
 - [SnowPin](https://retroachievements.org/user/SnowPin)
 - [SporyTike](https://retroachievements.org/user/SporyTike)
+- [Suffa28](https://retroachievements.org/user/Suffa28)
+
+
+### Developer Compliance Team
+
+The team responsible for ensuring the overall quality of achievement sets: including logic, correct titles and descriptions, working leaderboards, working rich presence and hash compatibility.
+
+- [DevCompliance](https://retroachievements.org/user/DevCompliance) (shared account)
+- [BigWeedSmokerMan](https://retroachievements.org/user/BigWeedSmokerMan)
+- [GalacticSpear](https://retroachievements.org/user/GalacticSpear)
+- [Hotscrock](https://retroachievements.org/user/Hotscrock)
+- [Infernox](https://retroachievements.org/user/Infernox)
+- [MrOwnership](https://retroachievements.org/user/MrOwnership)
+- [pinguupinguu](https://retroachievements.org/user/pinguupinguu)
+- [psyduck](https://retroachievements.org/user/psyduck)
+- [Searo](https://retroachievements.org/user/Searo)
+- [SnowPin](https://retroachievements.org/user/SnowPin)
+- [SporyTike](https://retroachievements.org/user/SporyTike)
 
 
 ### Quality Assurance Team
 
-The team responsible for the [Developer's Code of Conduct](https://docs.retroachievements.org/Developers-Code-of-Conduct) compliance.
+The team responsible for the adherance and driving updates to the [Developer's Code of Conduct](https://docs.retroachievements.org/Developers-Code-of-Conduct).
 
 - [QATeam](https://retroachievements.org/user/QATeam) (shared account)
+- [Bartis1989](https://retroachievements.org/user/Bartis1989)
+- [BigWeedSmokerMan](https://retroachievements.org/user/BigWeedSmokerMan)
+- [DanielARP](https://retroachievements.org/user/DanielARP)
 - [Hotscrock](https://retroachievements.org/user/Hotscrock)
 - [Infernox](https://retroachievements.org/user/Infernox)
+- [ladynadiad](https://retroachievements.org/user/ladynadiad)
 - [MrOwnership](https://retroachievements.org/user/MrOwnership)
+- [pinguupinguu](https://retroachievements.org/user/pinguupinguu)
 - [psyduck](https://retroachievements.org/user/psyduck)
+- [Searo](https://retroachievements.org/user/Searo)
 - [SnowPin](https://retroachievements.org/user/SnowPin)
+- [Soulsderfuchs](https://retroachievements.org/user/Soulsderfuchs)
 - [SporyTike](https://retroachievements.org/user/SporyTike)
-- [televandalist](https://retroachievements.org/user/televandalist)
+
+
+### Code Reviewer Team
+
+The team responsible for helping Jr. Devs learn how to make achievements sets and review their work to ensure their understanding is enough to make sets on their own.
+
+- [SporyTike](https://retroachievements.org/user/SporyTike) (Current head of reviewers)
+- [Brandovsky](https://retroachievements.org/user/Brandovsky)
+- [DanielARP](https://retroachievements.org/user/DanielARP)
+- [DoctorV](https://retroachievements.org/user/DoctorV)
+- [ladynadiad](https://retroachievements.org/user/ladynadiad)
+- [malasdair](https://retroachievements.org/user/malasdair)
+- [MrOwnership](https://retroachievements.org/user/MrOwnership)
+- [Pebete](https://retroachievements.org/user/Pebete)
+- [pinguupinguu](https://retroachievements.org/user/pinguupinguu)
+- [Ryudo](https://retroachievements.org/user/Ryudo)
+- [Searo](https://retroachievements.org/user/Searo)
+- [Shmelyoff](https://retroachievements.org/user/Shmelyoff)
+- [Suffa28](https://retroachievements.org/user/Suffa28)
+- [timenoe](https://retroachievements.org/user/timenoe)
+
 
 
 ### Tech and Web Team
@@ -87,7 +135,6 @@ A bunch of nerdy people who usually deal with the emulators, how they interact w
 - [KickMeElmo](https://retroachievements.org/user/KickMeElmo)
 - [Krylan](https://retroachievements.org/user/Krylan)
 - [luchaos](https://retroachievements.org/user/luchaos)
-- [mosquitobird11](https://retroachievements.org/user/mosquitobird11)
 - [MrOwnership](https://retroachievements.org/user/MrOwnership)
 - [Searo](https://retroachievements.org/user/Searo)
 
@@ -100,7 +147,6 @@ NOTE: All members listed above are also staff members, but they're not repeated 
 
 - [Bendyhuman](https://retroachievements.org/user/Bendyhuman)
 - [CobaltZeroni](https://retroachievements.org/user/CobaltZeroni)
-- [DanielARP](https://retroachievements.org/user/DanielARP)
 - [Draco655](https://retroachievements.org/user/Draco655)
 - [dude1286](https://retroachievements.org/user/dude1286)
 - [LootusMaximus](https://retroachievements.org/user/LootusMaximus)
