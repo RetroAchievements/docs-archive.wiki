@@ -70,7 +70,7 @@ The team responsible to keep the this community a healthy place (at least for th
 
 ### Developer Compliance Team
 
-The team responsible for ensuring the overall quality of achievement sets: including logic, correct titles and descriptions, working leaderboards, working rich presence and hash compatibility.
+The team responsible for the adherance and driving updates to the [Developer's Code of Conduct](https://docs.retroachievements.org/Developers-Code-of-Conduct).
 
 - [DevCompliance](https://retroachievements.org/user/DevCompliance) (shared account)
 - [BigWeedSmokerMan](https://retroachievements.org/user/BigWeedSmokerMan)
@@ -87,7 +87,7 @@ The team responsible for ensuring the overall quality of achievement sets: inclu
 
 ### Quality Assurance Team
 
-The team responsible for the adherance and driving updates to the [Developer's Code of Conduct](https://docs.retroachievements.org/Developers-Code-of-Conduct).
+The team responsible for ensuring the overall quality of achievement sets: including logic, correct titles and descriptions, working leaderboards, working rich presence and hash compatibility.
 
 - [QATeam](https://retroachievements.org/user/QATeam) (shared account)
 - [Bartis1989](https://retroachievements.org/user/Bartis1989)
@@ -125,7 +125,6 @@ The team responsible for helping Jr. Devs learn how to make achievements sets an
 - [timenoe](https://retroachievements.org/user/timenoe)
 
 
-
 ### Tech and Web Team
 
 A bunch of nerdy people who usually deal with the emulators, how they interact with the webserver, and the website itself.
@@ -151,7 +150,6 @@ NOTE: All members listed above are also staff members, but they're not repeated 
 - [dude1286](https://retroachievements.org/user/dude1286)
 - [LootusMaximus](https://retroachievements.org/user/LootusMaximus)
 - [Nydaxn](https://retroachievements.org/user/Nydaxn)
-
 
 
 
