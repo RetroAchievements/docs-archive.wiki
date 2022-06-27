@@ -238,7 +238,7 @@ The steps involved in reinstatement will vary from user to user depending on the
 - Other QA issues that may have come up since developer status was removed.
 - Moderation warnings or actions the user may have received.
 
-A user may be required to submit work to code reviewers if more than a year has passed since their developer status was removed or if they initially obtained developer status before the junior developer program existed (Jully 2018) and did not retroactively obtain the Junior Developer badge.
+A user may be required to submit work to code reviewers if more than a year has passed since their developer status was removed or if they initially obtained developer status before the junior developer program existed (July 2018) and did not retroactively obtain the Junior Developer badge.
 
 *Note: Achievements edited by other developers will not count against a user seeking reinstatement.*
 
@@ -246,7 +246,7 @@ A user may be required to submit work to code reviewers if more than a year has 
 
 **When you publish your work you are giving it over to the community** to be reviewed and reworked over time - see [Achievement Set Revisions](Achievement-Set-Revisions). 
 
-While the original developer does not own published achievements they are still the caretaker in terms of bug fixing and maintenance. If another developer revises the achievement they are the new caretaker of that achievement.
+While the original developer does not own published achievements, they are still the caretaker in terms of bug fixing and maintenance. If another developer revises the achievement, they are the new caretaker of that achievement.
 
 ## Feedback about the Developer Code of Conduct
 
