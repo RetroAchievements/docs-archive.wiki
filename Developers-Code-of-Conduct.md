@@ -28,8 +28,8 @@ This document covers developers' rights, responsibilities, and rules for fair pl
 
 ## Developers must do the following to keep in good standing:
 
-- When planning to work on a new game, reserve it by [announcing your plan to work on it](#reserving-a-game-for-achievement-development) in a new post specific for that purpose.
-- Only announce new plans when you are [free of unaddressed tickets](#handling-tickets).
+- When planning to work on a new game, claim the game before start to work on it. 
+- Only claim games when you are [free of unaddressed tickets](#handling-tickets).
 - Keep your work free from [unwelcome concepts](#unwelcome-concepts).
 - Use [protective code](#every-achievement-set-must-have), preventing potential cheating and exploits.
 - Leave accurate [code notes](#code-notes) for each achievement condition you use.
@@ -44,7 +44,7 @@ Before you begin working on a new achievement set go through the [new achievemen
 ## Reserving a game for achievement development
 
 #### 1. How to Reserve
-The only way to reserve a game is by clearly stating your goal to create achievements in the official forum topic of the game on a new post exclusive for that purpose.
+The only way to reserve a game is claiming it on the specific game page, as explained [here](https://retroachievements.org/viewtopic.php?t=17176).
 
 - No other declarations, plans or lists posted anywhere else are to be considered in this.
 - Code notes do not reserve a game (if you have added notes but not reserved the game in the forum, any other developer is free to work on it).
@@ -67,11 +67,10 @@ As in the maximum number of achievement sets one developer can have reserved at 
 
 You can renew your reservation every three months if you have not finished your set.
 
-- To renew a reservation, simply state that you are still working on a game in the game’s official forum topic. This must be a new post specific for that purpose; editing your previous declaration is not a valid renewal.
 - Once a reservation is more than a year old, a detailed progress report will be required for any subsequent renewals.
 - Avoid locking down a set indefinitely. If it appears a developer continues to delay development on a set with little or no progress, staff may intervene. If that happens the renewal of reservation will not be authorized for a period of 3 months. After this period, the developer will be allowed to reserve the set again if it is available.
 - If a claim is dropped and resumed in less than a month, the initial claim date before dropping the set will be mantained.
-- Once a reservation has expired, the set is not available to be claimed by another developer until an admin has stated in the forum topic that the set is open for development. If you feel the declaration was overlooked, please contact [RAdmin](https://retroachievements.org/user/RAdmin). 
+- Once a reservation has expired, the set is available to be claimed by another developer. 
 
 #### 5. Respecting Reservations
 
