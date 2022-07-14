@@ -71,7 +71,7 @@ The following are types of Subsets that are approved by default:<br><br>
 - Challenge Run: Checkpoint Challenges, such as Professor Oak Challenges<br>
 - Challenge Run: Perma-Death Challenges, such as Nuzlocke Challenges<br>
 
-Subsets that deviate from the above list, such as Rare Drops, will need to be approved by QA, which in turn may require a revision vote.
+Subsets that deviate from the above list, such as Rare Drops, will need to be approved by DevCompliance, which in turn may require a revision vote.
 
 ## How Do I Create a Subset?
 In their current state, Subsets require a patch to modify the ROM. This ensures that the hash will be different so it can be linked to a separate entry. You should not use existing patches or alternate versions of the ROM since this can flag the hash when ran against existing DATs. In other words, the hash needs to be **unique**. 
