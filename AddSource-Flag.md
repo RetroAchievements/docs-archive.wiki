@@ -69,3 +69,21 @@ Additionally, you can use AddSource to modify a value. By clicking on the "Cmp" 
   - `AddSource 8-bit Mem 0x8010 & Value 0x3f` would read the 8-bit value from $8010, discard bits 6 and 7 (0x3f is 00111111 in binary) and then add that to the accumulator.
 
 You can use memory references on the right side as well. `AddSource 8-bit Mem 0x8010 * 8-bit Mem 0x8011` would read the two 8-bit values, multiply them together, and add that to the accumulator.
+
+### Interaction with floats
+
+The accumulator is typed based on the first thing added to it. If the first `AddSource`/`SubSource` of a chain is an integer, the accumulator will be an integer and any floats added to the accumulator will be floored before they're added to the accumulator. If the first `AddSource`/`SubSource` of a chain is a float, the accumulator will be a float and any integers added to the accumulator will be converted to floats before they're added to the accumulator.
+
+Note that when the accumulator is added to the final condition, the type of the final condition is used. So if the final condition is float and the accumulator is an integer, the accumulator will be converted to a float before it's added to the final condition.
+
+To force all floats in an `AddSource` chain to be floored, you need an extra first and last condition:
+
+| ID | Flag      | Type  | Size   | Memory | Cmp | Type  | Size   | Mem/Val    | Hits  |
+| -- | --------- | ----- | ------ | ------ | --- | ----- | ------ | ---------- | ----- |
+|  1 | AddSource | Value |        |      0 |     |       |        |            |       |
+|  2 | AddSource | Mem   | Float  | 0x1000 |     |       |        |            |       |
+|  3 | AddSource | Mem   | Float  | 0x1004 |     |       |        |            |       |
+|  4 | AddSource | Mem   | Float  | 0x1008 |     |       |        |            |       |
+|  5 |           | Value |        |      0 | >   | Value |        |         12 | 0 (0) |
+
+Line 1 primes the accumulator as an integer, so lines 2-4 will be floored before they're added to the accumulator. Line 5 ensures the final value is an integer before doing the comparison. Without line 1, lines 2-4 would be accumulated as floats. Without line 5, the accumulator would be added to the last float without it being floored.
