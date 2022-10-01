@@ -69,11 +69,11 @@ You can renew your reservation every three months if you have not finished your 
 
 - Once a reservation has expired, the set is available to be claimed by another developer. 
 - Once a reservation is more than a year old, a detailed progress report will be required for any subsequent renewals. The report should provide an overview of the development situation and include details such as:
-* Memory digging status
-* Rich Presence and Leaderboards Status (if applicable)
-* List of planned achievements
-* List of achievements already coded (local or unofficial)
-* Progress of badges creation
+1. Memory digging status
+2. Rich Presence and Leaderboards Status (if applicable)
+3. List of planned achievements
+4. List of achievements already coded (local or unofficial)
+5. Progress of badges creation
 - The reports will be reviewed by the Developer Compliance team, who will decide whether the progress is sufficient to warrant another renewal.
 - Avoid locking down a set indefinitely. If it appears a developer continues to delay development on a set with little or no progress, staff may intervene. If that happens the renewal of reservation will not be authorized for a period of 1 month. After this period, the developer will be allowed to reserve the set again if it is available and detailed progress reports will be required for any further renewals.
 - If a claim is dropped and resumed in less than a month, the initial claim date before dropping the set will be mantained.
