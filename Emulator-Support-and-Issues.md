@@ -19,10 +19,11 @@
 |15|Game Gear|RAMeka|Genesis Plus GX<br>Gearsystem|Yes|   |
 |17|Atari Jaguar| |Virtual Jaguar|Yes|• No savestate support<br> • [Many issues with the emulation](https://github.com/libretro/virtualjaguar-libretro/issues/38)|
 |18|Nintendo DS| |DeSmuME<br>MelonDS|Yes|• Limited Microphone Support<br>• No DSi support|
+|21|PlayStation 2|PCSX2|None|No|• PCSX2 is the only officially supported option for earning achievements|
 |23|Magnavox Odyssey 2||O2EM|Yes|   |
 |24|Pokemon Mini| |PokeMini|Yes|   |
 |25|Atari 2600| |Stella|Yes|   |
-|27|Arcade| |FinalBurn Neo|Yes|•  Needs Updated Board List<br>• Some boards may not be fully exposed|
+|27|Arcade| |FinalBurn Neo|Yes|• Needs Updated Board List<br>• Some boards may not be fully exposed|
 |28|Virtual Boy| |Beetle VB|Yes|   |
 |29|MSX/MSX2| |blueMSX|Yes|• Hash relies on dsk file not being modified<br>• .DSK files appear to be unsupported if they also require a cartridge (typically a "sound" cartridge, which was the case with SD Snatcher). There is a core option for this, but it doesn't seem to function properly.|
 |33|SG-1000|RAMeka|Genesis Plus GX<br>blueMSX|Yes|   |
@@ -39,15 +40,18 @@
 |49|PC-FX| |Beetle PC-FX|Yes|   |
 |51|Atari 7800| |ProSystem|Yes|   |
 |53|• WonderSwan<br>• WonderSwan Color| |Beetle WonderSwan|Yes|   |
-|63|Watara Supervision| |Potator|Yes|   |
+|57|Fairchild Channel-F| |FreeChaF|Yes|  |
+|63|Watara Supervision| |Potator|Yes|  |
+|69|Mega Duck| |SameDuck|Yes|  |
+|71|Arduboy| |Arduous|Yes|  |
+|72|WASM-4| |wasm4|Yes|  |
 
 ## Supported But Not Validated
 
 |Console ID|Console Name|Standalones|Cores|RALib Support|Notes|
 |---|---|---|---|---|---|
 |56|Neo Geo CD| |NeoCD| |• Appears fully functional<br>• Needs hashing method|
-|71|Arduboy| |Arduous| |• Appears fully functional|
-|72|WASM-4| |wasm4| |• Needs multi-touch fix in RALibretro|
+
 
 ## Unsupported Consoles
 
@@ -56,7 +60,6 @@
 |16|GameCube| |Dolphin|Needs work|Generates sound but not video in RALibretro|
 |19|Wii| |Dolphin|Needs work|Crashes RALib when testing|
 |20|Wii U| |   |   |Untested|
-|21|PlayStation 2|PCSX2|||Standalone with RA support is in active development|
 |21|PlayStation 2| |Play!|   |Low compatibility with most commercial games; black screen with stuttering sound|
 |21|PlayStation 2| |PCSX2| |PCSX2 is still in an alpha state, does not yet expose memory|
 |22|Xbox| |   |   |   |
@@ -74,7 +77,6 @@
 |52|Sharp X68K| |px68k|   |Crashes RALib upon loading a game|
 |54|Cassette Vision| |   |   |   |
 |55|Super Cassette Vision| |   |   |Currently only playable in MAME, which cannot be supported|
-|57|Fairchild Channel-F| |FreeChaF|   |16 Apr 2022: Must press Select to switch P2/P1 in RALibreo (RetroArch maps both controllers?)<br>16 Apr 2022: System only has 2KB of RAM, core exposes 64KB, of which the only populated memory is the ROM data starting at $0800.<br>16 Apr 2022: Memory does not update when game is active (probably related to previous bullet point)|
 |58|FM Towns| |   |   |   |
 |59|ZX Spectrum| |FUSE| |• Requires rcheevos memory map to leverage memory descriptors<br>• Requires ability to map keyboard to port 3 (RALibretro)<br>• Uncertain about save support; cannot seem to insert save disk|
 |60|Game & Watch| |gw| |• Doesn't expose memory yet|
@@ -85,8 +87,10 @@
 |66|Thomson TO8/TO8D| |Theodore| |Seems to work. Uncertain how core handles writing to disk/tape - may affect hashing|
 |67|PC-6001| |N/A| | |
 |68|Sega PICO| |Picodrive|   |Can't be controlled fully, needs controls related to turning pages in attached books|
-|69|Mega Duck| |SameDuck| |• Shares SameBoy's issue of reinitializing memory |
 |70|Zeebo| |N/A | | |
+|74|Arcadia 2001|WinArcadia| ||• RetroAchievements support is WIP|
+|75|Interton VC 4000|WinArcadia| ||• RetroAchievements support is WIP|
+|76|Elektor TV Games Computer|WinArcadia| ||• RetroAchievements support is WIP| 
 
 ## Does Not Have Console ID
 
