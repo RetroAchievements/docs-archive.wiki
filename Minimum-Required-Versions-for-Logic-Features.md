@@ -29,3 +29,5 @@ Sometimes it's useful to know when a feature was added/changed and the implicati
 | Measured raw/percent flag | 1.0<br>(29 Jan 2022) | 1.9.9<br>(5 Sep 2021) | 10.2<br>(27 Aug 2021) |
 | Floating point memory reads | 1.0<br>(29 Jan 2022) | 1.10.1<br>(6 Mar 2022) | 10.3<br>(14 Jan 2022) |
 | Built-in macros for rich presence | 1.0<br>(29 Jan 2022) | 1.10.1<br>(6 Mar 2022) | 10.3<br>(14 Jan 2022) |
+| MBF32 LE memory read | 1.1<br>(TBD) | (TBD) | 10.5<br>(12 Nov 2022) |
+| XOR modifier | 1.1<br>(TBD) | (TBD) | 10.5<br>(12 Nov 2022) |
