@@ -61,7 +61,6 @@
 |19|Wii| |Dolphin|Needs work|Crashes RALib when testing|
 |20|Wii U| |   |   |Untested|
 |21|PlayStation 2| |Play!|   |Low compatibility with most commercial games; black screen with stuttering sound|
-|21|PlayStation 2| |PCSX2| |PCSX2 is still in an alpha state, does not yet expose memory|
 |22|Xbox| |   |   |   |
 |26|DOS| |dosbox-pure|Needs work|• Needs a reliable hashing method<br>• Needs a way to prevent launching with user-specified command-line parameters<br>• Needs a way to prevent TSRs|
 |30|Commodore 64| |vice_x64|Needs Work|NOTE: Joystick is in port 2 by default. Use JOY button on virtual keyboard (select) to switch to port 1<br />1 May 2022: Reset does not autorun game<br />1 May 2022: Hashing often fails because core has a lock on the file|
