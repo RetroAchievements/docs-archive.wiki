@@ -33,6 +33,7 @@
 - [How to Become an Achievement Developer](How-to-Become-an-Achievement-Developer)
 - [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
 - [New Achievement Set Checklist](New-Achievement-Set-Checklist)
+- [Set Plagiarism](Set-Plagiarism)
 - [Achievement Scoring](Achievement-Scoring)
 - [Memory Inspector Overview](Memory-Inspector-Overview)
 - Achievement Logic Features
