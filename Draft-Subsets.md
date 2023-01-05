@@ -3,6 +3,7 @@
 - [Types of Subsets](#types-of-subsets)
     - [Bonus Sets](#bonus-sets)
     - [Multi Sets](#multi-sets)
+    - [Regional Versions](#regional-versions)
     - [Challenge Runs](#challenge-runs)
     - [DLC and Expansions](#dlc-and-expansions)
 - [Getting Approval](#getting-approval)
@@ -32,6 +33,11 @@ While Bonus sets are subject to debate amongst both players and achievement crea
 ### Multi Sets
 This one is simple. If an achievement **requires** input from more than one player in order to unlock it, then it cannot be in the main set. 
 
+### Regional Versions
+Sometimes a game was released in different countries with different content depending on available licenses and population preferences. This is the case for most Rhythm games where the available songlists depend on what licenses were available and what songs were popular in that region. If the available content differs a lot between versions, a subset for each is reasonable. Examples:
+- [Dance Dance Revolution EXTREME [USA]](https://retroachievements.org/game/19027) / [Dance Dance Revolution EXTREME [Japan]](https://retroachievements.org/game/20547)
+- [Taiko: Drum Master](https://retroachievements.org/game/19384) / [Taiko no Tatsujin: Taiko Drum Masters](https://retroachievements.org/game/19385)
+
 ### Challenge Runs
 While many base sets include plenty of challenges, developers have the option to add challenges that last the duration of a game's playthrough to a Subset. These are typically self-imposed challenges that go against how a game is normally played. Examples:
 - [Chrono Trigger - No Level Up](https://retroachievements.org/game/9966) - requires players to complete the game without ever leveling up their characters. 
@@ -51,11 +57,12 @@ Examples:
 Due to how broad the Subset category is as a whole, some will need to be approved. These are the approval methods for each type:
 - `[Subset - Bonus]` - Unless published alongside the base set, all bonus sets will need to be approved via revision voting. 
 - `[Subset - Multi]` - Do not need approval because the criteria is very specific.
-- `[Subset - Challenge Runs]` - For now, requires approval from [QATeam](https://retroachievements.org/user/QATeam). At this time, the only exceptions to this are `[Subset - Professor Oak Challenge]` sets. There will be more added later.
-- `[Subset - DLC and Expansions]` - For now, require approval from [QATeam](https://retroachievements.org/user/QATeam).
-- `[Subset - Other]` - Do you have an idea that doesn't quite fit any of the other criteria? Feel free to pitch it to [QATeam](https://retroachievements.org/user/QATeam)!
+- `[Subset - Regional Versions]` - Do not need approval if the game versions have reasonable differences. Created for rhythm games where each region has different song lists based on licenses they got in that country.
+- `[Subset - Challenge Runs]` - For now, requires approval from [DevCompliance](https://retroachievements.org/user/DevCompliance). At this time, the only exceptions to this are `[Subset - Professor Oak Challenge]` sets. There will be more added later.
+- `[Subset - DLC and Expansions]` - For now, require approval from [DevCompliance](https://retroachievements.org/user/DevCompliance).
+- `[Subset - Other]` - Do you have an idea that doesn't quite fit any of the other criteria? Feel free to pitch it to [DevCompliance](https://retroachievements.org/user/DevCompliance)!
 
-**Note:** Even if you don't plan to develop a Subset yourself, you can still pitch them to [QATeam](https://retroachievements.org/user/QATeam) to see if they would be approved. Any approved Subset ideas will show up in the `[Meta|QA - Approved Subsets]` hub found [here](https://retroachievements.org/game/2917).
+**Note:** Even if you don't plan to develop a Subset yourself, you can still pitch them to [DevCompliance](https://retroachievements.org/user/DevCompliance) to see if they would be approved. Any approved Subset ideas will show up in the `[Meta|QA - Approved Subsets]` hub found [here](https://retroachievements.org/game/2917).
 
 ## Claiming a Subset
 If a developer has a set claimed, they may publish a Subset alongside the base set without any need to claim the Subset separately. This also makes it so the base set and Subset count as a single claim. This only applies to when the base set and Subset are published simultaneously. Outside of this scenario, Subsets are treated the same as revisions; therefore, they require a detailed plan and a vote via #revision-voting.
