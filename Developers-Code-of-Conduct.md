@@ -254,6 +254,10 @@ A user may be required to submit work to code reviewers if more than a year has 
 
 While the original developer does not own published achievements, they are still the caretaker in terms of bug fixing and maintenance. If another developer revises the achievement, they are the new caretaker of that achievement.
 
+### Changing Accounts
+
+If a user with either Developer or Jr. Developer status changes accounts, achievements and tickets under the old account will be re-authored and reassigned to the new account.
+
 ## Feedback about the Developer Code of Conduct
 
 Although the Developer Code of Conduct is the result of an intense debate, it's not an immutable document. If you have suggestions for improvements, contact us on our Discord server or send a message to [RAdmin](https://retroachievements.org/user/RAdmin).
