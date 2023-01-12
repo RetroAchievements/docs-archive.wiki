@@ -112,7 +112,7 @@ Once you installed and did the initial configuration, follow this guide to setup
 
 #### Which RetroArch core should I use?
 
-Keep in mind that not every RetroArch core is compatible with RetroAchievements. [Check this list to see which one to choose](https://docs.libretro.com/guides/retroachievements/#cores-compatibility).
+Keep in mind that not every RetroArch core is compatible with RetroAchievements. [Check this list to see which one to choose](https://docs.retroachievements.org/Emulator-Support-and-Issues/).
 
 
 #### How can I see the badge when I earn an achievement on RetroArch?
