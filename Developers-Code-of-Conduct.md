@@ -224,8 +224,8 @@ If a fellow developer has already started to handle a ticket thru action that ca
 
 The developer status will expire and account type will be set to `[Registered]` if the following conditions are met: 
 
-**Developers:** Inactivity as developer for 6 months or overall inactivity for 3 months. 
-**Jr. Developers:** Inactivity as developer for 3 months or overall inactivity for 1 month.
+- **Developers:** Inactivity as developer for 6 months or overall inactivity for 3 months. 
+- **Jr. Developers:** Inactivity as developer for 3 months or overall inactivity for 1 month.
 
 It is important for developers to remember that this is **NOT** a punishment and is only done for security reasons!
 
