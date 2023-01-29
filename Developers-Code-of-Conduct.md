@@ -222,9 +222,14 @@ If a fellow developer has already started to handle a ticket thru action that ca
 
 ### Inactivity
 
-If a user is inactive as a developer for 6 months or inactive overall for 3 months, their developer status will expire and their account type will be set to `[Registered]`. It is important for developers to remember that this is **NOT** a punishment and is only done for security reasons!
+The developer status will expire and account type will be set to `[Registered]` if the following conditions are met: 
 
-If **all of the following** are true for at least 6 months, then a user will be considered inactive as a developer:
+**Developers:** Inactivity as developer for 6 months or overall inactivity for 3 months. 
+**Jr. Developers:** Inactivity as developer for 3 months or overall inactivity for 1 month.
+
+It is important for developers to remember that this is **NOT** a punishment and is only done for security reasons!
+
+Inactivity as a developer will be defined as:
 - Has not made or renewed a set claim.
 - Has not created new achievements.
 - Has not performed maintenance on existing sets (revisions, rescores, badge changes, etc.)
