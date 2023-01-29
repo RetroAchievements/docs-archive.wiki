@@ -39,7 +39,8 @@ You should now have your main window running Sonic. There are 3 other dialogs we
 
 The Memory Inspector can be used to find addresses in RAM for us to use. Essentially you are on a treasure hunt for memory locations - this dialog will help you examine and filter the game's RAM while the game is running.
 
-**NOTE: If you want a step-by-step video explanation on finding memory addresses, [this old video](https://www.youtube.com/watch?v=8nYb_5cgQHY) can be useful**.
+**NOTE: If you want a step-by-step video explanation on finding memory addresses, you can [view this updated video](https://www.youtube.com/watch?v=7ZMlBVyHl5M).**
+**For another video resource, you can [view this older video](https://www.youtube.com/watch?v=8nYb_5cgQHY)**.
 
 **See also**: [Memory Inspector Overview](Memory-Inspector-Overview) and [Memory Digging Tips](Tips-and-Tricks#memory-digging-tips).
 
