@@ -88,7 +88,7 @@ In order to become familiar to those techniques you must practice. **You can use
 
 ## Get your work reviewed
 
-After creating some achievements, upload them to Unofficial and then contact a @mod or @code-reviewer on our Discord server (if you don't use Discord, send a message to [RAdmin](http://retroachievements.org/user/RAdmin)) and ask them to find someone to review your work.
+After creating some achievements, upload them to Unofficial and then create a post in `#jr-dev-forum` on our Discord server (if you don't use Discord, send a message to [RAdmin](http://retroachievements.org/user/RAdmin)) and ask them to find someone to review your work.
 
 Do **NOT** ask another developer to promote your achievements to the Core without a proper review.
 
@@ -97,7 +97,7 @@ Again, **it's extremely important that you are open to receive constructive crit
 
 ## Am I ready to get the Developer status?
 
-Once the Code Reviewers have inspected your achievement's code and concepts, they and the admin will use the ["Required Knowledge" checklist above](#required-knowledge) to determine if you're ready. If you're not fully qualified to be a developer but but your set is complete and stable the set will get published. You can then ask which concepts you still need to demonstrate proficiency in to be given developer status.
+Once the Code Reviewers have inspected your achievement's code and concepts, they and the admin will use the ["Required Knowledge" checklist above](#required-knowledge) to determine if you're ready. If you're not fully qualified to be a developer yet, but your set is complete and stable, the set will get published. You can then ask which concepts you still need to demonstrate proficiency in to be given developer status.
 
 The merit of a jr-dev receiving developer status depends on:
 
