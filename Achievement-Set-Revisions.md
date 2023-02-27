@@ -57,6 +57,8 @@ In these cases you're only allowed to fix the achievement to match the descripti
  - Adding battery save, cheat code, or password protections to achievements where the developer is **inactive**. (be sure to properly test your changes). If they are **active**, either create a ticket or contact them to assist applying the improvements.
  - Fixing misspellings, grammatical errors, and other typos in the achievement names or descriptions. In some cases, these are intentional, so be sure to make note of it in the forum. 
  - Making updates to game page information and title / screenshot / box art images.
+- Adding a standard "beat the game" achievement if one is missing and there are no active developers on the set. A standard "beat the game" achievement is an achievement for completing the game at its normal/default difficulty without additional requirements.
+- Adding new achievements to a collaborative set if you are one of the collaborative authors and all other authors agree.
 
 ### Merging Sets
 
