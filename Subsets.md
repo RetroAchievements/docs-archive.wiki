@@ -57,10 +57,9 @@ To prevent players from getting confused, there is a specific naming scheme requ
 ## Claims
 A developer does not need to claim an approved Subset if they are the sole author of the base set. If the developer is *not* the sole author of the base set, then they will need to post a plan in the forum and have it approved via revision voting.
 
-No revision vote is required to add a Subset of a collaborative set if you are one of the collaborative authors and all other authors agree.
- 
+A junior developer wishing to publish a Subset needs to have their plan approved by the code reviewers. 
 
-If a junior developer wants to publish a Subset alongside a core set, they need to have their plan approved by code reviewers. 
+No revision vote is required to add a Subset of a collaborative set if you are one of the collaborative authors and all other authors agree.
 
 ## Approval
 The following are types of Subsets that are approved by default:<br><br>
