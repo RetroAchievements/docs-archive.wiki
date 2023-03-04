@@ -121,6 +121,8 @@ To protect achievements from using UniBIOS all we need to do is to include a sim
 
 ## PlayStation
 
+Note: The following only applies when using the US BIOS required for Beetle PSX and Beetle PSX HW:
+
 The RAM from $0000-$FFFF is reserved for the kernel. The boot executable name appears to reliably be placed at $9E18 AND $B8B0. The boot executable name almost always contains the disc serial, which is unique per region, so this can often be used to determine which version of a game the player is using. 
 
 ```
