@@ -9,7 +9,7 @@ _Advanced Developer Topic_
   - [Regional Differences](#regional-differences)
 - [Naming Schemes](#naming-schemes)
 - [Claims](#claims)
-- [Approval](#approval)
+- [Approval and Claims](#approval-and-claims)
 - [How Do I Create a Subset?](#how-do-i-create-a-subset)
 - [To Do](#to-do)
 
@@ -17,14 +17,14 @@ _Advanced Developer Topic_
 When browsing the [list of games](http://retroachievements.org/gameList.php), you will see that some games have a `[Subset]` tag in the title. Each of these contain achievements that for some reason or another, are not available in a game's base set. 
 Subsets are typically home to specific types of challenge runs. They have also inherited what have been known simply as `[Bonus]` and `[Multi]` sets. 
 
-The methods to create a Subset and means to play them will change once they become a more integrated feature. As of now, they require a patch to generate a unique hash and are separate entries from the base set, so achievements must be obtained separately as well.
+The methods to create a subset and means to play them will change once they become a more integrated feature. As of now, they require a patch to generate a unique hash and are separate entries from the base set, so achievements must be obtained separately as well.
 
 ## Types of Subsets
 ### Bonus Sets
 While Bonus sets are subject to debate amongst both players and achievement creators, the overall purpose of a bonus set is for achievements that were not fit for the base set to have a home and still be obtainable by a devoted player. Think of them as "deluxe" challenges. The following types of achievements are the most suitable for Bonus Sets:<br><br>
 - **Extreme Challenges**: If it's generally voiced a challenge is **too difficult**, it's a prime candidate for a Bonus set.  However, just because the achievement(s) are possible to code does not mean they are possible to obtain; therefore, the achievement must still be obtainable. A good example of this is the infamous [Mr. Perfect from Mega Man (NES)](https://retroachievements.org/achievement/53290), which requires the player to complete the *entire* game without taking damage.<br>
 - **Grind Sessions**: If achievements involve overly long and frustrating grinds that have no meaningful purpose, they're better suited for Bonus sets. These include leveling characters to the maximum level, maxing out stats, performing a task an absurd amount of times, etc. when none of those things award the player. A good example of something grindy that awards the player, thus making it suitable for a base set, is [One of a Kind from Final Fantasy IV (SNES)](https://retroachievements.org/achievement/108720), which requires a highly RNG-reliant grind for an item to trade for said armor.<br>
-- **Variety Packs** - Want to do a mixture of Subset ideas all within one set because you don't want to do several different Subsets? Then do it and throw it in a Bonus set. An example of this is the [Suikoden Bonus Set](https://retroachievements.org/game/10536), which contains various challenge runs, rare drops, and extreme challenges within a single subset.<br>
+- **Variety Packs** - Want to do a mixture of subset ideas all within one set because you don't want to do several different subsets? Then do it and throw it in a Bonus set. An example of this is the [Suikoden Bonus Set](https://retroachievements.org/game/10536), which contains various challenge runs, rare drops, and extreme challenges within a single subset.<br>
 - **Showcasing of or Abuse of Glitches**: Glitching can have unpredictable effects in a game's memory, which can result in unwanted behavior for some achievements, thus making them not suitable for a base set. Some examples of this are [Replica from Final Fantasy VII (PlayStation)](https://retroachievements.org/achievement/83776) and [Rare Candy Addiction from Pokemon - Red and Blue Versions (Game Boy](https://retroachievements.org/achievement/57643).<br>
 
 ### Multi Sets
@@ -54,15 +54,8 @@ To prevent players from getting confused, there is a specific naming scheme requ
 - **Challenge Runs**: Must have `[Subset - Challenge Name/Type]` following the base game title. For example: `Chrono Trigger [Subset - No Level Up]` and `Pocket Monsters Midori [Subset - Monotype Challenge]`.<br>
 - **DLC and Expansions**: Must have `[Subset - DLC/Expansion Name` following the base game title. For example: `Return Fire - [Subset - Maps o' Death]` and `F-Zero X [Subset - Expansion Kit]`<br>
 
-## Claims
-A developer does not need to claim an approved Subset if they are the sole author of the base set. If the developer is *not* the sole author of the base set, then they will need to post a plan in the forum and have it approved via revision voting.
-
-A junior developer wishing to publish a Subset needs to have their plan approved by the code reviewers in addition to any needed Developer Compliance approval or revision vote. 
-
-No revision vote is required to add a Subset of a collaborative set if you are one of the collaborative authors and all other authors agree.
-
-## Approval
-The following are types of Subsets that are approved by default:<br><br>
+## Approval and Claims
+The following are types of subsets that are approved by default:<br>
 - Bonus<br>
 - Multi<br>
 - DLC/Expansions<br>
@@ -73,10 +66,18 @@ The following are types of Subsets that are approved by default:<br><br>
 - Challenge Run: Checkpoint Challenges, such as Professor Oak Challenges<br>
 - Challenge Run: Perma-Death Challenges, such as Nuzlocke Challenges<br>
 
-Subsets that deviate from the above list, such as Rare Drops, will need to be approved by DevCompliance, which in turn may require a revision vote.
+Approved subsets do not require a revision vote if you are the sole author of the core set.
+
+Approved subsets do not require a revision vote if you are a collaborative author of the core set and all other collaborative authors agree.
+
+Subsets created for sets where you are a core set author are eligible to be a free claim that does not consume a claim slot. Contact an admin to have these claims set to free claims.
+
+All other subsets require a passing revision vote and an available claim slot before claiming. A subset plan should be posted in the forum for the core set.
+
+A junior developer wishing to publish a subset needs to have their plan approved by the code reviewers in addition to any needed Developer Compliance approval or revision vote before claiming.
 
 ## How Do I Create a Subset?
-In their current state, Subsets require a patch to modify the ROM. This ensures that the hash will be different so it can be linked to a separate entry. You should not use existing patches or alternate versions of the ROM since this can flag the hash when ran against existing DATs. In other words, the hash needs to be **unique**. 
+In their current state, subsets require a patch to modify the ROM. This ensures that the hash will be different so it can be linked to a separate entry. You should not use existing patches or alternate versions of the ROM since this can flag the hash when ran against existing DATs. In other words, the hash needs to be **unique**. 
 
 If you do not know how to create one of these patches, you can contact [RAdmin](https://retroachievements.org/user/RAdmin) and request for one to be made. 
 
@@ -107,5 +108,5 @@ Linking the hash is no different than any other game. Be sure to provide the has
 Again, just like any other set. Make sure the patch is linked in the forum so players are able to use it! Also, **remember that it is against the rules to release the patched ROM itself! You must release the patch by itself to meet with guidelines on not publicly releasing copyrighted content on RetroAchievements).**
 
 ## To Do
-- Game Icon guidelines for Subsets + include the border templates for Bonus and Multi icons.
+- Game Icon guidelines for subsets + include the border templates for Bonus and Multi icons.
 
