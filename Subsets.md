@@ -8,7 +8,6 @@ _Advanced Developer Topic_
   - [DLC and Expansions](#dlc-and-expansions)
   - [Regional Differences](#regional-differences)
 - [Naming Schemes](#naming-schemes)
-- [Claims](#claims)
 - [Approval and Claims](#approval-and-claims)
 - [How Do I Create a Subset?](#how-do-i-create-a-subset)
 - [To Do](#to-do)
