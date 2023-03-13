@@ -54,26 +54,27 @@ To prevent players from getting confused, there is a specific naming scheme requ
 - **DLC and Expansions**: Must have `[Subset - DLC/Expansion Name` following the base game title. For example: `Return Fire - [Subset - Maps o' Death]` and `F-Zero X [Subset - Expansion Kit]`<br>
 
 ## Approval and Claims
-The following are types of subsets that are approved by default:<br>
-- Bonus<br>
-- Multi<br>
-- DLC/Expansions<br>
-- Glitch Showcases<br>
-- Regional Differences<br>
-- Challenge Run: Low Level Game/No Leveling Runs<br>
-- Challenge Run: Solo Class/Monotype Runs<br>
-- Challenge Run: Checkpoint Challenges, such as Professor Oak Challenges<br>
-- Challenge Run: Perma-Death Challenges, such as Nuzlocke Challenges<br>
 
-Approved subsets do not require a revision vote if you are the sole author of the core set.
+The approval process and claiming of a subset will vary depending on if the subset type is pre-approved, your involvement with the base set, and whether or not you're a full developer or a junior developer:
+| Authorship | Approval and Claiming Process |
+| :---: | --- |
+| Sole Author of Core Set | • Subset must be approved by Developer Compliance ¹<br> • Does not require a plan and revision vote<br> • Considered a free claim ² |
+| Collaborative Author of Core Set | • Subset must be approved by Developer Compliance ¹<br> • All active authors of the set must approve<br> • Does not require a plan and revision vote<br> • Considered a free claim ² |
+| No Core Authorship | • Subset must be approved by Developer Compliance ¹<br> • If approved, a set plan must be posted in the base set's forum topic and must go through revision voting<br> • Is not considered a free claim<br> • In the event that both a revision and subset plan are made for a set, both claims will count as one |
+| Junior Developer | • In addition to the above cases, must first be approved by Code Reviewers |
 
-Approved subsets do not require a revision vote if you are a collaborative author of the core set and all other collaborative authors agree.
+¹ *The following are pre-approved subsets types and therefore do not require contacting Developer Compliance:*<br>
+- Bonus
+- Multi
+- DLC/Expansions
+- Glitch Showcases
+- Regional Differences
+- Challenge Run: Low Level Game/No Leveling Runs
+- Challenge Run: Solo Class/Monotype Runs
+- Challenge Run: Checkpoint Challenges, such as Professor Oak Challenges
+- Challenge Run: Perma-Death Challenges, such as Nuzlocke Challenges
 
-Subsets created for sets where you are a core set author are eligible to be a free claim that does not consume a claim slot. Contact an admin to have these claims set to free claims.
-
-All other subsets require a passing revision vote and an available claim slot before claiming. A subset plan should be posted in the forum for the core set.
-
-A junior developer wishing to publish a subset needs to have their plan approved by the code reviewers in addition to any needed Developer Compliance approval or revision vote before claiming.
+² *For now, an admin must be contacted via Discord or by [messaging RAdmin](https://retroachievements.org/user/RAdmin) to mark a claim as free. As a courtesy, please only request this if you actually need the claim slot or if you expect a long development period.*
 
 ## How Do I Create a Subset?
 In their current state, subsets require a patch to modify the ROM. This ensures that the hash will be different so it can be linked to a separate entry. You should not use existing patches or alternate versions of the ROM since this can flag the hash when ran against existing DATs. In other words, the hash needs to be **unique**. 
