@@ -70,12 +70,12 @@
 - [Achievement Design](Achievement-Design)
 - [Set Development Roadmap](Set-Development-Roadmap)
 - [Achievement Set Revisions](Achievement-Set-Revisions)
+- [Subsets](Subsets)
 - [Badge and Icon Creation](Badge-and-Icon-Creation)
 - [Leaderboards](Leaderboards)
 - [Rich Presence](Rich-Presence)
 - [Working with the Right ROM](Working-with-the-Right-ROM)
 - [Achievements for ROM hacks](Achievements-for-ROM-hacks)
-- [Subsets](Subsets)
 - Supported Systems
   - [Console Specific Tips](Console-Specific-Tips)
   - [Game Identification](Game-Identification)
