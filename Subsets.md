@@ -56,6 +56,7 @@ To prevent players from getting confused, there is a specific naming scheme requ
 ## Approval and Claims
 
 The approval process and claiming of a subset will vary depending on if the subset type is pre-approved, your involvement with the base set, and whether or not you're a full developer or a junior developer:
+
 | Authorship | Approval and Claiming Process |
 | :---: | --- |
 | Sole Author of Core Set | • Subset must be approved by Developer Compliance ¹<br> • Does not require a plan and revision vote<br> • Considered a free claim ² |
@@ -64,15 +65,15 @@ The approval process and claiming of a subset will vary depending on if the subs
 | Junior Developer | • In addition to the above cases, must first be approved by Code Reviewers |
 
 ¹ *The following are pre-approved subsets types and therefore do not require contacting Developer Compliance:*<br>
-- Bonus
-- Multi
-- DLC/Expansions
-- Glitch Showcases
-- Regional Differences
-- Challenge Run: Low Level Game/No Leveling Runs
-- Challenge Run: Solo Class/Monotype Runs
-- Challenge Run: Checkpoint Challenges, such as Professor Oak Challenges
-- Challenge Run: Perma-Death Challenges, such as Nuzlocke Challenges
+- Bonus<br>
+- Multi<br>
+- DLC/Expansions<br>
+- Glitch Showcases<br>
+- Regional Differences<br>
+- Challenge Run: Low Level Game/No Leveling Runs<br>
+- Challenge Run: Solo Class/Monotype Runs<br>
+- Challenge Run: Checkpoint Challenges, such as Professor Oak Challenges<br>
+- Challenge Run: Perma-Death Challenges, such as Nuzlocke Challenges<br>
 
 ² *For now, an admin must be contacted via Discord or by [messaging RAdmin](https://retroachievements.org/user/RAdmin) to mark a claim as free. As a courtesy, please only request this if you actually need the claim slot or if you expect a long development period.*
 
