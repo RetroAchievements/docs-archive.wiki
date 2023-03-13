@@ -64,7 +64,7 @@ The approval process and claiming of a subset will vary depending on if the subs
 | No Core Authorship | • Subset must be approved by Developer Compliance ¹<br> • If approved, a set plan must be posted in the base set's forum topic and must go through revision voting<br> • Is not considered a free claim<br> • In the event that both a revision and subset plan are made for a set, both claims will count as one |
 | Junior Developer | • In addition to the above cases, must first be approved by Code Reviewers |
 
-¹ *The following are pre-approved subsets types and therefore do not require contacting Developer Compliance:*<br>
+¹ *The following are pre-approved subset types and therefore do not require contacting Developer Compliance:*<br>
 - Bonus<br>
 - Multi<br>
 - DLC/Expansions<br>
