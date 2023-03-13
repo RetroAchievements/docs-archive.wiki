@@ -30,19 +30,19 @@ Now a brief description some pages you'll see in this section.
 
 13. [Achievement Set Revisions](Achievement-Set-Revisions): information on revisions, rescores, and the icon gauntlet.
 
-14. [Badge and Icon Creation](Badge-and-Icon-Creation): some guidelines and tips about badge/icon creation.
+14. [Subsets](Subsets): an advanced topic on creating special challenge sets and how to release them.
 
-15. [Leaderboards](Leaderboards): instructions on how to create Leaderboards for a game.
+15. [Badge and Icon Creation](Badge-and-Icon-Creation): some guidelines and tips about badge/icon creation.
 
-16. [Rich Presence](Rich-Presence): how to write Rich Presence Scripts.
+16. [Leaderboards](Leaderboards): instructions on how to create Leaderboards for a game.
 
-17. [Working with the Right ROM](Working-with-the-Right-ROM): information on using correct ROMs and hashes.
+17. [Rich Presence](Rich-Presence): how to write Rich Presence Scripts.
 
-18. [Game Identification](Game-Identification): details on the hashing methods used for each system.
+18. [Working with the Right ROM](Working-with-the-Right-ROM): information on using correct ROMs and hashes.
 
-19. [Emulator Support and Issues](Emulator-Support-and-Issues): details on both supported and unsupported cores, testing progress, etc.
+19. [Game Identification](Game-Identification): details on the hashing methods used for each system.
 
-20. [Subsets](Subsets): an advanced topic on creating special challenge sets and how to release them.
+20. [Emulator Support and Issues](Emulator-Support-and-Issues): details on both supported and unsupported cores, testing progress, etc.
 
 21. [Achievements for ROM Hacks](Achievements-for-ROM-hacks):  a detailed guide for developers on the proper inclusion (and approval) of ROM Hacks.
 
