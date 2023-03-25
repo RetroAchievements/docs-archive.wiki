@@ -134,3 +134,7 @@ Spyro the Dragon                         SCUS_942.28
 B8B0 63 64 72 6F 6D 3A 5C 53 43 55 53 5F 39 34 32 2E 32 38 3B 31
       c  d  r  o  m  :  \  S  C  U  S  _  9  4  2  .  2  8  ;  1
 ```
+
+## PlayStation Portable
+
+When working with PSP make sure to check if your game has any DLC as this form of content is able to be accessed by players without altered saves or patched versions of the game and will need to be accounted for and in some cases protected against if it provides advantages that you don't want players to exploit.
