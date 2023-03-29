@@ -19,7 +19,7 @@
 #### Apple II
 * ✅ Standalone emulator: **[RAppleWin](https://retroachievements.org/download.php#rapplewin)**
 * ⌛ Bizhawk core: **Virtu (Port)**
-    - Testing and pending rollout
+    - Testing
 
 #### Arcade
 * ✅ libretro core: **FinalBurn Neo**
@@ -31,7 +31,7 @@
 
 #### Arcadia 2001
 * ⌛ Standalone emulator: **[WinArcadia](https://amigan.1emu.net/releases/)**
-    - Pending rollout
+    - Testing
 
 #### Arduboy
 * ✅ libretro core: **Arduous**
@@ -39,7 +39,7 @@
 #### Atari 2600
 * ✅ libretro core: **Stella**
 * ⌛ Bizhawk core: **AtariHawk**
-    - Testing and pending rollout
+    - Testing
 
 #### Atari 5200
 * ❌ _Not supported_ - needs hashing method and memory map
@@ -57,7 +57,7 @@
 #### Atari 7800
 * ✅ libretro core: **ProSystem**
 * ⌛ Bizhawk core: **A7800Hawk**
-    - Testing and pending rollout
+    - Testing
 
 #### Atari Jaguar
 * ✅ libretro core: **Virtual Jaguar**
@@ -66,7 +66,7 @@
 
 #### Atari Jaguar CD
 * ⌛ Bizhawk core: **Virtual Jaguar**
-    - Pending rollout
+    - Testing
     - Some formats not supported
 
 #### Atari Lynx
@@ -74,7 +74,7 @@
     - Most recommended
 * ✅ libretro core: **Beetle Lynx**
 * ⌛ Bizhawk core: **Handy (Port)**
-    - Testing and pending rollout
+    - Testing
 
 #### Atari ST
 * ❌ _Not supported_ - needs hashing method and memory map
@@ -99,18 +99,18 @@
     - 1 May 2022 - Reset does not autorun game
     - 1 May 2022 - Hashing often fails because core has a lock on the file
 * ⌛ Bizhawk core: C64Hawk
-    - Pending rollout
+    - Testing
     - Some formats are problematic. Tapes do not load.
 
 #### ColecoVision
 * ✅ Standalone emulator: **[RAMeka](https://retroachievements.org/download.php#rameka)**
 * ✅ libretro core: **blueMSX**
 * ⌛ Bizhawk core: **ColecoHawk**
-    - Testing and pending rollout
+    - Testing
 
 #### Elektor TV Games Computer
 * ⌛ Standalone emulator: **[WinArcadia](https://amigan.1emu.net/releases/)**
-    - Pending rollout
+    - Testing
     - TVGC may be scrapped in favor of Interton VC 4000.
 
 #### Fairchild Channel-F
@@ -146,9 +146,9 @@
 * ✅ libretro core: **Gearboy**
 * ✅ libretro core: **VBA-M**
 * ⌛ Bizhawk core: **Gambatte**
-    - Testing and pending rollout
+    - Testing
 * ⌛ Bizhawk core: **GBHawk**
-    - Testing and pending rollout
+    - Testing
 
 #### Game Boy Advance
 * ✅ Standalone emulator: **[RAVBA](https://retroachievements.org/download.php#ravba)**
@@ -158,15 +158,15 @@
 * ✅ libretro core: **mGBA**
     - Most recommended
 * ⌛ Bizhawk core: **VBA**
-    - Testing and pending rollout
+    - Testing
 * ⌛ Bizhawk core: **mGBA**
-    - Testing and pending rollout
+    - Testing
 
 #### GameCube
 * ⌛ Standalone emulator: **Dolphin**
-    - Testing and pending rollout
+    - Testing
 * ⌛ libretro core: **Dolphin**
-    - Testing and pending rollout
+    - Testing
 
 #### Game Gear
 * ✅ Standalone emulator: **[RAMeka](https://retroachievements.org/download.php#rameka)**
@@ -179,18 +179,18 @@
 * ✅ libretro core: **Picodrive**
 * ✅ libretro core: **Blastem**
 * ⌛ Bizhawk core: **Genplus-GX**
-    - Testing and pending rollout
+    - Testing
 
 #### Intellivision
 * ✅ libretro core: **FreeIntV**
     - Crashes when game is reset
     - Some crashes which might be related to Intellivoice
 * ⌛ Bizhawk core: **Intellihawk**
-    - Testing and pending rollout
+    - Testing
 
 #### Interton VC 4000
 * ⌛ Standalone emulator: **[WinArcadia](https://amigan.1emu.net/releases/)**
-    - Rollout pending
+    - Testing
 
 #### J2ME
 * ❌ _Not supported_ - needs console ID, hashing method and memory map
@@ -199,7 +199,7 @@
 #### Magnavox Odyssey 2
 * ✅ libretro core: **O2EM**
 * ⌛ Bizhawk core:
-    - Testing and pending rollout
+    - Testing
 
 #### Master System | Mark III
 * ✅ Standalone emulator: **[RAMeka](https://retroachievements.org/download.php#rameka)**
@@ -207,7 +207,7 @@
 * ✅ libretro core: **Genesis Plus GX**
 * ✅ libretro core: **Picodrive**
 * ⌛ Bizhawk core:
-    - Testing and pending rollout
+    - Testing
 
 #### Mega Duck
 * ✅ libretro core: **SameDuck**
@@ -231,16 +231,17 @@
 #### Neo Geo CD
 * ⌛ libretro core: **NeoCD**
     - Appears fully functional
+    - Testing
 
 #### Neo Geo Pocket
 * ✅ libretro core: **Beetle NeoPop**
 * ⌛ Bizhawk core: **Beetle NeoPop (Port)**
-    - Testing and pending rollout
+    - Testing
 
 #### Neo Geo Pocket Color
 * ✅ libretro core: **Beetle NeoPop**
 * ⌛ Bizhawk core: **Beetle NeoPop (Port)**
-    - Testing and pending rollout
+    - Testing
 
 #### NES / Famicom
 * ✅ Standalone emulator: **[RANes](https://retroachievements.org/download.php#ranes)**
@@ -273,7 +274,7 @@
 * ✅ libretro core: **DeSmuME 2015**
 * ✅ libretro core: **melonDS**
 * ⌛ Bizhawk core: **MelonDS**
-    - Testing and pending rollout
+    - Testing
 
 #### Nintendo DSi
 * ⌛ Bizhawk core: **melonDS**
@@ -299,7 +300,7 @@
 * ✅ libretro core: **Beetle SuperGrafx**
     - Most recommended
 * ⌛ Bizhawk core:
-    - Testing and pending rollout
+    - Testing
 
 #### PC-6001
 * ❌ _Not supported_ - needs hashing method and memory map
@@ -327,7 +328,7 @@
 #### PC-FX
 * ✅ libretro core: **Beetle PC-FX**
 * ⌛ Bizhawk core:
-    - Testing and pending rollout
+    - Testing
 
 #### Philips CD-I
 * ❌ _Not supported_ - needs hashing method and memory map
@@ -348,7 +349,7 @@
     - Technically supported; not recommended.
 * ✅ libretro core: **SwanStation**
 * ⌛ Bizhawk core: **psxhawk**
-    - Testing and pending rollout
+    - Testing
 
 #### PlayStation 2
 * ✅ Standalone emulator: **[PCSX2](https://pcsx2.net/)**
@@ -401,7 +402,7 @@
     - Saving and loading states often locks up the UI in RALibretro
     - Technically supported; not recommended.
 * ⌛ Bizhawk core: **Beetle Saturn**
-    - Testing and pending rollout
+    - Testing
 
 #### SG-1000
 * ✅ Standalone emulator: **[RAMeka](https://retroachievements.org/download.php#rameka)**
@@ -437,7 +438,7 @@
 
 #### TI-83
 * ⌛ Bizhawk core: TI83Hawk
-    - Pending rollout
+    - Testing
 
 #### TIC-80
 * ❌ _Not supported_ - needs hashing method
@@ -446,7 +447,7 @@
 
 #### Uzebox
 * ⌛ Bizhawk core: **uzem**
-    - Pending rollout
+    - Testing
 * ⌛ libretro core: **Uzebox**
 
 #### Vectrex
@@ -459,7 +460,7 @@
 #### Virtual Boy
 * ✅ libretro core: **Beetle VB**
 * ⌛ Bizhawk core: **VBoy**
-    - Testing and pending rollout
+    - Testing
 
 #### VMU
 * ❌ _Not supported_ - needs console ID, hashing method and memory map
@@ -473,9 +474,9 @@
 
 #### Wii
 * ⌛ Standalone emulator: **Dolphin**
-    - Testing and pending rollout
+    - Testing
 * ⌛ libretro core: **Dolphin**
-    - Testing and pending rollout
+    - Testing
 
 #### Wii U
 * ❌ _Not supported_ - needs hashing method and memory map
@@ -483,12 +484,12 @@
 #### WonderSwan
 * ✅ libretro core: **Beetle Cygne**
 * ⌛ Bizhawk core: **Cygne (Port)**
-    - Testing and pending rollout
+    - Testing
 
 #### WonderSwan Color
 * ✅ libretro core: **Beetle Cygne**
 * ⌛ Bizhawk core: **Cygne (Port)**
-    - Testing and pending rollout
+    - Testing
 
 #### XBOX
 * ❌ _Not supported_ - needs hashing method and memory map
@@ -508,7 +509,7 @@
     - Uncertain about save support. Cannot seem to insert save disk
 * ⌛ - Bizhawk core: **ZXHawk**
     - Hashing needs to be corrected
-    - Testing and pending rollout
+    - Testing
 
 More details on Bizhawk cores can be found [here](https://tasvideos.org/BizHawk).
 
