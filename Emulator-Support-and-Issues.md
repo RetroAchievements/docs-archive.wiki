@@ -1,104 +1,514 @@
-## Supported Consoles
+## Console Support
 
-|Console ID|Console Name|Standalones|Cores|RALib Support|Notes|
-|---|---|---|---|---|---|
-|1|• Sega Genesis<br>• Mega Drive| |Genesis Plus GX<br>Picodrive|Yes|   |
-|2|Nintendo 64|Project64 |ParaLLEl N64<br>Mupen64Plus-Next|Yes|   |
-|3|• SNES<br>• Super Famicom<br>• Satellaview<br>• Sufami Turbo|RASnes9x|Snes9x<br>Mesen-S|Yes|   |
-|4|Game Boy|RAVBA|Gambatte<br>Gearboy<br>VBA-M|Yes|• mGBA [crashes when unloading](https://github.com/libretro/mgba/issues/188) the core because RALibretro doesn't implement the camera interface|
-|5|Game Boy Advance|RAVBA|mGBA<br>VBA-M<br>Beetle GBA<br>VBA Next|Yes|   |
-|6|Game Boy Color|RAVBA|Gambatte<br>Gearboy<br>VBA-M|Yes|   |
-|7|• NES<br>• Famicom<br>• Famicom Disk System|RANes|Mesen<br>FCEUmm<br>QuickNES|Yes|   |
-|8|• TurboGrafx-16<br>• PC Engine<br>• TurboGrafx-CD<br>• PC Engine CD<br>• SuperGrafx| |Beetle PCE FAST<br>Beetle SuperGrafx|Yes|• SuperGrafx games do not work on the Beetle PCE FAST core|
-|9|• Mega CD<br>• Sega CD| |Genesis Plus GX|Yes|Appears to still have unmapped RAM (Ecco 1+2)|
-|10|Sega 32X| |PicoDrive|Yes|• Several games are problematic|
-|11|• Master System<br>• Mark III|RAMeka|Genesis Plus GX<br>Gearsystem<br>Picodrive|Yes|   |
-|12|PlayStation| |Beetle PSX<br>Beetle PSX HW<br>PCSX ReARMed<br>SwanStation|Yes|   |
-|13|Atari Lynx| |Beetle Lynx<br>Handy|Yes|   |
-|14|• Neo Geo Pocket<br>• Neo Geo Pocket Color| |Beetle NeoPop|Yes|   |
-|15|Game Gear|RAMeka|Genesis Plus GX<br>Gearsystem|Yes|   |
-|17|Atari Jaguar| |Virtual Jaguar|Yes|• No savestate support<br> • [Many issues with the emulation](https://github.com/libretro/virtualjaguar-libretro/issues/38)|
-|18|Nintendo DS| |DeSmuME<br>MelonDS|Yes|• Limited Microphone Support<br>• No DSi support|
-|21|PlayStation 2|PCSX2|None|No|• PCSX2 is the only officially supported option for earning achievements|
-|23|Magnavox Odyssey 2||O2EM|Yes|   |
-|24|Pokemon Mini| |PokeMini|Yes|   |
-|25|Atari 2600| |Stella|Yes|   |
-|27|Arcade| |FinalBurn Neo|Yes|• Needs Updated Board List<br>• Some boards may not be fully exposed|
-|28|Virtual Boy| |Beetle VB|Yes|   |
-|29|MSX/MSX2| |blueMSX|Yes|• Hash relies on dsk file not being modified<br>• .DSK files appear to be unsupported if they also require a cartridge (typically a "sound" cartridge, which was the case with SD Snatcher). There is a core option for this, but it doesn't seem to function properly.|
-|33|SG-1000|RAMeka|Genesis Plus GX<br>blueMSX|Yes|   |
-|37|Amstrad CPC| |Cap32|Yes|• Core does not currently support writing to disk - may affect hashing when implemented|
-|38|Apple II|RAppleWin| |No|   |
-|39|Saturn| |Beetle Saturn<br>Yabause<br>Kronos|Yes|• Saving or Loading states in Kronos often locks up the UI in RALibretro|
-|40|Dreamcast| |flycast| Yes |• Must disable threaded rendering to use save states|
-|41|PlayStation Portable| |PPSSPP|Yes|• Loading save states too fast can cause it to crash<br>• Some games have various graphical issues|
-|43|3DO Interactive Multiplayer| |Opera|Yes|   |
-|44|ColecoVision|RAMeka|blueMSX|Yes|   |
-|45|Intellivision| |FreeIntV|Yes|• Controls are much better than they were<br>• Crashes if game is reset<br>• Some crashes that might be related to Intellivoice|
-|46|Vectrex| |VecX|Yes|   |
-|47|• PC-8001<br>• PC-8801|RAQUASI88|QUASI88|No|16 Apr 2022: Cannot load m3u. Hash fails because core locks disk file<br>16 Apr 2022: Attempting to load single disk game in RAlibretro just goes to "How many disks?" prompt. Seems to work in RetroArch<br>16 Apr 2022: RAlibretro does not provide subsystem interface for loading multi-disk games<br> ????: PC-88VA not supported|
-|49|PC-FX| |Beetle PC-FX|Yes|   |
-|51|Atari 7800| |ProSystem|Yes|   |
-|53|• WonderSwan<br>• WonderSwan Color| |Beetle WonderSwan|Yes|   |
-|57|Fairchild Channel-F| |FreeChaF|Yes|  |
-|63|Watara Supervision| |Potator|Yes|  |
-|69|Mega Duck| |SameDuck|Yes|  |
-|71|Arduboy| |Arduous|Yes|  |
-|72|WASM-4| |wasm4|Yes|  |
+#### 3DO Interactive Multiplayer
+* ✅ libretro core: **Opera**
+    - Some issues depending on BIOS
 
-## Supported But Not Validated
+#### Amiga
+* ❌ libretro core: **P-UAE**
+    - Needs memory map to see exposed memory
+    - Locks disk files so they can't be opened for hashing
+    - Hard disk support?
 
-|Console ID|Console Name|Standalones|Cores|RALib Support|Notes|
-|---|---|---|---|---|---|
-|56|Neo Geo CD| |NeoCD| |• Appears fully functional<br>• Needs hashing method|
+#### Amstrad CPC
+* ✅ libretro core: **Caprice32**
+    - Core does not currently support writing to disk, which may affect hashing
+      when implemented
+* ❌ libretro core: **CrocoDS**
 
+#### Apple II
+* ✅ Standalone emulator: **[RAppleWin](https://retroachievements.org/download.php#rapplewin)**
+* ⌛ Bizhawk core: **Virtu (Port)**
+    - Testing and pending rollout
 
-## Unsupported Consoles
+#### Arcade
+* ✅ libretro core: **FinalBurn Neo**
+    - Some boards may not be fully exposed
+* ✅ libretro core: **flycast**
+    - Used for Atomiswave, NAOMI, and NAOMI2
+* ❌ libretro core: **FB Alpha**
+    - Deprecated
 
-|Console ID|Console Name|Standalones|Cores|RALib Support|Notes|
-|---|---|---|---|---|---|
-|16|GameCube| |Dolphin|Needs work|Generates sound but not video in RALibretro|
-|19|Wii| |Dolphin|Needs work|Crashes RALib when testing|
-|20|Wii U| |   |   |Untested|
-|21|PlayStation 2| |Play!|   |Low compatibility with most commercial games; black screen with stuttering sound|
-|22|Xbox| |   |   |   |
-|26|DOS| |dosbox-pure|Needs work|• Needs a reliable hashing method<br>• Needs a way to prevent launching with user-specified command-line parameters<br>• Needs a way to prevent TSRs|
-|30|Commodore 64| |vice_x64|Needs Work|NOTE: Joystick is in port 2 by default. Use JOY button on virtual keyboard (select) to switch to port 1<br />1 May 2022: Reset does not autorun game<br />1 May 2022: Hashing often fails because core has a lock on the file|
-|31|ZX81| |EightyOne|Needs Work|• Memory not exposed.|
-|32|Oric| |   |   |   |
-|34|Vic-20| |   |Needs Work|Untested with proper BIOS.|
-|35|Amiga| |P-UAE|Needs Work|• Needs memory map to see exposed memory.<br/>• Locks disk files so they can't be opened for hashing<br/>• hard disk support?|
-|36|Atari ST| |Hatari|Needs Work|• Memory not exposed. Games seem to run fine.|
-|42|Philips CD-I| |SAME CDi| |Untested|
-|48|PC-9800| |np2kai|Needs Work|• Memory is not exposed. It *appears* to be exposed in some games depending on the RAM size selected, but it seems like it's machine RAM and not actually related to the game(s).<br>Performance wise, all games tested run without issues.|
-|50|Atari 5200| |Atari800|Needs Work|• Appears to work fine, but the core itself is a bit of a headache. The BIOS has to be configured within the core (F1 > Emulator Configuration > System ROM settings).<br>• Couldn't figure out controls - does Joystick also need to be configured within the core?<br>• Currently allows loading arbitrary files from the internal menu, bypassing hashing. Can't be supported in hardcore unless that can somehow be blocked.|
-|50|Atari 5200| |a5200| |• Doesn't expose memory yet|
-|52|Sharp X68K| |px68k|   |Crashes RALib upon loading a game|
-|54|Cassette Vision| |   |   |   |
-|55|Super Cassette Vision| |   |   |Currently only playable in MAME, which cannot be supported|
-|58|FM Towns| |   |   |   |
-|59|ZX Spectrum| |FUSE| |• Requires rcheevos memory map to leverage memory descriptors<br>• Requires ability to map keyboard to port 3 (RALibretro)<br>• Uncertain about save support; cannot seem to insert save disk|
-|60|Game & Watch| |gw| |• Doesn't expose memory yet|
-|61|Nokia N-Gage| |   |   |   |
-|62|Nintendo 3DS| |Citra| |• Only exposes 64MB of memory - documentation suggests there should be 128MB.<br>• Does not support save states|
-|64|Sharp X1| |X1 Millennium| |16 Apr 2022: Disk writes modify source media - breaks hashing|
-|65|TIC-80| |TIC-80|   |• Doesn't expose memory correctly (only see 8 bytes)|
-|66|Thomson TO8/TO8D| |Theodore| |Seems to work. Uncertain how core handles writing to disk/tape - may affect hashing|
-|67|PC-6001| |N/A| | |
-|68|Sega PICO| |Picodrive|   |Can't be controlled fully, needs controls related to turning pages in attached books|
-|70|Zeebo| |N/A | | |
-|74|Arcadia 2001|WinArcadia| ||• RetroAchievements support is WIP|
-|75|Interton VC 4000|WinArcadia| ||• RetroAchievements support is WIP|
-|76|Elektor TV Games Computer|WinArcadia| ||• RetroAchievements support is WIP| 
+#### Arcadia 2001
+* ⌛ Standalone emulator: **[WinArcadia](https://amigan.1emu.net/releases/)**
+    - Pending rollout
 
-## Does Not Have Console ID
+#### Arduboy
+* ✅ libretro core: **Arduous**
 
-|Console ID|Console Name|Standalones|Cores|RALib Support|Notes|
-|---|---|---|---|---|---|
-|   |PocketStation| |pockystation| |Core doesn't seem functional even in Retroarch|
-|   |VMU| |VeMUlator| |Untested |
-|   |J2ME| |freej2me| |Untested |
-|   |Uzebox| |uzem| |16 Apr 2022: Just needs console ID and hashing support|
-|   |CHIP-8| |jaxe| |16 Apr 2022: Just needs console ID and hashing support; may need settings blacklist to prevent lowering speed|
-***
+#### Atari 2600
+* ✅ libretro core: **Stella**
+* ⌛ Bizhawk core: **AtariHawk**
+    - Testing and pending rollout
 
+#### Atari 5200
+* ❌ _Not supported_ - needs hashing method and memory map
+* ❌ libretro core: **atari800**
+    - Appears to work fine, but the core is a bit of a headache to use.
+        - The BIOS has to be configured within the core (F1 > Emulator
+          Configuration > System ROM settings)
+    - Couldn't figure out controls - does the joystick need to be configured
+      within the core too?
+    - Allows loading arbitrary files from the internal menu, which bypasses
+      hashing
+* ❌ libretro core: **a5200**
+    - Does not expose memory
+
+#### Atari 7800
+* ✅ libretro core: **ProSystem**
+* ⌛ Bizhawk core: **A7800Hawk**
+    - Testing and pending rollout
+
+#### Atari Jaguar
+* ✅ libretro core: **Virtual Jaguar**
+    - No save state support
+    - [Many issues with emulation](https://github.com/libretro/virtualjaguar-libretro/issues/38)
+
+#### Atari Jaguar CD
+* ⌛ Bizhawk core: **Virtual Jaguar**
+    - Pending rollout
+    - Some formats not supported
+
+#### Atari Lynx
+* ✅ libretro core: **Handy**
+    - Most recommended
+* ✅ libretro core: **Beetle Lynx**
+* ⌛ Bizhawk core: **Handy (Port)**
+    - Testing and pending rollout
+
+#### Atari ST
+* ❌ _Not supported_ - needs hashing method and memory map
+* ❌ libretro core: **Hatari**
+    - Memory not exposed
+
+#### Cassette Vision
+* ❌ _Not supported_ - needs hashing method and memory map
+
+#### CHIP-8
+* ❌ _Not supported_ - needs console ID, hashing method and memory map
+* ❌ libretro core: **Emux CHIP-8**
+* ❌ libretro core: **JAXE**
+    - 16 Apr 22 - Seems ready when we are
+    - May need settings blacklist to prevent lowering speed
+
+#### Commodore 64
+* ❌ _Not supported_ - needs memory map
+* ❌ libretro core: **vice_x64**
+    - NOTE: Joystick is in port 2 by default. Use JOY button on virtual keyboard
+      (select) to switch it to port 1.
+    - 1 May 2022 - Reset does not autorun game
+    - 1 May 2022 - Hashing often fails because core has a lock on the file
+* ⌛ Bizhawk core: C64Hawk
+    - Pending rollout
+    - Some formats are problematic. Tapes do not load.
+
+#### ColecoVision
+* ✅ Standalone emulator: **[RAMeka](https://retroachievements.org/download.php#rameka)**
+* ✅ libretro core: **blueMSX**
+* ⌛ Bizhawk core: **ColecoHawk**
+    - Testing and pending rollout
+
+#### Elektor TV Games Computer
+* ⌛ Standalone emulator: **[WinArcadia](https://amigan.1emu.net/releases/)**
+    - Pending rollout
+    - TVGC may be scrapped in favor of Interton VC 4000.
+
+#### Fairchild Channel-F
+* ✅ libretro core: **FreeChaF**
+
+#### Famicom Disk System
+* ✅ Standalone emulator: **[RANes](https://retroachievements.org/download.php#ranes)**
+* ✅ libretro core: **FCEUmm**
+* ✅ libretro core: **Mesen**
+
+#### FM Towns
+* ❌ _Not supported_ - needs hashing method and memory map
+
+#### Game & Watch
+* ❌ _Not supported_ - needs hashing method and memory map
+* ❌ libretro core: **gw**
+    - Does not expose memory
+
+#### Game Boy
+* ✅ Standalone emulator: **[RAVBA](https://retroachievements.org/download.php#ravba)**
+* ✅ libretro core: **Gambatte**
+    - Most recommended
+* ✅ libretro core: **Gearboy**
+* ✅ libretro core: **VBA-M**
+* ❌ libretro core: **mGBA**
+    - 13 May 2020 - [crashes when unloading](https://github.com/libretro/mgba/issues/188) the core because RALibretro doesn't implement the camera interface
+
+#### Game Boy Color
+* ✅ Standalone emulator: **[RAVBA](https://retroachievements.org/download.php#ravba)**
+    - Cartridge RAM may appear as all FFs
+* ✅ libretro core: **Gambatte**
+    - Most recommended
+* ✅ libretro core: **Gearboy**
+* ✅ libretro core: **VBA-M**
+* ⌛ Bizhawk core: **Gambatte**
+    - Testing and pending rollout
+* ⌛ Bizhawk core: **GBHawk**
+    - Testing and pending rollout
+
+#### Game Boy Advance
+* ✅ Standalone emulator: **[RAVBA](https://retroachievements.org/download.php#ravba)**
+* ✅ libretro core: **VBA-M**
+* ✅ libretro core: **Beetle GBA**
+* ✅ libretro core: **VBA Next**
+* ✅ libretro core: **mGBA**
+    - Most recommended
+* ⌛ Bizhawk core: **VBA**
+    - Testing and pending rollout
+* ⌛ Bizhawk core: **mGBA**
+    - Testing and pending rollout
+
+#### GameCube
+* ❌ _Not supported_ - needs hashing method and memory map
+* ❌ Standalone emulator: **Dolphin**
+* ❌ libretro core: **Dolphin**
+
+#### Game Gear
+* ✅ Standalone emulator: **[RAMeka](https://retroachievements.org/download.php#rameka)**
+* ✅ libretro core: **Genesis Plus GX**
+* ✅ libretro core: **GearSystem**
+
+#### Genesis / Mega Drive
+* ✅ libretro core: **Genesis Plus GX**
+    - Most recommended
+* ✅ libretro core: **Picodrive**
+* ✅ libretro core: **Blastem**
+* ⌛ Bizhawk core: **Genplus-GX**
+    - Testing and pending rollout
+
+#### Intellivision
+* ✅ libretro core: **FreeIntV**
+    - Crashes when game is reset
+    - Some crashes which might be related to Intellivoice
+* ⌛ Bizhawk core: **Intellihawk**
+    - Testing and pending rollout
+
+#### Interton VC 4000
+* ⌛ Standalone emulator: **[WinArcadia](https://amigan.1emu.net/releases/)**
+    - Rollout pending
+
+#### J2ME
+* ❌ _Not supported_ - needs console ID, hashing method and memory map
+* ❌ libretro core: **freej2me**
+
+#### Magnavox Odyssey 2
+* ✅ libretro core: **O2EM**
+* ⌛ Bizhawk core:
+    - Testing and pending rollout
+
+#### Master System | Mark III
+* ✅ Standalone emulator: **[RAMeka](https://retroachievements.org/download.php#rameka)**
+* ✅ libretro core: **Gearsystem**
+* ✅ libretro core: **Genesis Plus GX**
+* ✅ libretro core: **Picodrive**
+* ⌛ Bizhawk core:
+    - Testing and pending rollout
+
+#### Mega Duck
+* ✅ libretro core: **SameDuck**
+
+#### MS-DOS
+* ❌ _Not supported_ - needs hashing method and memory map
+* ❌ libretro core: **dosbox-core**
+* ❌ libretro core: **dosbox-SVN**
+* ❌ libretro core: **dosbox-pure**
+    - Needs a way to prevent launching with user-specified command line parameters
+    - Needs a way to prevent TSRs
+    - Needs a way to deactivate achievements if game drops to command prompt
+
+#### MSX
+* ✅ libretro core: **blueMSX**
+    - Hash relies on .DSK file not being modified
+    - .DSK files appear to be unsupported if they also require a cartridge. There
+      is a core option for this, but it doesn't seem to function properly. See
+      "SD Snatcher", which used a 'sound' cartridge.
+
+#### Neo Geo CD
+* ⌛ libretro core: **NeoCD**
+    - Appears fully functional
+
+#### Neo Geo Pocket
+* ✅ libretro core: **Beetle NeoPop**
+* ⌛ Bizhawk core: **Beetle NeoPop (Port)**
+    - Testing and pending rollout
+
+#### Neo Geo Pocket Color
+* ✅ libretro core: **Beetle NeoPop**
+* ⌛ Bizhawk core: **Beetle NeoPop (Port)**
+    - Testing and pending rollout
+
+#### NES / Famicom
+* ✅ Standalone emulator: **[RANes](https://retroachievements.org/download.php#ranes)**
+* ✅ libretro core: **FCEUmm**
+    - Most recommended
+* ✅ libretro core: **Mesen**
+* ✅ libretro core: **QuickNES**
+* ❌ libretro core: **NEStopia**
+    - Does not map SRAM
+
+#### Nintendo 3DS
+* ❌ _Not supported_ - needs hashing method and memory map
+* ❌ libretro core: **Citra**
+    - Only exposes 64MB of memory - documentation suggests there should be 128MB.
+    - Does not support save states
+
+#### Nintendo 64
+* ✅ Standalone emulator: **[RAProject64](https://retroachievements.org/download.php#rap64)**
+* ✅ libretro core: **ParaLLEl N64**
+    - RALibretro does not map C buttons correctly
+* ✅ libretro core: **Mupen64Plus-Next**
+    - Most recommended
+    - RALibretro does not map C buttons correctly
+* ❌ Bizhawk core: **Mupen64plus**
+    - Many games have various graphical issues
+
+#### Nintendo DS
+* Limited microphone support
+* ✅ libretro core: **DeSmuME**
+* ✅ libretro core: **DeSmuME 2015**
+* ✅ libretro core: **melonDS**
+* ⌛ Bizhawk core: **MelonDS**
+    - Testing and pending rollout
+
+#### Nintendo DSi
+* ⌛ Bizhawk core: **melonDS**
+    - Rollout in progress
+    - Saving is currently not supported
+* ❌ libretro core: **DeSmuME**
+* ❌ libretro core: **melonDS**
+
+#### Nokia N-Gage
+* ❌ _Not supported_ - needs hashing method and memory map
+
+#### Oric
+* ❌ _Not supported_
+
+#### PC Engine | TurboGrafx-16 | SuperGrafx
+* ✅ libretro core: **Beetle PCE Fast**
+    - SuperGrafx games do not work on the Beetle PCE Fast core
+* ✅ libretro core: **Beetle SuperGrafx**
+    - Most recommended
+
+#### PC Engine CD | TurboGrafx-CD
+* ✅ libretro core: **Beetle PCE Fast**
+* ✅ libretro core: **Beetle SuperGrafx**
+    - Most recommended
+* ⌛ Bizhawk core:
+    - Testing and pending rollout
+
+#### PC-6001
+* ❌ _Not supported_ - needs hashing method and memory map
+
+#### PC-8800
+* ✅ Standalone emulator: **[RAQuasi88](https://retroachievements.org/download.php#raquasi88)**
+    - Most recommended
+* ❌ libretro core: **quasi88**
+    - PC-88VA not supported
+    - 16 Apr 2022 - Cannot load m3u. Hash fails because core locks disk file.
+    - 16 Apr 2022 - Attempting to load a single disk game in RALibretro just
+      goes to "How many disks?" prompt. Seems to work in RetroArch
+    - 16 Apr 2022 - RALibretro does not provide subsystem interface for loading
+      multi-disk games
+    - Technically supported; not recommended.
+
+#### PC-9800
+* ❌ _Not supported_ - needs hashing method and memory map
+* ❌ libretro core: **Neko Project II Kai**
+    - Memory is not exposed.
+        - It appears to be exposed in some games depending on the RAM size
+          selected, but it seems like the machine RAM and not actually related
+          to the game.
+
+#### PC-FX
+* ✅ libretro core: **Beetle PC-FX**
+* ⌛ Bizhawk core:
+    - Testing and pending rollout
+
+#### Philips CD-I
+* ❌ _Not supported_ - needs hashing method and memory map
+* ❌ libretro core: **SAME CDi**
+
+#### Pico-8
+* ❌ _Not supported_ - needs hashing method and memory map
+* ❌ libretro core: **FAKE-08**
+
+#### PlayStation
+* ✅ Standalone emulator: **[DuckStation](https://www.duckstation.org/wiki/Main_Page)**
+    - There may be memory leak and/or burn-in when using save states. Softcore players beware!
+* ✅ libretro core: **Beetle PSX HW**
+    - Most recommended
+* ✅ libretro core: **Beetle PSX**
+* ✅ libretro core: **ReARMed**
+    - BIOS are not required for this core and will zero out the Kernal RAM.
+    - Technically supported; not recommended.
+* ✅ libretro core: **SwanStation**
+* ⌛ Bizhawk core: **psxhawk**
+    - Testing and pending rollout
+
+#### PlayStation 2
+* ✅ Standalone emulator: **[PCSX2](https://pcsx2.net/)**
+    - PCSX2 is currently **the only officially supported** option for earning achievements.
+* ❌ libretro core: **PCSX2**
+    - Still in alpha state
+    - Does not expose memory
+* ❌ libretro core: **play**
+    - Low compatibility with most commerical games
+    - Black screen with stuttering sound
+
+#### PlayStation Portable
+* ✅ libretro core: **PPSSPP**
+    - Loading save states too fast can cause it to crash
+    - Some games have graphical issues 
+
+#### PocketStation
+* ❌ _Not supported_ - needs console ID, hashing method and memory map
+* ❌ libretro core: **pockystation**
+    - Core doesn't seem functional, even in RetroArch
+
+#### Pokemon Mini
+* ✅ libretro core: **PokeMini**
+
+#### Sega 32X
+* ✅ libretro core: **PicoDrive**
+    - Several games are problematic
+    - Appears to still have unmapped RAM
+
+#### Sega CD
+* Appears to still have unmapped RAM
+* ✅ libretro core: **Genesis Plus GX**
+* ✅ libretro core: **Picodrive**
+
+#### Sega Dreamcast
+* ✅ libretro core: **flycast**
+    - Must disable threaded rendering to use save states
+
+#### Sega Pico
+* ❌ _Not supported_ - needs hashing method and memory map
+* ❌ libretro core: **picodrive**
+    - Needs controls related to turning pages in the attached books
+
+#### Sega Saturn
+* ✅ libretro core: **Beetle Saturn**
+    - The only *recommended* core
+* ❌ libretro core: **Yabause**
+    - Technically supported; not recommended.
+* ❌ libretro core: **Kronos**
+    - Saving and loading states often locks up the UI in RALibretro
+    - Technically supported; not recommended.
+* ⌛ Bizhawk core: **Beetle Saturn**
+    - Testing and pending rollout
+
+#### SG-1000
+* ✅ Standalone emulator: **[RAMeka](https://retroachievements.org/download.php#rameka)**
+* ✅ libretro core: **Genesis Plus GX**
+    - Most recommended
+* ✅ libretro core: **blueMSX**
+
+#### Sharp X1
+* ❌ _Not supported_ - needs hashing method and memory map
+* ❌ libretro core: **X1 Millennium**
+    - 16 Apr 2022 - Disk writes modify source media, which breaks hashing
+
+#### Sharp X68K
+* ❌ _Not supported_ - needs hashing method and memory map
+* ❌ libretro core: **px68k**
+    - Crashes RALibretro upon loading a game
+
+#### SNES | Super Famicom | Satellaview | Sufami Turbo
+* ✅ Standalone emulator: **[RASnes9x](https://retroachievements.org/download.php#rasnes9x)**
+* ✅ libretro core: **RASnes9x (Current)**
+    - Most recommended
+* ✅ libretro core: **Mesen-S**
+
+#### Super Cassette Vision
+* ❌ _Not supported_ - needs hashing method
+* ❌ libretro core: **EmuSCV**
+
+#### Thomson TO8/TO8D
+* ❌ _Not supported_ - needs hashing method
+* ❌ libretro core: **Theodore**
+    - Seems to work
+    - Uncertain how core handles writing to disk/tape. May affect hashing.
+
+#### TI-83
+* ⌛ Bizhawk core: TI83Hawk
+    - Pending rollout
+
+#### TIC-80
+* ❌ _Not supported_ - needs hashing method
+* ❌ libretro core: **TIC-80**
+    - Doesn't export memory correctly. Can only see 8 bytes.
+
+#### Uzebox
+* ⌛ Bizhawk core: **uzem**
+    - Pending rollout
+* ⌛ libretro core: **Uzebox**
+
+#### Vectrex
+* ✅ libretro core: **VecX**
+
+#### VIC-20
+* ❌ _Not supported_ - needs hashing method and memory map
+* ❌ libretro core: **VICE xvic**
+
+#### Virtual Boy
+* ✅ libretro core: **Beetle VB**
+* ⌛ Bizhawk core: **VBoy**
+    - Testing and pending rollout
+
+#### VMU
+* ❌ _Not supported_ - needs console ID, hashing method and memory map
+* ❌ libretro core: **VeMUlator**
+
+#### WASM-4
+* ✅ libretro core: **wasm4**
+
+#### Watara Supervision
+* ✅ libretro core: **potator**
+
+#### Wii
+* ❌ Standalone emulator: **Dolphin**
+* ❌ libretro core: **Dolphin**
+
+#### Wii U
+* ❌ _Not supported_ - needs hashing method and memory map
+
+#### WonderSwan
+* ✅ libretro core: **Beetle Cygne**
+* ⌛ Bizhawk core: **Cygne (Port)**
+    - Testing and pending rollout
+
+#### WonderSwan Color
+* ✅ libretro core: **Beetle Cygne**
+* ⌛ Bizhawk core: **Cygne (Port)**
+    - Testing and pending rollout
+
+#### XBOX
+* ❌ _Not supported_ - needs hashing method and memory map
+
+#### Zeebo
+* ❌ _Not supported_ - needs hashing method and memory map
+
+#### ZX81
+* ❌ _Not supported_ - needs hashing method and memory map
+* ❌ libretro core: **EightyOne**
+    - Memory not exposed
+
+#### ZX Spectrum
+* ❌ _Not supported_ - needs hashing method and memory map
+* ❌ libretro core: **FUSE**
+    - Requires ability to map keyboard to port 3
+    - Uncertain about save support. Cannot seem to insert save disk
+* ⌛ - Bizhawk core: **ZXHawk**
+    - Hashing needs to be corrected
+    - Testing and pending rollout
+
+More details on Bizhawk cores can be found [here](https://tasvideos.org/BizHawk).
+
+### Other
+These are cores that are pending explanation:<br>
+Beetle bsnes, Beetle Supafaust, BlastEm, bnes, bsnes, bsnes 2014 Accuracy, bsnes 2014 Balanced, bsnes 2014 Performance, bsnes C++98 (v085), bsnes-hd beta, bsnes-mercury Accuracy, bsnes-mercury Balanced, bsnes-mercury Performance, DirectXBox, Emux GB, Emux NES, Emux SMS, EmuSCV, fixGB, fixNES, Flycast GLES2, fMSX, Frodo, FS-UAE, Gearcoleco, gpSP, higan Accuracy, Meteor, Minivmac, Mu, nSide Balanced, Numero, PCem, PCSX1, PCSX ReARMed Neon, PUAE 2021, PX68k, RACE, Retro8, RetroDream, Rustation, SameBoy, Snes9x 2002/2005/2005+/2010, SquirrelJME, Stella 2014, Temp GBA, TGB Dual, UAE4ARM, and YabaSanshiro.
