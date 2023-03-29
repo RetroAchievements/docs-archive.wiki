@@ -163,9 +163,10 @@
     - Testing and pending rollout
 
 #### GameCube
-* ❌ _Not supported_ - needs hashing method and memory map
-* ❌ Standalone emulator: **Dolphin**
-* ❌ libretro core: **Dolphin**
+* ⌛ Standalone emulator: **Dolphin**
+    - Testing and pending rollout
+* ⌛ libretro core: **Dolphin**
+    - Testing and pending rollout
 
 #### Game Gear
 * ✅ Standalone emulator: **[RAMeka](https://retroachievements.org/download.php#rameka)**
@@ -352,10 +353,10 @@
 #### PlayStation 2
 * ✅ Standalone emulator: **[PCSX2](https://pcsx2.net/)**
     - PCSX2 is currently **the only officially supported** option for earning achievements.
-* ❌ libretro core: **PCSX2**
+* ❌ libretro core: **LRPS2**
     - Still in alpha state
     - Does not expose memory
-* ❌ libretro core: **play**
+* ❌ libretro core: **Play!**
     - Low compatibility with most commerical games
     - Black screen with stuttering sound
 
@@ -471,8 +472,10 @@
 * ✅ libretro core: **potator**
 
 #### Wii
-* ❌ Standalone emulator: **Dolphin**
-* ❌ libretro core: **Dolphin**
+* ⌛ Standalone emulator: **Dolphin**
+    - Testing and pending rollout
+* ⌛ libretro core: **Dolphin**
+    - Testing and pending rollout
 
 #### Wii U
 * ❌ _Not supported_ - needs hashing method and memory map
