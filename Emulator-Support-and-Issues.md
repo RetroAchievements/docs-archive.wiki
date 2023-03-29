@@ -92,12 +92,10 @@
     - May need settings blacklist to prevent lowering speed
 
 #### Commodore 64
-* ❌ _Not supported_ - needs memory map
 * ❌ libretro core: **vice_x64**
     - NOTE: Joystick is in port 2 by default. Use JOY button on virtual keyboard
       (select) to switch it to port 1.
     - 1 May 2022 - Reset does not autorun game
-    - 1 May 2022 - Hashing often fails because core has a lock on the file
 * ⌛ Bizhawk core: C64Hawk
     - Testing
     - Some formats are problematic. Tapes do not load.
@@ -261,10 +259,8 @@
 #### Nintendo 64
 * ✅ Standalone emulator: **[RAProject64](https://retroachievements.org/download.php#rap64)**
 * ✅ libretro core: **ParaLLEl N64**
-    - RALibretro does not map C buttons correctly
 * ✅ libretro core: **Mupen64Plus-Next**
     - Most recommended
-    - RALibretro does not map C buttons correctly
 * ❌ Bizhawk core: **Mupen64plus**
     - Many games have various graphical issues
 
