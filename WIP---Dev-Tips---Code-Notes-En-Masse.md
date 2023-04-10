@@ -4,7 +4,7 @@ First, we'll look at how local code notes work.
 - Open the Memory Inspector and the Code Notes windows.
 - Go to a random address and type something in as a note, but do not publish it.
 - Check that address in the Code Notes window. You'll notice that your note is red.
-- Go to your RACache directory and open the `GameID-User.txt` file of the game you have running.
+- Go to the emulator's RACache directory and open the `GameID-User.txt` file of the game you have running.
 - Lines that start with `N0:` are local code notes. Once you publish a note, it will disappear from the `GameID-User.txt` file.
 
 `N0:``address of the note``:``"text of the code note"`
