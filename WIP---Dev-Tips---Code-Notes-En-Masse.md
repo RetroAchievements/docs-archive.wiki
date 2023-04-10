@@ -47,7 +47,7 @@ Character 2 is Joshua. His first stat (Current Level) is at the address 0xc5bc08
 
 0xc5bc08 minus 0xc5bbcc is 0x3c, or 60 in decimal. We can confirm this by checking his last stat (RNG), which is 0xc5bc36, also 0x3c/60 from Estelle's last stat.
 
-We'll start by putting Estelle's stats into a spreadsheet and adding a column between the addresses and stats. It will look like this (column numbers in paranthesis):
+We'll start by putting Estelle's stats into a spreadsheet and adding a column between the addresses and stats. It will look like this (column numbers in parenthesis):
 
 | Address (A) | Blank Column (B) | "Character and Stat" (C) |
 | :-: | :-: | :-: |
@@ -68,7 +68,7 @@ We'll start by putting Estelle's stats into a spreadsheet and adding a column be
 | 0xc5bbf2 | | "[16-bit] Estelle - SPD Stat" |
 | 0xc5bbfa | | "[16-bit] Estelle - RNG Stat" |
 
-In cell B1, we'll use the the following formula: `=hex2dec(A1)` to turn the address to decimal. Then we'll drag it down to populate the other cells. It should now look like this (also, added the row column since we'll need it):
+In cell B1, we'll use the following formula: `=hex2dec(A1)` to turn the address to decimal. Then we'll drag it down to populate the other cells. It should now look like this (also, added the row column since we'll need it):
 
 | Row | Address (A) | Address in Decimal (B) | "Character and Stat" (C) |
 | :-: | :-: | :-: | :-: |
@@ -252,4 +252,4 @@ N0:0xc5bc36:"[16-bit] Joshua - RNG Stat"
 - Next time the game is loaded and the Code Notes window is opened, all of those notes will appear in red.
 - If we click Publish at the bottom of the Code Notes window, all of the notes will publish at once.
 
-That's all, folks. Learn some spreadsheet formulas and Regular Expressions and you will become a Code Note guru. Please use responsibly and don't actually save over my Trails in the Sky SC notes. Always spot-check addresses here and there to make sure your formulas stayed consistent. I added over 500 code notes to the wrong game using an older method, which was much easier to make mistakes. <3 - tele. 
+That's all, folks. Learn some spreadsheet formulas and Regular Expressions and you will become a Code Note guru. Please use responsibly and don't actually save over my Trails in the Sky SC notes. Always spot-check addresses here and there to make sure your formulas stay consistent. I added over 500 code notes to the wrong game using an older method, which was much easier to make mistakes. <3 - tele. 
