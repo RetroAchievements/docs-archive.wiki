@@ -63,6 +63,8 @@
 * ✅ libretro core: **Virtual Jaguar**
     - No save state support
     - [Many issues with emulation](https://github.com/libretro/virtualjaguar-libretro/issues/38)
+* ⌛ Bizhawk core: **Virtual Jaguar**
+    - Testing
 
 #### Atari Jaguar CD
 * ⌛ Bizhawk core: **Virtual Jaguar**
@@ -98,7 +100,6 @@
     - 1 May 2022 - Reset does not autorun game
 * ⌛ Bizhawk core: C64Hawk
     - Testing
-    - Some formats are problematic. Tapes do not load.
 
 #### ColecoVision
 * ✅ Standalone emulator: **[RAMeka](https://retroachievements.org/download.php#rameka)**
@@ -155,8 +156,6 @@
 * ✅ libretro core: **VBA Next**
 * ✅ libretro core: **mGBA**
     - Most recommended
-* ⌛ Bizhawk core: **VBA**
-    - Testing
 * ⌛ Bizhawk core: **mGBA**
     - Testing
 
@@ -261,8 +260,8 @@
 * ✅ libretro core: **ParaLLEl N64**
 * ✅ libretro core: **Mupen64Plus-Next**
     - Most recommended
-* ❌ Bizhawk core: **Mupen64plus**
-    - Many games have various graphical issues
+* ⌛ Bizhawk core: **Mupen64plus**
+    - Testing (there are some graphical issues that can be fixed using the angrylion plugin)
 
 #### Nintendo DS
 * Limited microphone support
@@ -344,7 +343,9 @@
     - BIOS are not required for this core and will zero out the Kernal RAM.
     - Technically supported; not recommended.
 * ✅ libretro core: **SwanStation**
-* ⌛ Bizhawk core: **psxhawk**
+* ⌛ Bizhawk core: **octoshock**
+    - Testing
+* ⌛ Bizhawk core: **Nymashock**
     - Testing
 
 #### PlayStation 2
@@ -397,7 +398,7 @@
 * ❌ libretro core: **Kronos**
     - Saving and loading states often locks up the UI in RALibretro
     - Technically supported; not recommended.
-* ⌛ Bizhawk core: **Beetle Saturn**
+* ⌛ Bizhawk core: **Saturnus**
     - Testing
 
 #### SG-1000
