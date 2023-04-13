@@ -20,7 +20,7 @@
 - RAEmulators
   - [RAQUASI88](RAQUASI88)
   - [RALibretro](RALibretro)
-- [Downloads](Downloads)
+- [Overlay Themes](Overlay-Themes)
 - [Useful Links](Useful-Links)
 - [Contributing with the docs](Contributing-with-the-docs)
 - [About Us](About-Us)
