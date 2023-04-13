@@ -21,7 +21,6 @@
   - [RAQUASI88](RAQUASI88)
   - [RALibretro](RALibretro)
 - [Downloads](Downloads)
-- [Free Games](Free-Games)
 - [Useful Links](Useful-Links)
 - [Contributing with the docs](Contributing-with-the-docs)
 - [About Us](About-Us)
