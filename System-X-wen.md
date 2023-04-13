@@ -70,15 +70,6 @@ In order to support a new system, the RetroAchievements web server must be prope
 **Managed by**: RetroAchievements
 
 
-
-
-## When will RA support PlayStation 2?
-
-Regarding PS2 support on RetroAchievements, the [libretro team is still working on the PCSX2 core](https://www.libretro.com/index.php/work-in-progress-pcsx2-libretro-core-in-development/). It seems that they're progressing quite well but it's still a work in progress.
-
-Given the requirements described above, we're still on step 1. Therefore, there is still a lot of work to be done before making it possible to support PS2 on RetroAchievements. So a realistic answer for "PS2 when?" would be "not so soon".
-
-
 ### When will RA support System X?
 
 [This page](http://docs.retroachievements.org/Emulator-Support-and-Issues/) lists the status of each core the last time they were tested.
