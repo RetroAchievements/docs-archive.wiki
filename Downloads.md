@@ -1,18 +1,3 @@
-## Emulator packages  
-
-These don't contain Overlay themes, you can download default and custom ones using link's below. These links are kept current.
-
-- [RAGens](https://bit.ly/RAGens__) - Sega Genesis/Mega Drive  
-- [RASnes9x](https://bit.ly/RASnes9x) - Super Nintendo Entertainment System  
-- [RAFCEUx](https://bit.ly/RAFCEUx) - Nintendo Entertainment System  
-- [RAVBA](https://bit.ly/RAVBA_) - Nintendo Gameboy/Gameboy Color/Gameboy Advance  
-- [RAP64](https://bit.ly/RAP64_) - Nintendo 64
-- [Project64 Plugin Pack](https://bit.ly/RAP64PluginRApositoryPack) - Up-to-date plugin pack needed to make Project64 work.
-- [RAMeka](https://bit.ly/RAMeka__) - Master System
-- [RAQuasi88](https://dl.dropboxusercontent.com/s/glhxbkbcioon56z/RAQuasi88.7z) - PC-8800 series
-- [RALibretro](https://bit.ly/RALibRetro) - (**Work in Progress**) a libretro front-end that support many systems. More info on [RALibretro page](RALibretro).
-- [RetroArch](https://retroarch.com/?page=platforms) - **NOTE:** it's used only for playing, not for cheevos development.
-
 ## Overlay themes  
 
 [Preview gallery](https://bit.ly/RAOPreviews)
@@ -43,17 +28,3 @@ These don't contain Overlay themes, you can download default and custom ones usi
 
 - [The Legend of Zelda franchise](https://bit.ly/RAOZeldaM) by [kdecks](https://retroachievements.org/User/kdecks)
 
-
-## Tools 
-
-- [ROM Hasher](https://www.romhacking.net/utilities/1002) - Calculates hashes and looks ROMs up in a ROM database
-- [Floating IPS](https://www.romhacking.net/utilities/1040) - ROM Patcher, applies and creates IPS and BPS patches
-- [Alcohol Portable](https://bit.ly/RAPortableA ) - Virtual Drive Software (For PCEngine)
-- [7-Zip](https://bit.ly/RA7zip) - For unpacking downloads from this page
-- [RapidCRC](http://rapidcrc.sourceforge.net/) - Drag and drop multiple files to get md5s and CRCs. Can output text files.
-
-## Online Tools
-
-- [CRC32 checksum](https://bit.ly/RACRC32) - For checking that you have the correct ROM
-- [MD5 checksum](https://bit.ly/RAMD5) - For checking that you have the correct ROM
-- [Marc Robledo's online RomPatcher](https://www.marcrobledo.com/RomPatcher.js/) - online ROM patcher for hacks and other ROM patches
