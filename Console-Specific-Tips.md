@@ -24,7 +24,8 @@ Certain ranges of values mean different things in the context of the Game Boy ha
 * ✔️ **0xC000 - 0xDFFF: Work RAM** (The good stuff; almost everything you should use will fall inside this range)
 * ❌ **0xE000 - 0xFDFF: ECHO RAM** (Do not use, see below)
 * ❌ **0xFE00 - 0xFE9F: More Graphics Data** (same as Graphics Data above)
-* ❌ **0xFEA0 - 0xFFFF: Miscellaneous** (Do not use)
+* ❌ **0xFEA0 - 0xFF7F: Miscellaneous** (Do not use)
+* ✔️ **0xFF80 - 0xFFFF: Miscellaneous** (Okay to use)
 
 For more info see: http://gameboy.mongenel.com/dmg/asmmemmap.html
 
