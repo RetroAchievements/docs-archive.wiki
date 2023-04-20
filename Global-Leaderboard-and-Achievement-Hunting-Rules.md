@@ -17,13 +17,10 @@ These rules are designed to keep players honest in their gameplay and honest tow
 ## Table of Contents
 
 - [Global Leaderboard](#global-leaderboard)
-- [Hardcore mode](#hardcore-mode)
+- [Hardcore vs Softcore](#hardcore-vs-softcore)
 - [Untracked](#untracked)
 - [Not Allowed](#not-allowed)
 - [Allowed](#allowed)
-- [Penalties for Cheating](#penalties-for-cheating)
-- [How to Clean and Appeal Cheating](#how-to-clean-and-appeal-cheating)
-- [If You Need Help](#if-you-need-help)
 - [Special Thanks](#special-thanks)
 
 
@@ -34,27 +31,23 @@ The RetroAchievements global leaderboard is the main official community competit
 What is considered fair and legitimate play versus unfair (cheating) on the global leaderboard has been shaped continually by the community since it's inception. The rules below are what we expect from every player who would like to participate in the ranking system. Any indication of a player's failure to follow the rules herein may lose use of the global leaderboard, also known as **[Untracked](#untracked)** status.
 
 
-## Hardcore mode
+## Hardcore vs Softcore
 
-Hardcore mode is a feature where the emulator disables **all** savestate ability, rewind and slow motion. The [fast-forward feature is the only accepted exception](#allowed-1).
-
-When playing in hardcore mode, the points you earn are worth double the achievement's points. So if the achievement set is worth 400 points and you complete it in hardcore mode, you'll get 800 points.
-
-Users who take the global leaderboard seriously will most likely earn achievements in hardcore mode to get more points.
-
-**NOTE**: when playing with hardcore mode disabled (also known as "softcore"), expect to have some issues. Read in [this link Why you shouldn't use the load state feature](Why-you-shouldn't-use-the-load-state-feature).
-
-
+There are two modes of play: Hardcore and Softcore.
+- Hardcore mode is a feature where the emulator disables **all** save state ability, rewind and slow motion. The [fast-forward feature is the only accepted exception](#allowed-1). Users who take the global leaderboard seriously will most likely earn achievements in hardcore. Also, events will almost always require achievements to be earned in Hardcore.
+- Softcore mode allows for emulator features such as save states, rewind, slow motion, emulator cheats, etc. This mode is much less competitive and is geared toward players who just want to do their own thing. This mode can be somewhat problematic when it comes to achievement processing; therefore, error reports are often taken with a grain of salt.
 
 ## Untracked
 
-An **untracked** account doesn't appear in the global ranking, its activities do not appear in the feed, it's no longer listed among all other earners of each achievement (on the achievement page) and their entries on specific leaderboards will not be publicly visible.
+Users who have the Untracked status are omitted from all rankings. Their activity is hidden from view outside of their user page and their unlocks do not affect achievement statistics. This status is for users who share their accounts, have zero interest in hardcore and softcore rankings, are suspected of cheating, or actually are cheating. Untracked users can still earn achievements how they normally would, obtain mastery badges, etc. 
 
-However an **untracked** account still can enjoy the RetroAchievements and get the badges for completing games.
+Voluntary untracks can be reversed by resetting all progress and contacting [RAdmin](https://retroachievements.org/user/RAdmin).
 
-This status was created so people can do whatever they want with their accounts (like cheating or sharing the account between friends/family) without messing with the fair competitive aspect of the global leaderboards.
-So, if you want to enjoy RetroAchievements but not compete in the global leaderboard, you can ask to have your account untracked. Just send a message to RAdmin requesting that.
+Involuntary untracks are generally the result of being flagged for suspicious timestamps. If your account becomes untracked, you can contact [RAdmin](https://retroachievements.org/user/RAdmin) to find out the cause and how to get it reversed.
 
+If you notice a high-ranking player has become untracked: do not harass them, accuse them of cheating, make a public scene, etc. Do not ask moderators or admin why a user was untracked. It is none of your business.
+
+**WARNING**: Unlocking achievements using methods outside supported emulators results in having your account set as untracked. When this happens, the only way to be on the global leaderboard again is by doing a full reset of all achievements on your profile. There are no exceptions and no appeals.
 
 ## Not Allowed
 
@@ -156,7 +149,7 @@ Via forums, PMs, discord, email, etc. You’re allowed to complain, ask for chan
 
 - Teaching someone how to use memory hacking tools.
 - Posting on the forums to promote an egregious game file edit method.
-- Sending someone a link to memory hacking tools or a trainer programs.
+- Sending someone a link to memory hacking tools or trainer programs.
 - Teaching someone how to hide cheating.
 - Creating a non-allowed complex script and sharing it around, even if you never use it yourself.
 
@@ -231,33 +224,6 @@ See also [not allowed rule 2](#not-allowed-2).
 Turbo is where you hold a single button down and the button is automatically re-pressed again and again quickly. Turbo is either built into controllers, or into emulation software. In either case it is allowed.
 
 In cases where there is any more complex scripting than repeating the same button in quick succession, this is not allowed. See [Not allowed 6](#not-allowed-6).
-
-
-
-## Penalties for Cheating
-
-Upon cheating being detected, the account will be set as [Untracked](#untracked-status). There are some cases where the account will be banned.
-
-
-
-## How to Clean and Appeal Cheating
-
-The fastest way: Reset all your points. If you've been previously **untracked** and would like it reversed, please inform RAdmin of your action.
-
-**WARNING**: unlocking achievements using methods outside supported emulators results in having your account set as untracked. When this happens, the only way to be on the global leaderboard again is by doing a full reset of all achievements on your profile. There are no exceptions and no appeals.
-
-If you have ways to prove you played without cheating, send a message to RAdmin, but keep in mind that RA staff are all volunteers and it can take time to judge your case.
-
-If you wish to come forward and admit cheating, this will be greatly appreciated and taken into consideration during your appeal.
-
-
-
-## If You Need Help
-
-If you ever have a question, comment, or suggestions - feel welcome to contact RAdmin or the RA staff (@mods and @admins) on our discord server.
-
-These rules will be amended from time to time as needed.
-
 
 
 ## Special Thanks
