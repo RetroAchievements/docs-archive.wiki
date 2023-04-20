@@ -65,13 +65,13 @@ For more information on specific consoles you can check here:
 
 On each game's page there is a link to "Request Set".  
 
-![Request Set Link](https://user-images.githubusercontent.com/42773860/92304598-7acd0c00-ef4d-11ea-8f88-71bd5e8bb940.jpg)
+![request1](https://user-images.githubusercontent.com/45054151/233339422-299490ba-58bc-45bb-a424-734d66030666.png)
 
-Clicking this will add your name to the list of users who have requested a set for the game. Clicking again will withdraw the request. To see other users who have requested the set, click on the "Set Requestors for this game" link in the "More Info" section at bottom of the game page.
+Clicking this will add your name to the list of users who have requested a set for the game. Clicking again will withdraw the request. To see other users who have requested the set, click on the "Set Requestors" link below the game's box art.
 
-![Set Requests for Game](https://user-images.githubusercontent.com/42773860/92304711-4c036580-ef4e-11ea-968e-e91ee2af3e6b.jpg)
+![request2](https://user-images.githubusercontent.com/45054151/233339469-eeefcb42-12d7-40b2-80d3-cd4bd9b37568.png)
 
-![User Game Requests](https://user-images.githubusercontent.com/42773860/92304601-7f91c000-ef4d-11ea-8b3e-32ae3aab4d1d.jpg)
+![request3](https://user-images.githubusercontent.com/45054151/233339567-3df2606a-9407-4d24-beff-1d1ad2aa035c.PNG)
 
 The total number of requests are tallied and displayed on the [Most Requested Sets](https://retroachievements.org/setRequestList.php) page which can also be sorted by console.  If and when a set is created the user request will be automatically returned to use for another game.
 
