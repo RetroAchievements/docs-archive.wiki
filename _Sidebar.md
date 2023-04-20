@@ -26,9 +26,6 @@
 
 - [Events](Events)
 - [How to contribute if you are not a developer](How-to-contribute-if-you-are-not-a-developer)
-- [Multi-Disc Games Tutorial](Multi-Disc-Games-Tutorial)
-- [Working with DLC for the PlayStation Portable](Working-with-DLC-for-the-PlayStation-Portable)
-- [How to configure OBS Studio to see the popups](How-to-configure-OBS-Studio-to-see-the-popups)
 - [RABot, the RA Discord Robot](RABot,-the-RA-Discord-Robot)
 - [Badge and Icon Creation](Badge-and-Icon-Creation)
 - RAEmulators
@@ -38,6 +35,10 @@
 - [Useful Links](Useful-Links)
 - [Contributing with the docs](Contributing-with-the-docs)
 - [About Us](About-Us)
+- Tutorials
+  - [How to configure OBS Studio to see the popups](How-to-configure-OBS-Studio-to-see-the-popups)
+  - [Multi-Disc Games Tutorial](Multi-Disc-Games-Tutorial)
+  - [Working with DLC for the PlayStation Portable](Working-with-DLC-for-the-PlayStation-Portable)
 
 ## Developers
 
