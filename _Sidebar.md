@@ -7,12 +7,13 @@
 - [Users Code of Conduct](Users-Code-of-Conduct)
 - [Global Leaderboard and Achievement Hunting Rules](Global-Leaderboard-and-Achievement-Hunting-Rules)
 - [Developer's Code of Conduct](Developers-Code-of-Conduct)
-- [Set Plagiarism](Set-Plagiarism)
-- [Achievement Scoring](Achievement-Scoring)
-- [Achievement Set Revisions](Achievement-Set-Revisions)
-- [Achievements for ROM hacks](Achievements-for-ROM-hacks)
-- [Subsets](Subsets)
-- [Working with the Right ROM](Working-with-the-Right-ROM)
+- Content Guidelines
+  - [Set Plagiarism](Set-Plagiarism)
+  - [Achievement Scoring](Achievement-Scoring)
+  - [Achievement Set Revisions](Achievement-Set-Revisions)
+  - [Achievements for ROM hacks](Achievements-for-ROM-hacks)
+  - [Subsets](Subsets)
+  - [Working with the Right ROM](Working-with-the-Right-ROM)
 - [FAQ](FAQ)
 
 ## General
