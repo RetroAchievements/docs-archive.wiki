@@ -1,3 +1,9 @@
+WIP Page. Probably going to separate these into the following:
+- Content Guidelines: Game Entries
+- Content Guidelines: Achievement Sets
+- Content Guidelines: Leaderboards & Rich Presence
+- Content Guidelines: Hubs
+
 ## Content Guidelines
 - [Achievement Set Requirements](#achievement-set-requirements)
 - [Recommended but Not Required](#recommended-but-not-required)
