@@ -29,12 +29,17 @@ It's worth noting that these are general guidelines that apply to all rollouts. 
 
 ## Previous Rollouts
 
-|Console|Number of Sets on Launch Day|Relevant Links|
-|:-:|:-:|:-:|
-|PlayStation|24|[Launch Post](https://retroachievements.org/viewtopic.php?t=9302)|
-|PlayStation Portable|38|[Launch Post](https://retroachievements.org/viewtopic.php?t=14016)|
-|Dreamcast|34|[Launch Post](https://retroachievements.org/viewtopic.php?t=15276)|
-|Amstrad CPC|30|[Launch Post](https://retroachievements.org/viewtopic.php?t=15835)|
+|Launch Date|Console|Number of Sets on Launch Day|Relevant Links|
+|:-:|:-:|:-:|:-:|
+|2019-09-07|PlayStation|28|[Launch Post](https://retroachievements.org/viewtopic.php?t=9302)|
+|2021-10-01|PlayStation Portable|38|[Launch Post](https://retroachievements.org/viewtopic.php?t=14016)|
+|2022-02-12|Dreamcast|34|[Launch Post](https://retroachievements.org/viewtopic.php?t=15276)|
+|2022-03-28|Amstrad CPC|30|[Launch Post](https://retroachievements.org/viewtopic.php?t=15835)|
+|2022-05-08|Arduboy<br>WASM-4|38<br>25|[Launch Post](http://retroachievements.org/viewtopic.php?t=16456)
+|2022-07-28|Fairchild Channel F<br>Mega Duck|??<br>??|[Launch Post](https://retroachievements.org/viewtopic.php?t=17590)|
+|2022-10-01|PlayStation 2|80+|[Rollout Post](https://retroachievements.org/viewtopic.php?t=11108)|
+|2023-04-16|Nintendo DSi|40+|[Rollout Post](https://retroachievements.org/viewtopic.php?t=21246)|
+|Pending|Atari Jaguar CD|??|Pending|
 
 ## Future Rollouts
 
@@ -51,8 +56,6 @@ Please note that there are no guarantees on when the following consoles will rec
 |FM Towns| 8 |
 |Game & Watch| 16 |
 |GameCube| 51 |
-|Fairchild Channel F| 8 |
-|Mega Duck| 17 |
 |Neo Geo CD| 11 |
 |Nintendo 3DS| 46 |
 |Nokia N-Gage| 17 |
@@ -60,7 +63,6 @@ Please note that there are no guarantees on when the following consoles will rec
 |PC-6001 Series| 8 |
 |PC-9800| 17 |
 |Philips CD-I| 20 |
-|PlayStation 2| 51 |
 |Sega Pico| 9 |
 |Sharp X1| 10 |
 |Sharp X68000| 9 |
