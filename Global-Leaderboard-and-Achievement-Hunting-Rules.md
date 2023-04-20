@@ -45,7 +45,7 @@ Voluntary untracks can be reversed by resetting all progress and contacting [RAd
 
 Involuntary untracks are generally the result of being flagged for suspicious timestamps. If your account becomes untracked, you can contact [RAdmin](https://retroachievements.org/user/RAdmin) to find out the cause and how to get it reversed.
 
-If you notice a high-ranking player has become untracked: do not harass them, accuse them of cheating, make a public scene, etc. Do not ask moderators or admin why a user was untracked. It is none of your business.
+If you notice a player has become untracked: do not harass them, accuse them of cheating, make a public scene, etc. Do not ask moderators or admin why a user was untracked. It is none of your business.
 
 **WARNING**: Unlocking achievements using methods outside supported emulators results in having your account set as untracked. When this happens, the only way to be on the global leaderboard again is by doing a full reset of all achievements on your profile. There are no exceptions and no appeals. Severe cases of this can also result in a ban.
 
