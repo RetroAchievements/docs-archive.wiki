@@ -8,7 +8,6 @@
 - [Developer's Code of Conduct](Developers-Code-of-Conduct)
 - [Set Plagiarism](Set-Plagiarism)
 - [Achievement Scoring](Achievement-Scoring)
-- [New Achievement Set Checklist](New-Achievement-Set-Checklist)
 - [Achievement Set Revisions](Achievement-Set-Revisions)
 - [Achievements for ROM hacks](Achievements-for-ROM-hacks)
 - [Subsets](Subsets)
