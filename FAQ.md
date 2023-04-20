@@ -377,29 +377,3 @@ On the website you'll have a badge to mean "I helped fund RA!". On the discord s
 
 Thanks to the [Patreon contributions](https://www.patreon.com/bePatron?u=5403777) the RetroAchievements project can pay for a decent server to run the website, run the discord bot and also have periodic backups (to recover data in the event of a disaster), and all this with an ad-free experience. The whole community owe a big thank you to the patrons.
 
-## Is RetroAchievements profiting off of emulation?
-
-No. RetroAchievements is a community of devoted fans who want to pay tribute to their favorite games by creating and playing achievements! While we do accept donations through [Patreon](https://www.patreon.com/bePatron?u=5403777) all of the money donated is given to fund server expenses and keeping the website completely ad-free. All programmers, achievement creators and staff members give their time the betterment of the community at their own expense.
-
-## I was using the site and it crashed (403 error), what happened?
-
-It happened because you typed one of following words on the site:
-
-- select
-- union
-- update
-- delete
-- insert
-- table
-- from
-- ascii
-- hex
-- unhex
-- drop
-
-and also some special characters like "%" will cause it
-
-This is because the site lacks a proper framework, so in order to make the database safe the protection was added, removing ability to type those words.
-This issue is **temporary** and will be resolved when the site gets a proper framework later at some point.
-
-The best work around is to copy the text into clipboard before posting it, to ensure that you won't lose anything if it breaks.
