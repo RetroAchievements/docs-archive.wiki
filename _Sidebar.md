@@ -3,6 +3,9 @@
 ## Move to Site
 
 - [Info About This Category](Moving-to-Site)
+- Temp Pages
+  - [WIP User Code of Conduct](WIP-User-Code-of-Conduct)
+  - [WIP CoC FAQ](WIP-CoC-FAQ)
 - [RetroAchievements Manifesto](RetroAchievements-Manifesto)
 - [Users Code of Conduct](Users-Code-of-Conduct)
 - [Global Leaderboard and Achievement Hunting Rules](Global-Leaderboard-and-Achievement-Hunting-Rules)
