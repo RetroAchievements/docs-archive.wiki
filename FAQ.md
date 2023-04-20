@@ -1,16 +1,23 @@
 ## Frequently Asked Questions
 
+
+## RetroAchievements FAQ
 - [What is HARDCORE mode?](#what-is-hardcore-mode)
 - [What are the white points?](#what-are-the-white-points)
-- [Why can't I see my new profile picture?](#why-cant-i-see-my-new-profile-picture)
-- [My welcome email has gone missing!](#my-welcome-email-has-gone-missing)
-- [Where can I find ROMs?](#where-can-i-find-roms)
-- [Why do I get a message that some achievements are unsupported?](#why-do-i-get-a-message-that-some-achievements-are-unsupported)
 - [Will RetroAchievements support this or that console?](#will-retroachievements-support-this-or-that-console)
 - [How do I request an achievement set?](#how-do-i-request-an-achievement-set)
+
+## Emulation FAQ
+- [Where can I find ROMs?](#where-can-i-find-roms)
+- [Why do I get a message that some achievements are unsupported?](#why-do-i-get-a-message-that-some-achievements-are-unsupported)
 - [What do I do when the achievement isn't working right?](#what-do-i-do-when-the-achievement-isnt-working-right)
+
+## Account FAQ
+- [Why can't I see my new profile picture?](#why-cant-i-see-my-new-profile-picture)
+- [My welcome email has gone missing!](#my-welcome-email-has-gone-missing)
 - [How do I reset my password? (If I don't remember my password)](#how-do-i-reset-my-password-if-i-dont-remember-my-password)
 - [Will I have any privilege if I become a patron?](#will-i-have-any-privilege-if-i-become-a-patron)
+
 
 ## What is HARDCORE mode?
 
@@ -24,31 +31,6 @@ While you will still be able to get achievements in Softcore, playing on HARDCOR
 ## What are the white points?
 
 White points, known as Retro Ratio points, are secondary points based on how hard an achievement is, **however this feature is not very accurate currently**. Explained [here in detail](https://retroachievements.org/viewtopic.php?t=1015).
-
-## My welcome email has gone missing!
-
-Unfortunately sometimes the welcome email has been known to go missing. If this happens, please log in with your username/password you registered with, then visit your settings page. At the top you'll find the option to resend your registration email.
-
-
-## Why can't I see my new profile picture?
-
-Press `Ctrl + F5` (on most browsers). Sometimes after you've changed your profile picture (also known as avatar or user pic) and you need to refresh your browser cache; in most browsers `Ctrl + F5` is the quickest way to do it.
-
-
-## Where can I find ROMs?
-
-Not here. It is illegal to host or distribute copyrighted ROMs. However we have a page about [Free Games](Free-Games) where you can find some really cool homebrews.
-
-
-## Why do I get a message that some achievements are unsupported?
-
-![RetroArch Unsupported](https://user-images.githubusercontent.com/42773860/105667518-60b6aa80-5ea9-11eb-84a7-f024985c1b5a.png)
-
-![RALibretro Unsupported](https://user-images.githubusercontent.com/32680403/105637785-72a63800-5e2c-11eb-9b88-5df51986075b.png)
-
-This message informs the user that some achievements cannot be activated either because their version of RetroArch and/or the core being used does not support some newer logic features, or because required areas of the RAM are not exposed for achievement processing.
-
-In most cases updating to the latest version of RetroArch will correct the problem, alternately updating or using a different [supported core](#which-retroarch-core-should-i-use) will resolve the problem. 
 
 
 ## Will RetroAchievements support this or that console?
@@ -84,6 +66,23 @@ The number of requests available to a user is determined as follows:
 - *Softcore points will count requests up to 10k points for a total of 5
 
 **Note**: All achievement developers are volunteers, requesting a set gives no guarantee that achievements will be made.  The purpose of the request feature is to give developers visibility to what players want most.  You might also consider making achievement suggestions on a game's forum page to help get a set off the ground.
+
+***
+
+## Where can I find ROMs?
+
+Not here. It is illegal to host or distribute copyrighted ROMs. However we have a page about [Free Games](Free-Games) where you can find some really cool homebrews.
+
+
+## Why do I get a message that some achievements are unsupported?
+
+![RetroArch Unsupported](https://user-images.githubusercontent.com/42773860/105667518-60b6aa80-5ea9-11eb-84a7-f024985c1b5a.png)
+
+![RALibretro Unsupported](https://user-images.githubusercontent.com/32680403/105637785-72a63800-5e2c-11eb-9b88-5df51986075b.png)
+
+This message informs the user that some achievements cannot be activated either because their version of RetroArch and/or the core being used does not support some newer logic features, or because required areas of the RAM are not exposed for achievement processing.
+
+In most cases updating to the latest version of RetroArch will correct the problem, alternately updating or using a different [supported core](#which-retroarch-core-should-i-use) will resolve the problem. 
 
 
 ## What do I do when the achievement isn't working right?
@@ -199,6 +198,15 @@ If an achievement doesn't work correctly for you, there is a very good chance it
 
 If the game has tickets, click on the 'open tickets' link. There will be a list to show any reports of broken achievements. You can comment on these to add helpful details or say you have a problem with this achievement too.
 
+***
+
+## Why can't I see my new profile picture?
+
+Press `Ctrl + F5` (on most browsers). Sometimes after you've changed your profile picture (also known as avatar or user pic) and you need to refresh your browser cache; in most browsers `Ctrl + F5` is the quickest way to do it.
+
+## My welcome email has gone missing!
+
+Unfortunately sometimes the welcome email has been known to go missing. If this happens, please log in with your username/password you registered with, then visit your settings page. At the top you'll find the option to resend your registration email.
 
 
 ## How do I reset my password? (If I don't remember my password)
@@ -209,7 +217,6 @@ Right Here:
 On Site, front page, while not logged in:
 
 ![reset password](https://i.imgur.com/3AxGYWe.png)
-
 
 
 ## Will I have any privilege if I become a patron?
