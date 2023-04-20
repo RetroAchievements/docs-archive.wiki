@@ -24,7 +24,7 @@ WIP Page - This document covers developers' rights, responsibilities, and rules 
 - Like a wiki, once you publish your work, you are giving it over to the community to be [reviewed and reworked over time](#achievementset-ownership).
 
 ## Claiming a Set
-- Reserving a set for development is done by claiming it on the game entry. An overview of the claim system can be read [here](claim-system).
+- Reserving a set for development is done by claiming it on the game entry. An overview of the claim system can be read [here](WIP-Claim-System).
 - No other declarations, plans, or lists posted anywhere else are to be considered in this.
 - Do not pressure or discourage anyone from working on any game, in public or in private.
 - Local achievement development, regardless of significance, does not mean you are entitled to working on the set.
