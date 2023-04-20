@@ -1,11 +1,22 @@
 # [Wiki Home Page](https://github.com/RetroAchievements/docs/wiki)
 
-## General
+## Move to Site
 
 - [RetroAchievements Manifesto](RetroAchievements-Manifesto)
 - [Users Code of Conduct](Users-Code-of-Conduct)
-- [FAQ](FAQ)
 - [Global Leaderboard and Achievement Hunting Rules](Global-Leaderboard-and-Achievement-Hunting-Rules)
+- [Developer's Code of Conduct](Developers-Code-of-Conduct)
+- [Set Plagiarism](Set-Plagiarism)
+- [Achievement Scoring](Achievement-Scoring)
+- [New Achievement Set Checklist](New-Achievement-Set-Checklist)
+- [Achievement Set Revisions](Achievement-Set-Revisions)
+- [Achievements for ROM hacks](Achievements-for-ROM-hacks)
+- [Subsets](Subsets)
+- [Working with the Right ROM](Working-with-the-Right-ROM)
+- [FAQ](FAQ)
+
+## General
+
 - [Events](Events)
 - [How to contribute if you are not a developer](How-to-contribute-if-you-are-not-a-developer)
 - [Multi-Disc Games Tutorial](Multi-Disc-Games-Tutorial)
@@ -24,12 +35,8 @@
 ## Developers
 
 - [Intro](Developer-docs)
-- [Developer's Code of Conduct](Developers-Code-of-Conduct)
 - [How to Become an Achievement Developer](How-to-Become-an-Achievement-Developer)
 - [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
-- [New Achievement Set Checklist](New-Achievement-Set-Checklist)
-- [Set Plagiarism](Set-Plagiarism)
-- [Achievement Scoring](Achievement-Scoring)
 - [Memory Inspector Overview](Memory-Inspector-Overview)
 - Achievement Logic Features
   - [Intro](Achievement-Logic-Features)
@@ -64,13 +71,9 @@
 - [Difficulty Scale and Balance](Difficulty-Scale-and-Balance)
 - [Achievement Design](Achievement-Design)
 - [Set Development Roadmap](Set-Development-Roadmap)
-- [Achievement Set Revisions](Achievement-Set-Revisions)
-- [Subsets](Subsets)
 - [Badge and Icon Creation](Badge-and-Icon-Creation)
 - [Leaderboards](Leaderboards)
 - [Rich Presence](Rich-Presence)
-- [Working with the Right ROM](Working-with-the-Right-ROM)
-- [Achievements for ROM hacks](Achievements-for-ROM-hacks)
 - Supported Systems
   - [Console Specific Tips](Console-Specific-Tips)
   - [Game Identification](Game-Identification)
