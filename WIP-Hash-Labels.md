@@ -69,27 +69,24 @@ The hashes labeled with `redump`, `rhdn`, and `rapatches` require patches that a
 - These do not need to follow a specific format, but the information must be clear.
 - Here is one example of how to format the text in the forum: 
 
-=== "Input Text"
-    ```
-    [b]Suikoden (Europe) (De) (v1.01) (Twisted Phoenix Game Translation)[/b]
-    [b]Suikoden (Europe) + [url=https://www.romhacking.net/translations/5736/]German Patch[/url][/b] [img=Images/labels/rhdn.png]
-    or
-    [b]Suikoden (Europe) + [url=https://github.com/RetroAchievements/RAPatches/raw/main/PS1/Translation/German/11255-Suikoden-GermanTranslation.7z]German Patch[/url][/b] [img=Images/labels/rapatches.png]
-    [i]RA Checksum: [/i]f0c5ec0696aa2ec2d6e5b731fbe07491
-    ```
-=== "Result"
-    ![forum-label-01-suikoden](https://user-images.githubusercontent.com/45054151/233319102-ed9f77c5-0e10-428f-9d05-57b1fb1c9b1b.PNG)
+Input Text:
+```
+[b]Suikoden (Europe) (De) (v1.01) (Twisted Phoenix Game Translation)[/b]
+[b]Suikoden (Europe) + [url=https://www.romhacking.net/translations/5736/]German Patch[/url][/b] [img=Images/labels/rhdn.png]
+or
+[b]Suikoden (Europe) + [url=https://github.com/RetroAchievements/RAPatches/raw/main/PS1/Translation/German/11255-Suikoden-GermanTranslation.7z]German Patch[/url][/b] [img=Images/labels/rapatches.png]
+[i]RA Checksum: [/i]f0c5ec0696aa2ec2d6e5b731fbe07491
+```
+![forum-label-01-suikoden](https://user-images.githubusercontent.com/45054151/233319102-ed9f77c5-0e10-428f-9d05-57b1fb1c9b1b.PNG)
 
 - A second example:
-
-=== "Input Text"
-    ```
-    [img=Images/labels/rapatches.png] [img=Images/labels/rhdn.png]
-    Download the patch from RHDN [url=https://www.romhacking.net/translations/5736/]here[/url].
-    RAPatches Mirror [url=https://github.com/RetroAchievements/RAPatches/raw/main/PS1/Translation/German/11255-Suikoden-GermanTranslation.7z]here[/url].
-    ```
-=== "Result"
-    ![forum-label-02-suikoden](https://user-images.githubusercontent.com/45054151/233319317-9cd38893-9a85-4501-959a-a5be720dee55.PNG)
+Input Text:
+```
+[img=Images/labels/rapatches.png] [img=Images/labels/rhdn.png]
+Download the patch from RHDN [url=https://www.romhacking.net/translations/5736/]here[/url].
+RAPatches Mirror [url=https://github.com/RetroAchievements/RAPatches/raw/main/PS1/Translation/German/11255-Suikoden-GermanTranslation.7z]here[/url].
+```
+![forum-label-02-suikoden](https://user-images.githubusercontent.com/45054151/233319317-9cd38893-9a85-4501-959a-a5be720dee55.PNG)
 
 
 
