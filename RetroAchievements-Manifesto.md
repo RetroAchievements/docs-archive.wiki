@@ -10,7 +10,7 @@ In this manifesto we're going to go deeper into that answer.
 
 We do have a donation link on our frontpage, but we're still a zero profit community.
 
-The patrons contribute with literally one dollar per month, and fortunately we have enough patrons to pay the server without needing to rely on annoying adverts.
+The patrons contribute with literally one dollar per month, and fortunately we have enough patrons to pay for server expenses without needing to rely on annoying adverts.
 
 However, we want to make very clear that getting donations is not our business model, exactly because **RetroAchievements is not a business!**
 
