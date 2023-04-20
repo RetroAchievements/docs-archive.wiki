@@ -1,15 +1,15 @@
 ## Current Events
 |Event Name|Current Host(s)|Relevant Link|More Info|
 |-|-|-|-|
-|Achievement of the Week|Flara<br>ikki5|||
+|Achievement of the Week|Various|||
 |Challenge League 4|BahamutVoid|||
 |Daily DistRActions|Bendyhuman|||
-|[DevQuests](https://docs.retroAchievements.org/DevQuests)|Various||Developer Event (Series)|
+|[DevQuests](DevQuests)|Various||Developer Event (Series)|
 |Leaderboard of the Month|Searo|||
 |Peak Streak|Bendyhuman|||
 |RetroAchievements Roulette (RAWR)|StingX2|||
 |Retro Game Show|Thoreau|||
-|[Rollouts](https://docs.retroachievements.org/Rollouts)|||
+|[Rollouts](Rollouts)|||
 |Simple Monthly Master|Hotscrock|||
 |The Unwanted|televandalist|||
 |UserQuests(?)|Various||Player Event (Series)|
