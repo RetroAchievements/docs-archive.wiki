@@ -13,7 +13,7 @@ The docs are currently under heavy construction. For starters, the following pag
 - [Working with the Right ROM](Working-with-the-Right-ROM)
 - [FAQ](FAQ)
 
-The plan is to have any documentation with involving guidelines/policy as well as a general FAQ be in plain sight on [retroachievements.org](https://retroachievements.org). Some of the pages will be merged and will result in the following categories:
+The plan is to have any documentation involving guidelines/policy as well as a general FAQ be in plain sight on [retroachievements.org](https://retroachievements.org). Some of the pages will be merged and will result in the following categories:
 
 - User Code of Conduct
 - Global Leaderboard and Achievement Hunting Rules
