@@ -1,5 +1,3 @@
-## Basic Achievement Design Guidelines
-
 ### Unwelcome Concepts
 
 You can (and should) be as creative as you can, but there are some concepts that are **NOT** welcome for achievements, such as:
