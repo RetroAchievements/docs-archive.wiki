@@ -37,10 +37,6 @@ This document covers developers' rights, responsibilities, and rules for fair pl
 - [Resolve tickets](#handling-tickets) and leave notes each time you do.
 - Like a wiki, once you publish your work, you are giving it over to the community to be [reviewed and reworked over time](#achievementset-ownership).
 
-## Developing a new achievement set
-
-Before you begin working on a new achievement set go through the [new achievement set checklist](New-Achievement-Set-Checklist).
-
 ## Reserving a game for achievement development
 
 #### 1. How to Reserve
