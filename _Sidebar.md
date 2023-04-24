@@ -11,6 +11,9 @@
     - [WIP-Editing Leaderboards](WIP-Editing-Leaderboards)
     - [WIP-Tickets](WIP-Tickets)
   - [WIP Hash Labels](WIP-Hash-Labels)
+
+***
+
 - [RetroAchievements Manifesto](RetroAchievements-Manifesto)
 - [Users Code of Conduct](Users-Code-of-Conduct)
 - [Global Leaderboard and Achievement Hunting Rules](Global-Leaderboard-and-Achievement-Hunting-Rules)
