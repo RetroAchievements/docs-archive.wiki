@@ -8,6 +8,8 @@
   - [WIP CoC FAQ](WIP-CoC-FAQ)
   - [WIP DevCoC](WIP-DevCoC)
   - [WIP Content Guidelines](WIP-Content-Guidelines)
+    - [WIP-Achievement Set Requirements](WIP-Achievement-Set-Requirements)
+    - [WIP-Unwelcome Concepts](WIP-Unwelcome-Concepts)
     - [WIP-Editing Leaderboards](WIP-Editing-Leaderboards)
     - [WIP-Tickets](WIP-Tickets)
   - [WIP Hash Labels](WIP-Hash-Labels)
