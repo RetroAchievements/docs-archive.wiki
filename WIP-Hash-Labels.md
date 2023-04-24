@@ -3,7 +3,7 @@
 Every ROM that is linked to an achievement set should be clearly identified and labeled. These labels help players know which versions of a game are compatible as well as if there are any translation patches, bug fixes, cosmetic hacks, quality of life hacks, etc. that they can use. 
 
 ## Info for Linked Hashes
-- RA Hash: Check [Game Identification](/games/game-identification/) to learn more about these. These appear in `Manage Hashes` automatically.
+- RA Hash: Check [Game Identification](Game-Identification) to learn more about these. These appear in `Manage Hashes` automatically.
 - Filename - Filename should be entered as the description. These are typically automatic, but may need some adjustments.
 - Labels - You can use the labels listed below by using the filename of the image (no extension).
 
