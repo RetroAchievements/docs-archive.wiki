@@ -1,7 +1,6 @@
 WIP Page - This document covers developers' rights, responsibilities, and rules for fair play. Parts of this document that involve achievements/sets themselves will be moved to "Content Guidelines" 
 
 - [Golden Rules](#golden-rules)
-- [Developers must do the following to keep in good standing](#developers-must-do-the-following-to-keep-in-good-standing)
 - [Claiming a Set](#claiming-a-set)
 - [Revisions - Working on Sets with Existing Achievements](#revisions---working-on-sets-with-existing-achievements)
 - [Expiration of Developer Status](#expiration-of-developer-status)
@@ -11,15 +10,8 @@ WIP Page - This document covers developers' rights, responsibilities, and rules 
 ## Golden Rules
 - Respect your fellow developer and communicate through any issues you have civilly.
 - Make room for other developers to get a chance to work on games they like, in their own way.
-
-## Developers must do the following to keep in good standing:
-- When planning to work on a new game, claim the game before starting work on it.
-- Only claim games when you are [free of unaddressed tickets](#handling-tickets).
-- Keep your work free from [unwelcome concepts](#unwelcome-concepts).
-- Use [protective code](#every-achievement-set-must-have), preventing potential cheating and exploits.
-- Leave accurate [code notes](#code-notes) for each achievement condition you use.
-- [Resolve tickets](#handling-tickets) and leave notes each time you do.
-- Like a wiki, once you publish your work, you are giving it over to the community to be [reviewed and reworked over time](#achievementset-ownership).
+- Respect the Claim System.
+- Follow the Content Guidelines the best you can. When in doubt, ask.
 
 ## Claiming a Set
 - Reserving a set for development is done by claiming it on the game entry. An overview of the claim system can be read [here](WIP-Claim-System).
@@ -37,11 +29,7 @@ WIP Page - This document covers developers' rights, responsibilities, and rules 
 - The reports will be reviewed by Developer Compliance, who will decide whether the progress is sufficient to warrant another renewal.
 - If the renewal is denied, a cooldown of 1 month will be applied. After this period, the developer will be allowed to reserve the set again if it is available. Detailed progress reports will be required for any further renewals.
 - If a claim is dropped and resumed in less than a month, the initial claim date before dropping the set will be maintained.
-
-### Important Notes
 - If you post a complete plan, be open to suggestions; you can get excellent input and suggestions this way.
-- You must adhere to the [Basic Achievement Design Guidelines](#basic-achievement-design-guidelines), otherwise your set won't be allowed.
-- **When you publish your work you are giving it over to the community to be reviewed and reworked over time.**
 
 #### Collaboration
 
@@ -52,14 +40,6 @@ WIP Page - This document covers developers' rights, responsibilities, and rules 
 ## Revisions - Working on Sets with Existing Achievements
 
 Revisions, as in working on a set that has existing achievements typically requires community approval by presenting your plan in the forum and in the **#revision-voting** channel in Discord. Not all changes need approval. See [Achievement Set Revisions](Achievement-Set-Revisions) for details.
-
-
-## Code Notes
-
-Leave accurate code notes for each address you use for achievement conditions. This helps you and others maintain the set, keeping it free of bugs.
-
-You're free to add any code notes you discover to any set without declaring intentions to work on the game. Just be careful to not delete previous notes added by someone else.
-
 
 ## Expiration of Developer Status
 
