@@ -1,6 +1,7 @@
 ### Unwelcome Concepts
 
-You can (and should) be as creative as you can, but there are some concepts that are **NOT** welcome for achievements, such as:
+(Requires Glitches)[Requires-Glitches]
+
 
 1. Require Glitches/Bugs<sup>1</sup> (acceptable in [Bonus sets](Bonus-Sets)). 
 2. Require two players (acceptable in "Multi" sets).
