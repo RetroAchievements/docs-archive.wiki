@@ -8,6 +8,8 @@
   - [WIP CoC FAQ](WIP-CoC-FAQ)
   - [WIP DevCoC](WIP-DevCoC)
   - [WIP Content Guidelines](WIP-Content-Guidelines)
+    - [WIP-Editing Leaderboards](WIP-Editing-Leaderboards)
+    - [WIP-Tickets](WIP-Tickets)
   - [WIP Hash Labels](WIP-Hash-Labels)
 - [RetroAchievements Manifesto](RetroAchievements-Manifesto)
 - [Users Code of Conduct](Users-Code-of-Conduct)
