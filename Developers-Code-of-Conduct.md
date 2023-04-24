@@ -6,7 +6,6 @@ This document covers developers' rights, responsibilities, and rules for fair pl
 
 - [Golden Rules](#golden-rules)
 - [Developers must do the following to keep in good standing](#developers-must-do-the-following-to-keep-in-good-standing)
-- [Developing a new achievement set](#developing-a-new-achievement-set)
 - [Reserving a game for achievement development](#reserving-a-game-for-achievement-development)
 - [Basic Achievement Design Guidelines](#basic-achievement-design-guidelines)
 - [Revisions - Working on Sets with Existing Achievements](#revisions---working-on-sets-with-existing-achievements)
