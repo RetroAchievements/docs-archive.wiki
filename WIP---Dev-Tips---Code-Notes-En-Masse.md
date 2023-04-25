@@ -7,7 +7,7 @@ First, we'll look at how local code notes work.
 - Go to the emulator's RACache directory and open the `GameID-User.txt` file of the game you have running.
 - Lines that start with `N0:` are local code notes. Once you publish a note, it will disappear from the `GameID-User.txt` file.
 
-`N0:``address of the note``:``"text of the code note"`
+`N0:address of the note:"text of the code note"`
 
 - `N0:` is how the server knows this is a code note.
 - `address of the note` the memory address, obviously. This will be in hex, not decimal.
