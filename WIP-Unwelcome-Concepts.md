@@ -2,7 +2,7 @@ WIP - need to tidy-up. The end sections are still being reworded. Also need to a
 
 ### Unwelcome Concepts
 
-You can and should always be as creative as you can be, but there are some concepts that are **NOT** welcome for achievements. Below are a list of these concepts that have been deemed unwelcome concepts. Please note that there is some wiggle room so some exceptions to the rules have been provided. When in doubt, consult with Developer Compliance.
+You can and should always be as creative as you can be, but there are some concepts that are **NOT** welcome for achievements. Below is a list of what have been deemed unwelcome concepts. Please note that there is some wiggle room so some exceptions to the rules have been provided. When in doubt, consult with Developer Compliance.
 
 - [Achievement Spam](#achievement-spam)
 - [Playing Poorly Without Purpose](#playing-poorly-without-purpose)
@@ -15,7 +15,7 @@ You can and should always be as creative as you can be, but there are some conce
 - ["Secret" Achievements](#secret-achievements)
 
 ## Achievement Spam
-It is bad design to have achievements popping too frequently. An example of this is unlocking achievements for both defeating a boss as well as obtaining in specific item after the fight. 
+It is bad design to have achievements popping too frequently. An example of this is unlocking achievements for both defeating a boss as well as obtaining a specific item after the fight. 
 
 When these are acceptable:
 - Using the above example: If the achievement for defeating the boss is challenge-based, such as damageless. It is not a guaranteed unlock simply by playing.
@@ -61,10 +61,16 @@ When these are acceptable:
 - The player is awarded in-game for the grind.
 
 ## Overly RNG Reliant
-9. Rely entirely on randomness, especially when there are extremely low odds. However, for games where the randomness is a major aspect, it may be appropriate.
+Rely entirely on randomness, especially when there are extremely low odds. 
+
+When these are acceptable:
+Games or mini-games where the randomness is a major aspect.
 
 ## "Secret Achievements"
-10. "Secret Achievements", where the players have no indication of what they're going after. If you want to prevent spoilers give at least a clue on the Achievement Title/Description. Otherwise the players will start to search on web or mess with Achievement Editor/Memory Inspector, and in the process they can stumble across even worse spoilers.
+When the player has no indication of what they're going after.
+
+When these are acceptable:
+- Secretive or intentionally vague achievement descriptions can be used to prevent major spoilers, so long as the achievements are unmissable progression. 
 
 
 ### Unwelcome Games
