@@ -50,7 +50,7 @@ Some examples of AtariAge Atari 2600 homebrew:
 ## Game Boy Advance
 
 
-- [Celeste Classic](https://github.com/JeffRuLz/Celeste-Classic-GBA/releases/tag/v1.0) - by Matt Thorson and Noel Berry
+- [Celeste Classic](https://github.com/JeffRuLz/Celeste-Classic-GBA/releases/tag/v1.0) - by Maddy Thorson and Noel Berry
 - [Pocket Meat](https://bomberdev.itch.io/pocket-meat) - by [BomberDev](https://bomberdev.itch.io/)
 - [Snakes](http://puu.sh/g3QGQ/dd42da818e.zip) - by [BadMrFrostyXXX](https://retroachievements.org/user/BadMrFrostyXXX)
 
