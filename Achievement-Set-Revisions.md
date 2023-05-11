@@ -26,7 +26,7 @@ Any developer wanting to revise a set need to:
     - Demotion
     - Achievement rework
 
-2. If the original set developer(s) are still active, inform them of your plans. Not only would this be a "courtesy call," they may have valuable insight or resources that you can utilize to help your revision.
+2. If the original set developer(s) are still active, you must inform them of your plans. They may have valuable insight or resources that you can utilize to help your revision.
 
 3. Present the plan in the game's forum topic. **NOTE**: Be as specific as possible, but if you have only a vague plan, provide a general idea of what you want to do and don't go too far from that idea.
 
@@ -59,6 +59,14 @@ In these cases you're only allowed to fix the achievement to match the descripti
  - Making updates to game page information and title / screenshot / box art images.
 - Adding a standard "beat the game" achievement if one is missing and there are no active developers on the set. A standard "beat the game" achievement is an achievement for completing the game at its normal/default difficulty without additional requirements. Plan for adding the beat the game achievement must still be posted on the forum. If uncertain how to proceed, please contact [DevCompliance](https://retroachievements.org/createmessage.php?t=DevCompliance)
 - Adding new achievements to a collaborative set if you are one of the collaborative authors and all other authors agree.
+- Adjusting an achievement's title and description so that a missable achievement is marked with "[m]" at the end of the title may be done without a revision vote only if the set has all inactive authors and the achievement is already marked as missable in some other fashion.
+    - All other additions of a missable mark on a set with all inactive authors shall require a revision vote.
+    - The revising developer shall note the changes in the forum for the set.
+
+
+### Not Allowed
+
+ - Adding missable tags to an active author's achievements without their permission. This rule shall be revisited if and when a tagging system with user-preference hiding of missable tags is implemented. 
 
 ### Merging Sets
 
