@@ -22,3 +22,21 @@ The plan is to have any documentation involving guidelines/policy as well as a g
 - General FAQ
 
 This will eventually allow for the wiki to be more open and dedicated to support docs, tutorials, resources, etc.
+
+***
+
+From sidebar:
+
+- [Info About This Category](Moving-to-Site)
+- Temp Pages
+  - [WIP User Code of Conduct](WIP-User-Code-of-Conduct)
+  - [WIP CoC FAQ](WIP-CoC-FAQ)
+  - [WIP DevCoC](WIP-DevCoC)
+  - [WIP Content Guidelines](WIP-Content-Guidelines)
+    - [WIP-Achievement Set Requirements](WIP-Achievement-Set-Requirements)
+    - [WIP-Unwelcome Concepts](WIP-Unwelcome-Concepts)
+    - [WIP-Editing Leaderboards](WIP-Editing-Leaderboards)
+    - [WIP-Tickets](WIP-Tickets)
+  - [WIP Hash Labels](WIP-Hash-Labels)
+
+***
