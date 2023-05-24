@@ -1,21 +1,5 @@
 # [Wiki Home Page](https://github.com/RetroAchievements/docs/wiki)
 
-## Move to Site
-
-- [Info About This Category](Moving-to-Site)
-- Temp Pages
-  - [WIP User Code of Conduct](WIP-User-Code-of-Conduct)
-  - [WIP CoC FAQ](WIP-CoC-FAQ)
-  - [WIP DevCoC](WIP-DevCoC)
-  - [WIP Content Guidelines](WIP-Content-Guidelines)
-    - [WIP-Achievement Set Requirements](WIP-Achievement-Set-Requirements)
-    - [WIP-Unwelcome Concepts](WIP-Unwelcome-Concepts)
-    - [WIP-Editing Leaderboards](WIP-Editing-Leaderboards)
-    - [WIP-Tickets](WIP-Tickets)
-  - [WIP Hash Labels](WIP-Hash-Labels)
-
-***
-
 ## Guidelines
 
 - [RetroAchievements Manifesto](RetroAchievements-Manifesto)
