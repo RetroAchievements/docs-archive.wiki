@@ -13,14 +13,14 @@
   - [Achievements for ROM hacks](Achievements-for-ROM-hacks)
   - [Subsets](Subsets)
   - [Working with the Right ROM](Working-with-the-Right-ROM)
-- [FAQ](FAQ)
 
 ## General
 
-- [Events](Events)
+- [FAQ](FAQ)
 - [How to contribute if you are not a developer](How-to-contribute-if-you-are-not-a-developer)
 - [RABot, the RA Discord Robot](RABot,-the-RA-Discord-Robot)
 - [Badge and Icon Creation](Badge-and-Icon-Creation)
+- [Events](Events)
 - RAEmulators
   - [RAQUASI88](RAQUASI88)
   - [RALibretro](RALibretro)
