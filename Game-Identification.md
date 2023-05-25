@@ -2,6 +2,9 @@ This page details the hashing method used for each supported system. First, syst
 
 ## Systems that Hash the Entire File
 
+#### Amstrad CPC
+_NOTE_: As saving and other manipulations can mutate disk data, local copies of loaded images are required to ensure that their hashes do not change across sessions.
+
 #### Apple II
 _NOTE_: As saving and other manipulations can mutate disk data, local copies of loaded images are required to ensure that their hashes do not change across sessions.
 
@@ -70,8 +73,16 @@ The volume header (first 132 bytes of sector 0) and the contents of the LaunchMe
 #### Arcade
 The filename string without the extension (path/galaga.zip -> galaga) is hashed. It is case-sensitive.
 
+#### Arduboy
+Arduboy .hex files contain ASCII text. We normalize to Unix line endings, then perform a full file hash. 
+
 #### Atari 7800
 If the ROM starts with `\1ATARI7800`, the first 128 bytes are ignored and the remaining file contents are hashed. If the ROM does not start with `\1ATARI7800`, the entire file is hashed.
+
+#### Atari Jaguar CD
+A header block is located within the first sector of the disc. This block indicates the location and size of the boot code, which is loaded and hashed.
+
+If the resulting hash is `254487b59ab21bc005338e85cbf9fd2f`, it's a common bootloader for homebrew games and the actual game code is located in track 2. If a separate header block containing a new location and size is found in track 2, then that data is loaded and hashed.
 
 #### Atari Lynx
 If the ROM starts with `LYNX\0`, the first 64 bytes are ignored and the remaining file contents are hashed. If the ROM does not start with `LYNX\0`, the entire file is hashed.
@@ -79,6 +90,18 @@ If the ROM starts with `LYNX\0`, the first 64 bytes are ignored and the remainin
 #### Famicom Disk System
 If the ROM starts with `FDS\1a`, the first 16 bytes are ignored and the remaining file contents are hashed. If the ROM does not start with `FDS\1a`, the entire file is hashed.
 _NOTE_: As saving mutates disk data, local copies of loaded images are required to ensure that their hashes do not change across sessions.
+
+#### Game Cube
+Initially loaded program code is hashed as follows:
+* The Apploader is loaded and added to a buffer.
+* Each DOL segment (code and data) referenced in the Apploader is loaded and added to the buffer.
+* The buffer is hashed.
+
+#### Neo Geo CD
+Initially loaded program code is hashed as follows:
+* The IPL.TXT file is loaded and parsed.
+* Each line of the file is data to load. PRG files are executable code. Each PRG file is loaded and added to the buffer.
+* The buffer is hashed.
 
 #### Nintendo DS
 An NDS ROM has a 0x160 byte header. In this header are pointers to icon/title information and to the boot code for both processors. The hash method combines the header, the two pieces of boot code, and the icon/title information and hashes the result.
@@ -148,15 +171,5 @@ If the size of the file is 512 bytes more than a multiple of 8KB, the first 512 
 ***
 
 ## Pending Explanation
-
-#### Amstrad CPC
-
-#### Arduboy
-
-#### Atari Jaguar CD
-
-#### Game Cube
-
-#### Neo Geo CD
 
 #### Wii
