@@ -48,7 +48,7 @@ Achievements for performing tasks that are only possible by using glitches, expl
 
 When these are acceptable:
 - Historically significant glitches and well-known, easy-to-execute glitches of importance to the game's community are allowed with the approval of DevCompliance. It should be clear that the glitch is needed for the achievement(s) and serve to highlight the glitch's importance or significance.
-- A `[Subset - Glitch Showcase]` or [Subset - Bonus].
+- A `[Subset - Glitch Showcase]` or `[Subset - Bonus]`.
 
 ### Requires Two Players
 Achievements that require input from at least one other player are not allowed in a base set.
