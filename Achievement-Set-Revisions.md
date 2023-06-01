@@ -82,7 +82,7 @@ Up until June 2019, RetroAchievements sets had a cap of 400 points, with no rest
 
 Anyone wanting to rescore a set needs to:
 
-1. Prepare a rescore plan that shows the original scores and the proposed scores. A quick and easy way to do this is by utilizing [this sheet](https://docs.google.com/spreadsheets/d/1Klh_O66a_ZOtxIAvCv4n7L032GwvAwctTDsdp1zlfAQ/edit?usp=sharing); you can enter the Game ID in F2 to bring up a full list of that game's achievements and scores.
+1. Prepare a rescore plan that shows the original scores and the proposed scores. A quick and easy way to do this is by utilizing [this sheet](https://docs.google.com/spreadsheets/d/1iO8nWKzOwwBbu7TiyXBkXi6IRVxE2OVDahE8RDstE4M/edit?usp=sharing); you can enter the Game ID in F2 to bring up a full list of that game's achievements and scores.
 
 2. Post the plan in the game's forum topic.
 
