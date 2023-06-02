@@ -268,13 +268,10 @@
 * ✅ libretro core: **DeSmuME**
 * ✅ libretro core: **DeSmuME 2015**
 * ✅ libretro core: **melonDS**
-* ⌛ Bizhawk core: **MelonDS**
-    - Testing
+* ✅ Bizhawk core: **MelonDS**
 
 #### Nintendo DSi
-* ⌛ Bizhawk core: **melonDS**
-    - Rollout in progress
-    - Saving is currently not supported
+* ✅ Bizhawk core: **melonDS**
 * ❌ libretro core: **DeSmuME**
 * ❌ libretro core: **melonDS**
 
