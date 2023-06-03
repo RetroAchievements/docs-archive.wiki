@@ -35,7 +35,7 @@ See also: [Unwelcome Concepts](Developers-Code-of-Conduct#unwelcome-concepts) an
 
 - **OR conditions**: if you need OR conditions, you'll need [Alt groups](Achievement-Logic-Features#alt-groups).
 
-- **Avoid Achievement spam**. If a game has 100 levels, do not make an achievement for each level. Do every 25 or so. Consider the time segment a casual player would unlock these progressive Achievements in. If generally you could unlock all in a progressive set of Achievements of this nature in under half an hour as a casual player, that's filler design, and not recommended.
+- **Avoid Achievement Spam**. If a game has 100 levels, do not make an achievement for each level. Do every 25 or so. Consider the time segment a casual player would unlock these progressive Achievements in. If generally you could unlock all in a progressive set of Achievements of this nature in under half an hour as a casual player, that's filler design, and not recommended.
 
 - **Be Creative and Fun**: Get as creative as possible with achievements. "Beat X without using/doing Y", "Beat X in 5 seconds", "3 heart run". Be sure casual players can still get these with their best effort. It isn't fun if its way too difficult for a casual player!  (See:  **Bonus Set Tips** below for the real challenges!). There is a whole page about [Achievement Design](Achievement-Design) that can give good advices on how to think about good achievements.
 
