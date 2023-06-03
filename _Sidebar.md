@@ -11,6 +11,7 @@
   - [Unwelcome Concepts](Unwelcome-Concepts)
   - [Set Plagiarism](Set-Plagiarism)
   - [Achievement Scoring](Achievement-Scoring)
+    - [Difficulty Scale and Balance](Difficulty-Scale-and-Balance)
   - [Achievement Set Revisions](Achievement-Set-Revisions)
   - [Achievements for ROM hacks](Achievements-for-ROM-hacks)
   - [Subsets](Subsets)
@@ -41,7 +42,6 @@
 - [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
 - [How to Become an Achievement Developer](How-to-Become-an-Achievement-Developer)
 - [Set Development Roadmap](Set-Development-Roadmap)
-- [Difficulty Scale and Balance](Difficulty-Scale-and-Balance)
 - [Badge and Icon Creation](Badge-and-Icon-Creation)
 
 ## Achievement Development
