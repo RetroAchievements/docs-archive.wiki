@@ -14,11 +14,12 @@
 **See also**: [Achievement Templates](Achievement-Templates) and [Real Examples](Real-Examples) for some well known protection techniques.
 
 
-### Recommended but not required
+### Recommended but Not Required
 
 - Basic [Rich Presence](Rich-Presence) (only available for full-devs).
 - Leaderboards for scores and time challenges.
 - Missable achievements flagged, especially for RPGs and long games. 
-    - Use `[m]` in the end of achievement's title to flag it as missable.
+    - Use `[m]` in the end of achievement's title to flag it as missable. This is the standard format and must be used for consistency.
+    - Avoid overuse. If most of an achievement set is marked as missable, the mark becomes meaningless for that set.
 - An achievement guide. Guides can be created and posted [here](https://github.com/RetroAchievements/guides/wiki). 
 - For games with text-triggered achievements (especially RPGs) it's recommend to find an event flag instead of hooking onto text or text ID. Text presentation varies between regional versions making multi-region support difficult.
