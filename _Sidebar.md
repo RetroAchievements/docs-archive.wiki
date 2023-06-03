@@ -16,6 +16,7 @@
   - [Set Plagiarism](Set-Plagiarism)
   - [Achievement Scoring](Achievement-Scoring)
   - [Difficulty Scale and Balance](Difficulty-Scale-and-Balance)
+  - [Badge and Icons](Badge-and-Icon-Guidelines)
   - [Achievement Set Revisions](Achievement-Set-Revisions)
   - [Achievements for ROM hacks](Achievements-for-ROM-hacks)
   - [Subsets](Subsets)
