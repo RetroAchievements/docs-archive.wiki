@@ -1,9 +1,6 @@
-WIP - need to tidy-up. The end sections are still being reworded. Also need to add the demo rule.
-
 - [Unwelcome Concepts](#unwelcome-concepts)
 - [Unwelcome Game Types](#unwelcome-game-types)
 - [Banned Titles](#banned-titles)
-
 
 ## Unwelcome Concepts
 
@@ -78,7 +75,6 @@ When the player has no indication of what they're going after.
 When these are acceptable:
 - Secretive or intentionally vague achievement descriptions can be used to prevent major spoilers, so long as the achievements are unmissable progression. 
 
-
 ## Unwelcome Game Types
 Let's face it. There are some games, or 'games,' rather, that are not fit for achievements. Below is a list of said types of games that are not.
 
@@ -99,5 +95,3 @@ We generally avoid banning titles, leaving content filtering up to individual us
 |• Lolita Syndrome<br>• ロリータ・シンドローム | 1983 | FM-7, PC-88 |
 |• My Lolita<br>• マイ・ロリータ | 1984 | FM-7, PC-88 |
 |• The Guy Game | 2004 | PS2, Xbox, Windows |
-
-
