@@ -17,6 +17,7 @@
 ## General
 
 - [FAQ](FAQ)
+- [Emulator Support and Issues](Emulator-Support-and-Issues)
 - [How to contribute if you are not a developer](How-to-contribute-if-you-are-not-a-developer)
 - [RABot, the RA Discord Robot](RABot,-the-RA-Discord-Robot)
 - [Badge and Icon Creation](Badge-and-Icon-Creation)
@@ -33,11 +34,17 @@
   - [Multi-Disc Games Tutorial](Multi-Disc-Games-Tutorial)
   - [Working with DLC for the PlayStation Portable](Working-with-DLC-for-the-PlayStation-Portable)
 
+## Achievements
+
+- [Achievement Design](Achievement-Design)
+- [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
+- [How to Become an Achievement Developer](How-to-Become-an-Achievement-Developer)
+- [Set Development Roadmap](Set-Development-Roadmap)
+- [Difficulty Scale and Balance](Difficulty-Scale-and-Balance)
+
 ## Developers
 
 - [Intro](Developer-docs)
-- [How to Become an Achievement Developer](How-to-Become-an-Achievement-Developer)
-- [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
 - [Memory Inspector Overview](Memory-Inspector-Overview)
 - Achievement Logic Features
   - [Intro](Achievement-Logic-Features)
@@ -69,21 +76,15 @@
   - [Using Add Source and Deltas for Collectibles or Similar Achievements](Using-Add-Source-and-Deltas-for-Collectibles-or-Similar-Achievements)
 - [Achievement Templates](Achievement-Templates)
 - [Tips and Tricks](Tips-and-Tricks)
-- [Difficulty Scale and Balance](Difficulty-Scale-and-Balance)
-- [Achievement Design](Achievement-Design)
-- [Set Development Roadmap](Set-Development-Roadmap)
-- [Badge and Icon Creation](Badge-and-Icon-Creation)
 - [Leaderboards](Leaderboards)
 - [Rich Presence](Rich-Presence)
 - Supported Systems
   - [Console Specific Tips](Console-Specific-Tips)
   - [Game Identification](Game-Identification)
-  - [Emulator Support and Issues](Emulator-Support-and-Issues)
   - [libretro core support](libretro-core-support)
 
 
 ---
-
 
 ## Portugues
 
