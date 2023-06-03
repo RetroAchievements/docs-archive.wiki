@@ -42,15 +42,9 @@
 - [Difficulty Scale and Balance](Difficulty-Scale-and-Balance)
 - [Badge and Icon Creation](Badge-and-Icon-Creation)
 
-## Developers
+## Achievement Development
 
-- [Intro](Developer-docs)
-- [Memory Inspector Overview](Memory-Inspector-Overview)
-- Achievement Logic Features
-  - [Intro](Achievement-Logic-Features)
-  - [Hit Counts](Hit-Counts)
-  - [Delta Values](Delta-Values)
-  - [Prior Values](Prior-Values)
+- [Achievement Development Overview](Achievement-Development-Overview)
   - Flags
     - [ResetIf Flag](ResetIf-Flag)
     - [ResetNextIf Flag](ResetNextIf-Flag)
@@ -64,9 +58,13 @@
     - [Trigger Flag](Trigger-Flag)
   - [BitCount Size](BitCount-Size)
   - [Alt Groups](Alt-Groups)
+  - [Hit Counts](Hit-Counts)
+  - [Delta Values](Delta-Values)
+  - [Prior Values](Prior-Values)
   - [Value Definition](Value-Definition)
   - [Condition Syntax](Condition-Syntax)
   - [Minimum Required Versions for Logic Features](Minimum-Required-Versions-for-Logic-Features)
+- [Memory Inspector](Memory-Inspector-Overview)
 - Real Examples
   - [Intro](Real-Examples)
   - [Using Hit Counts as a Timer](Using-Hit-Counts-as-a-Timer)
@@ -85,6 +83,7 @@
 
 
 ---
+
 
 
 ## Portugues
