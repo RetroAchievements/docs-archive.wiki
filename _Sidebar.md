@@ -8,7 +8,7 @@
   - [Global Leaderboard and Achievement Hunting Rules](Global-Leaderboard-and-Achievement-Hunting-Rules)
 - Developer Guidelines
   - [Developer's Code of Conduct](Developers-Code-of-Conduct)
-  - [Claim System](Claim-System)
+  - [Claims System](Claims-System)
   - [Tickets](Tickets)
 - Content Guidelines
   - [Achievement Set Requirements](Achievement-Set-Requirements)
