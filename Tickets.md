@@ -1,3 +1,7 @@
+WIP Page
+
+[Handling Tickets](#handling-tickets)
+
 ## Handling Tickets
 
 **After you've published achievements be prepared for bug reports.**
