@@ -1,5 +1,3 @@
-
-
 Every ROM that is linked to an achievement set should be clearly identified and labeled. These labels help players know which versions of a game are compatible as well as if there are any translation patches, bug fixes, cosmetic hacks, quality of life hacks, etc. that they can use. 
 
 ## Info for Linked Hashes
@@ -41,7 +39,7 @@ Every ROM that is linked to an achievement set should be clearly identified and 
 
 ![managehashes-dejavu](https://user-images.githubusercontent.com/45054151/233319646-3f288d54-8abc-42f1-8c50-34405e1fffae.PNG)
 
-- The first hash is the USA version of the game with an Uncensored patch applied to it. The full text of the description is `Deja Vu (USA) (Uncensored) (v1.0) (usertheloset).nes`, which follows the RAPatches naming scheme. The labels used are `nointro` and `rapatches`.
+- The first hash is the USA version of the game with an Uncensored patch applied to it. The full text of the description is `Deja Vu (USA) (Uncensored) (v1.0) (usertheloset).nes`, which follows the [RAPatches naming scheme](https://github.com/RetroAchievements/RAPatches#naming-scheme). The labels used are `nointro` and `rapatches`.
 - The second hash is the No Intro-verified USA version of the game.
 - The third hash is the No Intro-verified Japanese version of the game.
 
@@ -87,7 +85,3 @@ Download the patch from RHDN [url=https://www.romhacking.net/translations/5736/]
 RAPatches Mirror [url=https://github.com/RetroAchievements/RAPatches/raw/main/PS1/Translation/German/11255-Suikoden-GermanTranslation.7z]here[/url].
 ```
 ![forum-label-02-suikoden](https://user-images.githubusercontent.com/45054151/233319317-9cd38893-9a85-4501-959a-a5be720dee55.PNG)
-
-
-
-
