@@ -11,7 +11,7 @@
   - [Unwelcome Concepts](Unwelcome-Concepts)
   - [Set Plagiarism](Set-Plagiarism)
   - [Achievement Scoring](Achievement-Scoring)
-    - [Difficulty Scale and Balance](Difficulty-Scale-and-Balance)
+  - [Difficulty Scale and Balance](Difficulty-Scale-and-Balance)
   - [Achievement Set Revisions](Achievement-Set-Revisions)
   - [Achievements for ROM hacks](Achievements-for-ROM-hacks)
   - [Subsets](Subsets)
