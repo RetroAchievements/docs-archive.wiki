@@ -7,6 +7,7 @@
 - [Global Leaderboard and Achievement Hunting Rules](Global-Leaderboard-and-Achievement-Hunting-Rules)
 - [Developer's Code of Conduct](Developers-Code-of-Conduct)
 - Content Guidelines
+  - [Achievement Set Requirements](Achievement-Set-Requirements)
   - [Set Plagiarism](Set-Plagiarism)
   - [Achievement Scoring](Achievement-Scoring)
   - [Achievement Set Revisions](Achievement-Set-Revisions)
@@ -88,7 +89,6 @@
 - [WIP DevCoC](WIP-DevCoC)
 - [WIP-Claim-System](WIP-Claim-System)
 - [WIP Content Guidelines](WIP-Content-Guidelines)
-  - [WIP-Achievement Set Requirements](WIP-Achievement-Set-Requirements)
   - [WIP-Unwelcome Concepts](WIP-Unwelcome-Concepts)
   - [WIP-Editing Leaderboards](WIP-Editing-Leaderboards)
   - [WIP-Tickets](WIP-Tickets)
@@ -96,9 +96,6 @@
 - [WIP---Dev-Tips---Code-Notes-En-Masse](WIP---Dev-Tips---Code-Notes-En-Masse)
 
 ---
-
-
-
 
 ## Portugues
 
