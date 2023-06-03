@@ -167,9 +167,3 @@ The disc metadata and primary executable are hashed as follows:
 
 #### SNES
 If the size of the file is 512 bytes more than a multiple of 8KB, the first 512 bytes are ignored and the remaining file contents are hashed. If the size of the file is not 512 bytes more than a multiple of 8KB, the entire file is hashed.
-
-***
-
-## Pending Explanation
-
-#### Wii
