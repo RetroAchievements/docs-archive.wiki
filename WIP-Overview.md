@@ -27,16 +27,16 @@ This will eventually allow for the wiki to be more open and dedicated to support
 
 From sidebar:
 
-- [Info About This Category](Moving-to-Site)
-- Temp Pages
-  - [WIP User Code of Conduct](WIP-User-Code-of-Conduct)
-  - [WIP CoC FAQ](WIP-CoC-FAQ)
-  - [WIP DevCoC](WIP-DevCoC)
-  - [WIP Content Guidelines](WIP-Content-Guidelines)
-    - [WIP-Achievement Set Requirements](WIP-Achievement-Set-Requirements)
-    - [WIP-Unwelcome Concepts](WIP-Unwelcome-Concepts)
-    - [WIP-Editing Leaderboards](WIP-Editing-Leaderboards)
-    - [WIP-Tickets](WIP-Tickets)
-  - [WIP Hash Labels](WIP-Hash-Labels)
+- [WIP User Code of Conduct](WIP-User-Code-of-Conduct)
+- [WIP CoC FAQ](WIP-CoC-FAQ)
+- [WIP DevCoC](WIP-DevCoC)
+- [WIP-Claim-System](WIP-Claim-System)
+- [WIP Content Guidelines](WIP-Content-Guidelines)
+  - [WIP-Achievement Set Requirements](WIP-Achievement-Set-Requirements)
+  - [WIP-Unwelcome Concepts](WIP-Unwelcome-Concepts)
+  - [WIP-Editing Leaderboards](WIP-Editing-Leaderboards)
+  - [WIP-Tickets](WIP-Tickets)
+- [WIP Hash Labels](WIP-Hash-Labels)
+- [WIP---Dev-Tips---Code-Notes-En-Masse](WIP---Dev-Tips---Code-Notes-En-Masse)
 
 ***
