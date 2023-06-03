@@ -9,6 +9,7 @@
 - Developer Guidelines
   - [Developer's Code of Conduct](Developers-Code-of-Conduct)
   - [Claim System](Claim-System)
+  - [Tickets](Tickets)
 - Content Guidelines
   - [Achievement Set Requirements](Achievement-Set-Requirements)
   - [Unwelcome Concepts](Unwelcome-Concepts)
@@ -19,6 +20,7 @@
   - [Achievements for ROM hacks](Achievements-for-ROM-hacks)
   - [Subsets](Subsets)
   - [Working with the Right ROM](Working-with-the-Right-ROM)
+  - [Hash Labels](Hash-Labels)
 
 ## General
 
@@ -93,8 +95,6 @@
 - [WIP DevCoC](WIP-DevCoC)
 - [WIP Content Guidelines](WIP-Content-Guidelines)
 - [WIP-Editing Leaderboards](WIP-Editing-Leaderboards)
-- [WIP-Tickets](WIP-Tickets)
-- [WIP Hash Labels](WIP-Hash-Labels)
 - [WIP---Dev-Tips---Code-Notes-En-Masse](WIP---Dev-Tips---Code-Notes-En-Masse)
 
 ---
