@@ -7,7 +7,6 @@ This document covers developers' rights, responsibilities, and rules for fair pl
 - [Golden Rules](#golden-rules)
 - [Developers must do the following to keep in good standing](#developers-must-do-the-following-to-keep-in-good-standing)
 - [Reserving a game for achievement development](#reserving-a-game-for-achievement-development)
-- [Basic Achievement Design Guidelines](#basic-achievement-design-guidelines)
 - [Revisions - Working on Sets with Existing Achievements](#revisions---working-on-sets-with-existing-achievements)
 - [Code Notes](#code-notes)
 - [Handling Tickets](#handling-tickets)
@@ -92,31 +91,6 @@ Upon reserving a set, wait at least 24 hours before promoting it to core. This a
 - Let others know if you welcome collaborators.
 - If you've recently reserved a set and someone else voices desire to work on a set that you've reserved within the last 24 hours (beyond suggesting ideas), consider ways in which you can collaborate with them.
 - If someone reserved a game you're interested in before you, don't get frustrated. You are encouraged to request collaboration. You can post your desire to collaborate in the forum or send them a message to get permission from them to publish your contributions. You can also wait and go through an [Achievement Set Revision](Achievement-Set-Revisions) after the set is published.
-
-## Basic Achievement Design Guidelines
-
-### Unwelcome Concepts
-
-You can (and should) be as creative as you can, but there are some concepts that are **NOT** welcome for achievements, such as:
-
-1. Require Glitches/Bugs<sup>1</sup> (acceptable in [Bonus sets](Bonus-Sets)). 
-    - Historically significant glitches and well-known, not-hard-to-execute glitches of importance to the game's community are allowed with the approval of DevCompliance. It should be clear that the glitch is needed for the achievement(s) and serve to highlight the glitch's importance or significance.
-2. Require two players (acceptable in "Multi" sets).
-3. Require perfection all game (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
-4. Dying (simply), or playing bad without any purpose (acceptable for extra content like special cutscene).
-5. NSFW content in text or image.
-6. Achievements popping frequently with little effort from the player (including multiple achievements for doing the same task, such as one for beating a boss and another one for getting the item left by the boss, etc.)
-7. Achievements obtainable with zero effort for no meaningful purpose (example: start the game as character X, collect one coin, watch a video). It's acceptable if there's something fun/historical/interesting you want to address.
-8. Require excessive repetitive grinding, such as reaching level 99 in an RPG, for no meaningful purpose (**maybe** acceptable in [Bonus Sets](Bonus-Sets)).
-9. Rely entirely on randomness, especially when there are extremely low odds. However, for games where the randomness is a major aspect, it may be appropriate.
-10. "Secret Achievements", where the players have no indication of what they're going after. If you want to prevent spoilers give at least a clue on the Achievement Title/Description. Otherwise the players will start to search on web or mess with Achievement Editor/Memory Inspector, and in the process they can stumble across even worse spoilers.
-11. Sets for games that lack gameplay (videos, music visualizers, jukeboxes, etc.) won't be accepted without explicit approval. Approval will be handled via a vote by the Dev-Compliance team on the Discord server, and requires implementation of sufficiently creative concepts. Book sets are still allowed, but must be worth 0 points. Example: SporyTike's GBA Video Series was presented with the idea to include a leaderboard quiz at the end of each episode. This unique plan involved gameplay past pressing start and was approved.
-12. Sets for compilations featuring games that share the same console as the compilation. An example of this is 6-Pak for Genesis/Mega Drive, which contains six Genesis/Mega Drive games.
-13. Prototypes/Beta sets if there is no discernible unique content from the main game. (This is just an extension of the demo rule).
-
-<sup>1</sup> Glitches/Bugs are errors within a game's code which often cause unintended behavior. Examples are memory overflow, incorrectly loaded levels, and clipping into objects.
-
-**Note**: With every rule, there are exceptions. This is especially true with unwelcome concepts. All unwelcome concepts have some wiggle room, so when in doubt, consult with the admin team.
 
 ### Tools to Help you Succeed
 
