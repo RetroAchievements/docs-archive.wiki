@@ -90,7 +90,6 @@
 - [WIP DevCoC](WIP-DevCoC)
 - [WIP-Claim-System](WIP-Claim-System)
 - [WIP Content Guidelines](WIP-Content-Guidelines)
-  - [WIP-Unwelcome Concepts](WIP-Unwelcome-Concepts)
   - [WIP-Editing Leaderboards](WIP-Editing-Leaderboards)
   - [WIP-Tickets](WIP-Tickets)
 - [WIP Hash Labels](WIP-Hash-Labels)
