@@ -1,7 +1,6 @@
 WIP Page - This document covers developers' rights, responsibilities, and rules for fair play. Parts of this document that involve achievements/sets themselves will be moved to "Content Guidelines" 
 
 - [Golden Rules](#golden-rules)
-- [Claiming a Set](#claiming-a-set)
 - [Revisions - Working on Sets with Existing Achievements](#revisions---working-on-sets-with-existing-achievements)
 - [Expiration of Developer Status](#expiration-of-developer-status)
 - [Achievement Ownership](#achievement-ownership)
@@ -11,24 +10,7 @@ WIP Page - This document covers developers' rights, responsibilities, and rules 
 - Respect your fellow developer and communicate through any issues you have civilly.
 - Make room for other developers to get a chance to work on games they like, in their own way.
 - Follow the Content and Developer Guidelines the best you can. When in doubt, ask.
-
-## Claiming a Set
-- Reserving a set for development is done by claiming it on the game entry. An overview of the claim system can be read [here](WIP-Claim-System).
-- No other declarations, plans, or lists posted anywhere else are to be considered in this.
-- Do not pressure or discourage anyone from working on any game, in public or in private.
-- Local achievement development, regardless of significance, does not mean you are entitled to working on the set.
-- Claiming a set with no intention of working on it, whether it is to block others from working on it or to hold it for another developer, is selfish and will not be tolerated.
-- If a claim expires, the set is available to be claimed by another developer.
-- If a claim has been extended beyond one year, Developer Compliance may ask for a detailed progress report upon subsequent renewals. The report should provide an overview of the development situation and include details such as:
-  - Memory digging status
-  - Rich Presence and Leaderboards Status (if applicable)
-  - List of planned achievements
-  - List of achievements already coded (local or unofficial)
-  - Progress of badges creation
-- The reports will be reviewed by Developer Compliance, who will decide whether the progress is sufficient to warrant another renewal.
-- If the renewal is denied, a cooldown of 1 month will be applied. After this period, the developer will be allowed to reserve the set again if it is available. Detailed progress reports will be required for any further renewals.
-- If a claim is dropped and resumed in less than a month, the initial claim date before dropping the set will be maintained.
-- If you post a complete plan, be open to suggestions; you can get excellent input and suggestions this way.
+- Respect the [Claim System](Claim-System).
 
 #### Collaboration
 
