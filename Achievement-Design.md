@@ -1,10 +1,8 @@
-This is a guide on how to think about and design good achievements. Not the technical side but the conceptual.
-
-This content is a summary of what was [originally written by RA user cirellio on a forum topic](http://retroachievements.org/viewtopic.php?t=1235).
+This is a guide on how to think about and design good achievements. Not the technical side, but the conceptual.
 
 ## Progression Based Achievements
 
-There are 3 types of progression based achievements: simple progression, story-based progression, and progression/collection achievements.
+There are 3 types of progression-based achievements: simple progression, story-based progression, and progression/collection achievements.
 
 ### Simple Progression
 
@@ -13,7 +11,7 @@ Progression-based achievements are usually simplest ones, especially if the game
 - Good: Clear stage 1. 
 - Bad: Reach stage 2. 
 
-It takes slightly more work to code an achievement where the player is required to clear the stage rather than simply reach the next one. But it is also much more satisfying for the player, and it is much more professional-looking. It is also **less susceptible to problems with players loading save games or savestates for freebie achievements en masse**. 
+It takes slightly more work to code an achievement where the player is required to clear the stage rather than simply reach the next one. But it is also much more satisfying for the player, and it is much more professional-looking. It is also **less susceptible to problems with players loading save games or save states for freebie achievements en masse**. 
 
 - Good: Complete the game. 
 - Bad: Start the game. 
@@ -38,7 +36,7 @@ The most memorable moments in gaming history are often not related to item colle
 - Launching the Cow in Earthworm Jim. 
 - Pretty much any character death. 
 
-The thing you have to be extra-careful with here is spoilers. If you catch a progression-based achievement that has a spoiler in it, by all means contact the dev about it. And devs, please be receptive when it comes to constructive criticism! Also, the number and even percentage of these will vary from game to game--The dependance lies heavily upon how story-driven the game is. 
+The thing you have to be extra-careful with here is spoilers. If you catch a progression-based achievement that has a spoiler in it, by all means contact the dev about it. And devs, please be receptive when it comes to constructive criticism! Also, the number and even percentage of these will vary from game to game--The dependence lies heavily upon how story-driven the game is. 
 
 
 ### Progression/Collection
