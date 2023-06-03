@@ -1,24 +1,26 @@
 WIP Page - This document covers developers' rights, responsibilities, and rules for fair play. Parts of this document that involve achievements/sets themselves will be moved to "Content Guidelines" 
 
 - [Golden Rules](#golden-rules)
+- [Collaboration](#collaboration)
 - [Revisions - Working on Sets with Existing Achievements](#revisions---working-on-sets-with-existing-achievements)
 - [Expiration of Developer Status](#expiration-of-developer-status)
 - [Achievement Ownership](#achievement-ownership)
 - [Feedback about the Developer Code of Conduct](#feedback-about-the-developer-code-of-conduct)
 
-## Golden Rules
+### Golden Rules
+- Follow the Content and Developer Guidelines the best you can. When in doubt, ask.
 - Respect your fellow developer and communicate through any issues you have civilly.
 - Make room for other developers to get a chance to work on games they like, in their own way.
-- Follow the Content and Developer Guidelines the best you can. When in doubt, ask.
-- Respect the [Claim System](Claim-System).
+- Do not ask, pressure or discourage anyone from working on any game, in public or in private.
+- Respect the [Claims System](Claims-System).
 
-#### Collaboration
+### Collaboration
 
 - Let others know if you welcome collaborators.
 - If you've recently reserved a set and someone else voices desire to work on a set that you've reserved within the last 24 hours (beyond suggesting ideas), consider ways in which you can collaborate with them.
 - If someone reserved a game you're interested in before you, don't get frustrated. You are encouraged to request collaboration. You can post your desire to collaborate in the forum or send them a message to get permission from them to publish your contributions. You can also wait and go through an [Achievement Set Revision](Achievement-Set-Revisions) after the set is published.
 
-## Revisions - Working on Sets with Existing Achievements
+### Revisions - Working on Sets with Existing Achievements
 
 Revisions, as in working on a set that has existing achievements typically requires community approval by presenting your plan in the forum and in the **#revision-voting** channel in Discord. Not all changes need approval. See [Achievement Set Revisions](Achievement-Set-Revisions) for details.
 
