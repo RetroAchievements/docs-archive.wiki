@@ -3,16 +3,12 @@
 - All game page information filled out, and game images uploaded (if you're not a full-dev, send the images to the code-reviewers).
 - Game Badges for each achievement (they don't need to be distinct from each other, just don't leave them blank).
 - Content covering up to completion so long as the game can be beaten. Whether it be defeating the final boss, completing a first loop, or completing all puzzles, achievement sets that do not cover at least beating the game are deemed unfinished and therefore subject to demotion. **Arcade-style games where the focus is on high scores (such as Pac-Man and Crystal Castles) are exempt from this rule.**
-
-**Protection** for situations where the players can get achievements without effort, such as:
-
-1. Demo mode;
-2. In-game cheat codes;
-3. Battery saves;
-4. Passwords.
-
-**See also**: [Achievement Templates](Achievement-Templates) and [Real Examples](Real-Examples) for some well known protection techniques.
-
+- **Protection** for situations where the players can get achievements without effort, such as:
+  - Demo mode;
+  - In-game cheat codes;
+  - Battery saves;
+  - Passwords.
+  - **See also**: [Achievement Templates](Achievement-Templates) and [Real Examples](Real-Examples) for some well known protection techniques.
 
 ### Recommended but Not Required
 
