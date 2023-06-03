@@ -1,27 +1,3 @@
-[Intro](#intro)<br>
-
-[Basics](#basics)<br>
-
-[Achievement Editor](#achievement-editor)<br>
-- [Flags](#flags)<br>
-- [Types](#types)<br>
-- [Sizes](#sizes)<br>
-- [General Comparisons](#general-comparisons)<br>
-- [Flag Specific Comparisons](#flag-specific-comparisons)<br>
-- [Other Toolkit Features](#other-toolkit-features)<br>
-
-[Protections](#protections)<br>
-
-[Logic Tips and Tricks](#logic-tips-and-tricks)<br>
-
-[Lesser-Known Features](#lesser-known-features)<br>
-
-[Workflow Tips](#workflow-tips)<br>
-
-[Things To Avoid and Why](#things-to-avoid-and-why)<br>
-
-[See Also](#see-also)
-
 ## Intro
 Page is heavily WIP, but the goal is to dive deep into achievement creation. Will probably end up merging the "Real Examples" into this section somehow. Each flag, type, size, comparison, etc. will have its own page to show the various ways they can be used. Will also include several tips, case studies, etc. 
 
@@ -35,25 +11,33 @@ Page is heavily WIP, but the goal is to dive deep into achievement creation. Wil
     - Formatting conventions
 
 ## Achievement Editor
+There are several tools and options available to a developer. Knowing how to properly utilize them will improve the quality of your sets. These tools/options can be used in the Achievement Editor:
+
+![achievement_editor](https://user-images.githubusercontent.com/45054151/128662028-74e64baf-46ff-4c9f-9837-3684bfb42ad8.png)
 
 ### Flags
-  - Pause If
-  - Reset If
-  - Reset Next If
-  - Add Source
-  - Sub Source
-  - Add Hits
-  - Sub Hits
-  - Add Address
-    - Indirect Pointers
-    - Direct Pointers
-  - And Next
-    - Multi-Condition Counters and Checkpoints
-    - Multi-Condition Resets and Pauses
-  - Or Next
-  - Measured
-  - Measured If
-  - Trigger
+- <a name="pauseif"></a>[`PauseIf` Flag](PauseIf-Flag)
+    - <a name="pauseif-with-hit-counts"></a>[`PauseIf` with hit counts](PauseIf-Flag#pauseif-with-hit-counts)
+
+- <a name="resetif"></a>[`ResetIf` Flag](ResetIf-Flag)
+    - <a name="resetif-with-hit-counts"></a>[`ResetIf` with hit counts](ResetIf-Flag#resetif-with-hit-counts)
+
+- <a name="resetnextif"></a>[`ResetNextIf` Flag](ResetNextIf-Flag)
+
+- <a name="addsource"></a>[`AddSource` Flag](AddSource-Flag)
+
+- <a name="subsource"></a>[`SubSource` Flag](SubSource-Flag)
+    - <a name="checking-for-a-negative-result"></a>[Checking for a negative result](SubSource-Flag#checking-for-a-negative-result)
+
+- <a name="addhits"></a>[`AddHits` and `SubHits` Flag](AddHits-and-SubHits-Flag)
+
+- <a name="addaddress"></a>[`AddAddress` Flag](AddAddress-Flag)
+
+- <a name="andnext"></a>[`AndNext` and `OrNext` Flags](AndNext-and-OrNext-Flags)
+
+- <a name="measured"></a>[`Measured` and `MeasuredIf` Flags](Measured-Flag)
+
+- <a name="trigger"></a>[`Trigger` Flag](Trigger-Flag)
 
 ### Types
   - Mem
