@@ -10,8 +10,7 @@ WIP Page - This document covers developers' rights, responsibilities, and rules 
 ## Golden Rules
 - Respect your fellow developer and communicate through any issues you have civilly.
 - Make room for other developers to get a chance to work on games they like, in their own way.
-- Respect the Claim System.
-- Follow the Content Guidelines the best you can. When in doubt, ask.
+- Follow the Content and Developer Guidelines the best you can. When in doubt, ask.
 
 ## Claiming a Set
 - Reserving a set for development is done by claiming it on the game entry. An overview of the claim system can be read [here](WIP-Claim-System).
