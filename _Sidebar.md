@@ -20,7 +20,6 @@
 - [Emulator Support and Issues](Emulator-Support-and-Issues)
 - [How to contribute if you are not a developer](How-to-contribute-if-you-are-not-a-developer)
 - [RABot, the RA Discord Robot](RABot,-the-RA-Discord-Robot)
-- [Badge and Icon Creation](Badge-and-Icon-Creation)
 - [Events](Events)
 - RAEmulators
   - [RAQUASI88](RAQUASI88)
@@ -41,6 +40,7 @@
 - [How to Become an Achievement Developer](How-to-Become-an-Achievement-Developer)
 - [Set Development Roadmap](Set-Development-Roadmap)
 - [Difficulty Scale and Balance](Difficulty-Scale-and-Balance)
+- [Badge and Icon Creation](Badge-and-Icon-Creation)
 
 ## Developers
 
@@ -85,6 +85,7 @@
 
 
 ---
+
 
 ## Portugues
 
