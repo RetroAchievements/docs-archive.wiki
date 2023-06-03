@@ -1,4 +1,10 @@
-WIP Page
+- [Making a Claim](#making-a-claim)
+- [Dropping a Claim](#dropping-a-claim)
+- [Extending a Claim](#extending-a-claim)
+- [How to Complete a Claim](#how-to-complete-a-claim)
+- [Collaboration Claims](#collaboration-claims)
+- [Viewing Claim Info](#viewing-claim-info)
+- [Claim Allotment](#claim-allotment)
 
 ## Making a Claim
 
@@ -42,9 +48,6 @@ There are several ways to view claim information:
 ## Claim Allotment
 
 Each developer is allowed four primary claims. Junior developers are allowed one primary claim. However, the following claim types can be marked as free claims and therefore will not take up a slot:
-
 - Claims made specifically for console rollouts. This is due to the unpredictable nature of rollouts as well as a way to reduce stress/pressure on developers.
-
 - If a developer makes a revision or subset claim, the claim can be set to "Own Revision" depending on criteria I haven't copy-pasted into this section yet.
-
 - Collaboration claims.
