@@ -17,6 +17,7 @@
   - [Achievement Scoring](Achievement-Scoring)
   - [Difficulty Scale and Balance](Difficulty-Scale-and-Balance)
   - [Badge and Icons](Badge-and-Icon-Guidelines)
+  - [Editing Leaderboards](Editing-Leaderboards)
   - [Achievement Set Revisions](Achievement-Set-Revisions)
   - [Achievements for ROM hacks](Achievements-for-ROM-hacks)
   - [Subsets](Subsets)
@@ -95,7 +96,6 @@
 - [WIP CoC FAQ](WIP-CoC-FAQ)
 - [WIP DevCoC](WIP-DevCoC)
 - [WIP Content Guidelines](WIP-Content-Guidelines)
-- [WIP-Editing Leaderboards](WIP-Editing-Leaderboards)
 - [WIP---Dev-Tips---Code-Notes-En-Masse](WIP---Dev-Tips---Code-Notes-En-Masse)
 
 ---
