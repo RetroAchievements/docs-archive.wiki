@@ -12,6 +12,7 @@
 - The right to work on a set is made by utilizing the site's Claim System. This is the only valid way to reserve a set. Posting plans in the forum, leaving code notes, telling everyone you want to work on it, or any other forms of declaration are not considered valid claims.
 - Claims should be made as soon as you want to start working on a set, not as you are finishing your work.
 - Do not claim sets that you are not actually interested in working on and ***especially*** do not do it just to block others from working on it.
+- Only claim games when you are [free of unaddressed tickets](#handling-tickets). If you are not, a prompt will appear when attempting to claim a set.
 
 ### Making a Claim
 To make a claim, go to the Developer panel of a game entry, which will contain one of the following links:
@@ -20,8 +21,6 @@ To make a claim, go to the Developer panel of a game entry, which will contain o
 - Make Revision Claim
 - Make Collaboration Claim
 - Make Collaboration Revision Claim
-
-A warning prompt will appear if a developer has unaddressed tickets.
 
 ### Dropping a Claim
 Dropping a claim is as simple as selecting the "Drop Claim" link in the Developer panel.
