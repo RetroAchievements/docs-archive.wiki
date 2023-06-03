@@ -8,6 +8,7 @@
 - [Developer's Code of Conduct](Developers-Code-of-Conduct)
 - Content Guidelines
   - [Achievement Set Requirements](Achievement-Set-Requirements)
+  - [Unwelcome Concepts](Unwelcome-Concepts)
   - [Set Plagiarism](Set-Plagiarism)
   - [Achievement Scoring](Achievement-Scoring)
   - [Achievement Set Revisions](Achievement-Set-Revisions)
