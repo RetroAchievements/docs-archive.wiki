@@ -17,10 +17,10 @@ This document covers developers' rights, responsibilities, and rules for fair pl
 
 ## Golden Rules
 
-1. Respect your fellow developer and communicate through any issues you have civilly.
-2. Make room for other developers to get a chance to work on games they like, in their own way.
-3. Anyone can become a developer if they put in the effort.
-4. All achievement sets are open for improvement.
+- Follow the Developer and Content Guidelines the best you can. When in doubt, ask.
+- Respect your fellow developer and communicate through any issues you have civilly.
+- Make room for other developers to get a chance to work on games they like, in their own way.
+- Do not ask, pressure or discourage anyone from working on any game, in public or in private.
 
 
 ## Developers must do the following to keep in good standing:
