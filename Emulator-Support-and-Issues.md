@@ -20,6 +20,9 @@
 * ✅ Standalone emulator: **[RAppleWin](https://retroachievements.org/download.php#rapplewin)**
 * ⌛ Bizhawk core: **Virtu (Port)**
     - Testing
+    - 4 Jun 2023 - woz files are not supported
+    - 4 Jun 2023 - joystick not supported. keyboard has to be manually mapped.
+    - 4 Jun 2023 - have to manually create and load a multi-disk bundle for games with multiple disks. disks are generically labelled by index only.
 
 #### Arcade
 * ✅ libretro core: **FinalBurn Neo**
