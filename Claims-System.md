@@ -47,7 +47,7 @@ Collaboration claims are made when there is already a primary claim on a game an
 
 - Let others know if you welcome collaborators.
 - If you have claimed a set and someone expresses desire to work on it beyond suggesting ideas, consider ways in which you can collaborate with them.
-- If someone claims a set that you were interested in, do not get frustrated. You are encourage to contact the developer and request a collaboration. If denied, you have the option presenting a revision plan after the set is published.
+- If someone claims a set that you were interested in, do not get frustrated. You are encouraged to contact the developer and request a collaboration. If denied, you have the option of presenting a revision plan after the set is published.
 
 ### Viewing Claim Info
 There are several ways to view claim information:
