@@ -8,6 +8,7 @@
   - [Global Leaderboard and Achievement Hunting Rules](Global-Leaderboard-and-Achievement-Hunting-Rules)
 - Developer Guidelines
   - [Developer's Code of Conduct](Developers-Code-of-Conduct)
+  - [Creating Entries](Creating-Entries)
   - [Claims System](Claims-System)
   - [Handling Tickets](Handling-Tickets)
 - Content Guidelines
