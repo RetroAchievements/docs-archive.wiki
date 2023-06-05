@@ -9,7 +9,7 @@
 - Developer Guidelines
   - [Developer's Code of Conduct](Developers-Code-of-Conduct)
   - [Claims System](Claims-System)
-  - [Tickets](Tickets)
+  - [Handling Tickets](Handling-Tickets)
 - Content Guidelines
   - [Achievement Set Requirements](Achievement-Set-Requirements)
   - [Unwelcome Concepts](Unwelcome-Concepts)
