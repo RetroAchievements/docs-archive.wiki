@@ -22,6 +22,7 @@ When both English and Japanese titles are used in an RA entry's title, the Japan
 - `~Homebrew~`
 - `~Prototype~`
 - `~Test Kit~`
+- `~Unlicensed~`
 
 ### Multiple Tags
 In cases where `~Demo~` or `~Prototype~` are used alongside `~Hack~` or `~Homebrew~`, they are to be listed after the latter.
