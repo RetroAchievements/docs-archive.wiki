@@ -43,7 +43,11 @@ To mark a claim as complete, you can select the "Complete Claim" link in the Dev
 When selecting "Complete Claim" within 24 hours of making the claim, a prompt will inform the developer that they should have approval before marking it as complete. Approval must be from someone on the Developer Compliance team.
 
 ### Collaboration Claims
-Collaboration claims are made when there is already a primary claim on a game and acts as a "child" of said primary claim. It will inherit the primary claim's expiration date. Extending or completing a collaboration claim can only be done by the developer with the primary claim. 
+Collaboration claims are made when there is already a primary claim on a game and acts as a "child" of said primary claim. It will inherit the primary claim's expiration date. Extending or completing a collaboration claim can only be done by the developer with the primary claim.
+
+- Let others know if you welcome collaborators.
+- If you have claimed a set and someone expresses desire to work on it beyond suggesting ideas, consider ways in which you can collaborate with them.
+- If someone claims a set that you were interested in, do not get frustrated. You are encourage to contact the developer and request a collaboration. If denied, you have the option presenting a revision plan after the set is published.
 
 ### Viewing Claim Info
 There are several ways to view claim information:
