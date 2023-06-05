@@ -17,10 +17,10 @@ This document covers developers' rights, responsibilities, and rules for fair pl
 
 ## Golden Rules
 
-- Follow the Developer and Content Guidelines the best you can. When in doubt, ask.
+- Follow the Content Guidelines the best you can. When in doubt, ask.
 - Respect your fellow developer and communicate through any issues you have civilly.
 - Make room for other developers to get a chance to work on games they like, in their own way.
-- Do not ask, pressure or discourage anyone from working on any game, in public or in private.
+- Do not discourage anyone from working on any game, in public or in private.
 
 
 ## Developers must do the following to keep in good standing:
