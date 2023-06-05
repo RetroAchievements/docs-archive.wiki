@@ -1,169 +1,184 @@
-This page details the hashing method used for each supported system. First, systems where the entire game file is hashed are listed, and later systems where the RA hash may differ from the file MD5.
+This page details the hashing method used for each supported system.
 
-## Systems that Hash the Entire File
+## The 3DO Company
+- **3DO Interactive Multiplayer** uses a custom hash.
+  - The volume header (first 132 bytes of sector 0) and the contents of the LaunchMe file are hashed.
 
-#### Amstrad CPC
-_NOTE_: As saving and other manipulations can mutate disk data, local copies of loaded images are required to ensure that their hashes do not change across sessions.
+## Amstrad
+- **Amstrad CPC** uses the MD5 checksums of each disk.
+  - As saving and other manipulations can mutate disk data, local copies of loaded images are required to ensure that their hashes do not change across sessions.
 
-#### Apple II
-_NOTE_: As saving and other manipulations can mutate disk data, local copies of loaded images are required to ensure that their hashes do not change across sessions.
+## Apple
+- **Apple II** uses the MD5 checksums of each disk.
+  - As saving and other manipulations can mutate disk data, local copies of loaded images are required to ensure that their hashes do not change across sessions.
 
-#### Atari 2600
+## Arcade
+- **Arcade** uses a custom hash.
+  - The filename string without the extension (`path/galaga.zip` -> `galaga`) is hashed. It is case-sensitive.
 
-#### Atari Jaguar
+## Arduboy Inc.
+- **Arduboy** uses a custom hash.
+  - Arudboy .hex files contain ASCII text. We normalize to Unix line endings, then perform a full file hash.
 
-#### ColecoVision
+## Atari
+- **Atari 2600** uses the MD5 checksum.
 
-#### Fairchild Channel F
+- **Atari 7800** uses the MD5 checksum unless the ROM has a header.
+  - If the ROM starts with `\1ATARI7800`, the first 128 bytes are ignored and the remaining file contents are hashed. If the ROM does not start with `\1ATARI7800`, the entire file is hashed.
 
-#### Game Boy
+- **Atari Jaguar** uses the MD5 checksum.
 
-#### Game Boy Color
+- **Atari Jaguar CD** uses a custom hash.
+  - A header block is located within the first sector of the disc. This block indicates the location and size of the boot code, which is loaded and hashed.
+  - If the resulting hash is `254487b59ab21bc005338e85cbf9fd2f`, it's a common bootloader for homebrew games and the actual game code is located in track 2. If a separate header block containing a new location and size is found in track 2, then that data is loaded and hashed.
 
-#### Game Boy Advance
+- **Atari Lynx** uses the MD5 checksum unless the ROM has a header.
+  - If the ROM starts with `LYNX\0`, the first 64 bytes are ignored and the remaining file contents are hashed. If the ROM does not start with `LYNX\0`, the entire file is hashed.
 
-#### Game Gear
+## Bandai
+- **WonderSwan** uses the MD5 checksum.
 
-#### Intellivision
+- **WonderSwan Color** uses the MD5 checksum.
 
-#### MSX / MSX 2
-_NOTE_: As saving mutates disk data, local copies of loaded images are required to ensure that their hashes do not change across sessions. We do not 
-believe this is working, but have yet to find a game where saving to disk actually works.
+## Coleco
+- **ColecoVision** uses the MD5 checksum.
 
-#### Magnavox Odyssey 2
+## Fairchild
+- **Channel F** uses the MD5 checksum.
 
-#### Mega Duck
+## GCE
+- **Vectrex** uses the MD5 checksum.
 
-#### Neo Geo Pocket
+## Magnavox
+- **Odyssey2** uses the MD5 checksum.
 
-#### Neo Geo Pocket Color
+## Mattell
+- **Intellivision** uses the MD5 checksum.
 
-#### PC-8001 / PC-8801
-_NOTE_: As saving and other manipulations can mutate disk data, local copies of loaded images are required to ensure that their hashes do not change across sessions.
+## Microsoft
+- **MSX / MSX2** uses the MD5 checksums of each disk.
+  - As saving mutates disk data, local copies of loaded images are required to ensure that their hashes do not change across sessions. We do not believe this is working, but have yet to find a game where saving to disk actually works.
 
-#### Pokemon Mini
+## NEC
+- **PC-8001/PC-8801** uses the MD5 checksums of each disk.
+  - As saving and other manipulations can mutate disk data, local copies of loaded images are required to ensure that their hashes do not change across sessions.
 
-#### Sega 32X
+- **PC Engine / TurboGrafx 16 / SuperGrafx** use the MD5 checksum unless the ROM has a header.
+  - If the size of the file is 512 bytes more than a multiple of 128KB, the first 512 bytes are ignored and the remaining file contents are hashed. If the size of the file is not 512 bytes more than a multiple of 128KB, the entire file is hashed.
 
-#### Sega Master System
+- **PC Engine CD / TurboGrafx-CD** - uses a custom hash. The boot code and disc title are hashed as follows:
+  - Read 128 bytes from sector 1 of the data track (PCE predates ISO-9660, so there's no file system to read).
+  - If `"PC Engine CD-ROM SYSTEM"` does not exist at 32 bytes into the data, discard as invalid.
+  - Copy the last 22 bytes of the data into a buffer. This is the disc title, and *usually* identifies the game.
+  - The first three bytes of the data are a little-endian sector index for the boot code.
+  - The fourth byte is the number of sectors that the boot code occupies.
+  - The boot code is appended to the buffer (N sectors, starting at sector X)
+  - The buffer is hashed.
 
-#### Sega Mega Drive / Genesis
+- **PC-FX** uses a custom hash. The boot code and disc title are hashed as follows:
+  - Read 32 bytes from sector 0 of the data track (PC-FX predates ISO-9660, so there's no file system to read).
+  - If `"PC-FX:Hu_CD-ROM"` was not read, discard as invalid.
+  - Read 128 bytes from sector 1 of the data track into a buffer. This is the volume header and includes the disc title.
+  - The 32-bit value at 32-bytes into the buffer is the first sector of the boot code.
+  - The 32-bit value at 36-bytes into the buffer is the number of sectors that the boot code occupies.
+  - The boot code is appended to the buffer (N sectors, starting at sector X)
+  - The buffer is hashed.
 
-#### Sega SG-1000
+## Nintendo
+- **Famicom Disk System** uses the MD5 checksum unless the file has a header.
+  - If the ROM starts with `FDS\1a`, the first 16 bytes are ignored and the remaining file contents are hashed. 
+  - If the ROM does not start with `FDS\1a`, the entire file is hashed. 
+  - As saving mutates disk data, local copies of loaded images are required to ensure that their hashes do not change across sessions.
 
-#### TIC-80
+- **Game Boy** uses the MD5 checksum.
 
-#### Vectrex
+- **Game Boy Advance** uses the MD5 checksum.
 
-#### VirtualBoy
+- **Game Boy Color** uses the MD5 checksum.
 
-#### Watara Supervision
+- **GameCube** uses a custom hash. Initially loaded program code is hashed as follows:
+  - The Apploader is loaded and added to a buffer.
+  - Each DOL segment (code and data) referenced in the Apploader is loaded and added to the buffer.
+  - The buffer is hashed.
 
-#### WonderSwan
+- **Nintendo 64** uses the MD5 checksum for Big Endian (`.z64`) ROMs.
+  - ByteSwapped (`.v64`) and Little Endian (`.n64`) use the MD5 checksum for its Big Endian counterpart.
 
-#### WonderSwan Color
+- **Nintendo DS** uses a custom hash.
+  - A NDS ROM has a 0x160 byte header. In this header are pointers to icon/title information and to the boot code for both processors. The hash method combines the header, the two pieces of boot code, and the icon/title information and hashes the result.
+  - The icon/title information is 0xA00 bytes starting at the address stored in the header at $68
+  - The arm9 code address is stored at $20 in the header, and the size is stored at $2C in the header
+  - The arm7 code address is stored at $30 in the header, and the size is stored at $3C in the header
 
-***
+- **Nintendo Entertainment System / Famicom** uses a custom hash.
+  - If the ROM starts with `NES\1a`, the first 16 bytes are ignored and the remaining file contents are hashed.
+  - If the ROM does not start with `NES\1a`, the entire file is hashed.
 
-## Systems that Hash a Portion of the File
+- **Pokemon Mini** uses the MD5 checksum.
 
-#### 3DO
-The volume header (first 132 bytes of sector 0) and the contents of the LaunchMe file are hashed.
+- **Super Nintendo Entertainment System / Super Famicom / Satellaview / Sufami Turbo** use the MD5 unless the ROM has a header.
+  - If the size of the file is 512 bytes more than a multiple of 8KB, the first 512 bytes are ignored and the remaining file contents are hashed. 
+  - If the size of the file is not 512 bytes more than a multiple of 8KB, the entire file is hashed.
+  
+- **Virtual Boy** uses the MD5 checksum.
 
-#### Arcade
-The filename string without the extension (path/galaga.zip -> galaga) is hashed. It is case-sensitive.
+## SNK
+- **Neo Geo CD** uses a custom hash. Initially loaded program code is hashed as follows:
+  - The `IPL.TXT` file is loaded and parsed.
+  - Each line of the file is data to load. PRG files are executable code. Each PRG file is loaded and added to the buffer.
+  - The buffer is hashed.
 
-#### Arduboy
-Arduboy .hex files contain ASCII text. We normalize to Unix line endings, then perform a full file hash. 
+- **Neo Geo Pocket** uses the MD5 checksum.
 
-#### Atari 7800
-If the ROM starts with `\1ATARI7800`, the first 128 bytes are ignored and the remaining file contents are hashed. If the ROM does not start with `\1ATARI7800`, the entire file is hashed.
+- **Neo Geo Pocket Color** uses the MD5 checksum.
 
-#### Atari Jaguar CD
-A header block is located within the first sector of the disc. This block indicates the location and size of the boot code, which is loaded and hashed.
+## Sega
+- **32X** uses the MD5 checksum.
 
-If the resulting hash is `254487b59ab21bc005338e85cbf9fd2f`, it's a common bootloader for homebrew games and the actual game code is located in track 2. If a separate header block containing a new location and size is found in track 2, then that data is loaded and hashed.
+- **Dreamcast** uses a custom hash. The disc metadata and primary executable are hashed as follows:
+  - The first 512 bytes of sector 0 are appended to the buffer. This contains the volume header and ROM header. The first 16 bytes must be `"SEGA SEGAKATANA "`. If not, discard as invalid.
+  - The contents of the primary executable (as identified by the volume header) are appended to the buffer.
+  - The buffer is hashed.
 
-#### Atari Lynx
-If the ROM starts with `LYNX\0`, the first 64 bytes are ignored and the remaining file contents are hashed. If the ROM does not start with `LYNX\0`, the entire file is hashed.
+- **Game Gear** uses the MD5 checksum.
 
-#### Famicom Disk System
-If the ROM starts with `FDS\1a`, the first 16 bytes are ignored and the remaining file contents are hashed. If the ROM does not start with `FDS\1a`, the entire file is hashed.
-_NOTE_: As saving mutates disk data, local copies of loaded images are required to ensure that their hashes do not change across sessions.
+- **Master System** uses the MD5 checksum.
 
-#### Game Cube
-Initially loaded program code is hashed as follows:
-* The Apploader is loaded and added to a buffer.
-* Each DOL segment (code and data) referenced in the Apploader is loaded and added to the buffer.
-* The buffer is hashed.
+- **Mega Drive / Genesis** uses the MD5 checksum.
 
-#### Neo Geo CD
-Initially loaded program code is hashed as follows:
-* The IPL.TXT file is loaded and parsed.
-* Each line of the file is data to load. PRG files are executable code. Each PRG file is loaded and added to the buffer.
-* The buffer is hashed.
+- **SG-1000** uses the MD5 checksum.
 
-#### Nintendo DS
-An NDS ROM has a 0x160 byte header. In this header are pointers to icon/title information and to the boot code for both processors. The hash method combines the header, the two pieces of boot code, and the icon/title information and hashes the result.
-* The icon/title information is 0xA00 bytes starting at the address stored in the header at $68
-* The arm9 code address is stored at $20 in the header, and the size is stored at $2C in the header
-* The arm7 code address is stored at $30 in the header, and the size is stored at $3C in the header
+- **Saturn** uses a custom hash.
+  - The first 512 bytes of track 0 are hashed. This contains the volume header and ROM header. The first 16 bytes must be `"SEGADISCSYSTEM  "` for Sega CD or `"SEGA SEGASATURN "` for Sega Saturn. If not, discard as invalid.
+  - Immediately following those 512 bytes are an arbitrary amount of code that validates the region and loads the primary executable. Without processing the code, we cannot determine what additional file(s) to hash, so this was determined to be sufficient as an alternative to hashing the entire CD.
 
-#### Nintendo Entertainment System
-If the ROM starts with `NES\1a`, the first 16 bytes are ignored and the remaining file contents are hashed. If the ROM does not start with `NES\1a`, the entire file is hashed.
+- **Sega CD** uses a custom hash.
+  - The first 512 bytes of track 0 are hashed. This contains the volume header and ROM header. The first 16 bytes must be `"SEGADISCSYSTEM  "` for Sega CD or `"SEGA SEGASATURN "` for Sega Saturn. If not, discard as invalid.
+  - Immediately following those 512 bytes are an arbitrary amount of code that validates the region and loads the primary executable. Without processing the code, we cannot determine what additional file(s) to hash, so this was determined to be sufficient as an alternative to hashing the entire CD.
 
-#### PC Engine / TurboGrafx-16
-If the size of the file is 512 bytes more than a multiple of 128KB, the first 512 bytes are ignored and the remaining file contents are hashed. If the size of the file is not 512 bytes more than a multiple of 128KB, the entire file is hashed.
+## Sony
+- **PlayStation** uses a custom hash. The primary executable and its name are hashed as follows:
+  - The `SYSTEM.CNF` file is loaded and parsed. The primary executable is identified by the BOOT= line within.
+  - The primary executable name (and its path) are extracted from `SYSTEM.CNF` and written to a buffer.
+  - The contents of the primary executable are appended to the buffer.
+  - The buffer is hashed.
+  
+- **PlayStation 2** uses a custom hash. The primary executable and its name are hashed as follows:
+  - The `SYSTEM.CNF` file is loaded and parsed. The primary executable is identified by the BOOT2= line within.
+  - The primary executable name (and its path) are extracted from `SYSTEM.CNF` and written to a buffer.
+  - The contents of the primary executable are appended to the buffer.
+  - The buffer is hashed.
+  
+- **PlayStation Portable** uses a custom hash. The disc metadata and primary executable are hashed as follows:
+  - The contents of the `PSP_GAME\PARAMS.SFO` file are written to a buffer. This contains the game attributes displayed in the menu, including the name and serial.
+  - The contents of the primary executable (`PSP_GAME\SYSDIR\EBOOT.BIN`) are appended to the buffer.
+  - The buffer is hashed.
 
-#### PC Engine CD / TurboGrafx-CD
-The boot code and disc title are hashed as follows:
-* Read 128 bytes from sector 1 of the data track (PCE predates ISO-9660, so there's no file system to read).
-* If "PC Engine CD-ROM SYSTEM" does not exist at 32 bytes into the data, discard as invalid.
-* Copy the last 22 bytes of the data into a buffer. This is the disc title, and _usually_ identifies the game.
-* The first three bytes of the data are a little-endian sector index for the boot code.
-* The fourth byte is the number of sectors that the boot code occupies.
-* The boot code is appended to the buffer (N sectors, starting at sector X)
-* The buffer is hashed.
+## WASM-4
+- **WASM-4** uses the MD5 checksum.
 
-#### PC-FX
-The boot code and disc title are hashed as follows:
-* Read 32 bytes from sector 0 of the data track (PC-FX predates ISO-9660, so there's no file system to read).
-* If "PC-FX:Hu_CD-ROM" was not read, discard as invalid.
-* Read 128 bytes from sector 1 of the data track into a buffer. This is the volume header and includes the disc title.
-* The 32-bit value at 32-bytes into the buffer is the first sector of the boot code.
-* The 32-bit value at 36-bytes into the buffer is the number of sectors that the boot code occupies.
-* The boot code is appended to the buffer (N sectors, starting at sector X)
-* The buffer is hashed.
+## Watara
+- **Supervision** uses the MD5 checksum.
 
-#### PlayStation
-The primary executable and its name are hashed as follows:
-* The SYSTEM.CNF file is loaded and parsed. The primary executable is identified by the BOOT= line within.
-* The primary executable name (and its path) are extracted from SYSTEM.CNF and written to a buffer.
-* The contents of the primary executable are appended to the buffer.
-* The buffer is hashed.
-
-#### PlayStation 2
-The primary executable and its name are hashed as follows:
-* The SYSTEM.CNF file is loaded and parsed. The primary executable is identified by the BOOT2= line within.
-* The primary executable name (and its path) are extracted from SYSTEM.CNF and written to a buffer.
-* The contents of the primary executable are appended to the buffer.
-* The buffer is hashed.
-
-#### PlayStation Portable
-The disc metadata and primary executable are hashed as follows:
-* The contents of the PSP_GAME\PARAMS.SFO file are written to a buffer. This contains the game attributes displayed in the menu, including the name and serial.
-* The contents of the primary executable (PSP_GAME\SYSDIR\EBOOT.BIN) are appended to the buffer.
-* The buffer is hashed.
-
-#### Sega CD / Sega Saturn
-* The first 512 bytes of sector 0 are hashed. This contains the volume header and ROM header. The first 16 bytes must be "SEGADISCSYSTEM  " for Sega CD or "SEGA SEGASATURN " for Sega Saturn. If not, discard as invalid.
-* Immediately following those 512 bytes are an arbitrary amount of code that validates the region and loads the primary executable. Without processing the code, we cannot determine what additional file(s) to hash, so this was determined to be sufficient as an alternative to hashing the entire CD.
-
-#### Sega Dreamcast
-The disc metadata and primary executable are hashed as follows:
-* The first 512 bytes of sector 0 are appended to the buffer. This contains the volume header and ROM header. The first 16 bytes must be "SEGA SEGAKATANA ". If not, discard as invalid.
-* The contents of the primary executable (as identified by the volume header) are appended to the buffer.
-* The buffer is hashed.
-
-#### SNES
-If the size of the file is 512 bytes more than a multiple of 8KB, the first 512 bytes are ignored and the remaining file contents are hashed. If the size of the file is not 512 bytes more than a multiple of 8KB, the entire file is hashed.
+## Wellback
+- **Mega Duck** uses the MD5 checksum.
