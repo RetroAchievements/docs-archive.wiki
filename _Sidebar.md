@@ -41,18 +41,14 @@
   - [Multi-Disc Games Tutorial](Multi-Disc-Games-Tutorial)
   - [Working with DLC for the PlayStation Portable](Working-with-DLC-for-the-PlayStation-Portable)
 
-## Achievements
-
-- [Achievement Design](Achievement-Design)
-- [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
+## Achievement Development
 - [How to Become an Achievement Developer](How-to-Become-an-Achievement-Developer)
-- [Set Development Roadmap](Set-Development-Roadmap)
-- [Badge and Icon Creation](Badge-and-Icon-Creation)
+- [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
+- [Game Identification](Game-Identification)
+- [Achievement Design](Achievement-Design)
 - [Achievement Scoring](Achievement-Scoring)
 - [Difficulty Scale and Balance](Difficulty-Scale-and-Balance)
-
-## Achievement Development
-
+- [Badge and Icon Creation](Badge-and-Icon-Creation)
 - [Achievement Development Overview](Achievement-Development-Overview)
 - Flags
   - [ResetIf Flag](ResetIf-Flag)
@@ -81,14 +77,14 @@
   - [Circumvent the Problem of a Counter Incrementing Twice in the Same Frame](Circumvent-the-Problem-of-a-Counter-Incrementing-Twice-in-the-Same-Frame)
   - [Creating a Timer with Reset If Hits based on the Speed of the Game](Creating-a-Timer-with-Reset-If-Hits-based-on-the-Speed-of-the-Game)
   - [Using Add Source and Deltas for Collectibles or Similar Achievements](Using-Add-Source-and-Deltas-for-Collectibles-or-Similar-Achievements)
+- [Set Development Roadmap](Set-Development-Roadmap)
 - [Achievement Templates](Achievement-Templates)
 - [Tips and Tricks](Tips-and-Tricks)
 - [Leaderboards](Leaderboards)
 - [Rich Presence](Rich-Presence)
-- Supported Systems
-  - [Console Specific Tips](Console-Specific-Tips)
-  - [Game Identification](Game-Identification)
-  - [libretro core support](libretro-core-support)
+- RA Tools (Pending)
+- [Console Specific Tips](Console-Specific-Tips)
+- [libretro core support](libretro-core-support)
 
 ## WIP
 
