@@ -10,6 +10,16 @@ So do **NOT** take these templates as a rule. They are here just for educational
 
 In these examples we use the following convention **0xLEVEL** is the memory address with the level ID; **0xLIFE** is the address used for the character life; **0xTIME** for time, **0xITEM** for getting an item, etc...
 
+- [Collecing an Item N Times](#collecting-an-item-n-times)
+- [Finish Level N](#finish-level-n)
+- [Finish Level N Before Time Reaches T](#finish-level-n-before-time-reaches-t)
+- [Finish Level N without Dying (or getting hit, using a weapon, etc.)](#finish-level-n-without-dying)
+- [Finish Level N with Item](#finish-level-n-with-item)
+- [Collect an Item in a Specific Level](#collect-an-item-in-a-specific-level)
+- [Collected 100 Percent of Something](#collected-100-percent-of-something)
+- [Circumvent the Problem of a Counter Incrementing Twice in the Same Frame](#circumvent-the-problem-of-a-counter-incrementing-twice-in-the-same-frame)
+- [Check for a Specific Value Changing to Another Specific Value Ten Times](#check-for-a-specific-value-changing-to-another-specific-value-ten-times)
+- [Conditional Resets](#conditional-resets)
 
 ## Collecting an Item N times
 
@@ -65,7 +75,7 @@ If not using the ResetIf we will have these conditions:
 And it would be enough to trigger the cheevo (at a wrong time). That's why we're using the `ResetIf` in this example.
 
 
-## Finish Level N before Time reaches T
+## Finish Level N Before Time Reaches T
 
 In this example we consider a game where the time decreases (e.g.: Super Mario Bros). Adapt it accordingly the time on your game has a different behavior.
 
@@ -127,7 +137,7 @@ Requirements 1-4 are the same as [Finish Level N](#finish-level-n) template.
 - 5: the player have the item
 
 
-## Collect an Item in a specific Level
+## Collect an Item In a Specific Level
 
 This template is for battery save or password protection for items. It avoids awarding "get item X" by loading to where player already has the item. It checks that an item is collected in the level/room ID it is supposed to be collected, and only allows it be earned at that time.
 
@@ -152,7 +162,7 @@ Even if the player loads a savestate and goes to the required level they will no
 It does not necessarily have to be level/Room ID. There are other ways to approach this problem, for example a unique Mem/Val that only occurs on collection. Etc.
 
 
-## Collected 100% of Something
+## Collected 100 Percent of Something
 
 This is limited battery save /password protection for when a player will collect 100% of something like clearing each stage in Super Mario world, or getting a 100% collection rate in Super Metroid. It's necessary so that a player cannot just load a save at 100% and get the achievement for free. (As usual there are other ways to approach this problem too.)
 
@@ -190,7 +200,7 @@ ID | Special? | Type | Memory   | Cmp | Type  | Mem/Val | Hits
 It can looks a bit confusing at a first sight, but maybe using a real example it can be more clear. Check the [Circumvent the Problem of a Counter Incrementing Twice in the Same Frame](Circumvent-the-Problem-of-a-Counter-Incrementing-Twice-in-the-Same-Frame).
 
 
-## Check for a specific value changing to another specific value ten times
+## Check for a Specific Value Changing to Another Specific Value Ten Times
 
 In this example we want to detect a value changing from `V1` to `V2` ten times:
 
