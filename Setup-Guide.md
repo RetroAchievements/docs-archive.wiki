@@ -31,7 +31,7 @@ Pending
 Pending
 ***
 ### RALibretro
-Pending
+Pending - for now, see [RALibretro](RALibretro)
 ***
 ### RAMeka
 Pending
