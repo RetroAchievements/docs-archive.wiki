@@ -30,7 +30,7 @@
 
 - [FAQ](FAQ)
 - [Emulator Support and Issues](Emulator-Support-and-Issues)
-- [How to contribute if you are not a developer](How-to-contribute-if-you-are-not-a-developer)
+- [Ways to Contribute](Ways-to-Contribute)
 - [RABot, the RA Discord Robot](RABot,-the-RA-Discord-Robot)
 - [Events](Events)
 - RAEmulators
