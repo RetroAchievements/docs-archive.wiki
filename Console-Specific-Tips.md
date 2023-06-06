@@ -1,6 +1,25 @@
 When excavating the memory of these old consoles it helps to know what the original creators of the games were working with in the first place. If you familiarize yourself with the quirks of your favorite console then set making will be easier and more accurate.
 
-## NES (RANes)
+
+- [NES](#nes)
+  - [Memory Mirroring](#memory-mirroring)
+- [Game Boy](#game-boy)
+  - [Memory Map](#memory-map)
+  - [ECHO RAM](#echo-ram)
+  - [GBC](#gbc)
+  - [GB and GBC BIOS](#gb-and-gbc-bios)
+- [Nintendo 64](#nintendo-64)
+  - [Using GameShark Codes for Addresses](#using-gameshark-codes-for-addresses)
+- [Nintendo DS](#nintendo-ds)
+- [Nintendo DSi (Bizhawk)](#nintendo-dsi-bizhawk)
+- [Neo Geo](#neo-geo)
+  - [Mandatory UniBIOS protection](#mandatory-unibios-protection)
+- [PlayStation](#playstation)
+- [PlayStation Portable](#playstation-portable)
+
+
+
+## NES
 
 ### Memory Mirroring
 
@@ -12,7 +31,7 @@ This is a feature of the NES that gave developers more ways of looking at memory
 
 This applies to RPS and leaderboards as well.
 
-## Game Boy (RAVBA)
+## Game Boy
 
 ### Memory Map
 
@@ -44,7 +63,7 @@ Bank switching (changing the value of 0xFF70) causes the memory in the 0xD000-0x
 
 It is not advisable to use these addresses for achievements if there is any alternative to doing so. As of January 2018, RALibretro will only display bank 0x00 at 0xFF70. RetroArch has fluctuating memory banks, but the various addresses do not function in the same manner as RAVisualBoyAdvance. At least until RetroArch receives a memory inspector, achievements using addresses from 0xD000-0xDFFF will only work within RAVisualBoyAdvance.
 
-### GB/GBC BIOS
+### GB and GBC BIOS
 
 RALibRetro and RetroArch support the GB/GBC BIOS, which shows the "Nintendo" and "GameBoy" logo before starting the game. This provides approximately four seconds where the main memory ($C000-$DFFF) hasn't been initialized and can't be trusted, and may cause achievements to trigger while loading the game for a subset of users who have the BIOS enabled.
 
@@ -63,7 +82,7 @@ After the BIOS completes, the block is blanked out with FF's, and repurposed for
 32-bit 0x00FC != 0x50E0013E
 ```
 
-## Nintendo 64 (RAP64)
+## Nintendo 64
 
 ### Using GameShark Codes for Addresses
 
