@@ -15,8 +15,6 @@
   - [Achievement Set Requirements](Achievement-Set-Requirements)
   - [Unwelcome Concepts](Unwelcome-Concepts)
   - [Set Plagiarism](Set-Plagiarism)
-  - [Achievement Scoring](Achievement-Scoring)
-  - [Difficulty Scale and Balance](Difficulty-Scale-and-Balance)
   - [Badge and Icons](Badge-and-Icon-Guidelines)
   - [Code Notes](Code-Notes)
   - [Editing Leaderboards](Editing-Leaderboards)
@@ -52,6 +50,8 @@
 - [How to Become an Achievement Developer](How-to-Become-an-Achievement-Developer)
 - [Set Development Roadmap](Set-Development-Roadmap)
 - [Badge and Icon Creation](Badge-and-Icon-Creation)
+- [Achievement Scoring](Achievement-Scoring)
+- [Difficulty Scale and Balance](Difficulty-Scale-and-Balance)
 
 ## Achievement Development
 
