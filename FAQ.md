@@ -6,11 +6,14 @@
 - [What are the white points?](#what-are-the-white-points)
 - [Will RetroAchievements support this or that console?](#will-retroachievements-support-this-or-that-console)
 - [How do I request an achievement set?](#how-do-i-request-an-achievement-set)
+- How do I make achievements?
+- How can I contribute?
 
 ## Emulation FAQ
 - [Where can I find ROMs?](#where-can-i-find-roms)
 - [Why do I get a message that some achievements are unsupported?](#why-do-i-get-a-message-that-some-achievements-are-unsupported)
 - [What do I do when the achievement isn't working right?](#what-do-i-do-when-the-achievement-isnt-working-right)
+- Which emulators and/or cores should I use?
 
 ## Account FAQ
 - [Why can't I see my new profile picture?](#why-cant-i-see-my-new-profile-picture)
