@@ -3,6 +3,7 @@
 - All game page information filled out, and game images uploaded (if you're not a full-dev, send the images to the code-reviewers).
 - Game Badges for each achievement (they don't need to be distinct from each other, just don't leave them blank).
 - Content covering up to completion so long as the game can be beaten. Whether it be defeating the final boss, completing a first loop, or completing all puzzles, achievement sets that do not cover at least beating the game are deemed unfinished and therefore subject to demotion. **Arcade-style games where the focus is on high scores (such as Pac-Man and Crystal Castles) are exempt from this rule.**
+  - Regarding compilation games, such as [Intellivision Classic Games (PlayStation)](https://retroachievements.org/game/13908), it is not required for every game in the compilation to have achievements. However, those that do have achievements must adhere to the above policy.
 - **Protection** for situations where the players can get achievements without effort, such as:
   - Demo mode;
   - In-game cheat codes;
