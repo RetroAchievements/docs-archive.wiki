@@ -1,3 +1,14 @@
+- [Overview](#overview)
+- [Example](#example)
+- [Start Conditions](#start-conditions)
+- [Cancel Conditions](#cancel-conditions)
+- [Submit Conditions](#submit-conditions)
+- [Value](#value)
+- [Value Format](#value-format)
+- [Design Tips](#design-tips)
+- [Score Wrapping](#score-wrapping)
+- [Further Help](#further-help)
+
 ## Overview
 
 This is how a game's Leaderboard List looks like on the website:
@@ -149,7 +160,7 @@ For the next Alt we increment the number of hits used in the loop detection as w
 ![image](https://user-images.githubusercontent.com/4047771/171064115-5680050d-e9d9-477f-9070-d45b7a353dc2.png)
 
 
-## Further help
+## Further Help
 
 There are unfortunately *MANY* ways to get this process wrong, so if you are having any trouble feel free to ask for help in our [Discord server](https://discord.gg/dq2E4hE).
 
