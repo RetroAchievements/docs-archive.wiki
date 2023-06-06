@@ -8,6 +8,7 @@ If you do not wish to become an achievement developer, but would still like to c
 - [Create Badges and Game Icons](#create-badges-and-game-icons)
 - [Help with the Documentation](#help-with-the-documentation)
 - [Participate in Events](#participate-in-events)
+- [Report Title and Description Errors](#report-title-and-description-errors)
 - [Playtesting](#playtesting)
 - [Compatibility Testing](#compatibility-testing)
 - [Write for RANews](#write-for-ranews)
@@ -63,10 +64,13 @@ If you have a github account and know the basics of Markdown, you can help with 
 
 Take a look at this page to know the details: [Contributing with the docs](Contributing-with-the-docs)
 
-
 ## Participate in Events
 
 Such as Achievement of the Week, Leaderboard of the Week or other events that happens on [our discord server](https://discord.gg/dq2E4hE).
+
+## Report Title and Description Errors
+
+Section Pending
 
 ## Playtesting
 
