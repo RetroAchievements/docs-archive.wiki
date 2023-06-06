@@ -1,3 +1,20 @@
+- [Introduction](#introduction)
+- [How Does it work?](#how-does-it-work)
+- [Example](#example)
+- [Macros](#macros)
+- [Lookups](#lookups)
+- [Format](#format)
+- [Built-in macros](#built-in-macros)
+- [Display](#display)
+- [Example Lookup Breakdown](#example-lookup-breakdown)
+- [Conditional Display Strings](#conditional-display-strings)
+- [Limits](#limits)
+- [Tips and Tricks](#tips-and-tricks)
+- [Value Properties](#value-properties)
+- [Unicode Standard Symbols](#unicode-standard-symbols)
+- [Developing Rich Presence](#developing-rich-presence)
+- [Parse Errors](#parse-errors)
+
 ## Introduction
 
 Rich Presence (RP) is **brief** overview of what active players are currently doing in their game. To have RP in a game you need a Rich Presence script, which is created by Developers. The script checks the player's game memory and reports the values of certain addresses with definitions assigned by the Developer such as which stage the player is on, how many lives they have, if the game is paused, what game mode they are playing, what the player has accomplished, etc. This information is reported back to the website once every two minutes.
@@ -152,7 +169,7 @@ As of the 1.0 version of the DLL, you can use predefined macros for the most com
 | `@ASCIIChar()` | n/a | Converts a value from 0x20-0x7F into a character using the ASCII character map. Other values will be converted to `?` |
 | `@UnicodeChar()` | n/a | Converts a value into a character using the 16-bit Unicode character map. Unknown values will be converted to `�` |
 
-### Display
+## Display
 
 Display is a string that gets shown in the 'Active Players' box on the front page and the 'Last Seen In' section of the player's profile.
 
