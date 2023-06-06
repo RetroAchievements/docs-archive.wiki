@@ -54,7 +54,7 @@ When these are acceptable:
 - `[Subset - Multi]` sets.
 
 ### Requires Complete Perfection
-Pending
+Section Pending
 
 ### Pointless Excessive Grinding
 Achievements that require long, repetitive tasks solely for the sake of saying you did it. If an achievement calls for spending countless hours making a character reach level 99 or farming for 99 of a certain item, but there is no actual purpose to it, then it does not have a place in a base set. 
@@ -76,16 +76,22 @@ When these are acceptable:
 - Secretive or intentionally vague achievement descriptions can be used to prevent major spoilers, so long as the achievements are unmissable progression. 
 
 ## Unwelcome Game Types
-Let's face it. There are some games, or 'games,' rather, that are not fit for achievements. Below is a list of said types of games that are not.
+Let's face it. There are some games, or 'games,' rather, that are not fit for achievements. Below is a list of said types of games that are usually not.
+
+- [Games That Lack Gameplay](#games-that-lack-gameplay)
+- [Compilations and Multi-Carts](#compilations-and-multicarts)
+- [Betas, Demos, and Prototypes](#betas-demos-and-prototypes)
 
 ### Games That Lack Gameplay
-Videos, music visualizers, jukeboxes, etc. These will not be accept without explicit approval. Approval will be handled via a vote by Developer Compliance and requires implementation of sufficiently creative concepts. Book sets are still allowed, but must be worth 0 points. Example: SporyTike's GBA Video Series was presented with the idea to include a leaderboard quiz at the end of each episode. This unique plan involved gameplay past pressing start and was approved.
+- Videos, music visualizers, jukeboxes, etc.
+  - These will not be accepted without explicit approval. Approval will be handled via voting by Developer Compliance and requires implementation of sufficiently creative concepts. For example: [Game Boy Advance Video Series](https://retroachievements.org/game/11843) was presented with the idea to include a leaderboard quiz at the end of each episode. This unique plan involved gameplay beyond just pressing start and was approved.
+- Book sets are still allowed, but must be worth 0 points.
 
 ### Compilations and Multi-Carts
 If a compilation or multi-cart features games that share the same console, then they are not allowed. An example of this is 6-Pak for Genesis/Mega Drive, which contains six Genesis/Mega Drive games.
 
-### Betas and Prototypes
-If there is no discernible unique content from the main game.
+### Betas, Demos, and Prototypes
+If the game ended up having an official release, then these are generally not allowed unless there is unique content. Games that only existed as betas, demos, or prototypes are typically fine, so long as they're actually playable (some prototypes barely qualify).
 
 ## Banned Titles
 We generally avoid banning titles, leaving content filtering up to individual users to decide. Even still, some titles are egregious enough to warrant removal from the site, both for the protection of the users and of the site itself. Below is an incomplete list of such titles, to be updated as necessary.
