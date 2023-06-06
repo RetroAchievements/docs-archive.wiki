@@ -1,31 +1,20 @@
-**Can this hack I've found/I've made be a new set on RetroAchievements?**
+RetroAchievements opens the doorway to include fun hack sets for players to enjoy.  The issue arising in such a broad category open to world of creativity being "What is allowed, and what is not allowed to have a set at RetroAchievements?" This page will go over the various types of hacks that are *not* allowed to have their own set and whether or not they are allowed to be linked to a base set.
 
-RetroAchievements opens the doorway to include fun hack sets for players to enjoy.  The issue arising in such a broad category open to world of creativity being "What is allowed, and what is not allowed to become a set at RetroAchievements?"
+- [Game Trainer Patches](#game-trainer-patches)
+- [Difficulty and Story Hacks](#difficulty-and-story-hacks)
+- [Bug-fix, Re-balancing and Utility Hacks](#bug-fix-re-balancing-and-utility-hacks)
+- [Beta Release, Prototype and "Testing" Hacks](#beta-release-prototype-and-testing-hacks)
+- [Cosmetic Hacks](#cosmetic-hacks)
+- [Consultation](#consultation)
 
 ## Game Trainer Patches
-
-**Not allowed under any circumstance**
-
-Hacks that include "game trainers" or integrated cheat features are (for obvious reasons) banned.
-
+- These are hacks that have integrated cheat features. For those familiar with GoodTool's naming scheme, ROMs with `[t1]`, `[t2]`, etc. in the title are examples of this.
+- These are not allowed to have their own sets or be linked to base sets under any circumstance. In fact, thousands of known hashes for these are linked to dummy game entries, such as [this one](https://retroachievements.org/linkedhashes.php?g=11623).
 
 ## Difficulty and Story Hacks
-
-**Often allowed**
-
-If a ROM hack has sufficient enough differences from the licensed game insomuch that the game can be considered an entirely different game than a unique set is **usually acceptable**. Consult [RAdmin](http://retroachievements.org/user/RAdmin) (shared mod mail account) for specific approval.
-
-- Remember that:  If a rom hack has sufficient enough differences from the licensed game insomuch that the game can be considered an entirely different game than its original existing set, it is **usually acceptable**. Consult [RAdmin](http://retroachievements.org/user/RAdmin) (shared mod mail account) for specific approval.
-
-These kinds of ROM hacks will get their own entry in the database.
-
-Examples:
-
-- [Metroid - Rogue Dawn](http://retroachievements.org/Game/9597)  
-- [Castlevania: The Holy Relics](http://retroachievements.org/game/11655)  
-- [Super Mario 64: Last Impact](http://retroachievements.org/game/12733)
-- [Super Metroid: Redesign](http://retroachievements.org/game/820)
-
+- If a hack has sufficient enough differences from the base game insomuch that the hack can be considered an entirely different game, then yes, a unique set is usually acceptable. Linking these to the base set is not recommended since they will likely break the set.
+  - Examples include [Metroid - Rogue Dawn](http://retroachievements.org/Game/9597), [Castlevania: The Holy Relics](http://retroachievements.org/game/11655), [Super Mario 64: Last Impact](http://retroachievements.org/game/12733), and [Super Metroid: Redesign](http://retroachievements.org/game/820).
+- If the hack does not have enough differences from the base game, but there are good achievement ideas exclusive to the hack, then consider doing a compilation of hacks or incorporating them into a bonus set.
 
 ## Bug-fix, Re-balancing and Utility Hacks
 
@@ -77,7 +66,7 @@ Examples:
 - [Chrono Trigger, T+Rus_Chief-NET](http://chief-net.ru/index.php?option=com_content&task=view&id=15&Itemid=29); English to Russian Translation for [Chrono Trigger](http://retroachievements.org/Game/319)
 
 
-## Cosmetic / Sprite Hacks
+## Cosmetic Hacks
 
 **Usually allowed**
 
