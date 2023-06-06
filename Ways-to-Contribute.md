@@ -13,6 +13,7 @@ If you do not wish to become an achievement developer, but would still like to c
 - [Compatibility Testing](#compatibility-testing)
 - [Write for RANews](#write-for-ranews)
 - [Create RAGuides](#create-raguides)
+- [Help with RAPatches](#help-with-rapatches)
 
 ## Report Broken Achievements
 
@@ -82,8 +83,12 @@ Section Pending
 
 ## Write for RANews
 
-Section Pending
+Section Pending - for now, see the [RANews Repository](https://github.com/RetroAchievements/RANews).
 
 ## Create RAGuides
 
-Section Pending
+Section Pending - for now, see the [RAGuides Repository](https://github.com/RetroAchievements/guides).
+
+## Help with RAPatches
+
+Section Pending - for now, see the [RAPatches Repository](https://github.com/RetroAchievements/RAPatches).
