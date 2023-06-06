@@ -1,3 +1,11 @@
+- [Memory Digging Tips](#memory-digging-tips)
+- [Achievement Creation Tips](#achievement-creation-tips)
+- [Naming Convention Tips](#naming-convention-tips)
+- [Tricks](#tricks)
+  - [Finding the Address for Demo Mode](#finding-the-address-for-demo-mode)
+  - [Address Watcher](#address-watcher)
+
+
 ## Memory Digging Tips
 
 See also: [Memory Inspector Overview](Memory-Inspector-Overview).
@@ -57,7 +65,7 @@ See also: [Unwelcome Concepts](Developers-Code-of-Conduct#unwelcome-concepts) an
 
 ## Tricks
 
-### Finding the address for Demo Mode
+### Finding the Address for Demo Mode
 
 An usual trick to start filtering addresses to find the Demo Mode is to let the demo begin and then start to filter `=` "Last Known Value" and press "Filter" many times, stopping right before the demo ends (be careful to not filter after the demo ends).
 
