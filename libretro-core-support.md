@@ -1,5 +1,11 @@
 For a libretro core to support RetroAchievements, it must expose memory and it must not modify the game files. Everything else should be handled by the libretro frontend (i.e. RetroArch or RALibretro).
 
+- [Exposing Memory](#exposing-memory)
+- [Immutable Game Data](#immutable-game-data)
+- [Core Settings](#core-settings)
+- [Save States](#save-states)
+- [Disabling Support](#disabling-support)
+
 ### Exposing Memory
 
 First, find the memory regions expected by RetroAchievements by looking for the mapping associated to the console in [consoleinfo.c](https://github.com/RetroAchievements/rcheevos/blob/develop/src/rcheevos/consoleinfo.c). It will look something like this:
