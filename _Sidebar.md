@@ -91,6 +91,7 @@
 - [WIP User Code of Conduct](WIP-User-Code-of-Conduct)
 - [WIP CoC FAQ](WIP-CoC-FAQ)
 - [WIP Content Guidelines](WIP-Content-Guidelines)
+- [WIP-Jr](WIP-Jr)
 - [WIP---Dev-Tips---Code-Notes-En-Masse](WIP---Dev-Tips---Code-Notes-En-Masse)
 
 ---
