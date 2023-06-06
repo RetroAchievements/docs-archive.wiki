@@ -82,7 +82,7 @@
 - [Tips and Tricks](Tips-and-Tricks)
 - [Leaderboards](Leaderboards)
 - [Rich Presence](Rich-Presence)
-- RA Tools (Pending)
+- [RATools](RATools)
 - [Console Specific Tips](Console-Specific-Tips)
 - [libretro core support](libretro-core-support)
 
