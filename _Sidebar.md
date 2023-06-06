@@ -27,13 +27,11 @@
 ## General
 
 - [FAQ](FAQ)
+- [Setup Guide](Setup-Guide)
 - [Emulator Support and Issues](Emulator-Support-and-Issues)
 - [Ways to Contribute](Ways-to-Contribute)
 - [RABot, the RA Discord Robot](RABot,-the-RA-Discord-Robot)
 - [Events](Events)
-- RAEmulators
-  - [RAQUASI88](RAQUASI88)
-  - [RALibretro](RALibretro)
 - [Overlay Themes](Overlay-Themes)
 - [Useful Links](Useful-Links)
 - [Contributing with the docs](Contributing-with-the-docs)
