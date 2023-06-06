@@ -2,6 +2,23 @@ Here is an overview of the **Memory Inspector** and its features. This tool can 
 
 **See also**: [Memory Digging Tips](Tips-and-Tricks#memory-digging-tips).
 
+- [Memory Inspector Dialog](#memory-inspector-dialog)
+  - [1. New Search](#1-new-search)
+  - [2. Filter](#2-filter)
+  - [3. Results](#3-results)
+  - [4. Code Notes](#4-code-notes)
+  - [5. Memory View](#5-memory-view)
+  - [Memory Bookmarks](#memory-bookmarks)
+- [Reading Data in the Memory Viewer](#reading-data-in-the-memory-viewer)
+  - [Decimal, Binary, and Hexadecimal Notations](#decimal-binary-and-hexadecimal-notations)
+  - [Memory Viewer Modes](#memory-viewer-modes)
+    - [8-Bit Mode](#8-bit-mode)
+      - [16 and 32-Bit Mode](#16-and-32-bit-mode)
+  - [Working with Sizes Smaller Than 8-Bit](#working-with-sizes-smaller-than-8-bit)
+    - [Single Bits](#single-bits)
+    - [Upper4 and Lower4](#upper4-and-lower4)
+- [Memory Sizes Diagram](#memory-sizes-diagram)
+
 ## Memory Inspector Dialog
 
 ![memoryinspector-num](https://user-images.githubusercontent.com/32680403/82169863-05dfa480-9880-11ea-8bb0-7873ef2f9d53.png)
@@ -96,9 +113,9 @@ You can change the size or format of a bookmark by clicking on the field and sel
 
 From here you can also Freeze any bookmarks. This is helpful for things like health or consumables. Keep in mind, freezing occurs **1 frame after gameplay.** This means that even when frozen, the value will change for at least one frame before returning to the frozen value. Frozen bookmarks will be displayed as yellow.
 
-## Reading data in the Memory Viewer
+## Reading Data in the Memory Viewer
  
-### Decimal, Binary and Hexadecimal notations
+### Decimal, Binary, and Hexadecimal Notations
 
 To work well with the Memory Viewer, it's important to understand at least the basics of binary and hexadecimal numeral notations. Here are good sources of information about this matter without going into extreme details:
 
@@ -144,7 +161,7 @@ More facts about the different number notations:
 - Eight hex digits represent 32 bits and can range from `0`to `4294967295`.
 
 
-### Memory Viewer modes
+### Memory Viewer Modes
 
 The bottom part of the Memory Inspector is what we call the Memory Viewer:
 
@@ -152,13 +169,13 @@ The bottom part of the Memory Inspector is what we call the Memory Viewer:
 
 You can see data in Memory Viewer using 8, 16 or 32-bit modes.
 
-#### 8-bit mode
+#### 8-Bit Mode
 
 By default, the Memory Viewer shows data in 8-bit mode. This displays each byte of memory as a separate two-character hexadecimal value. And each byte has its own address.
 
 Sixteen bytes are shown per line. The address of a byte can be determined by adding the row index (displayed to the left of the viewer) to the column index (displayed above the viewer). Using the [image above](#memory-viewer-modes) as an example, the cursor is at `0x002a7` (`0x002a0` + `7`).
 
-#### 16/32-bit mode
+#### 16 and 32-bit Mode
 
 Before we talk about 16-bit mode and 32-bit mode, it's important to know about endianness:
 
@@ -183,11 +200,11 @@ In the [image of the Memory Viewer above](#memory-viewer-modes) you can see that
 Similarly, in 32-bit mode, the four bytes from `0x0002c0` to `0x0002c3` are displayed as a single 32-bit value `0x252939ce` at address `0x0002c0`, but there are also 32-bit values at `0x0002c1`, `0x0002c2`, and `0x0002c3`.
 
 
-### Working with sizes smaller than 8-bit
+### Working with Sizes Smaller Than 8-Bit
 
 In addition to the 8-bit, 16-bit and 32-bit sizes described above, there are additional sizes that can be used when writing achievements (in the Achievement Editor).
 
-#### Single bits
+#### Single Bits
 
 In the memory viewer when an 8-bit address is selected you will see something like the image below (in the image: a byte with the value `6f` is selected; the bits are highlighted with an orange circle):
 
@@ -216,6 +233,6 @@ Looking at the [memory size diagram](#memory-sizes-diagram) below, a byte at add
 
 Occasionally you will only be interested working with a single hexadecimal digit. Using the [memory size diagram](#memory-sizes-diagram) as an example, an achievement condition where `Upper4 0x00a274 = 0x2` would be true. A condition where `Lower4 0x00a274 = 0x3` would be true.
 
-### Memory Sizes diagram
+### Memory Sizes Diagram
 
 ![memsizes](https://user-images.githubusercontent.com/32680403/45276439-8cbf6580-b47f-11e8-803c-7e7e391a9e55.png)
