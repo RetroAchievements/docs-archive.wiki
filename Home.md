@@ -16,7 +16,7 @@ The complete list of pages is on the sidebar, but here's a brief description of 
 
 - [Events](Events): learn about the various community events that take place at RetroAchievements.
 
-- [How to contribute if you are not a developer](How-to-contribute-if-you-are-not-a-developer): if you don't know how to develop achievements, there are many other ways to contribute with the community.
+- [How to contribute if you are not a developer](Ways-to-Contribute): if you don't know how to develop achievements, there are many other ways to contribute with the community.
 
 
 ## Translations
