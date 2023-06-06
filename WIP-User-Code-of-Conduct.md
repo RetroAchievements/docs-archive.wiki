@@ -90,7 +90,7 @@ If you've been banned and want to appeal to have your account access back, pleas
 
 ## Cheating
 
-Check the [Global Leaderboard and Achievement Hunting Rules](global-leaderboard-and-achievement-hunting-rules.md).
+Check the [Global Leaderboard and Achievement Hunting Rules](Global-Leaderboard-and-Achievement-Hunting-Rules).
 
 
 ## FAQ
