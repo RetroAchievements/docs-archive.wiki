@@ -42,7 +42,7 @@ Any aspiring dev must demonstrate understanding of the following concepts:
 - [Alt Groups](Alt-Groups)
 - Memory sizes: [8-bit](Memory-Inspector-Overview#8-bit-mode) and [single bit](Memory-Inspector-Overview#single-bits)
 - Achievement logic comparisons besides ``=``, such as ``>``, ``<``, ``!=``
-- [Adding badges to an achievment](How-to-contribute-if-you-are-not-a-developer#make-badges-for-achievements)
+- [Adding badges to an achievment](Ways-to-Contribute)
 - [Creating accurate descriptions for achievements](Developers-Code-of-Conduct#basic-achievement-design-guidelines)
 - Add appropriate [protections](Getting-Started-as-an-Achievement-Developer#important-tips)
 - Make a [stable achievement set](Getting-Started-as-an-Achievement-Developer#important-tips)
@@ -55,7 +55,7 @@ Any aspiring dev must demonstrate understanding of the following concepts:
 
 Here is a list of some advanced concepts/techniques. **They are not required to become a Developer**, but are listed here to let the jr-dev know the possibilities of the Achievement's logic.
 
-- Hit count as timer (like in [this example](Using-Hit-Counts-as-a-Timer) and [this one](Creating-a-Timer-with-ResetIf-Hits-based-on-the-Speed-of-the-Game))
+- Hit count as timer (like in [this example](Using-Hit-Counts-as-a-Timer) and [this one](Creating-a-Timer-with-Reset-If-Hits-based-on-the-Speed-of-the-Game))
 - [ResetIf Checkpoints](Achievement-Templates#finish-level-n-without-dying-or-getting-hit-using-a-weapon-etc)
 - [ResetIf with Hitcount](ResetIf-Flag#resetif-with-hit-counts)
 - [PauseIf with Hitcount](PauseIf-Flag#pauseif-with-hit-counts)
