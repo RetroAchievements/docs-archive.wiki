@@ -42,6 +42,7 @@
   - [Working with DLC for the PlayStation Portable](Working-with-DLC-for-the-PlayStation-Portable)
 
 ## Achievement Development
+- [Developer Docs](Developer-Docs)
 - [How to Become an Achievement Developer](How-to-Become-an-Achievement-Developer)
 - [Getting Started as an Achievement Developer](Getting-Started-as-an-Achievement-Developer)
 - [Game Identification](Game-Identification)
