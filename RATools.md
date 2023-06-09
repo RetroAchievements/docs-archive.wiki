@@ -30,6 +30,7 @@ Many achievement developers' RAScripts are publicly available and are a great re
 - [AuburnRDM](https://github.com/AuburnRDM/RetroAchievements)
 - [Bartis1989](https://github.com/Bartis1989/rascripts)
 - [BenGhazi](https://github.com/Ben-Ghazi/RAScripts)
+- [Bilalscape12](https://github.com/Bilalscape12/RetroAchievements)
 - [Bryan1150](https://github.com/Bryan1150/RAScripts)
 - [Etron](https://github.com/Etron-RA/RetroAchievements)
 - [FRAN269](https://github.com/FRAN269/RAScripts)
