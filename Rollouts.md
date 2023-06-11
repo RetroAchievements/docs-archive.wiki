@@ -31,48 +31,23 @@ It's worth noting that these are general guidelines that apply to all rollouts. 
 
 |Launch Date|Console|Number of Sets on Launch Day|Relevant Links|
 |:-:|:-:|:-:|:-:|
-|2019-09-07|PlayStation|28|[Launch Post](https://retroachievements.org/viewtopic.php?t=9302)|
-|2021-10-01|PlayStation Portable|38|[Launch Post](https://retroachievements.org/viewtopic.php?t=14016)|
-|2022-02-12|Dreamcast|34|[Launch Post](https://retroachievements.org/viewtopic.php?t=15276)|
-|2022-03-28|Amstrad CPC|30|[Launch Post](https://retroachievements.org/viewtopic.php?t=15835)|
-|2022-05-08|Arduboy<br>WASM-4|38<br>25|[Launch Post](http://retroachievements.org/viewtopic.php?t=16456)
-|2022-07-28|Fairchild Channel F<br>Mega Duck|??<br>??|[Launch Post](https://retroachievements.org/viewtopic.php?t=17590)|
-|2022-10-01|PlayStation 2|80+|[Rollout Post](https://retroachievements.org/viewtopic.php?t=11108)|
-|2023-04-16|Nintendo DSi|40+|[Rollout Post](https://retroachievements.org/viewtopic.php?t=21246)|
-|Pending|Atari Jaguar CD|??|Pending|
+|2019-09-07|PlayStation|28|[Forum Topic](https://retroachievements.org/viewtopic.php?t=9302)|
+|2021-10-01|PlayStation Portable|38|[Forum Topic](https://retroachievements.org/viewtopic.php?t=14016)|
+|2022-02-12|Dreamcast|34|[Forum Topic](https://retroachievements.org/viewtopic.php?t=15276)|
+|2022-03-28|Amstrad CPC|30|[Forum Topic](https://retroachievements.org/viewtopic.php?t=15835)|
+|2022-05-08|Arduboy<br>WASM-4|38<br>25|[Forum Topic](http://retroachievements.org/viewtopic.php?t=16456)
+|2022-07-28|Fairchild Channel F<br>Mega Duck|??<br>??|[Forum Topic](https://retroachievements.org/viewtopic.php?t=17590)|
+|2022-10-01|PlayStation 2|92|[Forum Topic](https://retroachievements.org/viewtopic.php?t=11108)|
+|2023-04-16|Nintendo DSi|45|[Forum Topic](https://retroachievements.org/viewtopic.php?t=21246)|
+|2023-06-04|Atari Jaguar CD|12|[Forum Topic](https://retroachievements.org/viewtopic.php?t=21898)|
+|Pending|Interton VC 4000|??|Pending|
+|Pending|Elektor TV Games Computer|??|Pending|
+|Pending|Arcadia 2001|??|Pending|
+|Pending|Uzebox|??|Pending|
+|Pending|TI-83|??|Pending|
+|Pending|Neo Geo CD|??|Pending|
+|Pending|Commodore 64|??|Pending|
+|Pending|ZX Spectrum|??|Pending|
 
-## Future Rollouts
 
-Please note that there are no guarantees on when the following consoles will receive support for achievements. The number of interested developers are taken from poll results from 2022-02-05 - 2022-02-08. 
 
-|Console|Number of Interested Developers|
-|:-:|:-:|
-|Amiga| 15 |
-|Atari 5200| 12 |
-|Atari ST| 13 |
-|Cassette Vision| 7 |
-|Commodore 64| 20 |
-|DOS| 31 |
-|FM Towns| 8 |
-|Game & Watch| 16 |
-|GameCube| 51 |
-|Neo Geo CD| 11 |
-|Nintendo 3DS| 46 |
-|Nokia N-Gage| 17 |
-|Oric| 8 |
-|PC-6001 Series| 8 |
-|PC-9800| 17 |
-|Philips CD-I| 20 |
-|Sega Pico| 9 |
-|Sharp X1| 10 |
-|Sharp X68000| 9 |
-|Super Cassette Vision| 10 |
-|Thomson TO8| 7 |
-|TIC-80| 7 |
-|VIC-20| 8 |
-|Wii| 43 |
-|Wii U| 31 |
-|Xbox| 32 |
-|Zeebo| 12 |
-|ZX Spectrum| 13 |
-|ZX81| 9 |
