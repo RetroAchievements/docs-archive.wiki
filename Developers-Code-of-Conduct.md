@@ -20,13 +20,11 @@ This document covers developers' rights, responsibilities, and rules for fair pl
 
 ## Developers must do the following to keep in good standing:
 
-- When planning to work on a new game, claim the game before starting work on it.
-- Only claim games when you are [free of unaddressed tickets](#handling-tickets).
-- Keep your work free from [unwelcome concepts](#unwelcome-concepts).
-- Use [protective code](#every-achievement-set-must-have), preventing potential cheating and exploits.
-- Leave accurate [code notes](#code-notes) for each achievement condition you use.
+- Keep your work free from [unwelcome concepts](Unwelcome-Concepts).
+- Use [protective code](Achievement-Set-Requirements), preventing potential cheating and exploits.
+- Leave accurate [code notes](Code-Notes) for each achievement condition you use.
 - For set revisions, follow the [revision policy](Achievement-Set-Revisions).
-- [Resolve tickets](#handling-tickets) and leave notes each time you do.
+- [Resolve tickets](Handling-Tickets) and leave notes each time you do.
 - Like a wiki, once you publish your work, you are giving it over to the community to be [reviewed and reworked over time](#achievementset-ownership).
 
 ## Revisions - Working on Sets with Existing Achievements
