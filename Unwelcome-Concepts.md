@@ -1,3 +1,4 @@
+
 - [Unwelcome Concepts](#unwelcome-concepts)
 - [Unwelcome Game Types](#unwelcome-game-types)
 - [Banned Titles](#banned-titles)
@@ -17,15 +18,18 @@ You can and should always be as creative as you can be, but there are some conce
 - ["Secret" Achievements](#secret-achievements)
 
 ### Achievement Spam
+
 It is bad design to have achievements popping too frequently. An example of this is unlocking achievements for both defeating a boss as well as obtaining a specific item after the fight. 
 
 When these are acceptable:
+
 - Using the above example: If the achievement for defeating the boss is challenge-based, such as damageless. It is not a guaranteed unlock simply by playing.
 - If the achievements are stackable.
   - Defeating a boss on normal or higher difficulty + defeating the same boss on hard difficulty.
   - Opening the last chest in an area + opening all chests in the game
 
 ### Playing Poorly Without Purpose
+
 Achievements for dying, getting a game over, or repeatedly failing a task just for the sake of it are unnecessary. 
 
 When these are acceptable:
@@ -33,9 +37,11 @@ When these are acceptable:
 - If playing poorly results in a humorous or otherwise interesting in-game acknowledgement such as being awarded a helmet for taking too many head shots.
 
 ### Zero Effort Without Purpose
+
 Examples of this are achievements for simply starting a game, collecting a single coin, watching a video, etc.
 
 When these are acceptable:
+
 - "Disclaimer" achievements that are meant to address the player about restrictions in the achievement sets. These should only exist when the player can lock themselves out of multiple achievements without even realizing it.
 - Not skipping an opening cinematic if it had been considered a big deal at the time.
 - Addressing something fun, historical, or interesting.
@@ -44,22 +50,28 @@ When these are acceptable:
 Achievements for performing tasks that are only possible by using glitches, exploiting bugs, etc. are not allowed in a base set. Glitches/Bugs are errors within a game's code which often cause unintended behavior. Examples are memory overflow, incorrectly loaded levels, and clipping into objects.
 
 When these are acceptable:
+
 - Historically significant glitches and well-known, easy-to-execute glitches of importance to the game's community are allowed with the approval of DevCompliance. It should be clear that the glitch is needed for the achievement(s) and serve to highlight the glitch's importance or significance.
 - A `[Subset - Glitch Showcase]` or `[Subset - Bonus]`.
 
 ### Requires Two Players
+
 Achievements that require input from at least one other player are not allowed in a base set.
 
 When these are acceptable:
+
 - `[Subset - Multi]` sets.
 
 ### Requires Complete Perfection
+
 Section Pending
 
 ### Pointless Excessive Grinding
+
 Achievements that require long, repetitive tasks solely for the sake of saying you did it. If an achievement calls for spending countless hours making a character reach level 99 or farming for 99 of a certain item, but there is no actual purpose to it, then it does not have a place in a base set. 
 
 When these are acceptable:
+
 - Subsets, whether devoted to max levels (if approved) or a typical Bonus set.
 - The player is awarded in-game for the grind.
 
@@ -73,6 +85,7 @@ Games or mini-games where the randomness is a major aspect.
 When the player has no indication of what they're going after.
 
 When these are acceptable:
+
 - Secretive or intentionally vague achievement descriptions can be used to prevent major spoilers, so long as the achievements are unmissable progression. 
 
 ## Unwelcome Game Types
@@ -83,17 +96,21 @@ Let's face it. There are some games, or 'games,' rather, that are not fit for ac
 - [Betas, Demos, and Prototypes](#betas-demos-and-prototypes)
 
 ### Games That Lack Gameplay
+
 - Videos, music visualizers, jukeboxes, etc.
   - These will not be accepted without explicit approval. Approval will be handled via voting by Developer Compliance and requires implementation of sufficiently creative concepts. For example: [Game Boy Advance Video Series](https://retroachievements.org/game/11843) was presented with the idea to include a leaderboard quiz at the end of each episode. This unique plan involved gameplay beyond just pressing start and was approved.
 - Book sets are still allowed, but must be worth 0 points.
 
 ### Compilations and Multi-Carts
+
 If a compilation or multi-cart features games that share the same console, then they are not allowed. An example of this is 6-Pak for Genesis/Mega Drive, which contains six Genesis/Mega Drive games.
 
 ### Betas, Demos, and Prototypes
+
 If the game ended up having an official release, then these are generally not allowed unless there is unique content. Games that only existed as betas, demos, or prototypes are typically fine, so long as they're actually playable (some prototypes barely qualify).
 
 ## Banned Titles
+
 We generally avoid banning titles, leaving content filtering up to individual users to decide. Even still, some titles are egregious enough to warrant removal from the site, both for the protection of the users and of the site itself. Below is an incomplete list of such titles, to be updated as necessary.
 
 | Title | Year | Platform |
