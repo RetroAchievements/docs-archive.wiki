@@ -8,27 +8,33 @@ Icons are **user uploaded** images that are used throughout the site to represen
 
 ### Designing New Game Icons - Styling Guide
 
-When designing a new game icon consider the following: Much of the community prefers that **game icons use art assets that were made for the original game;**
+#### Game Mastery Icons must represent the associated game by using 'Official' art only.
+- Sprites from the game (or models)
+- Box Art / Regional Box Art
+- Concept Art
+- CD / OST Art
+- Manual Art
+- Guidebook Art
+- Advertisements
+- Or any other 'Official' Source of artwork.
 
-- from inside the game, 
-- or for the game documents, 
-- or for the game manual, 
-- or for promotional material,
-- and so on; art created by the original team.
+#### Mastery Icons must not
+- Use art from a different port
+- Use fan art sourced from external sources
+- Contain anything vulgar, offensive or pornographic
 
-Using more current designs (or fan art) for classic video game characters might be seem appealing. But many find this is _disrespectful to the source material_.
+#### Mastery Icons may
+- Add in custom borders or other adornments
+- Stylize official art or combine different official art sources
+- Use official art from a different regional release on the same console, unless that regional release has its own game page entry
+- Use fan art created by the icon creator, but it must be approved by the art team prior to uploading or any icon gauntlet vote.
+
+#### Exceptions
+- If two different ports use the same key art, that art may be used for either port.
+- Hacks - Most hacks use the same sprites from its source game. Other art that represents the game in a meaningful way may be used as long as it is not on the excluded list above (such as external fan art). Art by the developer of the hack may also be used.
+- Movie-Licensed/Movie Tie-In Games may use artwork that was used to promote the movie.
 
 ![mario time](https://user-images.githubusercontent.com/32706333/52103977-93bd5080-25a5-11e9-9226-4f1af1bbfa81.png)
-
-#### Flexibility for the Styling Guide
-
-- For unlicensed games or ``~hacks~`` where there is little original art available non-official art might be reasonable.
-- Making modifications to the art assets available for would usually be reasonable.
-- Using outside or hand-made assets, say for a title or border, would be reasonable so long as the main subject uses official art.
-
-#### Do I Have to Follow This Styling Guide?
-
-The style you choose for your designs is still up to you. You can break these rules so long as you do not break any copyright law, or upload anything vulgar, offensive or pornographic.
 
 ### Other Icon Design Tips
 
@@ -37,8 +43,7 @@ The style you choose for your designs is still up to you. You can break these ru
 
 #### Icon File and Size - Best Practices
 
-- Uploaded Icons should be square (have the same X and Y dimensions), otherwise the resulting image will be distorted and ugly.
-- Upload using non-interlaced PNG format; avoid using a transparency layer as it will come out in the end with a flat white box.
+- Upload using non-interlaced PNG format; avoid using a transparency layer for the background as it will come out in the end with a flat white box.
 - Design mastery Icons images at 96x96
 - Icons should be made in a way that the subject is clear even when sized at 32x32 as they are often reduced to this size, like on the global feed.
 
@@ -61,9 +66,9 @@ Yes, you absolutely can, but they are subject to [revisions](Achievement-Set-Rev
 
 ### What happens to the image when you upload a game Icon
 
-When uploaded, your Icon images are reduced to a maximum 96x96 32-bit colour PNG. If you upload an Icon that is smaller than 96x96 the image uploaded will retain its original size. 
+When uploaded, your Icon images will be rejected unless they are a 96x96 32-bit colour PNG. If you upload an Icon that is smaller than 96x96 the image uploaded will retain its original size.
 
-The same is true for Badges, except Badges maximum size is 64x64. (Profile images maximum is 128x128.)
+The same is true for Badges, except Badge size is 64x64. (Profile images maximum is 128x128.)
 
 
 ### Icon server files
@@ -117,7 +122,6 @@ Badges are the user created images for individual achievements of a game.
 
 #### Badge file and size - best practices
 
-- Uploaded Badges should be square (have the same X and Y dimensions), otherwise the resulting image will be distorted and ugly.
 - Upload using non-interlaced PNG format; avoid using a transparency layer as it will come out in the end with a flat white box.
 - Design images at 64x64. You may wish to check them at 48x48 and 32x32 just to see how they will look in contexts where the site resizes them to those smaller sizes.
 - Badges should be made in a way that the subject is clear even when sized at 32x32, as they are often reduced to this size, like on the global feed.
