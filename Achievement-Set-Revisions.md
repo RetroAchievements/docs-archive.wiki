@@ -106,21 +106,15 @@ The Icon Gauntlet is used to vote for new game icons or new badges for a set. Wi
 
 Any user wanting to change the game icon or badges of a set need to:
 
-1. Create the game icon or new badges. For more info, see [Badge and Icon Creation](http://docs.retroachievements.org/Badge-and-Icon-Creation/).
+1. Contact any active developers or claimants of the set. They may have design considerations for the icon or badges to best fit the set.  Doing this might also avoid needing a gauntlet vote if your icon or badges are preferred by them. Both parties should work together to come to a satisfactory proposal. Wait for a response before starting an icon gauntlet vote.
 
-2. Upload the work on an image sharing site.
+2. Create the game icon or new badges. For more info, see [Badge and Icon Creation](http://docs.retroachievements.org/Badge-and-Icon-Creation/).
 
-3. Post your images in [the correct forum topic](https://retroachievements.org/viewtopic.php?t=8064). 
+3. Upload the work on an image sharing site.
 
-    - Add the `[game=GameID]` tag and insert the Game ID which can be found in the URL of the game's page.
+4. Consider sharing samples of your badges or icons in [`#gauntlet-discussion`](https://discord.com/channels/310192285306454017/650851861590573077) prior to starting the revision vote. This will help polish any issues and avoid multiple updates to the gauntlet.
 
-    - Add the `[img=http://YourImageURL.png]` tag and insert the URL from your image into it along side the one which should be replaced and mark which of them is the new one.
-
-    - An example of a typical game icon vote can be seen [here](https://u.cubeupload.com/televandalist/docsrevisionvote.png).
-
-    - An example of a typical badge vote can be seen [here](https://u.cubeupload.com/televandalist/docsicongauntlet.png).
-
-4. Post links to the old icon/badges and their contenders in the `#revision-voting` channel on Discord by using the following template:
+5. Post links to the old icon/badges and their contenders in the [`#revision-voting`](https://discord.com/channels/310192285306454017/527943666812321795) channel on Discord by using the following template:
 
 <details>
 <summary>Discord Templates</summary>
@@ -135,7 +129,7 @@ Discord only embeds 4 images at maximum in a single post (current icon vs. 3 con
 `?quickpoll (game/hub page link) | Current | Contender 1 | Contender 2 | Contender 3 | Contender 4 | Contender 5 | Contender 6 (single image montage link with all icons)`<br>
 </details>
 
-5. Voting will be active for 24 hours. If the voting passes, a developer can replace the Icon/Badges.
+6. Voting will be active for 24 hours. If the voting passes, a developer can replace the Icon/Badges.
 
 
 **Notes:**
