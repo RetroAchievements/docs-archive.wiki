@@ -2,7 +2,7 @@
 
 ### 1. Are you free of tickets?
 
-Before working on new games you must resolve all open tickets you have. Once you're free of tickets, then go ahead.
+Before working on new games you must address all open tickets you have. Once you're free of tickets, then go ahead. Tickets are addressed when they are either resolved/closed for a valid reason with a comment on the ticket, or when transferred to reporter and awaiting further information (such as more details, reproduction steps, or save states).
 
 ### 2. Is the game present on the database?  
 
@@ -30,11 +30,13 @@ Look deeper. Often there are multiple entries in the database for the same game 
 
 ### 4. Is another developer working on the game?
 
-To be sure if there's another dev working on a game, check the game's official forum topic (that's the official way to [reserve a game to work on](Developers-Code-of-Conduct#reserving-a-game-for-achievement-development)). This is needed to avoid conflicts between multiple devs working on the same game.
+To be sure if there's another dev working on a game, check the game's claims on the game page. This is needed to avoid conflicts between multiple developers working on the same game.
 
 #### Yes
 
-It may be possible that developer has stopped working on it. Developers are expected to renew their reservation every three months. Look at the time stamps to see when the developer posted a reservation for development. If the developer has not stated or renewed their reservation on the game after three months you can assume it has been abandoned and then you can post your plans to work.
+If this is the case, you may not work on the game unless the developer(s) with the claim agree to a collaboration. Do not make a collaboration claim without approval the developer(s) working on the set.
+
+Developers are expected to renew their reservation every three months. Look at the time stamps on the claims history to see when the developer posted a reservation for development. If the developer has not stated or renewed their reservation on the game after three months the claim will expire and then you can make a claim and post your plans to work.
 
 #### No
 
