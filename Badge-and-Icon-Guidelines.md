@@ -27,18 +27,33 @@ When someone mentions badges, they could be talking about one of two things:
 ### Designing New Badges
 Achievement badges should refer in some way to what the achievement is about - i.e. a picture of the boss, level or collectible that the achievement requires the player to get to. 
 
-When designing a new game icon, consider the following: much of the community prefers that mastery badges use art assets from the following:
-- The game itself
-- The game documents
-- The game manual, 
-- Promotional material
-- Concept art
+### Designing New Game Icons
 
-- For unlicensed games or hacks where there is little original art available, non-official art might be reasonable.
-- Making modifications to the art assets available for would usually be reasonable.
-- Using outside or hand-made assets, say for a title or border, would be reasonable so long as the main subject uses official art.
+#### Game Mastery Icons must represent the associated game by using 'Official' art only.
+- Sprites from the game (or models)
+- Box Art / Regional Box Art
+- Concept Art
+- CD / OST Art
+- Manual Art
+- Guidebook Art
+- Advertisements
+- Or any other 'Official' Source of artwork.
 
-Using more current designs (or fan art) for classic video game characters might be seem appealing. But many find this is *disrespectful to the source material*.
+#### Mastery Icons must not
+- Use art from a different port
+- Use fan art sourced from external sources
+- Contain anything vulgar, offensive or pornographic
+
+#### Mastery Icons may
+- Add in custom borders or other adornments
+- Stylize official art or combine different official art sources
+- Use official art from a different regional release on the same console, unless that regional release has its own game page entry
+- Use fan art created by the icon creator, but it must be approved by the art team prior to uploading or any icon gauntlet vote.
+
+#### Exceptions
+- If two different ports use the same key art, that art may be used for either port.
+- Hacks - Most hacks use the same sprites from its source game. Other art that represents the game in a meaningful way may be used as long as it is not on the excluded list above (such as external fan art). Art by the developer of the hack may also be used.
+- Movie-Licensed/Movie Tie-In Games may use artwork that was used to promote the movie.
 
 ![mario time](https://user-images.githubusercontent.com/32706333/52103977-93bd5080-25a5-11e9-9226-4f1af1bbfa81.png)
 
