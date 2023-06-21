@@ -137,7 +137,7 @@ Badges are uploaded from within the emulator developer tools while in the achiev
 Or you can select a prefabricated image or find other images you've uploaded in the drop down box:  
 ![image](https://user-images.githubusercontent.com/32706333/52097145-d1f74780-2586-11e9-8a22-06ceeeb82fe8.png)
 
-Upload ``.jpg``, ``.jpg`` or ``.gif`` file types. It's not entirely important how the file is formatted before uploading, but it is strongly recommended that it be square.
+Upload ``.png`` file types.
 
 If the game has existing badges review and follow the procedure for [Uploading Badges (Non-Developer)](#uploading-badges-non-developer).
 
