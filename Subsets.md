@@ -64,12 +64,12 @@ The approval process and claiming of a subset will vary depending on if the subs
 
 | Authorship | Approval and Claiming Process |
 | :---: | --- |
-| Sole Author of Core Set | • Subset must be approved by [Developer Compliance](https://retroachievements.org/createmessage.php?t=DevCompliance&s=Subset%20Approval%20Request%20-%20[Game%20Name]-[Subset%20Name]) ¹²<br> • Does not require a plan and revision vote<br> • Considered a free claim ³ |
-| Collaborative Author of Core Set | • Subset must be approved by [Developer Compliance](https://retroachievements.org/createmessage.php?t=DevCompliance&s=Subset%20Approval%20Request%20-%20[Game%20Name]-[Subset%20Name]) ¹²<br> • All active authors of the set must approve<br> • Does not require a plan and revision vote<br> • Considered a free claim ³ |
-| No Core Authorship | • Subset must be approved by [Developer Compliance](https://retroachievements.org/createmessage.php?t=DevCompliance&s=Subset%20Approval%20Request%20-%20[Game%20Name]-[Subset%20Name]) ¹²<br> • If approved, a set plan must be posted in the base set's forum topic and must go through revision voting<br> • Is **not** considered a free claim<br> • In the event that both a revision and subset plan are made for a set, both claims will count as one |
+| Sole Author of Core Set | • Subset must be approved by [Developer Compliance](https://retroachievements.org/createmessage.php?t=DevCompliance&s=Subset%20Approval%20Request%20-%20[Game%20Name]%20-%20[Subset%20Name]) ¹²<br> • Does not require a plan and revision vote<br> • Considered a free claim ³ |
+| Collaborative Author of Core Set | • Subset must be approved by [Developer Compliance](https://retroachievements.org/createmessage.php?t=DevCompliance&s=Subset%20Approval%20Request%20-%20[Game%20Name]%20-%20[Subset%20Name]) ¹²<br> • All active authors of the set must approve<br> • Does not require a plan and revision vote<br> • Considered a free claim ³ |
+| No Core Authorship | • Subset must be approved by [Developer Compliance](https://retroachievements.org/createmessage.php?t=DevCompliance&s=Subset%20Approval%20Request%20-%20[Game%20Name]%20-%20[Subset%20Name]) ¹²<br> • If approved, a set plan must be posted in the base set's forum topic and must go through revision voting<br> • Is **not** considered a free claim<br> • In the event that both a revision and subset plan are made for a set, both claims will count as one |
 | Junior Developer | • In addition to the above cases, must first be approved by Code Reviewers |
 
-¹ To Contact Developer Compliance, send them a site message [here](https://retroachievements.org/createmessage.php?t=DevCompliance&s=Subset%20Approval%20Request%20-%20[Game%20Name]-[Subset%20Name]) and replace the [Game Name] and [Subset Name] in the subject line with the game name and desired subset name.
+¹ To Contact Developer Compliance, send them a site message [here](https://retroachievements.org/createmessage.php?t=DevCompliance&s=Subset%20Approval%20Request%20-%20[Game%20Name]%20-%20[Subset%20Name]) and replace the [Game Name] and [Subset Name] in the subject line with the game name and desired subset name.
 
 ² *The following are pre-approved subset types and therefore do not require contacting Developer Compliance:*<br>
 - Bonus<br>
