@@ -5,10 +5,13 @@
     - Some issues depending on BIOS
 
 #### Amiga
+* ❓ libretro core: **FS-UAE**
 * ❌ libretro core: **P-UAE**
     - Needs memory map to see exposed memory
     - Locks disk files so they can't be opened for hashing
     - Hard disk support?
+* ❓ libretro core: **PUAE 2021**
+* ❓ libretro core: **UAE4ARM**
 
 #### Amstrad CPC
 * ✅ libretro core: **Caprice32**
@@ -33,16 +36,15 @@
     - Deprecated
 
 #### Arcadia 2001
-* ⌛ Standalone emulator: **[WinArcadia](https://amigan.1emu.net/releases/)**
-    - Testing
+* ✅ Standalone emulator: **[WinArcadia](https://amigan.1emu.net/releases/)**
 
 #### Arduboy
 * ✅ libretro core: **Arduous**
 
 #### Atari 2600
 * ✅ libretro core: **Stella**
-* ⌛ Bizhawk core: **AtariHawk**
-    - Testing
+* ❓ libretro core: **Stella 2014**
+* ✅ Bizhawk core: **AtariHawk**
 
 #### Atari 5200
 * ❌ _Not supported_ - needs hashing method and memory map
@@ -59,27 +61,22 @@
 
 #### Atari 7800
 * ✅ libretro core: **ProSystem**
-* ⌛ Bizhawk core: **A7800Hawk**
-    - Testing
+* ✅ Bizhawk core: **A7800Hawk**
 
 #### Atari Jaguar
 * ✅ libretro core: **Virtual Jaguar**
     - No save state support
     - [Many issues with emulation](https://github.com/libretro/virtualjaguar-libretro/issues/38)
-* ⌛ Bizhawk core: **Virtual Jaguar**
-    - Testing
+* ✅ Bizhawk core: **Virtual Jaguar**
 
 #### Atari Jaguar CD
-* ⌛ Bizhawk core: **Virtual Jaguar**
-    - Testing
-    - Some formats not supported
+* ✅ Bizhawk core: **Virtual Jaguar**
 
 #### Atari Lynx
 * ✅ libretro core: **Handy**
     - Most recommended
 * ✅ libretro core: **Beetle Lynx**
-* ⌛ Bizhawk core: **Handy (Port)**
-    - Testing
+* ✅ Bizhawk core: **Handy (Port)**
 
 #### Atari ST
 * ❌ _Not supported_ - needs hashing method and memory map
@@ -103,20 +100,20 @@
     - 1 May 2022 - Reset does not autorun game
 * ⌛ Bizhawk core: C64Hawk
     - Testing
+* ❓ libretro core: **Frodo**
 
 #### ColecoVision
 * ✅ Standalone emulator: **[RAMeka](https://retroachievements.org/download.php#rameka)**
 * ✅ libretro core: **blueMSX**
-* ⌛ Bizhawk core: **ColecoHawk**
-    - Testing
+* ✅ Bizhawk core: **ColecoHawk**
+* ❌ libretro core: **Gearcoleco**
 
 #### Elektor TV Games Computer
-* ⌛ Standalone emulator: **[WinArcadia](https://amigan.1emu.net/releases/)**
-    - Testing
-    - TVGC may be scrapped in favor of Interton VC 4000.
+* ✅ Standalone emulator: **[WinArcadia](https://amigan.1emu.net/releases/)**
 
 #### Fairchild Channel-F
 * ✅ libretro core: **FreeChaF**
+* ❓ Bizhawk core: **ChannelFHawk**
 
 #### Famicom Disk System
 * ✅ Standalone emulator: **[RANes](https://retroachievements.org/download.php#ranes)**
@@ -137,8 +134,12 @@
     - Most recommended
 * ✅ libretro core: **Gearboy**
 * ✅ libretro core: **VBA-M**
+* ❓ libretro core: **Emux GB**
+* ❓ libretro core: **fixGB**
 * ❌ libretro core: **mGBA**
     - 13 May 2020 - [crashes when unloading](https://github.com/libretro/mgba/issues/188) the core because RALibretro doesn't implement the camera interface
+* ❓ libretro core: **SameBoy**
+* ❓ libretro core: **TGB Dual**
 
 #### Game Boy Color
 * ✅ Standalone emulator: **[RAVBA](https://retroachievements.org/download.php#ravba)**
@@ -147,10 +148,12 @@
     - Most recommended
 * ✅ libretro core: **Gearboy**
 * ✅ libretro core: **VBA-M**
-* ⌛ Bizhawk core: **Gambatte**
-    - Testing
-* ⌛ Bizhawk core: **GBHawk**
-    - Testing
+* ✅ Bizhawk core: **Gambatte**
+* ✅ Bizhawk core: **GBHawk**
+* ❓ libretro core: **Emux GB**
+* ❓ libretro core: **fixGB**
+* ❓ libretro core: **SameBoy**
+* ❓ libretro core: **TGB Dual**
 
 #### Game Boy Advance
 * ✅ Standalone emulator: **[RAVBA](https://retroachievements.org/download.php#ravba)**
@@ -159,8 +162,10 @@
 * ✅ libretro core: **VBA Next**
 * ✅ libretro core: **mGBA**
     - Most recommended
-* ⌛ Bizhawk core: **mGBA**
-    - Testing
+* ✅ Bizhawk core: **mGBA**
+* ❓ libretro core: **gpSP**
+* ❓ libretro core: **Meteor**
+* ❓ libretro core: **TempGBA**
 
 #### GameCube
 * ⌛ Standalone emulator: **Dolphin**
@@ -178,19 +183,16 @@
     - Most recommended
 * ✅ libretro core: **Picodrive**
 * ✅ libretro core: **Blastem**
-* ⌛ Bizhawk core: **Genplus-GX**
-    - Testing
+* ✅ Bizhawk core: **Genplus-GX**
 
 #### Intellivision
 * ✅ libretro core: **FreeIntV**
     - Crashes when game is reset
     - Some crashes which might be related to Intellivoice
-* ⌛ Bizhawk core: **Intellihawk**
-    - Testing
+* ✅ Bizhawk core: **Intellihawk**
 
 #### Interton VC 4000
-* ⌛ Standalone emulator: **[WinArcadia](https://amigan.1emu.net/releases/)**
-    - Testing
+* ✅ Standalone emulator: **[WinArcadia](https://amigan.1emu.net/releases/)**
 
 #### J2ME
 * ❌ _Not supported_ - needs console ID, hashing method and memory map
@@ -198,16 +200,15 @@
 
 #### Magnavox Odyssey 2
 * ✅ libretro core: **O2EM**
-* ⌛ Bizhawk core:
-    - Testing
+* ❓ Bizhawk core: **O2Hawk**
 
 #### Master System | Mark III
 * ✅ Standalone emulator: **[RAMeka](https://retroachievements.org/download.php#rameka)**
 * ✅ libretro core: **Gearsystem**
 * ✅ libretro core: **Genesis Plus GX**
 * ✅ libretro core: **Picodrive**
-* ⌛ Bizhawk core:
-    - Testing
+* ❓ Bizhawk core: **SMSHawk**
+* ❓ libretro core: **Emux SMS**
 
 #### Mega Duck
 * ✅ libretro core: **SameDuck**
@@ -227,6 +228,7 @@
     - .DSK files appear to be unsupported if they also require a cartridge. There
       is a core option for this, but it doesn't seem to function properly. See
       "SD Snatcher", which used a 'sound' cartridge.
+* ❓ libretro core: **fMSX**
 
 #### Neo Geo CD
 * ⌛ libretro core: **NeoCD**
@@ -235,13 +237,13 @@
 
 #### Neo Geo Pocket
 * ✅ libretro core: **Beetle NeoPop**
-* ⌛ Bizhawk core: **Beetle NeoPop (Port)**
-    - Testing
+* ❓ libretro core: **RACE**
+* ✅ Bizhawk core: **Beetle NeoPop (Port)**
 
 #### Neo Geo Pocket Color
 * ✅ libretro core: **Beetle NeoPop**
-* ⌛ Bizhawk core: **Beetle NeoPop (Port)**
-    - Testing
+* ❓ libretro core: **RACE**
+* ✅ Bizhawk core: **Beetle NeoPop (Port)**
 
 #### NES / Famicom
 * ✅ Standalone emulator: **[RANes](https://retroachievements.org/download.php#ranes)**
@@ -251,6 +253,8 @@
 * ✅ libretro core: **QuickNES**
 * ❌ libretro core: **NEStopia**
     - Does not map SRAM
+* ❓ libretro core: **Emux NES**
+* ❓ libretro core: **fixNES**
 
 #### Nintendo 3DS
 * ❌ _Not supported_ - needs hashing method and memory map
@@ -289,13 +293,13 @@
     - SuperGrafx games do not work on the Beetle PCE Fast core
 * ✅ libretro core: **Beetle SuperGrafx**
     - Most recommended
+* ✅ Bizhawk core: **PCEHawk**
 
 #### PC Engine CD | TurboGrafx-CD
 * ✅ libretro core: **Beetle PCE Fast**
 * ✅ libretro core: **Beetle SuperGrafx**
     - Most recommended
-* ⌛ Bizhawk core:
-    - Testing
+* ✅ Bizhawk core: **PCEHawk**
 
 #### PC-6001
 * ❌ _Not supported_ - needs hashing method and memory map
@@ -322,8 +326,7 @@
 
 #### PC-FX
 * ✅ libretro core: **Beetle PC-FX**
-* ⌛ Bizhawk core:
-    - Testing
+* ✅ Bizhawk core:
 
 #### Philips CD-I
 * ❌ _Not supported_ - needs hashing method and memory map
@@ -343,10 +346,9 @@
     - BIOS are not required for this core and will zero out the Kernal RAM.
     - Technically supported; not recommended.
 * ✅ libretro core: **SwanStation**
-* ⌛ Bizhawk core: **octoshock**
-    - Testing
-* ⌛ Bizhawk core: **Nymashock**
-    - Testing
+* ❓ Bizhawk core: **octoshock**
+* ❓ Bizhawk core: **Nymashock**
+* ❓ libretro core: **Rustation**
 
 #### PlayStation 2
 * ✅ Standalone emulator: **[PCSX2](https://pcsx2.net/)**
@@ -384,6 +386,7 @@
 #### Sega Dreamcast
 * ✅ libretro core: **flycast**
     - Must disable threaded rendering to use save states
+* ❓ libretro core: **Flycast GLES2**
 
 #### Sega Pico
 * ❌ _Not supported_ - needs hashing method and memory map
@@ -398,6 +401,7 @@
 * ❌ libretro core: **Kronos**
     - Saving and loading states often locks up the UI in RALibretro
     - Technically supported; not recommended.
+* ❓ libretro core: **YabaSanshiro**
 * ⌛ Bizhawk core: **Saturnus**
     - Testing
 
@@ -422,10 +426,29 @@
 * ✅ libretro core: **RASnes9x (Current)**
     - Most recommended
 * ✅ libretro core: **Mesen-S**
+* ❓ libretro core: **Beetle bsnes**
+* ❓ libretro core: **Beetle Supafaust**
+* ❓ libretro core: **bsnes**
+* ❓ libretro core: **bsnes 2014 Accuracy**
+* ❓ libretro core: **bsnes 2014 Balanced**
+* ❓ libretro core: **bsnes 2014 Performance**
+* ❓ libretro core: **bsnes C++98 (v085)**
+* ❓ libretro core: **bsnes-hd beta**
+* ❓ libretro core: **bsnes-mercury Accuracy**
+* ❓ libretro core: **bsnes-mercury Balanced**
+* ❓ libretro core: **bsnes-mercury Performance**
+* ❓ libretro core: **higan Accuracy**
+* ❓ libretro core: **nSide Balanced**
+* ❓ libretro core: **Snes9x 2002**
+* ❓ libretro core: **Snes9x 2005**
+* ❓ libretro core: **Snes9x 2005+**
+* ❌ libretro core: **Snes9x 2010**
+* ❓ Bizhawk core: **BSNES**
+* ❓ Bizhawk core: **BSNESv115+**
 
 #### Super Cassette Vision
 * ❌ _Not supported_ - needs hashing method
-* ❌ libretro core: **EmuSCV**
+* ❓ libretro core: **EmuSCV**
 
 #### Thomson TO8/TO8D
 * ❌ _Not supported_ - needs hashing method
@@ -434,7 +457,9 @@
     - Uncertain how core handles writing to disk/tape. May affect hashing.
 
 #### TI-83
-* ⌛ Bizhawk core: TI83Hawk
+* ⌛ libretro core: **Numero**
+    - Testing
+* ⌛ Bizhawk core: **TI83Hawk**
     - Testing
 
 #### TIC-80
@@ -446,6 +471,7 @@
 * ⌛ Bizhawk core: **uzem**
     - Testing
 * ⌛ libretro core: **Uzebox**
+    - Testing
 
 #### Vectrex
 * ✅ libretro core: **VecX**
@@ -456,8 +482,7 @@
 
 #### Virtual Boy
 * ✅ libretro core: **Beetle VB**
-* ⌛ Bizhawk core: **VBoy**
-    - Testing
+* ✅ Bizhawk core: **VBoy**
 
 #### VMU
 * ❌ _Not supported_ - needs console ID, hashing method and memory map
@@ -480,13 +505,11 @@
 
 #### WonderSwan
 * ✅ libretro core: **Beetle Cygne**
-* ⌛ Bizhawk core: **Cygne (Port)**
-    - Testing
+* ✅ Bizhawk core: **Cygne (Port)**
 
 #### WonderSwan Color
 * ✅ libretro core: **Beetle Cygne**
-* ⌛ Bizhawk core: **Cygne (Port)**
-    - Testing
+* ✅ Bizhawk core: **Cygne (Port)**
 
 #### XBOX
 * ❌ _Not supported_ - needs hashing method and memory map
@@ -510,6 +533,3 @@
 
 More details on Bizhawk cores can be found [here](https://tasvideos.org/BizHawk).
 
-### Other
-These are cores that are pending explanation:<br>
-Beetle bsnes, Beetle Supafaust, BlastEm, bnes, bsnes, bsnes 2014 Accuracy, bsnes 2014 Balanced, bsnes 2014 Performance, bsnes C++98 (v085), bsnes-hd beta, bsnes-mercury Accuracy, bsnes-mercury Balanced, bsnes-mercury Performance, DirectXBox, Emux GB, Emux NES, Emux SMS, EmuSCV, fixGB, fixNES, Flycast GLES2, fMSX, Frodo, FS-UAE, Gearcoleco, gpSP, higan Accuracy, Meteor, Minivmac, Mu, nSide Balanced, Numero, PCem, PCSX1, PCSX ReARMed Neon, PUAE 2021, PX68k, RACE, Retro8, RetroDream, Rustation, SameBoy, Snes9x 2002/2005/2005+/2010, SquirrelJME, Stella 2014, Temp GBA, TGB Dual, UAE4ARM, and YabaSanshiro.
