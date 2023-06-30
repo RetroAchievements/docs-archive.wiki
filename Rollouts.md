@@ -40,9 +40,9 @@ It's worth noting that these are general guidelines that apply to all rollouts. 
 |2022-10-01|PlayStation 2|92|[Forum Topic](https://retroachievements.org/viewtopic.php?t=11108)|
 |2023-04-16|Nintendo DSi|45|[Forum Topic](https://retroachievements.org/viewtopic.php?t=21246)|
 |2023-06-04|Atari Jaguar CD|12|[Forum Topic](https://retroachievements.org/viewtopic.php?t=21898)|
-|Pending|Interton VC 4000|??|Pending|
-|Pending|Elektor TV Games Computer|??|Pending|
-|Pending|Arcadia 2001|??|Pending|
+|2023-07-01|Interton VC 4000|??|Pending|
+|2023-07-01|Elektor TV Games Computer|??|Pending|
+|2023-07-01|Arcadia 2001|??|Pending|
 |Pending|Uzebox|??|Pending|
 |Pending|TI-83|??|Pending|
 |Pending|Neo Geo CD|??|Pending|
