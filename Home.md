@@ -2,24 +2,15 @@
 
 Welcome to the [RetroAchievements documentation](https://docs.retroachievements.org/)!
 
-First of all, you must know the [RetroAchievements Manifesto](RetroAchievements-Manifesto) and adhere to the [User's Code of Conduct](Users-Code-of-Conduct).
+The docs are currently under heavy construction so be sure to check back often! Each section appears in the sidebar, but here is a brief explanation of the categories:
 
-If you're looking for docs about creating achievements, check our [Developer Docs](Developer-Docs) section.
+- **Guidelines**: Details community, user/player, developer, and content policies.
+- **General**: FAQ, getting started, support/troubleshooting, and other info that can be useful to all members of the community.
+- **Achievement Development**: Extensive information on both the conceptual and technical aspects of making achievements.
 
 We encourage all community members to join our [Discord Server](https://discord.gg/dq2E4hE); we use this for most communication.
 
-The complete list of pages is on the sidebar, but here's a brief description of some of them:
-
-- [FAQ](FAQ): the Frequently Asked Questions (like [which RetroArch core should I use?](http://docs.retroachievements.org/FAQ/#which-retroarch-core-should-i-use)).
-
-- [Global Leaderboard and Achievement Hunting Rules](Global-Leaderboard-and-Achievement-Hunting-Rules): explains the rules for the Global Leaderboard, what the Untracked status is, what can be considered cheating, etc.
-
-- [Events](Events): learn about the various community events that take place at RetroAchievements.
-
-- [How to contribute if you are not a developer](Ways-to-Contribute): if you don't know how to develop achievements, there are many other ways to contribute with the community.
-
-
-## Translations
+Translations
 
 - [Portuguese](Home-pt_BR)
 - [Spanish](Home-es)
