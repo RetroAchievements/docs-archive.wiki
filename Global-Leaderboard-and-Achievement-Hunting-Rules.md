@@ -3,13 +3,12 @@
 Participants of the [Global Leaderboard](#global-leaderboard) are required to earn their achievements fairly and legitimately.
 
 In general, a player must unlock achievements:
-
-1. using the latest release version of an approved supported emulator;
-2. inside of a game by in-game actions;
-3. by their own control;
-4. without outside-modifying game files or game code;
-5. without using another player’s save files or passwords, and;
-6. without using outside cheat programs.
+- Uusing the latest release version of an approved supported emulator;
+- Inside of a game by in-game actions;
+- By their own control;
+- Without outside-modifying game files or game code;
+- Without using another player’s save files or passwords, and;
+- Without using outside cheat programs.
 
 These rules are designed to keep players honest in their gameplay and honest towards each other in [Global Leaderboard](#global-leaderboard) competition.
 
