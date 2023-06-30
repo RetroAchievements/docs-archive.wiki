@@ -1,28 +1,33 @@
-## Frequently Asked Questions
-
-
-## RetroAchievements FAQ
+Frequently asked questions regarding the RetroAchievements website and RetroAchievements in general:
 - [What is HARDCORE mode?](#what-is-hardcore-mode)
 - [What are the white points?](#what-are-the-white-points)
 - [Will RetroAchievements support this or that console?](#will-retroachievements-support-this-or-that-console)
+- How are game entries added to the site?
 - [How do I request an achievement set?](#how-do-i-request-an-achievement-set)
 - How do I make achievements?
 - How can I contribute?
+  - Testing
+  - Creating Tickets
+    - Saves and Save States
 
-## Emulation FAQ
+Frequently asked questions regarding the emulators, earning achievements, etc.:
 - [Where can I find ROMs?](#where-can-i-find-roms)
 - [Why do I get a message that some achievements are unsupported?](#why-do-i-get-a-message-that-some-achievements-are-unsupported)
 - [What do I do when the achievement isn't working right?](#what-do-i-do-when-the-achievement-isnt-working-right)
+  - Manual Unlocks
+- Why are achievements not loading?
 - Which emulators and/or cores should I use?
 
-## Account FAQ
+Frequently asked questions regarding user accounts.
 - [Why can't I see my new profile picture?](#why-cant-i-see-my-new-profile-picture)
 - [My welcome email has gone missing!](#my-welcome-email-has-gone-missing)
 - [How do I reset my password? (If I don't remember my password)](#how-do-i-reset-my-password-if-i-dont-remember-my-password)
 - [Will I have any privilege if I become a patron?](#will-i-have-any-privilege-if-i-become-a-patron)
+- How do I delete my account?
 
+## RetroAchievements FAQ
 
-## What is HARDCORE mode?
+### What is HARDCORE mode?
 
 If you want to have a one-to-one replication of how you used to play retro games in the distant past, then HARDCORE mode is what you are looking for. This feature restricts the player from ever loading save states (creating them is allowed for practice/ticket purposes when not playing on HARDCORE), using cheats, and any speed-altering features like rewinding, slow-motion, and advancing the game one frame at a time by using the emulator's built-in functions. Note that the only exception to altering speed is fast-forward which IS allowed. Basically, you are playing the game without the game-altering enhancements emulators come with.
 
@@ -31,12 +36,12 @@ While you will still be able to get achievements in Softcore, playing on HARDCOR
 **Note**: If you want to play with the HARDCORE mode disabled (also known as "Softcore"), expect to have some issues. Read in [this link Why you shouldn't use the load state feature](Why-you-shouldn't-use-the-load-state-feature).
 
 
-## What are the white points?
+### What are the white points?
 
 White points, known as Retro Ratio points, are secondary points based on how hard an achievement is, **however this feature is not very accurate currently**. Explained [here in detail](https://retroachievements.org/viewtopic.php?t=1015).
 
 
-## Will RetroAchievements support this or that console?
+### Will RetroAchievements support this or that console?
 
 **Short answer:** Yes, it will.
 
@@ -46,7 +51,7 @@ For more information on specific consoles you can check here:
 [System X When?](https://docs.retroachievements.org/System-X-wen/)
 
 
-## How do I request an achievement set?
+### How do I request an achievement set?
 
 On each game's page there is a link to "Request Set".  
 
@@ -71,13 +76,14 @@ The number of requests available to a user is determined as follows:
 **Note**: All achievement developers are volunteers, requesting a set gives no guarantee that achievements will be made.  The purpose of the request feature is to give developers visibility to what players want most.  You might also consider making achievement suggestions on a game's forum page to help get a set off the ground.
 
 ***
+## Emulation FAQ
 
-## Where can I find ROMs?
+### Where can I find ROMs?
 
 Not here. It is illegal to host or distribute copyrighted ROMs. However we have a page about [Free Games](Free-Games) where you can find some really cool homebrews.
 
 
-## Why do I get a message that some achievements are unsupported?
+### Why do I get a message that some achievements are unsupported?
 
 ![RetroArch Unsupported](https://user-images.githubusercontent.com/42773860/105667518-60b6aa80-5ea9-11eb-84a7-f024985c1b5a.png)
 
@@ -88,7 +94,7 @@ This message informs the user that some achievements cannot be activated either 
 In most cases updating to the latest version of RetroArch will correct the problem, alternately updating or using a different [supported core](#which-retroarch-core-should-i-use) will resolve the problem. 
 
 
-## What do I do when the achievement isn't working right?
+### What do I do when the achievement isn't working right?
 
 When problems with achievements occur, either where the achievement wasn't awarded to you or it was awarded at the wrong time, there are solutions to get the problems fixed and for proper credit to be given to you! First you'll want to [report the broken achievement](#how-do-i-report-a-broken-achievement). (This is an excellent way to contribute to the betterment of the community!) It creates a ticket report for the achievement developers who will then review the problem and look for a solution.
 
@@ -202,17 +208,18 @@ If an achievement doesn't work correctly for you, there is a very good chance it
 If the game has tickets, click on the 'open tickets' link. There will be a list to show any reports of broken achievements. You can comment on these to add helpful details or say you have a problem with this achievement too.
 
 ***
+## Account FAQ
 
-## Why can't I see my new profile picture?
+### Why can't I see my new profile picture?
 
 Press `Ctrl + F5` (on most browsers). Sometimes after you've changed your profile picture (also known as avatar or user pic) and you need to refresh your browser cache; in most browsers `Ctrl + F5` is the quickest way to do it.
 
-## My welcome email has gone missing!
+### My welcome email has gone missing!
 
 Unfortunately sometimes the welcome email has been known to go missing. If this happens, please log in with your username/password you registered with, then visit your settings page. At the top you'll find the option to resend your registration email.
 
 
-## How do I reset my password? (If I don't remember my password)
+### How do I reset my password? (If I don't remember my password)
 
 Right Here:
 [https://retroachievements.org/resetPassword.php](https://retroachievements.org/resetPassword.php)
@@ -222,7 +229,7 @@ On Site, front page, while not logged in:
 ![reset password](https://i.imgur.com/3AxGYWe.png)
 
 
-## Will I have any privilege if I become a patron?
+### Will I have any privilege if I become a patron?
 
 On the website you'll have a badge to mean "I helped fund RA!". On the discord server you'll have access to a dedicated channel. Although **we are all immensely grateful for the contributions of the patrons**, there is no other bonus besides those ones.
 
