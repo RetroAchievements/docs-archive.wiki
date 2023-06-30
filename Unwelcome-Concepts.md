@@ -5,7 +5,7 @@
 
 ## Unwelcome Concepts
 
-You can and should always be as creative as you can be, but there are some concepts that are **NOT** welcome for achievements. Below is a list of what have been deemed unwelcome concepts. Please note that there is some wiggle room so some exceptions to the rules have been provided. When in doubt, consult with Developer Compliance.
+You can and should always be as creative as you can be, but there are some concepts that are **NOT** welcome for achievements. Below is a list of what have been deemed unwelcome concepts. Please note that there is some wiggle room so some exceptions to the rules have been provided. When in doubt, consult with [Developer Compliance](https://retroachievements.org/createmessage.php?t=DevCompliance).
 
 - [Achievement Spam](#achievement-spam)
 - [Playing Poorly Without Purpose](#playing-poorly-without-purpose)
@@ -51,7 +51,7 @@ Achievements for performing tasks that are only possible by using glitches, expl
 
 When these are acceptable:
 
-- Historically significant glitches and well-known, easy-to-execute glitches of importance to the game's community are allowed with the approval of DevCompliance. It should be clear that the glitch is needed for the achievement(s) and serve to highlight the glitch's importance or significance.
+- Historically significant glitches and well-known, easy-to-execute glitches of importance to the game's community are allowed with the approval of [Developer Compliance](https://retroachievements.org/createmessage.php?t=DevCompliance&s=Glitch%20Approval%20Request%20-%20[Game%20Name]%20-%20[Glitch%20Name%20or%20Description]). It should be clear that the glitch is needed for the achievement(s) and serve to highlight the glitch's importance or significance.
   - Achievements including approved glitches must require the player to perform some feat using the glitch. Simply causing the glitch to occur without purpose is insufficient unless activating the glitch itself is a meaningful task.
 - A `[Subset - Glitch Showcase]` or `[Subset - Bonus]`.
 
