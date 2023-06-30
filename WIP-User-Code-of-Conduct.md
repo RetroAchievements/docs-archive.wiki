@@ -16,42 +16,32 @@
 
 The RetroAchievements project aims to provide tools for creating achievements for retrogames and ways to enjoy such creations. We strive to promote a healthy and collaborative community around this hobby. Everything we produce is made available for free and we will never profit from it.
 
-
 ## Rules
-
 In order to support the growth of our community as described in our mission statement, we need some rules. 
-
 1. Don't be a jerk or generally obnoxious - nobody likes trolls.
-2. Don't use our website or Discord server to share copyrighted material or information about where they can be downloaded.
+2. Do not use the RetroAchievements website or Discord server to share or request copyrighted material. This includes direct downloads, links to ROM sites, etc.
 3. Keep the Discord channels and forum threads on-topic.
 4. When a moderator/admin asks you to stop, you should stop.
 5. When in doubt, ask a `@mod` in Discord or send a message to [RAdmin](http://retroachievements.org/createmessage.php?t=RAdmin) on the website.
+6. Do not advertise products, services, or other Discord servers without approval.
 
-
-### Unacceptable Social Behavior
-
-In addition to the rules above, the following behavior(s) are considered rule-breaking:
-- Asking for or posting links to sites where others could download copyrighted material.
-- Spamming messages or attempting to vandalize Discord or the website by any means.
-- Advertising products, services, or other Discord servers without approval.
-- Bigotry: This includes racism, sexism, elitism; intolerance regarding others' nationality, religion, sexual orientation, political beliefs, etc.
+### 
+Moderation typically follows a "three strikes" warning system, but there are certain behaviors that will not be tolerated and will likely expedite removing someone from the community. These behaviors include, but are not limited to:
+- Bigotry. This includes racism, sexism, elitism; intolerance regarding others' nationality, religion, sexual orientation, political beliefs, etc.
 - Public or private harassment.
-- Defamation, as in making *false statements* about a person that may injure their reputation.
-- Threats of violence.
 - Unwelcome sexual attention or advances towards others.
+- Doxing. This is publishing others' private information, such as photos, contact information, etc. without their explicit permission.
+- Spamming, excessive shitposting, etc.
+- Personal attacks, as in making abusive remarks on or relating to one's person, instead of providing evidence when examining another person's claims or comments.
 - Posting pornography, as in images or descriptions of erotic behavior intended to cause sexual excitement. 
 - Posting gruesome or gory images intended to cause disgust.
-- Publishing others' private information, such as a photos of them or their physical or electronic address, without explicit permission.
 - Heated public arguments.
-- Excessive shitposting.
-- Personal attacks, as in making abusive remarks on or relating to one's person, instead of providing evidence when examining another person's claims or comments.
 
-Please report  to moderators/admins cases where these rules and behaviors are being violated. The moderators will step in to cool things down if arguments start getting out of hand.
+Please report to moderators/admins cases where these rules and behaviors are being violated. The moderators will step in to cool things down if arguments start getting out of hand.
 
 
 ### Freedom of Speech
-
-If you just want to rant or dump derogatory comments about how we run things here, you're free to do that. But, as it's demotivating and wastes a lot of volunteers' time, we don't want it on our forums or Discord Server. There are plenty of options where you can do it around the Internet.
+Some people show up just to complain and all admins/mods are evil. We get it. If you want to constantly rant or dump derogatory comments about how we run things here, you're free to do that. However, this can be demotivating and wastes a lot of volunteers' time; therefore, we don't want it on our forums or Discord Server. There are plenty of options where you can do it around the internet.
 
 Keep in mind that RetroAchievements.org is NOT a bastion of freedom of speech.
 
