@@ -4,7 +4,7 @@ Welcome to the [RetroAchievements documentation](https://docs.retroachievements.
 
 First of all, you must know the [RetroAchievements Manifesto](RetroAchievements-Manifesto) and adhere to the [User's Code of Conduct](Users-Code-of-Conduct).
 
-If you're looking for docs about creating achievements, check our [Developer docs](Developer-docs) section.
+If you're looking for docs about creating achievements, check our [Developer Docs](Developer-Docs) section.
 
 We encourage all community members to join our [Discord Server](https://discord.gg/dq2E4hE); we use this for most communication.
 
