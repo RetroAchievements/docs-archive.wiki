@@ -51,7 +51,7 @@ While the main goal is to simply promote a bunch of a sets, there are secondary 
 | Point Value | Quarterly Goal | Details |
 | :-: | :-: | :-: |
 | 2 | **Double the amount of existing sets** | 26 sets |
-| 1 | **Develop sets for all SG-1000 games with set requests** | • *Bomb Jack*<br>• *Elevator Action*<br>• *Flicky*<br>• *Q*Bert*<br>• *Rock N' Bolt*<br>• *Sinbad Mystery*<br>• *Yie Ar Kung-Fu*<br>• *Yie Ar Kung-Fu II* |
+| 1 | **Develop sets for all SG-1000 games with set requests** | • *Bomb Jack*<br>• *Elevator Action*<br>• *Flicky*<br>• *Q-Bert*<br>• *Rock N' Bolt*<br>• *Sinbad Mystery*<br>• *Yie Ar Kung-Fu*<br>• *Yie Ar Kung-Fu II* |
 | 1 | **Develop sets for all SG-1000 games released in 1983** | • *Borderline*<br>• *Safari Hunting*<br>• *N-Sub*<br>• *Mahjong*<br>• *Champion Golf*<br>• *Serizawa Hachidan no Tsume Shougi*<br>• ~*Congo Bongo*~<br>• *Yamato*<br>• *Champion Tennis*<br>• *Star Jacker*<br>• *Champion Baseball*<br>• *Sindbad Mystery* |
 
 ### FAQ
