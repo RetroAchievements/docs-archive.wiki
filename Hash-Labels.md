@@ -27,7 +27,7 @@ Every ROM that is linked to an achievement set should be clearly identified and 
 |![steam-label](https://retroachievements.org/Images/labels/steam.png)|`steam`|ROMs purchased from Steam.
 |![mamesl-label](https://retroachievements.org/Images/labels/mamesl.png)|`mamesl`|MAME Software List
 |![smwcentral-label](https://retroachievements.org/Images/labels/smwcentral.png)|`smwcentral`|Popular repository for Super Mario World hacks.|
-|![rhdn-label](https://retroachievements.org/Images/labels/rhdn.png)|`rndn`|Popular repository for ROM hacks|
+|![rhdn-label](https://retroachievements.org/Images/labels/rhdn.png)|`rhdn`|Popular repository for ROM hacks|
 |![goodtools-label](https://retroachievements.org/Images/labels/goodtools.png)|`goodtools`|
 |![nongood-label](https://retroachievements.org/Images/labels/nongood.png)|`nongood`|
 |![offline-list-label](https://retroachievements.org/Images/labels/offlinelist.png)|`offlinelist`|
