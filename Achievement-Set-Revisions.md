@@ -106,7 +106,7 @@ The Icon Gauntlet is used to vote for new game icons or new badges for a set. Wi
 
 Any user wanting to change the game icon or badges of a set need to:
 
-1. Contact any active developers or claimants of the set. They may have design considerations for the icon or badges to best fit the set.  Doing this might also avoid needing a gauntlet vote if your icon or badges are preferred by them. Both parties should work together to come to a satisfactory proposal. Wait for a response before starting an icon gauntlet vote.
+1. Contact each active author or claimant of the set. They may have design considerations for the icon or badges to best fit the set.  Doing this might also avoid needing a gauntlet vote if your icon or badges are preferred by them. Both parties should work together to come to a satisfactory proposal. Wait for a response before starting an icon gauntlet vote.
 
 2. Create the game icon or new badges. For more info, see [Badge and Icon Creation](http://docs.retroachievements.org/Badge-and-Icon-Creation/).
 
