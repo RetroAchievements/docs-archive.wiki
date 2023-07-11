@@ -21,18 +21,20 @@ Each are assigned their own Discord role:
 
 Any developer wanting to revise a set need to:
 
-1. Prepare a plan for each (where you're not the original author)
+1. **Prepare a plan** for each (where you're not the original author)
     - Addition
     - Demotion
     - Achievement rework
 
-2. If the original set developer(s) are still active, you must inform them of your plans. They may have valuable insight or resources that you can utilize to help your revision.
+2. **Contact** each active author of the set. They may have valuable insight or resources that you can utilize to help your revision. **Wait** for a response (after 72 hours have passed, you may proceed without a response).
 
-3. Present the plan in the game's forum topic. **NOTE**: Be as specific as possible, but if you have only a vague plan, provide a general idea of what you want to do and don't go too far from that idea.
+3. **Post the plan** in the game's forum topic. **NOTE**: Be as specific as possible, but if you have only a vague plan, provide a general idea of what you want to do and don't go too far from that idea.
 
-4. Post a link to that topic in `#revision-voting`. If you're not on Discord, another developer can do it for you.
+4. **Start a vote** by posting a link to that topic in `#revision-voting`. If you're not on Discord, another developer can do it for you. Whomever creates the vote must ping `@revision-voting` and all active authors of the set that are on discord.
 
-5. Once a revision vote is posted, the developer can address any comments, concerns, and objections the community may have to the plan. The vote is approved/rejected after 24 hours and is pass/fail by simple majority.
+5. **Address concerns**: Once a revision vote is posted, the developer can address any comments, concerns, and objections the community may have to the plan.
+
+6. The vote is approved/rejected after 24 hours and is pass/fail by simple majority.
 
 **Note:** Anonymous revision proposals - If desired, a developer can choose to propose a revision plan while remaining anonymous throughout the voting process.  Simply contact a mod or admin to request that the plan be presented on your behalf.
 
@@ -58,7 +60,7 @@ In these cases you're only allowed to fix the achievement to match the descripti
  - Fixing misspellings, grammatical errors, and other typos in the achievement names or descriptions. In some cases, these are intentional, so be sure to make note of it in the forum. 
  - Making updates to game page information and title / screenshot / box art images.
 - Adding a standard "beat the game" achievement if one is missing and there are no active developers on the set. A standard "beat the game" achievement is an achievement for completing the game at its normal/default difficulty without additional requirements. Plan for adding the beat the game achievement must still be posted on the forum. If uncertain how to proceed, please contact [DevCompliance](https://retroachievements.org/createmessage.php?t=DevCompliance)
-- Adding new achievements to a collaborative set if you are one of the collaborative authors and all other authors agree.
+- Adding achievements where all revision authors are already authors on the set and all other active authors on the set agree.
 - Adjusting an achievement's title and description so that a missable achievement is marked with "[m]" at the end of the title may be done without a revision vote only if the set has all inactive authors and the achievement is already marked as missable in some other fashion.
     - All other additions of a missable mark on a set with all inactive authors shall require a revision vote.
     - The revising developer shall note the changes in the forum for the set.
@@ -82,15 +84,17 @@ Up until June 2019, RetroAchievements sets had a cap of 400 points, with no rest
 
 Anyone wanting to rescore a set needs to:
 
-1. Prepare a rescore plan that shows the original scores and the proposed scores. A quick and easy way to do this is by utilizing [this sheet](https://docs.google.com/spreadsheets/d/1iO8nWKzOwwBbu7TiyXBkXi6IRVxE2OVDahE8RDstE4M/edit?usp=sharing); you can enter the Game ID in F2 to bring up a full list of that game's achievements and scores.
+1. **Prepare a rescore plan** that shows the original scores and the proposed scores. A quick and easy way to do this is by utilizing [this sheet](https://docs.google.com/spreadsheets/d/1iO8nWKzOwwBbu7TiyXBkXi6IRVxE2OVDahE8RDstE4M/edit?usp=sharing); you can enter the Game ID in F2 to bring up a full list of that game's achievements and scores.
 
-2. Post the plan in the game's forum topic.
+2. **Contact** each active author of the set. They may have valuable insight into the chosen scores. You do not need to wait for a response.
 
-3. Post a link to the topic in the `#revision-voting` channel on Discord.
+3. **Post the plan** in the game's forum topic.
 
-4. Prepare to do some negotiating with other users and try to find a good middle-ground.
+4. **Start a vote** by posting a link to the topic in the `#revision-voting` channel on Discord. Whomever creates the vote must  ping `@rescore-voting` and all active authors of the set that are on discord.
 
-5. Voting will be active for 24 hours. If a rescore passes, you can make the necessary changes.
+5. **Address concerns**: Prepare to do some negotiating with other users and try to find a good middle-ground.
+
+6. Voting will be active for 24 hours. If a rescore passes, you can make the necessary changes.
 
 ### No Need for Approval
 
@@ -106,30 +110,38 @@ The Icon Gauntlet is used to vote for new game icons or new badges for a set. Wi
 
 Any user wanting to change the game icon or badges of a set need to:
 
-1. Contact each active author or claimant of the set. They may have design considerations for the icon or badges to best fit the set.  Doing this might also avoid needing a gauntlet vote if your icon or badges are preferred by them. Both parties should work together to come to a satisfactory proposal. Wait for a response before starting an icon gauntlet vote.
+1. **Contact** each active author or claimant of the set. **Wait** for a response (after 72hours have passed, you may proceed without a response).
+    - They may have design considerations for the icon or badges to best fit the set.
+    - Doing this might also avoid needing a gauntlet vote if your icon or badges are preferred by them.
+    - Ideally Both parties should work together to come to a satisfactory proposal.
 
-2. Create the game icon or new badges. For more info, see [Badge and Icon Creation](http://docs.retroachievements.org/Badge-and-Icon-Creation/).
+2. **Create** the game icon or new badges. For more info, see [Badge and Icon Creation](http://docs.retroachievements.org/Badge-and-Icon-Creation/).
 
-3. Upload the work on an image sharing site.
+3. **Upload** the work on an image sharing site.
 
-4. Consider sharing samples of your badges or icons in [`#gauntlet-discussion`](https://discord.com/channels/310192285306454017/650851861590573077) prior to starting the revision vote. This will help polish any issues and avoid multiple updates to the gauntlet.
+4. **Consider** sharing samples of your badges or icons in [`#gauntlet-discussion`](https://discord.com/channels/310192285306454017/650851861590573077) prior to starting the revision vote. This will help polish any issues and avoid multiple updates to the gauntlet.
 
-5. Post links to the old icon/badges and their contenders in the [`#revision-voting`](https://discord.com/channels/310192285306454017/527943666812321795) channel on Discord by using the following template:
+5. **Start a vote** by posting links to the old icon/badges and their contenders in the [`#icon-gauntlet`](https://discord.com/channels/310192285306454017/527943666812321795) channel on Discord.
+    - Whomever creates the vote must ping `@icon-gauntlet` and all active authors of the set that are on discord.
+    - Use the a template to create the poll:
+      <details>
+      <summary>Discord Templates</summary>
+      📊 1 vs. 1 proposal:<br>
+      `?quickpoll (game/hub page link) | Current (current icon/badges link) | Contender (contender icon/badges link)`<br>
+      <br>
+      📊 1 vs. 2 or 3 proposal:<br>
+      `?quickpoll (game/hub page link) | Current (current icon link) | Contender 1 (contender 1 icon link) | Contender 2 (contender 2 icon link) | Contender 3 (contender 3 icon link)`<br>
+      <br>
+      Discord only embeds 4 images at maximum in a single post (current icon vs. 3 contenders), so if there's at least 5 images required (current icon vs. 4+ contenders), you'll have to do a montage with all icons:<br><br>
+      📊 1 vs. 4+ proposal:<br>
+      `?quickpoll (game/hub page link) | Current | Contender 1 | Contender 2 | Contender 3 | Contender 4 | Contender 5 | Contender 6 (single image montage link with all icons)`<br>
+      </details>
 
-<details>
-<summary>Discord Templates</summary>
-📊 1 vs. 1 proposal:<br>
-`?quickpoll (game/hub page link) | Current (current icon/badges link) | Contender (contender icon/badges link)`<br>
-<br>
-📊 1 vs. 2 or 3 proposal:<br>
-`?quickpoll (game/hub page link) | Current (current icon link) | Contender 1 (contender 1 icon link) | Contender 2 (contender 2 icon link) | Contender 3 (contender 3 icon link)`<br>
-<br>
-Discord only embeds 4 images at maximum in a single post (current icon vs. 3 contenders), so if there's at least 5 images required (current icon vs. 4+ contenders), you'll have to do a montage with all icons:<br><br>
-📊 1 vs. 4+ proposal:<br>
-`?quickpoll (game/hub page link) | Current | Contender 1 | Contender 2 | Contender 3 | Contender 4 | Contender 5 | Contender 6 (single image montage link with all icons)`<br>
-</details>
+6. Voting will be active for 24 hours.
+    - If the voting passes, the Art Team or Gauntlet Helpers will handle replacing the images and logging the change.
+    - If you created a badge set, upload the badge set to [`#icon-gauntlet-uploads`](https://discord.com/channels/310192285306454017/1050524964597547049)
+      - Badges should be named using numbers (1.png, 2.png, 3.png, etc) based on the order of the achievements in the set, *or* named using the achievement titles
 
-6. Voting will be active for 24 hours. If the voting passes, a developer can replace the Icon/Badges.
 
 
 **Notes:**
