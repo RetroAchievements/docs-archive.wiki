@@ -27,6 +27,7 @@ Any developer wanting to revise a set need to:
     - Achievement rework
 
 2. **Contact** each active author of the set. They may have valuable insight or resources that you can utilize to help your revision. **Wait** for a response (after 72 hours have passed, you may proceed without a response).
+    - Some authors opt out of requiring contact. Check the [Public Opt-Out Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vRRSNI9R-ezC0ma7x2BoU2JiZgMu26iht-sIPc56otfJa2sd_8QQCO-V4JXbfsfSUbrl54wib68-Pjp/pubhtml?gid=1195161231&single=true). If the author is listed as opting out of this revision type, they do not need to be contacted. To Update your own Opt-Out information, use [this form](https://forms.gle/mgzv7RHbJEPCrxc77).
 
 3. **Post the plan** in the game's forum topic. **NOTE**: Be as specific as possible, but if you have only a vague plan, provide a general idea of what you want to do and don't go too far from that idea.
 
@@ -87,6 +88,7 @@ Anyone wanting to rescore a set needs to:
 1. **Prepare a rescore plan** that shows the original scores and the proposed scores. A quick and easy way to do this is by utilizing [this sheet](https://docs.google.com/spreadsheets/d/1iO8nWKzOwwBbu7TiyXBkXi6IRVxE2OVDahE8RDstE4M/edit?usp=sharing); you can enter the Game ID in F2 to bring up a full list of that game's achievements and scores.
 
 2. **Contact** each active author of the set. They may have valuable insight into the chosen scores. You do not need to wait for a response.
+    - Some authors opt out of requiring contact. Check the [Public Opt-Out Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vRRSNI9R-ezC0ma7x2BoU2JiZgMu26iht-sIPc56otfJa2sd_8QQCO-V4JXbfsfSUbrl54wib68-Pjp/pubhtml?gid=1195161231&single=true). If the author is listed as opting out of this revision type, they do not need to be contacted. To Update your own Opt-Out information, use [this form](https://forms.gle/mgzv7RHbJEPCrxc77).
 
 3. **Post the plan** in the game's forum topic.
 
@@ -114,6 +116,7 @@ Any user wanting to change the game icon or badges of a set need to:
     - They may have design considerations for the icon or badges to best fit the set.
     - Doing this might also avoid needing a gauntlet vote if your icon or badges are preferred by them.
     - Ideally Both parties should work together to come to a satisfactory proposal.
+    - Some authors opt out of requiring contact. Check the [Public Opt-Out Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vRRSNI9R-ezC0ma7x2BoU2JiZgMu26iht-sIPc56otfJa2sd_8QQCO-V4JXbfsfSUbrl54wib68-Pjp/pubhtml?gid=1195161231&single=true). If the author is listed as opting out of this revision type, they do not need to be contacted. To Update your own Opt-Out information, use [this form](https://forms.gle/mgzv7RHbJEPCrxc77).
 
 2. **Create** the game icon or new badges. For more info, see [Badge and Icon Creation](http://docs.retroachievements.org/Badge-and-Icon-Creation/).
 
@@ -169,4 +172,11 @@ Revision voting is currently dev-only. While voting is exclusive to Discord, ple
 
 - Hijacking revision, rescore, or icon-gauntlet votes will not be tolerated. Votes from alt accounts will be discarded if discovered and repeated occurrences will result in the alt account being removed from the server. If the alt's primary account is confirmed, they will have their vote(s) discarded and may face suspension from future votes.
 
-- If a revision plan that involves the demotion of achievements is proven to contain misleading or false information regarding the in-game requirements, the current proposal will be considered invalid. If evidence of this is found after a vote has already passed, the demoted achievements must be reinstated until a new vote is held. 
+- If a revision plan that involves the demotion of achievements is proven to contain misleading or false information regarding the in-game requirements, the current proposal will be considered invalid. If evidence of this is found after a vote has already passed, the demoted achievements must be reinstated until a new vote is held.
+
+
+## Contacting an Active Author
+- All revision types require you to contact active authors of the set and any developer with an active claim.
+- You may contact them in any manner in which you can be reasonably certain they will see it (DMs preferred)
+- If you believe you may be blocked by the user, send a message to [DevCompliance](https://retroachievements.org/createmessage.php?t=DevCompliance&s=Revision%20Contact%20Request%20-%20[Author%20Name]) asking them to contact the author on your behalf. The 72hr maximum wait time will begin upon sending the message to DevCompliance. When doing so, state the user's name, type of revision, and the brief description of what your revision entails as if you were contacting the author directly.
+ - Some authors opt out of requiring contact. Check the [Public Opt-Out Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vRRSNI9R-ezC0ma7x2BoU2JiZgMu26iht-sIPc56otfJa2sd_8QQCO-V4JXbfsfSUbrl54wib68-Pjp/pubhtml?gid=1195161231&single=true). If the author is listed as opting out of the revision type, they do not need to be contacted. To Update your own Opt-Out information, use [this form](https://forms.gle/mgzv7RHbJEPCrxc77).
