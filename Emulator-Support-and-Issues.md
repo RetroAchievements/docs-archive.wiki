@@ -423,7 +423,7 @@
 
 #### SNES | Super Famicom | Satellaview | Sufami Turbo
 * ✅ Standalone emulator: **[RASnes9x](https://retroachievements.org/download.php#rasnes9x)**
-* ✅ libretro core: **RASnes9x (Current)**
+* ✅ libretro core: **Snes9x (Current)**
     - Most recommended
 * ✅ libretro core: **Mesen-S**
 * ❓ libretro core: **Beetle bsnes**
