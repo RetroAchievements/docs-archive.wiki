@@ -68,6 +68,7 @@ The total number of requests are tallied and displayed on the [Most Requested Se
 The number of requests available to a user is determined as follows:
 
 - 1 for every year you've had your account
+- 1 for every event badge you have earned
 - 1 for reaching 1250, 2500, 5k, 7500, 10k
 - 1 for every 5k from 10k-100k
 - 1 for every 10k thereafter
