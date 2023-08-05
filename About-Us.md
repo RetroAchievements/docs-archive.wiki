@@ -54,6 +54,7 @@ Members who have direct access to the webserver.
 
 A group of dedicated and trusted users with varied responsibilities, the heaviest being decision-making regarding the direction of the project and community:
 
+- [AuburnRDM](https://retroachievements.org/user/AuburnRDM)
 - [Hotscrock](https://retroachievements.org/user/Hotscrock)
 - [Jamiras](https://retroachievements.org/user/Jamiras)
 - [KickMeElmo](https://retroachievements.org/user/KickMeElmo)
@@ -83,13 +84,11 @@ The team responsible to keep the this community a healthy place (at least for th
 
 The team responsible for the adherance and driving updates to the [Developer's Code of Conduct](https://docs.retroachievements.org/Developers-Code-of-Conduct).
 
-- [BigWeedSmokerMan](https://retroachievements.org/user/BigWeedSmokerMan)
 - [Bryan1150](https://retroachievements.org/user/Bryan1150)
 - [DoctorV](https://retroachievements.org/user/DoctorV)
 - [Etron](https://retroachievements.org/user/Etron)
 - [GalacticSpear](https://retroachievements.org/user/GalacticSpear)
 - [Hotscrock](https://retroachievements.org/user/Hotscrock)
-- [Infernox](https://retroachievements.org/user/Infernox)
 - [malasdair](https://retroachievements.org/user/malasdair)
 - [MrOwnership](https://retroachievements.org/user/MrOwnership)
 - [pinguupinguu](https://retroachievements.org/user/pinguupinguu)
@@ -103,11 +102,9 @@ The team responsible for the adherance and driving updates to the [Developer's C
 The team responsible for ensuring the overall quality of achievement sets: including logic, correct titles and descriptions, working leaderboards, working rich presence and hash compatibility:
 
 - [Bartis1989](https://retroachievements.org/user/Bartis1989)
-- [DanielARP](https://retroachievements.org/user/DanielARP)
 - [DoctorV](https://retroachievements.org/user/DoctorV)
 - [Falcus](https://retroachievements.org/user/Falcus)
 - [Hotscrock](https://retroachievements.org/user/Hotscrock)
-- [Infernox](https://retroachievements.org/user/Infernox)
 - [MrOwnership](https://retroachievements.org/user/MrOwnership)
 - [psyduck](https://retroachievements.org/user/psyduck)
 - [Searo](https://retroachievements.org/user/Searo)
@@ -124,22 +121,21 @@ The team responsible for helping Jr. Devs learn how to make achievements sets an
 - [blendedsea](https://retroachievements.org/user/blendedsea)
 - [Brandovsky](https://retroachievements.org/user/Brandovsky)
 - [Bryan1150](https://retroachievements.org/user/Bryan1150)
-- [DanielARP](https://retroachievements.org/user/DanielARP)
-- [Delmaru](https://retroachievements.org/user/Delmaru)
+- [DarkyAndreas](https://retroachievements.org/user/DarkyAndreas)
 - [DoctorV](https://retroachievements.org/user/DoctorV)
+- [Etron](https://retroachievements.org/user/Etron)
 - [Falcus](https://retroachievements.org/user/Falcus)
 - [Fridge](https://retroachievements.org/user/Fridge)
 - [gollawiz](https://retroachievements.org/user/gollawiz)
-- [malasdair](https://retroachievements.org/user/malasdair)
+- [LogicalFallacy](https://retroachievements.org/user/LogicalFallacy)
 - [MrOwnership](https://retroachievements.org/user/MrOwnership)
-- [pinguupinguu](https://retroachievements.org/user/pinguupinguu)
 - [Ryudo](https://retroachievements.org/user/Ryudo)
 - [Searo](https://retroachievements.org/user/Searo)
 - [Shmelyoff](https://retroachievements.org/user/Shmelyoff)
 - [SlashTangent](https://retroachievements.org/user/SlashTangent)
 - [SporyTike](https://retroachievements.org/user/SporyTike)
-- [Suffa28](https://retroachievements.org/user/Suffa28)
 - [suspect15](https://retroachievements.org/user/suspect15)
+- [thegotoguyy](https://retroachievements.org/user/thegotoguyy)
 - [TheMysticalOne](https://retroachievements.org/user/TheMysticalOne)
 - [xnaivx](https://retroachievements.org/user/xnaivx)
 
@@ -149,14 +145,16 @@ The team responsible for helping Jr. Devs learn how to make achievements sets an
 The team that is more involved with the tech side of things, whether it be the website, emulators, Discord bots, etc.:
 
 - [AlmightyXor](https://retroachievements.org/user/AlmightyXor)
+- [amine456](https://retroachievements.org/user/amine456)
+- [clymax](https://retroachievements.org/user/clymax)
 - [DanielARP](https://retroachievements.org/user/DanielARP)
 - [drisc](https://retroachievements.org/user/drisc)
-- [Emoon](https://retroachievements.org/user/Emoon)
 - [Jamiras](https://retroachievements.org/user/Jamiras)
 - [KickMeElmo](https://retroachievements.org/user/KickMeElmo)
 - [Krylan](https://retroachievements.org/user/Krylan)
 - [LootusMaximus](https://retroachievements.org/user/LootusMaximus)
 - [luchaos](https://retroachievements.org/user/luchaos)
+- [meleu](https://retroachievements.org/user/meleu
 - [mosquitobird11](https://retroachievements.org/user/mosquitobird11)
 - [MrOwnership](https://retroachievements.org/user/MrOwnership)
 - [oddgoo](https://retroachievements.org/user/oddgoo)
