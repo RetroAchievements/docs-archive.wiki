@@ -31,7 +31,7 @@ Any developer wanting to revise a set need to:
 
 3. **Post the plan** in the game's forum topic. **NOTE**: Be as specific as possible, but if you have only a vague plan, provide a general idea of what you want to do and don't go too far from that idea.
 
-4. **Start a vote** by posting a link to that topic in `#revision-voting`. If you're not on Discord, another developer can do it for you. Whomever creates the vote must ping `@revision-voting` and all active authors of the set that are on discord.
+4. **Start a vote** by posting a link to that topic in `#revision-voting`. If you're not on Discord, another developer can do it for you. Whomever creates the vote must ping `@revision-voting`. Ping active authors that did not respond to contact. Ping active authors that requested a ping at vote start after the contact.
 
 5. **Address concerns**: Once a revision vote is posted, the developer can address any comments, concerns, and objections the community may have to the plan.
 
@@ -51,17 +51,16 @@ Any developer wanting to revise a set need to:
 
 ### No Need for Approval Vote
 
- - Making changes to an achievement or to an achievement set where you are the original author and no other developer has revised it; it is still a good idea to post the plan for your changes in the forum. 
+ - Making changes to an achievement or to an achievement set where you are the original author and no other developer has revised it; it is still a good idea to post the plan for your changes in the forum.
+- Adding achievements where all revision authors are already authors on the set and all other active authors on the set agree.
  - Resolving tickets or bugs on achievements made by developers who are listed as **inactive** in the [list of developers](https://retroachievements.org/developerstats.php). 
    - Changing the description to clarify or correct it to match the logic that is already present does NOT require a revision vote
    - Altering the achievement's objective in any way DOES require a revision vote as always.
 In these cases you're only allowed to fix the achievement to match the description; do not change the intention of the achievement without going through the revision process above. If you find a problem with an achievement that has an **active developer** either create a ticket or contact them to assist in resolution.
-
  - Adding battery save, cheat code, or password protections to achievements where the developer is **inactive**. (be sure to properly test your changes). If they are **active**, either create a ticket or contact them to assist applying the improvements.
  - Fixing misspellings, grammatical errors, and other typos in the achievement names or descriptions. In some cases, these are intentional, so be sure to make note of it in the forum. 
  - Making updates to game page information and title / screenshot / box art images.
 - Adding a standard "beat the game" achievement if one is missing and there are no active developers on the set. A standard "beat the game" achievement is an achievement for completing the game at its normal/default difficulty without additional requirements. Plan for adding the beat the game achievement must still be posted on the forum. If uncertain how to proceed, please contact [DevCompliance](https://retroachievements.org/createmessage.php?t=DevCompliance)
-- Adding achievements where all revision authors are already authors on the set and all other active authors on the set agree.
 - Adjusting an achievement's title and description so that a missable achievement is marked with "[m]" at the end of the title may be done without a revision vote only if the set has all inactive authors and the achievement is already marked as missable in some other fashion.
     - All other additions of a missable mark on a set with all inactive authors shall require a revision vote.
     - The revising developer shall note the changes in the forum for the set.
@@ -92,7 +91,7 @@ Anyone wanting to rescore a set needs to:
 
 3. **Post the plan** in the game's forum topic.
 
-4. **Start a vote** by posting a link to the topic in the `#revision-voting` channel on Discord. Whomever creates the vote must  ping `@rescore-voting` and all active authors of the set that are on discord.
+4. **Start a vote** by posting a link to the topic in the `#revision-voting` channel on Discord. Whomever creates the vote must  ping `@rescore-voting`. Ping active authors that did not respond to contact. Ping active authors that requested a ping at vote start after the contact.
 
 5. **Address concerns**: Prepare to do some negotiating with other users and try to find a good middle-ground.
 
@@ -125,7 +124,7 @@ Any user wanting to change the game icon or badges of a set need to:
 4. **Consider** sharing samples of your badges or icons in [`#gauntlet-discussion`](https://discord.com/channels/310192285306454017/650851861590573077) prior to starting the revision vote. This will help polish any issues and avoid multiple updates to the gauntlet.
 
 5. **Start a vote** by posting links to the old icon/badges and their contenders in the [`#icon-gauntlet`](https://discord.com/channels/310192285306454017/527943666812321795) channel on Discord.
-    - Whomever creates the vote must ping `@icon-gauntlet` and all active authors of the set that are on discord.
+    - Whomever creates the vote must ping `@icon-gauntlet`. Ping active authors that did not respond to contact. Ping active authors that requested a ping at vote start after the contact.
     - Use the a template to create the poll:
       <details>
       <summary>Discord Templates</summary>
