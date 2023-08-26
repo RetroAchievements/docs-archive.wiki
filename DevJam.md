@@ -82,6 +82,6 @@ The nature of the event goes against several aspects of the Junior Dev program s
 
 | Number | Quarter | Console(s) | Number of Participants | Sets Promoted | 
 | :-: | :-: | :-: | :-: | :-: |
-| 01 | Q3 2023<br>*2023-07-01 - 2023-09-30* | Sega SG-1000 | In Progress | In Progress |
+| 01 | Q3 2023<br>*2023-07-01 - 2023-09-30* | Sega SG-1000 | 27 (as of 2023-08-26) | 32 (as of 2023-08-26) |
 | 02 | Q4 2023<br>*2023-10-01 - 2023-12-31* | TBA | TBA | TBA |
 
