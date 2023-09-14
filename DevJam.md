@@ -1,7 +1,7 @@
-The first DevJam is currently in-progress. 
-- Selected Console(s): Sega SG-1000
-- Start Date: 2023-07-01
-- Launch Date: 2023-09-30
+The first DevJam is currently in-progress.<br>
+- Selected Console(s): Sega SG-1000<br>
+- Start Date: 2023-07-01<br>
+- Launch Date: 2023-09-30<br>
 ***
 - [Basic Info](#basic-info)
 - [Time and Duration](#time-and-duration)
@@ -23,18 +23,19 @@ DevJams will take place quarterly. The first one started ***July 1st, 2023*** wi
 
 ### Guidelines
 - Notify the event host(s) when you make a claim!
-- Sets claimed for the event will be marked as "Free Rollout" claims so they will not count against a developer's claim total. However, like rollouts, these will be limited to one at a time.
-- Once a set has been signed off, it will be marked as "Release Scheduled" and is to be promoted on the launch date. ***Sign-offs will also grant the event host(s) permission to promote your set(s) to core on the launch date if you are unavailable.***
+- Sets claimed for the event will be marked as "Free Rollout" claims so they will not count against a developer's claim total. However, they will only be "free" during that quarter! Early and existing claims won't be marked as "free" until the start of the quarter. If a set isn't done in time for launch, it will become a standard claim. Also, like rollouts, devs can only have one free claim at a time!
+- Once a set has been signed off, it will be marked as "Release Scheduled" and is to be promoted on the launch date.
+- Event host(s) may request permission to promote your set(s) to core on the launch date in case you are unavailable.
 - If a set is promoted early, it will be disqualified from DevJam. The developer may make another submission if they wish.
 
 ### The Badge
 - The event badge consists of **24 achievements** and each achievement will be unlocked for every point earned at the end of the quarter.
-- Each participant may obtain up to **6 achievements** per quarter. These can be split up and allows for devs to take part in the event at their own pace, but will require some dedication. They could get 1 achievement in the first quarter, 3 in the second quarter, 2 in the third quarter, etc.
+- There will be at least **6 earnable achievements** per quarter. These can be split up, which allows for devs to take part in the event at their own pace, but will require some dedication. They could get 1 achievement in the first quarter, 3 in the second quarter, 2 in the third quarter, etc.
 - Point values may vary between quarters depending on the console(s) selected.
 - A chart detailing the current quarter's point system is at the bottom of this page.
 
 ### Point System
-This table details earnable points for this quarter:
+This table details earnable points for the SG-1000 DevJam:
 
 | Points | Set Submission | Limit |
 | :-: | :-: | :-: |
@@ -42,11 +43,10 @@ This table details earnable points for this quarter:
 | 1 | Collaboration<br>• *1 point per dev*<br>• *Must be evenly split* | 1 |
 | 1 | Subsets, Homebrews, Unlicensed Games | 2 |
 | 1 | Hacks, Prototypes, Demos | 1 |
-| 1 | Early Claims<br>• *Claim must be less than a month old and remain in unofficial until launch* | 1 |
 | 1 | Late Submissions<br>• *Sets can still qualify up until the following DevJam's launch date!* | 1 |
 
 ### Quarterly Goals
-While the main goal is to simply promote a bunch of a sets, there are secondary goals that we can work on as a group. If a goal is met, bonus points will be applied *to those who helped reach it*. Current quarterly goals:
+While the main goal is to promote a bunch of a sets, there are secondary goals that we can work on as a group. If a goal is met, bonus points will be applied *to those who helped reach it*. Current quarterly goals:
 
 | Point Value | Quarterly Goal | Details |
 | :-: | :-: | :-: |
@@ -57,6 +57,9 @@ While the main goal is to simply promote a bunch of a sets, there are secondary 
 
 ### FAQ
 
+**Are late submissions still eligible for bonus points from Quarterly Goals?**
+- They wouldn't be quarterly goals then, would they? No.
+
 **Can I double-dip with DevQuest, CL100, and other events?**
 - Yes.
 
@@ -64,7 +67,7 @@ While the main goal is to simply promote a bunch of a sets, there are secondary 
 - If this goes well and there's enough demand for a 'Round Two' badge, sure.
 
 **Can Junior Devs participate?**
-The nature of the event goes against several aspects of the Junior Dev program so as of now, no.
+- The nature of the event goes against several aspects of the Junior Dev program so as of now, no.
 - Junior Devs may feel encouraged to rush a set.
 - The promotion of Junior Dev sets is a big part of the process so having a set be "Release Scheduled" would waste a lot of time.
 - Code Reviewers would need to work around the DevJam schedule.
