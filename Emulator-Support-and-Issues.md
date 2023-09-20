@@ -447,8 +447,9 @@
 * ❓ Bizhawk core: **BSNESv115+**
 
 #### Super Cassette Vision
-* ❌ _Not supported_ - needs hashing method
-* ❓ libretro core: **EmuSCV**
+* ❌ libretro core: **EmuSCV**
+     - Unfinished according to [libretro docs](https://docs.libretro.com/library/emuscv/).
+     - Does not expose memory. Appears to [export a save state](https://gitlab.com/MaaaX-EmuSCV/libretro-emuscv/-/blob/master/src/libretro.cpp#L223-229) via the RETRO_MEMORY_SAVE_RAM interface, which we try to shoehorn into $E000 as that's what's flagged as Cartridge RAM for the system.
 
 #### Thomson TO8/TO8D
 * ❌ _Not supported_ - needs hashing method
