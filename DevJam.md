@@ -6,6 +6,7 @@
 - [FAQ](#faq)
 - [DevJam List](#devjam-list)
 - [Planned DevJams](#planned-devjams)
+- [See Also](#see-also)
 ***
 ### Basic Info
 DevJam is an ongoing developer event that is heavily inspired by our console rollouts: Developers sign up, get locked into developing sets for a specific console, get signed off once completed, and then we release all the sets at once on the launch date. However, with DevJam, the primary focus will be rollouts for supported consoles that did not get them. Some DevJams will focus on a single console. Others may focus on two consoles.
@@ -77,4 +78,7 @@ End of the Line for Console-Specific DevJams:
 - "Bottom of the Barrel" (Pokemon Mini, Virtual Boy, Magnavox Odyssey2, PC-FX)
 - "The Magnificent Seven" (Mega Drive, Nintendo 64, SNES, Game Boy, Game Boy Advance, Game Boy Color, NES)
 
+### See Also
+- [DevJam Event Entry](https://retroachievements.org/game/20000)
+- [DevJam Forum Topic](https://retroachievements.org/viewtopic.php?t=22368)
 
