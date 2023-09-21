@@ -5,6 +5,7 @@
 - [The Badge](#the-badge)
 - [FAQ](#faq)
 - [DevJam List](#devjam-list)
+- [Planned DevJams](#planned-devjams)
 ***
 ### Basic Info
 DevJam is an ongoing developer event that is heavily inspired by our console rollouts: Developers sign up, get locked into developing sets for a specific console, get signed off once completed, and then we release all the sets at once on the launch date. However, with DevJam, the primary focus will be rollouts for supported consoles that did not get them. Some DevJams will focus on a single console. Others may focus on two consoles.
@@ -52,4 +53,28 @@ Check the links here for console-specific guidelines and info:
 | :-: | :-: | :-: | :-: | :-: |
 | 01 | Q3 2023<br>*2023-07-01 - 2023-09-30* | [Sega SG-1000](https://github.com/RetroAchievements/docs/wiki/DevJam-Q3-2023-%E2%80%90-SG%E2%80%901000) | 28 (as of 2023-09-20) | 43 (as of 2023-09-20) |
 | 02 | Q4 2023<br>*2023-10-01 - 2023-12-31* | [Sega Saturn](https://github.com/RetroAchievements/docs/wiki/DevJam-Q4-2023-%E2%80%90-Sega-Saturn) | TBA | TBA |
+| 03 | Q1 2024<br>*2024-01-01 - 2024-03-31* | TBA | TBA | TBA |
+| 04 | Q2 2024<br>*2024-04-01 - 2024-06-30* | TBA | TBA | TBA |
+
+### Planned DevJams
+Solo Console DevJams:
+- 3DO
+- PC-8001/8801
+- Apple II
+- MSX
+- Arcade
+- Famicom Disk System
+
+Multi-Console DevJams:
+- PC Engine | PC Engine CD
+- Sega CD | Sega 32X
+- Master System | Game Gear
+- Neo Geo Pocket | WonderSwan | Atari Lynx
+- Atari 2600 | Atari 7800 | Atari Jaguar
+- ColecoVision | Intellivision
+
+End of the Line for Console-Specific DevJams:
+- "Bottom of the Barrel" (Pokemon Mini, Virtual Boy, Magnavox Odyssey2, PC-FX)
+- "The Magnificent Seven" (Mega Drive, Nintendo 64, SNES, Game Boy, Game Boy Advance, Game Boy Color, NES)
+
 
