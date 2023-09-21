@@ -15,7 +15,7 @@ This table details earnable points for the Saturn DevJam:
 | :-: | :-: | :-: |
 | 4 | Licensed RPGs | 2 |
 | 3 | Other Licensed Games | 2 |
-| 2 | Collaboration<br>• *2 point per dev*<br>• *Must be evenly split* | 3 |
+| 2 | Collaboration<br>• *2 points per dev*<br>• *Must be evenly split* | 3 |
 | 2 | Subsets, Homebrews, Unlicensed Games | 3 |
 | 1 | Hacks, Prototypes, Demos | 2 |
 | 2 | Late Submissions<br>• *Sets can still qualify up until the following DevJam's launch date!* | 1 |
