@@ -1,7 +1,3 @@
-The first DevJam is currently in-progress.<br>
-- Selected Console(s): Sega SG-1000<br>
-- Start Date: 2023-07-01<br>
-- Launch Date: 2023-09-30<br>
 ***
 - [Basic Info](#basic-info)
 - [Time and Duration](#time-and-duration)
@@ -10,7 +6,7 @@ The first DevJam is currently in-progress.<br>
 - [Point System](#point-system)
 - [Quarterly Goals](#quarterly-goals)
 - [FAQ](#faq)
-- [Selected Console Stats](#selected-console-stats)
+- [Stats](#stats)
 - [DevJam List](#devjam-list)
 ***
 ### Basic Info
@@ -35,25 +31,26 @@ DevJams will take place quarterly. The first one started ***July 1st, 2023*** wi
 - A chart detailing the current quarter's point system is at the bottom of this page.
 
 ### Point System
-This table details earnable points for the SG-1000 DevJam:
+This table details earnable points for the Saturn DevJam:
 
 | Points | Set Submission | Limit |
 | :-: | :-: | :-: |
-| 2 | Licensed Games | 3 |
-| 1 | Collaboration<br>• *1 point per dev*<br>• *Must be evenly split* | 1 |
-| 1 | Subsets, Homebrews, Unlicensed Games | 2 |
-| 1 | Hacks, Prototypes, Demos | 1 |
-| 1 | Late Submissions<br>• *Sets can still qualify up until the following DevJam's launch date!* | 1 |
+| 4 | Licensed RPGs | 2 |
+| 3 | Other Licensed Games | 2 |
+| 2 | Collaboration<br>• *2 point per dev*<br>• *Must be evenly split* | 3 |
+| 2 | Subsets, Homebrews, Unlicensed Games | 3 |
+| 1 | Hacks, Prototypes, Demos | 2 |
+| 2 | Late Submissions<br>• *Sets can still qualify up until the following DevJam's launch date!* | 1 |
 
 ### Quarterly Goals
 While the main goal is to promote a bunch of a sets, there are secondary goals that we can work on as a group. If a goal is met, bonus points will be applied *to those who helped reach it*. Current quarterly goals:
 
 | Point Value | Quarterly Goal | Details |
 | :-: | :-: | :-: |
-| 2 | **Double the amount of existing sets** | 26 sets |
-| 1 | **Develop sets for all SG-1000 games with set requests** | • *Bomb Jack*<br>• *Elevator Action*<br>• *Flicky*<br>• *Q-Bert*<br>• *Rock N' Bolt*<br>• *Sinbad Mystery*<br>• *Yie Ar Kung-Fu*<br>• *Yie Ar Kung-Fu II* |
-| 1 | **Develop sets for all SG-1000 games released in 1983** | • *Borderline*<br>• *Champion Baseball*<br>• *Champion Golf*<br>• *Champion Tennis*<br>• ~*Congo Bongo*~<br>• *Exerion*<br>• *Mahjong*<br>• *Monaco GP*<br>• *N-Sub*<br>• ~*Pacar*~<br>• *Pachinko*<br>• *Pop Flamer*<br>• *Safari Hunting*<br>• ~*Sega Flipper*~<br>• ~*Sega-Galaga*~<br>• ~*Serizawa Hachidan no Tsume Shougi*~<br>• *Sindbad Mystery*<br>• ~*Space Slalom*~<br>• *Star Jacker*<br>• *Yamato*<br>• *Zippy Race*|
-| 1 | **Develop sets for all Othello Multivision Games** |  • *007 James Bond*<br>• *Challenge Derby*<br>• *Guzzler*<br>• *Okamoto Ayako no Match Play Golf*<br>• *Othello*<br>• *Q-Bert*<br>• *San-nin Mahjong*<br>• *Space Armor*<br>• *Space Mountain* |
+| 2 | **Get the Total of Saturn Sets to 100** | 35 sets |
+| 2 | **Develop sets for all North American Saturn games released in 1995** | • ~*Astal*~<br>• *Bases Loaded '96: Double Header*<br>• *BlackFire*<br>• ~*Bug!*~<br>• *Center Ring Boxing*<br>• ~*Clockwork Knight*~<br>• *Clockwork Knight 2*<br>• *Corpse Killer: Graveyard Edition*<br>• *Cyber Speedway*<br>• *Dark Legend*<br>• ~*Daytona USA*~<br>• *Digital Pinball: Last Gladiators*<br>• *Double Switch*<br>• *FIFA Soccer 96*<br>• *Galactic Attack*<br>• *Gex*<br>• *Ghen War*<br>• *Hi-Octane*<br>• *High Velocity*<br>• ~*Mansion of Hidden Souls, The*~<br>• *Minnesota Fats: Pool Legend*<br>• *Myst*<br>• *Mystaria: The Realms of Lore*<br>• *NBA Jam Tournament Edition*<br>• *NHL All-Star Hockey*<br>• *Off-World Interceptor Extreme*<br>• ~*Panzer Dragoon*~<br>• *Pebble Beach Golf Links*<br>• *Quarterback Attack*<br>• *Rayman*<br>• *Robotica*<br>• *Romance of the Three Kingdoms IV: Wall of Fire*<br>• *Sega Rally Championship Plus Netlink Edition*<br>• ~*Shanghai: Triple Threat*~<br>• ~*Shinobi Legions*~<br>• ~*Sim City 2000*~<br>• *Solar Eclipse*<br>• *Street Fighter: The Movie*<br>• *Theme Park*<br>• *Thunderstrike 2*<br>• *Virtua Racing*<br>• *Valora Valley Golf*<br>• *Virtua Cop*<br>• *Virtua Fighter*<br>• ~*Virtua Fighter 2*~<br>• ~*Virtua Fighter Remix*~<br>• *Virtual Hydlide*<br>• *World Series Baseball*<br>• *Worldwide Soccer: Sega International Victory Goal Edition* |
+| 1 | **Develop sets for all Saturn games with at least 10 set requests** | • *Clockwork Knight 2*<br>• *Dark Savior*<br>• *Deep Fear*<br>• *Grandia*<br>• *House of the Dead, The*<br>• *Legend of Oasis, The*<br>• *Magic Knight Rayearth*<br>• *Policenauts*<br>• *Princess Crown*<br>• *Sakura Wars*<br>• *Sega Rally Championship Plus Netlink Edition*<br>• *Tomb Raider*<br>• *Virtua Cop*<br>• *Virtual Hydlide* |
+| 1 | **Develop sets for all Racket Boy Hidden Gems (featured only)** |  • ~*Albert Odyssey*~<br>• *Assault Suit Leynos 2*<br>• ~*Astal*~<br>• *Baku Baku Animal*<br>• *Battle Garegga*<br>• ~*Bulk Slash*~<br>• ~*Dragon Force*~<br>• ~*Mr. Bones*~<br>• *Policenauts*<br>• ~*Powerslave*~<br>• *Princess Crown*<br>• *Sega Touring Car Championship*<br>• ~*Steep Slope Sliders*~<br>• *Tempest 2000*<br>• *Three Dirty Dwarves*<br>• *Touryuu Densetsu Elan Doree*<br>• *Waku Waku 7* |
 
 ### FAQ
 
@@ -73,18 +70,18 @@ While the main goal is to promote a bunch of a sets, there are secondary goals t
 - Code Reviewers would need to work around the DevJam schedule.
 - The amount of Junior Devs that end up losing the role due to inactivity or do 1-2 sets and disappear far outnumber those who stick around to get full dev. This could result in locked claims!
 
-### Selected Console Stats
-*as of 2023-07-01 (start date)*
-- Current number of sets: 26
-  - 18 licensed games, 4 homebrews, and 4 unlicensed games.
-- Current number of achievements: 660 worth 5912 points.
-- Current number of leaderboards: 168
-- Current number of open tickets: 0
+### Stats
+*as of 2023-X-X (start date)*
+- Current number of sets: X
+  - X licensed games, X homebrews, and X unlicensed games.
+- Current number of achievements: X worth X points.
+- Current number of leaderboards: X
+- Current number of open tickets: X
 
 ### DevJam List
 
 | Number | Quarter | Console(s) | Number of Participants | Sets Promoted | 
 | :-: | :-: | :-: | :-: | :-: |
-| 01 | Q3 2023<br>*2023-07-01 - 2023-09-30* | Sega SG-1000 | 27 (as of 2023-08-26) | 32 (as of 2023-08-26) |
-| 02 | Q4 2023<br>*2023-10-01 - 2023-12-31* | TBA | TBA | TBA |
+| 01 | Q3 2023<br>*2023-07-01 - 2023-09-30* | [Sega SG-1000](#DevJam-Q3-2023---SG-1000) | 28 (as of 2023-09-20) | 43 (as of 2023-09-20) |
+| 02 | Q4 2023<br>*2023-10-01 - 2023-12-31* | Sega Saturn | TBA | TBA |
 
