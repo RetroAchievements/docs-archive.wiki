@@ -46,6 +46,7 @@ DevJams will take place quarterly. The first one started ***July 1st, 2023*** wi
 - The amount of Junior Devs that end up losing the role due to inactivity or do 1-2 sets and disappear far outnumber those who stick around to get full dev. This could result in locked claims!
 
 ### DevJam List
+Check the links here for console-specific guidelines and info:
 
 | Number | Quarter | Console(s) | Number of Participants | Sets Promoted | 
 | :-: | :-: | :-: | :-: | :-: |
