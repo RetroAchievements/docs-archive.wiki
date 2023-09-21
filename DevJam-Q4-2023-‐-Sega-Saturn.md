@@ -39,3 +39,8 @@ While the main goal is to promote a bunch of a sets, there are secondary goals t
 - Current number of achievements: X worth X points.
 - Current number of leaderboards: X
 - Current number of open tickets: X
+
+### See Also
+[Main DevJam Page](DevJam)
+[DevJam Event Entry](https://retroachievements.org/game/20000)
+[DevJam Forum Topic](https://retroachievements.org/viewtopic.php?t=22368)
