@@ -4,7 +4,7 @@
 - [Quarterly Goals](#quarterly-goals)
 - [Stats](#stats)
 - [See Also](#see-also)
-
+***
 ### Time and Duration
 - Start Date: 2023-10-01<br>
 - Launch Date: 2023-12-31<br>
