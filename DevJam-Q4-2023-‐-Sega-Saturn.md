@@ -31,7 +31,7 @@ While the main goal is to promote a bunch of a sets, there are secondary goals t
 | 1 | **Develop sets for all Racket Boy Hidden Gems (featured only)** |  • ~*Albert Odyssey*~<br>• *Assault Suit Leynos 2*<br>• ~*Astal*~<br>• *Baku Baku Animal*<br>• *Battle Garegga*<br>• ~*Bulk Slash*~<br>• ~*Dragon Force*~<br>• ~*Mr. Bones*~<br>• *Policenauts*<br>• ~*Powerslave*~<br>• *Princess Crown*<br>• *Sega Touring Car Championship*<br>• ~*Steep Slope Sliders*~<br>• *Tempest 2000*<br>• *Three Dirty Dwarves*<br>• *Touryuu Densetsu Elan Doree*<br>• *Waku Waku 7* |
 
 ### Stats
-*as of 2023-X-X (start date)*
+*as of 2023-10-01 (start date)*
 - Current number of sets: X
   - X licensed games, X homebrews, and X unlicensed games.
 - Current number of achievements: X worth X points.
