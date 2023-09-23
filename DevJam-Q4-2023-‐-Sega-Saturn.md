@@ -14,14 +14,14 @@ Max Earnable Points: 8
 
 This table details earnable points for the Saturn DevJam:
 
-| Points | Set Submission | Limit |
-| :-: | :-: | :-: |
-| 4 | Licensed RPGs | 2 |
-| 3 | Other Licensed Games | 3 |
-| 2 | Collaboration<br>• *2 points per dev*<br>• *Must be evenly split* | 4 |
-| 2 | Subsets, Homebrews, Unlicensed Games | 3 |
-| 1 | Hacks, Prototypes, Demos | 2 |
-| 2 | Late Submissions<br>• *Sets can still qualify up until the following DevJam's launch date!* | 1 |
+| Points | Set Submission |
+| :-: | :-: |
+| 4 | Licensed RPGs |
+| 3 | Other Licensed Games |
+| 2 | Collaboration<br>• *2 points per dev*<br>• *Must be evenly split* |
+| 2 | Subsets, Homebrews, Unlicensed Games |
+| 1 | Hacks, Prototypes, Demos |
+| 2 | Late Submissions<br>• *Sets can still qualify up until the following DevJam's launch date!* |
 
 ### Quarterly Goals
 While the main goal is to promote a bunch of a sets, there are secondary goals that we can work on as a group. If a goal is met, bonus points will be applied *to those who helped reach it*. Current quarterly goals:
