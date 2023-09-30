@@ -23,7 +23,7 @@ This table details earnable points for the Saturn DevJam:
 | 1 | Hacks, Prototypes, Demos |
 | 2 | Late Submissions<br>• *Sets can still qualify up until the following DevJam's launch date!* |
 
-### Quarterly Goals
+### Quarterly Goals (WIP)
 While the main goal is to promote a bunch of a sets, there are secondary goals that we can work on as a group. If a goal is met, bonus points will be applied *to those who helped reach it*. Current quarterly goals:
 
 | Point Value | Quarterly Goal | Details |
