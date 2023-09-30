@@ -35,11 +35,11 @@ While the main goal is to promote a bunch of a sets, there are secondary goals t
 
 ### Stats
 *as of 2023-10-01 (start date)*
-- Current number of sets: X
-  - X licensed games, X homebrews, and X unlicensed games.
-- Current number of achievements: X worth X points.
-- Current number of leaderboards: X
-- Current number of open tickets: X
+- Current number of sets: 65
+  - 61 licensed games, 1 subset, 2 homebrews, and 1 demo.
+- Current number of achievements: 3,505 worth 29,853 points
+- Current number of leaderboards: 348
+- Current number of open tickets: 4
 
 ### See Also
 - [Main DevJam Page](DevJam)
