@@ -73,17 +73,17 @@ The approval process and claiming of a subset will vary depending on if the subs
 
 ² To Contact Developer Compliance, send them a site message [here](https://retroachievements.org/createmessage.php?t=DevCompliance&s=Subset%20Approval%20Request%20-%20[Game%20Name]%20-%20[Subset%20Name]) and replace the `[Game Name]` and `[Subset Name]` in the subject line with the game name and desired subset name.
 
-³ *The following are pre-approved subset types and therefore do not require contacting Developer Compliance:*
-- Bonus
-- Multi
-- DLC/Expansions
-- Glitch Showcases
-- Regional Differences
-- User-Generated Content
-- Challenge Run: Low Level Game/No Leveling Runs
-- Challenge Run: Solo Class/Monotype Runs
-- Challenge Run: Checkpoint Challenges, such as Professor Oak Challenges
-- Challenge Run: Perma-Death Challenges, such as Nuzlocke Challenges
+³ *The following are pre-approved subset types and therefore do not require contacting Developer Compliance:*<br>
+- Bonus<br>
+- Multi<br>
+- DLC/Expansions<br>
+- Glitch Showcases<br>
+- Regional Differences<br>
+- User-Generated Content<br>
+- Challenge Run: Low Level Game/No Leveling Runs<br>
+- Challenge Run: Solo Class/Monotype Runs<br>
+- Challenge Run: Checkpoint Challenges, such as Professor Oak Challenges<br>
+- Challenge Run: Perma-Death Challenges, such as Nuzlocke Challenges<br>
 
 ⁴ *For now, an admin must be contacted via Discord or by [messaging RAdmin](https://retroachievements.org/user/RAdmin) to mark a claim as free. As a courtesy, please only request this if you actually need the claim slot or if you expect a long development period.*
 
