@@ -14,6 +14,7 @@
 - Content Guidelines
   - [Achievement Set Requirements](Achievement-Set-Requirements)
   - [Unwelcome Concepts](Unwelcome-Concepts)
+  - [Progression and Win Condition Typing](Progression-and-Win-Condition-Guidelines)
   - [Set Plagiarism](Set-Plagiarism)
   - [Badge and Icons](Badge-and-Icon-Guidelines)
   - [Code Notes](Code-Notes)
