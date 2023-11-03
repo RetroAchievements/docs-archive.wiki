@@ -50,6 +50,7 @@
 - [Achievement Design](Achievement-Design)
 - [Achievement Scoring](Achievement-Scoring)
 - [Difficulty Scale and Balance](Difficulty-Scale-and-Balance)
+- [Progression and Win Condition Typing](Progression-and-Win-Condition-Guidelines)
 - [Badge and Icon Creation](Badge-and-Icon-Creation)
 - [Achievement Development Overview](Achievement-Development-Overview)
 - Flags
