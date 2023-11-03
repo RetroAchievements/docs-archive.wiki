@@ -4,7 +4,7 @@ Any changes to a set with existing achievements is considered a revision. They t
 
 There are three types of revisions:
 
-- [Standard Revisions](#Standard-Revisions) - Changes to an achievement set that affect another developer's work. These include adding achievements, removing achievements, and reworking existing achievements.
+- [Standard Revisions](#Standard-Revisions) - Changes to an achievement set that affect another developer's work. These include adding achievements, removing achievements, and reworking existing achievements, and adding progression and win condition types to achievements.
 - [Rescores](#Rescores) - Changes to the point value of an achievement.
 - [Icon-Gauntlet](#Icon-Gauntlet) - Changes to a game page's icon that is awarded upon mastering a set and changes to the individual achievement badges.
 
@@ -51,7 +51,7 @@ Any developer wanting to revise a set need to:
 
 ### No Need for Approval Vote
 
- - Making changes to an achievement or to an achievement set where you are the original author and no other developer has revised it; it is still a good idea to post the plan for your changes in the forum.
+- Making changes to an achievement or to an achievement set where you are the original author and no other developer has revised it; it is still a good idea to post the plan for your changes in the forum.
 - Adding achievements where all revision authors are already authors on the set and all other active authors on the set agree.
  - Resolving tickets or bugs on achievements made by developers who are listed as **inactive** in the [list of developers](https://retroachievements.org/developerstats.php). 
    - Changing the description to clarify or correct it to match the logic that is already present does NOT require a revision vote
@@ -59,11 +59,14 @@ Any developer wanting to revise a set need to:
 In these cases you're only allowed to fix the achievement to match the description; do not change the intention of the achievement without going through the revision process above. If you find a problem with an achievement that has an **active developer** either create a ticket or contact them to assist in resolution.
  - Adding battery save, cheat code, or password protections to achievements where the developer is **inactive**. (be sure to properly test your changes). If they are **active**, either create a ticket or contact them to assist applying the improvements.
  - Fixing misspellings, grammatical errors, and other typos in the achievement names or descriptions. In some cases, these are intentional, so be sure to make note of it in the forum. 
- - Making updates to game page information and title / screenshot / box art images.
+- Making updates to game page information and title / screenshot / box art images.
 - Adding a standard "beat the game" achievement if one is missing and there are no active developers on the set. A standard "beat the game" achievement is an achievement for completing the game at its normal/default difficulty without additional requirements. Plan for adding the beat the game achievement must still be posted on the forum. If uncertain how to proceed, please contact [DevCompliance](https://retroachievements.org/createmessage.php?t=DevCompliance)
 - Adjusting an achievement's title and description so that a missable achievement is marked with "[m]" at the end of the title may be done without a revision vote only if the set has all inactive authors and the achievement is already marked as missable in some other fashion.
     - All other additions of a missable mark on a set with all inactive authors shall require a revision vote.
     - The revising developer shall note the changes in the forum for the set.
+- Adding progression and win condition types to an inactive developer's set if the set is missing progression and win conditions
+    - Make a post in the forum with the details of your change
+    - Any developer who changes the 'Type' of an achievement becomes responsible for the typing of that achievement and is treated as the author for purposes of type revision only.
 
 
 ### Not Allowed
