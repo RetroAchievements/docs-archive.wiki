@@ -6,11 +6,8 @@ Progression and Win Type conditions are assigned to achievements in a set and us
 Typing core sets is required for set release. Subsets should not be typed.
 
 ## Progression Type Conditions
-- Achievements that mark steady progress through a set. Post-game content is usually not progression.
-- Cannot be missed assuming no glitches/exploits have been used.
 
 ### Progression Conditions:
-
 - Achievements that mark steady progress through a set. Post-game content is usually not progression.
 - Cannot be missed assuming no glitches/exploits have been used.
 
