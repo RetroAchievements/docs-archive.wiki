@@ -1,5 +1,7 @@
-# Overview
+# Progression and Win Condition Guidelines
+
 Progression and Win Type conditions are assigned to achievements in a set and used to designate when a game has been beaten. A game is considered when all the following statements are true:
+
 1. All progression-typed achievements have been earned, if any are present.
 2. Any win-typed achievement has been earned, if any are present.
 
@@ -13,6 +15,7 @@ Typing core sets is required for set release. Subsets should not be typed.
 
 ### Non-progression
 The following types of achievements are _not_ considered for progression type marking:
+
 - Optional content
 - Higher Difficulties
 - Side Quests
@@ -79,26 +82,26 @@ The following types of achievements are _not_ considered for progression type ma
 - Alternative endings that require optional content such as collectibles are Non-Progression and should not be marked.
 - Alternative endings that end the storyline early are also Non-Progression and should not be marked.
 - Examples:
-    - [Knuckles Chaotix](https://retroachievements.org/game/10023) - Both Bad Ending and Good Ending are marked as Win conditions. The ending is determined by optional collectibles.
-    - [Oddworld: Abe's Oddysee](https://retroachievements.org/game/11295) - Both Bad Ending and Good Ending are marked as Win conditions. The ending is determined by saving NPCs.
-    - [Sigma Star Saga](https://retroachievements.org/game/5179) - One is the Loneliest Number and Show Me This Planet are marked as Win conditions. The ending is determined by a gameplay action that only changes the final cutscene.
-    - [Cave Story MD](https://retroachievements.org/game/13943) - Coward is not marked as either Progression or Win because it ends the game early and does not resolve the story. Shtuff Happens and Curse Broken are both marked as Win conditions.
-    - [Castlevania: Dawn of Sorrow](https://retroachievements.org/game/5522) - The Dark Lord Returns is not marked as either Progression or Win because it ends the game early and does not resolve the story. No Dark Lord Here is marked as the Win condition.
-    - [Shadowgate](https://retroachievements.org/game/1499) - Uh... What? is not marked as either Progression or Win because it causes the player's death. Talimar the Black is marked as the Win condition.
-    - [Sonic Adventure 2](https://retroachievements.org/game/3417) - Final Story
-    - [Zero Escape: Nine Hours, Nine Persons, Nine Doors](https://retroachievements.org/game/999) - Plaudite! Acta Est Fabula!
-    - [Live-A-Live](https://retroachievements.org/game/1411) - Live A Live requires optional character recruitment. Only Demon King No More is marked as a Win condition.
-    - [Powerslave | Exhumed](https://retroachievements.org/game/9989) - King of the World requires optional collectibles. Only Time to Rest is marked as a Win condition.
-    - [Sonic 3 & Knuckles](https://retroachievements.org/game/4874) - Hyper Sonic Victory, Hyper Knuckles Victory and Super Tails Victory all require optional collectibles. Sonic Victory, Knuckles Victory and Tails Victory are all marked as Win conditions.
+  - [Knuckles Chaotix](https://retroachievements.org/game/10023) - Both Bad Ending and Good Ending are marked as Win conditions. The ending is determined by optional collectibles.
+  - [Oddworld: Abe's Oddysee](https://retroachievements.org/game/11295) - Both Bad Ending and Good Ending are marked as Win conditions. The ending is determined by saving NPCs.
+  - [Sigma Star Saga](https://retroachievements.org/game/5179) - One is the Loneliest Number and Show Me This Planet are marked as Win conditions. The ending is determined by a gameplay action that only changes the final cutscene.
+  - [Cave Story MD](https://retroachievements.org/game/13943) - Coward is not marked as either Progression or Win because it ends the game early and does not resolve the story. Shtuff Happens and Curse Broken are both marked as Win conditions.
+  - [Castlevania: Dawn of Sorrow](https://retroachievements.org/game/5522) - The Dark Lord Returns is not marked as either Progression or Win because it ends the game early and does not resolve the story. No Dark Lord Here is marked as the Win condition.
+  - [Shadowgate](https://retroachievements.org/game/1499) - Uh... What? is not marked as either Progression or Win because it causes the player's death. Talimar the Black is marked as the Win condition.
+  - [Sonic Adventure 2](https://retroachievements.org/game/3417) - Final Story
+  - [Zero Escape: Nine Hours, Nine Persons, Nine Doors](https://retroachievements.org/game/999) - Plaudite! Acta Est Fabula!
+  - [Live-A-Live](https://retroachievements.org/game/1411) - Live A Live requires optional character recruitment. Only Demon King No More is marked as a Win condition.
+  - [Powerslave | Exhumed](https://retroachievements.org/game/9989) - King of the World requires optional collectibles. Only Time to Rest is marked as a Win condition.
+  - [Sonic 3 & Knuckles](https://retroachievements.org/game/4874) - Hyper Sonic Victory, Hyper Knuckles Victory and Super Tails Victory all require optional collectibles. Sonic Victory, Knuckles Victory and Tails Victory are all marked as Win conditions.
 
 #### Multiple difficulties
 - Progression and Win Conditions should be marked for the lowest difficulty supported by the set.
 - If difficulty achievements do not stack (e.g. normal or higher), for each difficulty available from a fresh save, mark each game completion achievement as a Win Condition.
 - Endings that are only available on lower difficulties are not considered Progression.
 - Examples:
-    - [Devil May Cry 3](https://retroachievements.org/game/2936) - Leave Me And Go and Normal Mode are marked as Win conditions as Easy and Normal are available on a 1st playthrough.
-    - [Resident Evil 3: Nemesis](https://retroachievements.org/game/11265) - Carlos, My Love! and Is That You?! are Win conditions, Easy is not covered by the set.
-    - [Streets of Rage 3](https://retroachievements.org/game/54) - The End? is not marked as Progression or Win because Easy difficulty ends the game early. Unfinished Business, Time's Up and The End! are all Win conditions.
+  - [Devil May Cry 3](https://retroachievements.org/game/2936) - Leave Me And Go and Normal Mode are marked as Win conditions as Easy and Normal are available on a 1st playthrough.
+  - [Resident Evil 3: Nemesis](https://retroachievements.org/game/11265) - Carlos, My Love! and Is That You?! are Win conditions, Easy is not covered by the set.
+  - [Streets of Rage 3](https://retroachievements.org/game/54) - The End? is not marked as Progression or Win because Easy difficulty ends the game early. Unfinished Business, Time's Up and The End! are all Win conditions.
 
 #### Multiple Storylines/Characters
 - Some linear games have an epilogue or expanded story that are still part of a standard playthrough. These resolve the storyline and should be marked as a Win Condition.
@@ -109,12 +112,12 @@ The following types of achievements are _not_ considered for progression type ma
 - If the character choice only affects playstyle or abilities, each character's ending should be marked as Win Conditions.
 - Characters may each have multiple endings. In these cases, make sure to only mark their normal ending, not ones that require extra steps.
 - Examples:
-    - [EarthBound](https://retroachievements.org/game/264) - Smiles and Tears is marked as the Win condition, On a Mission from God is marked as a Progression condition.
-    - [Resident Evil 2](https://retroachievements.org/game/11245) - No Time to Waste and I Have to Find You are marked as Win conditions. Progression cannot be marked due to the order of characters chosen not being significant to the overall story.
-    - [Shin Megami Tensei: Persona 3 FES](https://retroachievements.org/game/2657) - The Fate of the Sealed is marked as the Win condition, Thank You for Everything is marked as a Progression condition.
-    - [Final Fantasy I & II: Dawn of Souls](https://retroachievements.org/game/762) - Break The Time Loop, To Heck With You! and To Arubboth With You! are marked as Progression. This version of the game expands the storyline to resolve the plot.
-    - [Final Fantasy V: Advance](https://retroachievements.org/game/764) - The True Power of the Void is not marked as Progression or Win due to being post-game content in an endless game. The Win condition is Warriors of Light.
-    - [Pokemon Gold Version](https://retroachievements.org/game/576) - Battle On the Mountain is not marked as Progression or Win due to being post-game content in an endless game. The Win condition is Elite Five.
+  - [EarthBound](https://retroachievements.org/game/264) - Smiles and Tears is marked as the Win condition, On a Mission from God is marked as a Progression condition.
+  - [Resident Evil 2](https://retroachievements.org/game/11245) - No Time to Waste and I Have to Find You are marked as Win conditions. Progression cannot be marked due to the order of characters chosen not being significant to the overall story.
+  - [Shin Megami Tensei: Persona 3 FES](https://retroachievements.org/game/2657) - The Fate of the Sealed is marked as the Win condition, Thank You for Everything is marked as a Progression condition.
+  - [Final Fantasy I & II: Dawn of Souls](https://retroachievements.org/game/762) - Break The Time Loop, To Heck With You! and To Arubboth With You! are marked as Progression. This version of the game expands the storyline to resolve the plot.
+  - [Final Fantasy V: Advance](https://retroachievements.org/game/764) - The True Power of the Void is not marked as Progression or Win due to being post-game content in an endless game. The Win condition is Warriors of Light.
+  - [Pokemon Gold Version](https://retroachievements.org/game/576) - Battle On the Mountain is not marked as Progression or Win due to being post-game content in an endless game. The Win condition is Elite Five.
 
 
 ## Notable Genres
@@ -123,17 +126,17 @@ These genres often lack standard progression, so have additional guidelines here
 ### Arcade
 Use the first of the following that is applicable:
 - Mark achievements for clearing each stage as Progression and the last as a Win Condition.
-    - Example: [Galaga](https://retroachievements.org/game/12138) - Bulletstorm is marked as the Win condition.
+  - Example: [Galaga](https://retroachievements.org/game/12138) - Bulletstorm is marked as the Win condition.
 - Use the last stage that adds new elements (enemies/obstacles/mechanics) or increases the difficulty as the final stage of Progression.
-    - Example: [Donkey Kong](https://retroachievements.org/game/11943) - Mark 150m Finish as the Win condition.
+  - Example: [Donkey Kong](https://retroachievements.org/game/11943) - Mark 150m Finish as the Win condition.
 - Use the set developer's score achievements as Progression, with reaching the highest as the Win Condition.
-    - Example: [Pokemon Pinball: Ruby & Sapphire](https://retroachievements.org/game/789) - 1st Place Ruby, 1st Place Sapphire and High Roller are marked as Progression.
+  - Example: [Pokemon Pinball: Ruby & Sapphire](https://retroachievements.org/game/789) - 1st Place Ruby, 1st Place Sapphire and High Roller are marked as Progression.
 - Use the in-game leaderboards' high scores as Progression.
 
 ### Fighting
 - The game should be cleared with all starting characters for a Beat
 - The progression and/or win achievements for each character available on a fresh launch should be marked as Progression, with no Win Conditions.
-    - Example: [Soulcalibur II](https://retroachievements.org/game/2982) - Weapon Master (Story) and each default character's Arcade (Normal or Higher) are marked as Progression. Time Attack (Restrictive), Survival (Endless) and the unlockable modes are not marked.
+  - Example: [Soulcalibur II](https://retroachievements.org/game/2982) - Weapon Master (Story) and each default character's Arcade (Normal or Higher) are marked as Progression. Time Attack (Restrictive), Survival (Endless) and the unlockable modes are not marked.
 
 ### Puzzle
 - Some Puzzle games allow levels to be played in any order. In these cases, do not mark any Win Conditions, only Progression.
