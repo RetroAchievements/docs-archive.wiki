@@ -125,6 +125,7 @@ These genres often lack standard progression, so have additional guidelines here
 
 ### Arcade
 Use the first of the following that is applicable:
+
 - Mark achievements for clearing each stage as Progression and the last as a Win Condition.
   - Example: [Galaga](https://retroachievements.org/game/12138) - Bulletstorm is marked as the Win condition.
 - Use the last stage that adds new elements (enemies/obstacles/mechanics) or increases the difficulty as the final stage of Progression.
