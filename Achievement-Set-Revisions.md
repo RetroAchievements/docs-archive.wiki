@@ -53,7 +53,7 @@ Any developer wanting to revise a set need to:
 
 - Making changes to an achievement or to an achievement set where you are the original author and no other developer has revised it; it is still a good idea to post the plan for your changes in the forum.
 - Adding achievements where all revision authors are already authors on the set and all other active authors on the set agree.
- - Resolving tickets or bugs on achievements made by developers who are listed as **inactive** in the [list of developers](https://retroachievements.org/developerstats.php). 
+- Resolving tickets or bugs on achievements made by developers who are listed as **inactive** in the [list of developers](https://retroachievements.org/developerstats.php). 
    - Changing the description to clarify or correct it to match the logic that is already present does NOT require a revision vote
    - Altering the achievement's objective in any way DOES require a revision vote as always.
 In these cases you're only allowed to fix the achievement to match the description; do not change the intention of the achievement without going through the revision process above. If you find a problem with an achievement that has an **active developer** either create a ticket or contact them to assist in resolution.
@@ -62,11 +62,11 @@ In these cases you're only allowed to fix the achievement to match the descripti
 - Making updates to game page information and title / screenshot / box art images.
 - Adding a standard "beat the game" achievement if one is missing and there are no active developers on the set. A standard "beat the game" achievement is an achievement for completing the game at its normal/default difficulty without additional requirements. Plan for adding the beat the game achievement must still be posted on the forum. If uncertain how to proceed, please contact [DevCompliance](https://retroachievements.org/createmessage.php?t=DevCompliance)
 - Adjusting an achievement's title and description so that a missable achievement is marked with "[m]" at the end of the title may be done without a revision vote only if the set has all inactive authors and the achievement is already marked as missable in some other fashion.
-    - All other additions of a missable mark on a set with all inactive authors shall require a revision vote.
-    - The revising developer shall note the changes in the forum for the set.
+  - All other additions of a missable mark on a set with all inactive authors shall require a revision vote.
+  - The revising developer shall note the changes in the forum for the set.
 - Adding progression and win condition types to an inactive developer's set if the set is missing progression and win conditions
-    - Make a post in the forum with the details of your change
-    - Any developer who changes the 'Type' of an achievement becomes responsible for the typing of that achievement and is treated as the author for purposes of type revision only.
+  - Make a post in the forum with the details of your change
+  - Any developer who changes the 'Type' of an achievement becomes responsible for the typing of that achievement and is treated as the author for purposes of type revision only.
 
 
 ### Not Allowed
@@ -90,7 +90,8 @@ Anyone wanting to rescore a set needs to:
 1. **Prepare a rescore plan** that shows the original scores and the proposed scores. A quick and easy way to do this is by utilizing [this sheet](https://docs.google.com/spreadsheets/d/1iO8nWKzOwwBbu7TiyXBkXi6IRVxE2OVDahE8RDstE4M/edit?usp=sharing); you can enter the Game ID in F2 to bring up a full list of that game's achievements and scores.
 
 2. **Contact** each active author of the set. They may have valuable insight into the chosen scores. You do not need to wait for a response.
-    - Some authors opt out of requiring contact. Check the [Public Opt-Out Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vRRSNI9R-ezC0ma7x2BoU2JiZgMu26iht-sIPc56otfJa2sd_8QQCO-V4JXbfsfSUbrl54wib68-Pjp/pubhtml?gid=1195161231&single=true). If the author is listed as opting out of this revision type, they do not need to be contacted. To update your own Opt-Out information, use [this form](https://forms.gle/mgzv7RHbJEPCrxc77).
+
+ - Some authors opt out of requiring contact. Check the [Public Opt-Out Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vRRSNI9R-ezC0ma7x2BoU2JiZgMu26iht-sIPc56otfJa2sd_8QQCO-V4JXbfsfSUbrl54wib68-Pjp/pubhtml?gid=1195161231&single=true). If the author is listed as opting out of this revision type, they do not need to be contacted. To update your own Opt-Out information, use [this form](https://forms.gle/mgzv7RHbJEPCrxc77).
 
 3. **Post the plan** in the game's forum topic.
 
@@ -115,10 +116,11 @@ The Icon Gauntlet is used to vote for new game icons or new badges for a set. Wi
 Any user wanting to change the game icon or badges of a set need to:
 
 1. **Contact** each active author or claimant of the set. **Wait** for a response (after 72hours have passed, you may proceed without a response).
-    - They may have design considerations for the icon or badges to best fit the set.
-    - Doing this might also avoid needing a gauntlet vote if your icon or badges are preferred by them.
-    - Ideally Both parties should work together to come to a satisfactory proposal.
-    - Some authors opt out of requiring contact. Check the [Public Opt-Out Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vRRSNI9R-ezC0ma7x2BoU2JiZgMu26iht-sIPc56otfJa2sd_8QQCO-V4JXbfsfSUbrl54wib68-Pjp/pubhtml?gid=1195161231&single=true). If the author is listed as opting out of this revision type, they do not need to be contacted. To update your own Opt-Out information, use [this form](https://forms.gle/mgzv7RHbJEPCrxc77).
+
+ - They may have design considerations for the icon or badges to best fit the set.
+ - Doing this might also avoid needing a gauntlet vote if your icon or badges are preferred by them.
+ - Ideally Both parties should work together to come to a satisfactory proposal.
+ - Some authors opt out of requiring contact. Check the [Public Opt-Out Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vRRSNI9R-ezC0ma7x2BoU2JiZgMu26iht-sIPc56otfJa2sd_8QQCO-V4JXbfsfSUbrl54wib68-Pjp/pubhtml?gid=1195161231&single=true). If the author is listed as opting out of this revision type, they do not need to be contacted. To update your own Opt-Out information, use [this form](https://forms.gle/mgzv7RHbJEPCrxc77).
 
 2. **Create** the game icon or new badges. For more info, see [Badge and Icon Creation](http://docs.retroachievements.org/Badge-and-Icon-Creation/).
 
@@ -127,8 +129,9 @@ Any user wanting to change the game icon or badges of a set need to:
 4. **Consider** sharing samples of your badges or icons in [`#gauntlet-discussion`](https://discord.com/channels/310192285306454017/650851861590573077) prior to starting the revision vote. This will help polish any issues and avoid multiple updates to the gauntlet.
 
 5. **Start a vote** by posting links to the old icon/badges and their contenders in the [`#icon-gauntlet`](https://discord.com/channels/310192285306454017/527943666812321795) channel on Discord.
-    - Whomever creates the vote must ping `@icon-gauntlet`. Ping active authors that did not respond to contact. Ping active authors that requested a ping at vote start after the contact.
-    - Use the a template to create the poll:
+
+ - Whomever creates the vote must ping `@icon-gauntlet`. Ping active authors that did not respond to contact. Ping active authors that requested a ping at vote start after the contact.
+ - Use the a template to create the poll:
       <details>
       <summary>Discord Templates</summary>
       📊 1 vs. 1 proposal:<br>
@@ -143,9 +146,10 @@ Any user wanting to change the game icon or badges of a set need to:
       </details>
 
 6. Voting will be active for 24 hours.
-    - If the voting passes, the Art Team or Gauntlet Helpers will handle replacing the images and logging the change.
-    - If you created a badge set, upload the badge set to [`#icon-gauntlet-uploads`](https://discord.com/channels/310192285306454017/1050524964597547049)
-      - Badges should be named using numbers (1.png, 2.png, 3.png, etc) based on the order of the achievements in the set, *or* named using the achievement titles
+
+ - If the voting passes, the Art Team or Gauntlet Helpers will handle replacing the images and logging the change.
+ - If you created a badge set, upload the badge set to [`#icon-gauntlet-uploads`](https://discord.com/channels/310192285306454017/1050524964597547049)
+   - Badges should be named using numbers (1.png, 2.png, 3.png, etc) based on the order of the achievements in the set, *or* named using the achievement titles
 
 
 
@@ -181,4 +185,4 @@ Revision voting is currently dev-only. While voting is exclusive to Discord, ple
 - All revision types require you to contact active authors of the set and any developer with an active claim.
 - You may contact them in any manner in which you can be reasonably certain they will see it (DMs preferred)
 - If you believe you may be blocked by the user, send a message to [DevCompliance](https://retroachievements.org/createmessage.php?t=DevCompliance&s=Revision%20Contact%20Request%20-%20[Author%20Name]) asking them to contact the author on your behalf. The 72hr maximum wait time will begin upon sending the message to DevCompliance. When doing so, state the user's name, type of revision, and the brief description of what your revision entails as if you were contacting the author directly.
- - Some authors opt out of requiring contact. Check the [Public Opt-Out Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vRRSNI9R-ezC0ma7x2BoU2JiZgMu26iht-sIPc56otfJa2sd_8QQCO-V4JXbfsfSUbrl54wib68-Pjp/pubhtml?gid=1195161231&single=true). If the author is listed as opting out of the revision type, they do not need to be contacted. To update your own Opt-Out information, use [this form](https://forms.gle/mgzv7RHbJEPCrxc77).
+- Some authors opt out of requiring contact. Check the [Public Opt-Out Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vRRSNI9R-ezC0ma7x2BoU2JiZgMu26iht-sIPc56otfJa2sd_8QQCO-V4JXbfsfSUbrl54wib68-Pjp/pubhtml?gid=1195161231&single=true). If the author is listed as opting out of the revision type, they do not need to be contacted. To update your own Opt-Out information, use [this form](https://forms.gle/mgzv7RHbJEPCrxc77).
