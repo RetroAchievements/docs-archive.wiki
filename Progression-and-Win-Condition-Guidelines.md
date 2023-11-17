@@ -7,9 +7,9 @@ Progression and Win Type conditions are assigned to achievements in a set and us
 
 Typing core sets is required for set release. Subsets should not be typed.
 
-## How to add types to achievements
-- For ***individual achievements***, you may change the type in the Devbox on that achievement's page on the RA website
-- For ***multiple achievements*** at the same time, select **Manage Core Achievements** or **Manage Unofficial Achievements** in the Dev Box on the game's page on the RA website, then check the box for all achievements for a given typing and click either **Set Selected to Progression** or **Set Selected to Win Condition**
+## How To Add Types to Achievements
+- For ***individual achievements***, you may change the type in the Developer panel on that achievement's page on the RA website.
+- For ***multiple achievements*** at the same time, select **Manage Core Achievements** or **Manage Unofficial Achievements** in the Developer panel on the game's page on the RA website, then check the box for all achievements for a given typing and click either **Set Selected to Progression** or **Set Selected to Win Condition**.
 - At the time of this update, typing is unavailable in RA_Integration, so it cannot be done through emulators.
 
 ## Progression Type Conditions
