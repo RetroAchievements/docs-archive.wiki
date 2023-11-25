@@ -38,7 +38,7 @@ Revisions, as in working on a set that has existing achievements typically requi
 The developer status will expire and account type will be set to `[Registered]` if the following conditions are met: 
 
 - **Developers:** Inactivity as developer for 6 months or overall inactivity for 3 months. 
-- **Jr. Developers:** Inactivity as developer for 3 months or overall inactivity for 1 month.
+- **Jr. Developers:** Inactivity as developer or overall inactivity for 1 month.
 
 It is important for developers to remember that this is **NOT** a punishment and is only done for security reasons!
 
