@@ -16,6 +16,7 @@
   - [Unwelcome Concepts](Unwelcome-Concepts)
   - [Progression and Win Condition Typing](Progression-and-Win-Condition-Guidelines)
   - [Set Plagiarism](Set-Plagiarism)
+  - [Naming Conventions](Naming-Conventions)
   - [Badge and Icons](Badge-and-Icon-Guidelines)
   - [Code Notes](Code-Notes)
   - [Editing Leaderboards](Editing-Leaderboards)
