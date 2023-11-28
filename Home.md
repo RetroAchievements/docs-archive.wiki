@@ -1,5 +1,3 @@
-[![ra_logo_large](https://retroachievements.github.io/assets/images/retroachievements-logo-large.png)](https://retroachievements.org)
-
 Welcome to the [RetroAchievements documentation](https://docs.retroachievements.org/)!
 
 The docs are currently under heavy construction so be sure to check back often! Each section appears in the sidebar, but here is a brief explanation of the categories:
