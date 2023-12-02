@@ -49,11 +49,11 @@ Some achievements can give much fun to the player when they are like a meta-game
 
 Some notable examples:
 
-- **[Fabulous ComboFabulous Combo (15)](http://retroachievements.org/achievement/8939)** - it turns the game into a puzzle game, completing this can be really satifying
+- **[Fabulous Combo (25)](http://retroachievements.org/achievement/8939)** - it turns the game into a puzzle game, completing this can be very satisfying.
 
-- **[Swordless Adventurer (20)](http://retroachievements.org/achievement/33775)** - with no sword you are forced to rethink the entire game. You can discover how useful all the subweapons are. Very fun!
+- **[Swordless Adventurer (50)](http://retroachievements.org/achievement/33775)** - with no sword you are forced to rethink the entire game. You can discover how useful all the sub-weapons are. Very fun!
 
-- **[There Are No Bullets in the Energy Zone (10)](http://retroachievements.org/achievement/6770)** - pacifist challenges, when possible force a lot more agility from the player and break old habits. Very fun!
+- **[There Are No Bullets in the Energy Zone (10)](http://retroachievements.org/achievement/6770)** - pacifist challenges, when possible, force a lot more agility from the player and break old habits. Very fun!
 
 
 
