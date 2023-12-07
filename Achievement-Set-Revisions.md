@@ -61,7 +61,7 @@ In these cases you're only allowed to fix the achievement to match the descripti
  - Fixing misspellings, grammatical errors, and other typos in the achievement names or descriptions. In some cases, these are intentional, so be sure to make note of it in the forum. 
 - Making updates to game page information and title / screenshot / box art images.
 - Adding a standard "beat the game" achievement if one is missing and there are no active developers on the set. A standard "beat the game" achievement is an achievement for completing the game at its normal/default difficulty without additional requirements. Plan for adding the beat the game achievement must still be posted on the forum. If uncertain how to proceed, please contact [DevCompliance](https://retroachievements.org/createmessage.php?t=DevCompliance)
-- Adjusting an achievement's title and description so that a missable achievement is marked with "[m]" at the end of the title may be done without a revision vote only if the set has all inactive authors and the achievement is already marked as missable in some other fashion.
+- Setting an achievement's type to Missable when it is otherwise indicated as missable in the title or description.
   - All other additions of a missable mark on a set with all inactive authors shall require a revision vote.
   - The revising developer shall note the changes in the forum for the set.
 - Adding progression and win condition types to an inactive developer's set if the set is missing progression and win conditions
@@ -71,7 +71,7 @@ In these cases you're only allowed to fix the achievement to match the descripti
 
 ### Not Allowed
 
- - Adding missable tags to an active author's achievements without their permission. This rule shall be revisited if and when a tagging system with user-preference hiding of missable tags is implemented. 
+ - Adding missable types to an active author's achievements without their permission. This rule shall be revisited if and when user-preference hiding of missable indicators is implemented. 
 
 ### Merging Sets
 
