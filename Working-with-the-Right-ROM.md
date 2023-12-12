@@ -62,6 +62,7 @@ You can verify that your ROM checksum matches the databases of No-Intro, Redump,
 |15|Game Gear|No Intro|
 |17|Atari Jaguar|No Intro|
 |18|Nintendo DS|No Intro|
+|21|PlayStation 2|Redump|
 |23|Magnavox Odyssey 2|No Intro|
 |24|Pokemon Mini|No Intro|
 |25|Atari 2600|No Intro|
