@@ -1,10 +1,5 @@
 # Writing Policy for Achievements and Leaderboards
 
-[Achievement Titles](https://github.com/RetroAchievements/docs/wiki/_new#achievement-titles)<br>
-[Achievement Descriptions](https://github.com/RetroAchievements/docs/wiki/_new#achievement-descriptions)<br>
-[Leaderboards](https://github.com/RetroAchievements/docs/wiki/_new#leaderboards)<br>
-[Common Grammatical Errors](https://github.com/RetroAchievements/docs/wiki/_new#common-grammatical-errors)<br>
-
 ## Achievement Titles
 **Language**<br>
 It is required for all of your achievement titles to be in English. There are some exceptions to this rule however:
