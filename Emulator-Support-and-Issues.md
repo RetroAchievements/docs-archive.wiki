@@ -481,7 +481,7 @@
 * ✅ Bizhawk core: **VBoy**
 
 #### VMU
-* ❌ _Not supported_ - needs console ID, hashing method and memory map
+* ❌ _Not supported_ - needs console ID, hashing method, and memory map
 * ❌ libretro core: **VeMUlator**
 
 #### WASM-4
