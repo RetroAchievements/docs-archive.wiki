@@ -20,6 +20,7 @@ Scoring from set to set will never perfectly match up, but this scoring system a
 ### Difficulty
 
 Consider for the whole set:
+
 - What percent of players earned the achievement?
 - How hard were the achievements for you?
 - What is the current score compared to others achievements?
@@ -28,6 +29,7 @@ Consider for the whole set:
 ### Achievement Spread
 
 Imagine you had two versions of the same set, with the same difficulty:
+
 - If the set has many similar achievements they should each be scored lower.
 - If it has few they should be scored higher.
 
@@ -44,6 +46,7 @@ As with revisions and aesthetic changes, a rescore typically requires community 
 
 ## Exceptions
 Some games may come up as exceptions to the normal scoring tiers and will be listed here.
+
 - Picross and Sudoku achievements fall under a special scoring category as follows based on difficulty:
   - Easy - 1 point,
   - Medium - 2-3 points,
