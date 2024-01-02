@@ -13,7 +13,7 @@ Every ROM that is linked to an achievement set should be clearly identified and 
 |![RAPatches](https://retroachievements.org/Images/labels/rapatches.png)|`rapatches`|Used when the hash requires a patch hosted on RAPatches|
 |![no-intro-label](https://retroachievements.org/Images/labels/nointro.png)|`nointro`|The most common for cartridge-based games|
 |![redump-label](https://retroachievements.org/Images/labels/redump.png)|`redump`|The most common for disc-based games|
-|![wozaday-label](https://retroachievements.org/Images/labels/wozaday.png)|`wozaday`|Apple II preservation group|
+|![wozaday-label](https://static.retroachievements.org/assets/images/labels/wozaday.png)|`wozaday`|Apple II preservation group|
 |![tosec-label](https://retroachievements.org/Images/labels/tosec.png)|`tosec`|
 |![fb-neo-label](https://retroachievements.org/Images/labels/fbneo.png)|`fbneo`|Mostly used for Arcade|
 |![clean-cpc](https://retroachievements.org/Images/labels/cleancpc.png)|`cleancpc`|Amstrad preservation project|
