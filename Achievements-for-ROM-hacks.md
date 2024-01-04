@@ -18,23 +18,14 @@ RetroAchievements opens the doorway to include fun hack sets for players to enjo
 
 ## Bug-fix, Re-balancing and Utility Hacks
 
-**Usually not allowed**
-
-Hacks that include development-level integrated utilities such as easily accessible level select, debug menus, menus that display information or provide testing features not normally accessible via the normal game, are **never allowed** to be linked to core sets or get their own set.
-
-Hacks that offer gameplay utilities where it doesn't exist in the release version are **almost never allowed**. Utilities such as easy weapon select, in game maps, new minor upgrades or abilities, improved controls, faster movement.
-
-Utilities and bug-fix hacks that improve or patch glitches found in the released version of games are **usually not allowed** to be linked to the main set; they usually offer and experience that gives players an unfair competitive advantage. They are also **usually not allowed** to have their own achievement set because they are not unique enough to warrant it.
-
-Cosmetic bug fixes which don't alter gameplay **might be allowed**, see [cosmetic/sprite hacks](#cosmetic--sprite-hacks).
-
-Examples:
-
-- [Sonic 1 Bugfix](https://www.romhacking.net/hacks/3200/) for [Sonic the Hedgehog](http://retroachievements.org/game/1)
-- [Castlevania 2: Improved Controls](https://www.romhacking.net/hacks/4150/) for [Castlevania 2: Simon's Quest](https://retroachievements.org/game/1461)
-- [Double Dragon III - Difficulty Fix](https://www.romhacking.net/hacks/239/) for [Double Dragon III - The Sacred Stones](https://retroachievements.org/game/1662)
-- [Metroid + Saving](http://www.romhacking.net/hacks/1186/) for [Metroid](https://retroachievements.org/game/1487)
-
+- Hacks that include development-level integrated utilities such as easily accessible level select, debug menus, menus that display information or provide testing features not normally accessible via the normal game, are **almost** never allowed to be linked to core sets or get their own set.
+  - Example: [Metroid + Saving](http://www.romhacking.net/hacks/1186/) for [Metroid](https://retroachievements.org/game/1487)
+- Hacks that offer gameplay utilities where it doesn't exist in the release version are **allowed at the discretion of the active developer (or Revision vote if the developer is inactive)**. Utilities such as easy weapon select, in game maps, new minor upgrades or abilities, improved controls, faster movement.
+  - Example: [Castlevania 2: Improved Controls](https://www.romhacking.net/hacks/4150/) for [Castlevania 2: Simon's Quest](https://retroachievements.org/game/1461)
+- Utilities and bug-fix hacks that improve or patch glitches found in the released version of games are **allowed at the discretion of the active developer (or Revision vote if the developer is inactive)**.
+  - Example: [Sonic 1 Bugfix](https://www.romhacking.net/hacks/3200/) for [Sonic the Hedgehog](http://retroachievements.org/game/1)
+  - Example: [Double Dragon III - Difficulty Fix](https://www.romhacking.net/hacks/239/) for [Double Dragon III - The Sacred Stones](https://retroachievements.org/game/1662)
+- Cosmetic bug fixes which don't alter gameplay **might be allowed**, see [cosmetic/sprite hacks](#cosmetic--sprite-hacks).
 
 ## Beta Release, Prototype and "Testing" Hacks
 
