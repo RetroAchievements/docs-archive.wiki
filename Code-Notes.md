@@ -25,6 +25,14 @@ There are multiple ways to specify a memory address that will be recognized by t
 
 Very often you will run into an addresses that uses bit flags to store data. Bit flags size specifications in the code note won't affect any Memory Inspector highlighting, though each bit should be properly noted in the code note.
 
+## Adding values and labels.
+When you need to label specific values or bit meanings in a note, here are some things to keep in mind.
+  * Always prefix hexadecimal values with `0x` so that it is clear the value is in hex. This is especially important if non of your values use characters A-F.
+  * If values are in decimal, consider putting a note in the description to this effect: `(Values below are decimal)`
+  * Put each value on a separate line - This is usually the easiest way to visually distinguish each value. You should usually use this when there are more than two values to label.
+  * If there are only two values (Example: Yes/No), consider placing them inline with the description, if the description and labels are short.
+  * Put a separator between the value and its label. This can be an equals sign, a colon, or a dash, and you may put whitespace as needed. Tip: Using an equals sign without spaces lets you easily copy the value list into a [Rich Presence](Rich-Presence) lookup.
+
 ## Examples
 
 ### Simple Types
