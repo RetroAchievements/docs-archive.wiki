@@ -2,6 +2,139 @@ WIP Page
 
 ## Code Notes
 
-Leave accurate code notes for each address you use for achievement conditions. This helps you and others maintain the set, keeping it free of bugs.
+Code notes are an vital part of achievement development. They provide valuable context to memory addresses used in achievement creation. Good code notes can make future achievement troubleshooting a breeze for developers, while bad code notes can make it a nightmare. This guide will help developers create clear, helpful, and consistent code notes that be used by any developer looking at their sets in the future.
 
-You're free to add any code notes you discover to any set without declaring intentions to work on the game. Just be careful to not delete previous notes added by someone else.
+## How to Make Code Notes
+
+Code notes are made by the developer in the Memory Inspector as they are RAM digging a game. This allows for easily seeing where sizes of notable addresses as well as areas in the RAM that hold important values. Code notes can be added, deleted and updated from the Memory Inspector. Code notes that are already created can be updated or deleted from the games' "Code Notes" page on the website. This is intended for quick fixes to notes and not intended as the main form of code note modification.
+
+Developers are free to add any code notes to any game without declaring intentions to work on the game. Just be careful to not delete previous notes added by someone else.
+
+## Recommendations
+
+* **Be Clear and Informative**: Code notes should clearly document what the address represents such that it can easily be understood by other developers.
+* **Specify the Address Size**: Code notes should specify the size of the address being noted. This helps to easily know the address size during achievement logic creation and also to correctly color the address values within the Memory Inspector.
+* **Include Important Values**: Code notes should include all values that are used within the achievement logic. Undocumented values makes debugging much more complicated, especially if you didn't create the note.
+* **Document Extensively**: It's better to document any useful addresses that you find, even if you know you won't need them in the achievement logic. You never know what addresses may be needed later on if the set is revised.
+
+## Specifying Memory Addresses Size
+There are multiple ways to specify a memory address that will be recognized by the Memory Inspector highlighting. Any code note that does not specify a valid size will cause the Memory Inspector to highlight the byte the note is for. Any number of bit and byte lengths will be recognized by the Memory Inspector highlighting. Many developers will enclose the address size in square brackets (`[]`) to make it more noticeable in the full note.
+  * `[8-bit]`, `[16-bit]`, `[24-bit BE]`, `[32-bit]` 
+  * `[1 byte]`, `[2 bytes]`, `[4 bytes]`, `[8-bytes]`
+  * `[128 bits]`, `[78 bytes]`, `[428 bits]`, `[1024 bytes]`
+
+Very often you will run into an addresses that uses bit flags to store data. Bit flags size specifications in the code note won't affect any Memory Inspector highlighting, though each bit should be properly noted in the code note.
+
+## Examples
+
+### Simple Types
+Simple address types cover the very basic address that are needed for nearly every achievement set and are often the some of first addresses noted when RAM digging. Often easily described in a line or two. These may include health, lives, in game currency, level, X/Y positions, etc...
+
+#### Good Examples
+Good examples here include size, description, and different values or affects on the values.
+```
+[8-bit] Difficulty
+0x01 - Easy
+0x02 - Normal
+0x03 - Hard
+```
+
+```
+[16-bit] Player Health
+Max health is 0x1200, each hit reduces it by 0x8
+```
+
+#### Bad Examples
+
+```
+Difficulty
+```
+
+```
+health
+```
+
+### Map or Screen ID Types
+Map and Screen ID type code notes are very often used to determine location within the game and commonly used in level completion or item collection achievements.
+
+#### Good Example
+
+Good examples here include the various values that the address can take throughout the game. All addresses used in the achievement logic are noted in detail.
+
+```
+[8-bit] Screen ID
+Chapter I
+0x36 - Initial Screen with woman's face
+0x0b - Taxi ride opening scene
+0x07 - Outside of apartment (Day 1)
+0x04 - Apartment main hall (Day 1)
+0x16 - Apartment main hall (Day 2)
+
+Chapter II
+0x37 - Driving intro cutscene
+0x2b - Outside of Inn (Day 1)
+0x2c - Inn main room (Day 1)
+```
+
+#### Bad Example
+```
+screen id
+```
+
+### Bits
+It's very common to run into games that need to store event or item flags. Often these will be stored as individual bits rather than taking up an entire byte per flag. It's assumed that a bit value of 0 is off/no/false, if this is not the case then that should be noted.
+
+#### Good Example
+
+Good examples here will specify each bit as well as what they represent.
+
+```
+[8-bit] Bonuses Unlocked
+bit0 - All Replay Items
+bit1 - Unlimited Ammo (Mission 1)
+bit2 - Silver Bullets (Mission 3)
+bit3 - Bullet Shield (Mission 4)
+bit4 - Rubber Grenades
+bit5 - Men With Hats (Mission 5)
+bit6 - Always Sniper
+bit7 - Achilles Head (Mission 6)
+```
+
+#### Bad Example
+
+```
+The bits here represent the unlocked bonuses
+```
+
+### Pointers
+
+Pointers are more commonly found in newer consoles and their notes typically include information for various addresses that the pointer can point to. The pointer notes will typically include numerous offset values to the important addresses used by the developer, each of which including information about the added
+
+#### Good Example
+
+Good examples here will include various address offsets, each of which including details and size of the address being pointed to.
+
+```
+*US* Pointer [32-bits]
+
+--Player Kratos--
++0x97898=Health [Float]
++0x6f570=Combo [32-bits]
++0x977a0=Coordinates Y [Float]
++0x977a4=Coordinates Z [Float]
++0x977a8=Coordinates X [Float]
+
+--Unlockables (Alternative)--
++0x6f594=Poseidon's Trident [Bit0]
++0x6f598=Poseidon's Rage [Bit0]
++0x6f59c=Medusa's Gaze [Bit0]
++0x6f5a0=Zeus' Fury [Bit0]
++0x6f5a4=Army of Hades [Bit0]
++0x6f5a8=Blade of Artemis [Bit0]
+```
+
+#### Bad Example
+
+```
+Pointer for player information. Includes player data and unlockables.
+```
