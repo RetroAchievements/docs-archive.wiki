@@ -1,23 +1,23 @@
 When RAM digging, you may find yourself wishing for a way to do code notes en masse. Unfortunately, there's not a convenient or simple way to do this, but it is possible and can save a ton of time if you are patient enough to learn how.
 
-First, we'll look at how local code notes work.
-- Open the Memory Inspector and the Code Notes windows.
-- Go to a random address and type something in as a note, but do not publish it.
-- Check that address in the Code Notes window. You'll notice that your note is red.
-- Go to the emulator's RACache directory and open the `GameID-User.txt` file of the game you have running.
+First, we'll look at how local code notes work:<br>
+- Open the Memory Inspector and the Code Notes windows.<br>
+- Go to a random address and type something in as a note, but do not publish it.<br>
+- Check that address in the Code Notes window. You'll notice that your note is red.<br>
+- Go to the emulator's RACache directory and open the `GameID-User.txt` file of the game you have running.<br>
 - Lines that start with `N0:` are local code notes. Once you publish a note, it will disappear from the `GameID-User.txt` file.
 
 `N0:address of the note:"text of the code note"`
 
-- `N0:` is how the server knows this is a code note.
-- `address of the note` the memory address, obviously. This will be in hex, not decimal.
-- `:` it's just a separator
+- `N0:` is how the server knows this is a code note.<br>
+- `address of the note` the memory address, obviously. This will be in hex, not decimal.<br>
+- `:` it's just a separator<br>
 - `"text of the code note"` - the contents of the code note, and yes, the quotes are required. Line breaks can be used with `\r\n` and quotes within the note can be used with `\"`
 
 Now, the next part requires some general know-how with spreadsheets. It will vary per game, so you'll need to figure out the formula for a lot of things yourself. We will use an example, though.
 
-Let's say we want to have notes for all character stats. You will need the following:
-- Character 1's stat addresses.
+Let's say we want to have notes for all character stats. You will need the following:<br>
+- Character 1's stat addresses.<br>
 - An offset for Character 1 and Character 2's first stats.
 
 We will use Trails in the Sky SC as an example.
@@ -165,12 +165,11 @@ Now, we'll copy cells C1:C16 and paste them to cells C17:C32. We'll highlight C1
 
 We can repeat this for the remaining characters, but we'll leave it as is to keep it simple.
 
-Remember the syntax: `N0:``address of the note``:``"text of the code note"`. This is how we'll set up the spreadsheet.
-
-- Add a column to the left of column A and fill that column with `N0:`.
-- Copy cells B1:B32 (which are now the hex addresses).
-- Right-click on B1 and go to Paste Special -> Values only, or simply press CTRL+SHIFT+V. If you don't do this, the next step will mess everything up.
-- Clear Column C (which were the decimal addresses) and fill C1:C32 with `:`.
+Remember the syntax: `N0:"address of the note":"text of the code note"`. This is how we'll set up the spreadsheet:<br>
+- Add a column to the left of column A and fill that column with `N0:`.<br>
+- Copy cells B1:B32 (which are now the hex addresses).<br>
+- Right-click on B1 and go to Paste Special -> Values only, or simply press CTRL+SHIFT+V. If you don't do this, the next step will mess everything up.<br>
+- Clear Column C (which were the decimal addresses) and fill C1:C32 with `:`.<br>
 - The sheet should now look like this:
 
 | Row | N0: (A) | Address (B) | : (C) | "Character and Stat" (D) |
@@ -208,7 +207,7 @@ Remember the syntax: `N0:``address of the note``:``"text of the code note"`. Thi
 | 31 | N0: | 0xc5bc2e | : | "[16-bit] Joshua - SPD Stat" |
 | 32 | N0: | 0xc5bc36 | : | "[16-bit] Joshua - RNG Stat" |
 
-- Copy cells A1:D32 and paste them into the `GameID-User.txt` file.
+- Copy cells A1:D32 and paste them into the `GameID-User.txt` file.<br>
 - Use Find and Replace to change tabs to an empty space/nothing/blank.
 
 The `GameID-User.txt` contents now look like this:
@@ -248,8 +247,8 @@ N0:0xc5bc2c:"[16-bit] Joshua - MOV Stat"
 N0:0xc5bc2e:"[16-bit] Joshua - SPD Stat"
 N0:0xc5bc36:"[16-bit] Joshua - RNG Stat"
 ```
-- Save it.
-- Next time the game is loaded and the Code Notes window is opened, all of those notes will appear in red.
+- Save it.<br>
+- Next time the game is loaded and the Code Notes window is opened, all of those notes will appear in red.<br>
 - If we click Publish at the bottom of the Code Notes window, all of the notes will publish at once.
 
 That's all, folks. Learn some spreadsheet formulas and Regular Expressions and you will become a Code Note guru. Please use responsibly and don't actually save over my Trails in the Sky SC notes. Always spot-check addresses here and there to make sure your formulas stay consistent. I added over 500 code notes to the wrong game using an older method, which was much easier to make mistakes. <3 - tele. 
