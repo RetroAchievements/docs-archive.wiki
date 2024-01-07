@@ -165,7 +165,7 @@ Now, we'll copy cells C1:C16 and paste them to cells C17:C32. We'll highlight C1
 
 We can repeat this for the remaining characters, but we'll leave it as is to keep it simple.
 
-Remember the syntax: `N0:"address of the note":"text of the code note"`. This is how we'll set up the spreadsheet:<br>
+Remember the syntax: `N0:address of the note:"text of the code note"`. This is how we'll set up the spreadsheet:<br>
 - Add a column to the left of column A and fill that column with `N0:`.<br>
 - Copy cells B1:B32 (which are now the hex addresses).<br>
 - Right-click on B1 and go to Paste Special -> Values only, or simply press CTRL+SHIFT+V. If you don't do this, the next step will mess everything up.<br>
