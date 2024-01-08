@@ -16,11 +16,11 @@ Understanding how the RAM works that a developer intends to use in their logic i
 
 ## Achievement Logic and Processing Example
 
-As a simple example, to award an achievement for obtaining the hammer in Zelda II: The Adventure of Link, a developer would need to figure out which memory addresses within the game were associated with a few unique things about obtaining the hammer.  There are often many ways to do this.  One way a developer might approach this achievement is to find the addresses for the room ID to ensure the player is in the room with the hammer, also perhaps a area ID to ensure the player is in the right section of the game and lastly an address that indicates whether the player actually gets the hammer.  The reason a room and location ID are important is because when a player loads a save file that has collected the hammer, the memory would indicate that possessed of the hammer goes from untrue to true, but this isn't where the achievement should award.  The area and room ID conditions would ensure that a player needed to be in the correct place when the hammer possession memory changes.  A solid achievement could be constructed to award when the following is true simultaneously:
+As a simple example, to award an achievement for obtaining the hammer in Zelda II: The Adventure of Link, a developer would need to figure out which memory addresses within the game were associated with a few unique things about obtaining the hammer.  There are often many ways to do this.  One way a developer might approach this achievement is to find the addresses for the room ID to ensure the player is in the room with the hammer, also perhaps a area ID to ensure the player is in the right section of the game and lastly an address that indicates whether the player actually gets the hammer.  The reason a room and area ID are important is because when a player loads a save file that has collected the hammer, the memory would indicate that possessed of the hammer goes from untrue to true, but this isn't where the achievement should award.  The room and area ID conditions would ensure that a player needed to be in the correct place when the hammer possession memory changes.  A solid achievement could be constructed to award when the following is true simultaneously:
 
-**Area ID = area of game the hammer is in**<br>
 **Room ID = room the hammer is in**<br>
-**Possesion of hammer = changes from not possessed to possessed**
+**Area ID = area of game the hammer is in**<br>
+**Possesion of hammer changes from not possessed to possessed**
 
 Here is what this achievement would look like in the Achievement Editor
 ![image](https://github.com/RetroAchievements/docs/assets/106546659/f59cfd18-452d-45a4-9847-92ac0cd86b29)<br>
