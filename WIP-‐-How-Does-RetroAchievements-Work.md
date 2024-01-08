@@ -30,10 +30,10 @@ Every frame the player is playing the game, the RAM is being compared to the ach
 
 ## Leaderboard and Rich Presence Code
 
-Leaderboards function quite similarly to achievements in terms of logic, but need a list of conditions to tell the leaderboard when to activate, when to cancel itself, when and what value to submit to the leaderboard.  Creating a leaderboard is essentially creating a few small achievements that will be processed sequentially.
+Leaderboards function quite similarly to achievements in terms of logic, but need a list of conditions to tell the leaderboard when to activate, when to cancel itself, and when and what value to submit to the leaderboard.  Creating a leaderboard is essentially like creating a few small achievements that will be processed sequentially.
 
 Rich Presence code is very similar to achievement and leaderboard code, but is written slightly differently due to the way it is handled by the site.  Rich Presence is written and submitted to RA as a script, as opposed to a string of code like achievements and leaderboards.  It still uses the same fundamental code as achievements and leaderboards, but has some additional features such as custom macros that may be used.
 
 ## Take Aways
 
-The key to writing solid code is to first understand what in RAM can be used to recognize a particular game situation for which a developer intends to award an achievement, use for a leaderboard or Rich Presence.  The next steps are finding the necessary memory addresses and their values to recognize when that situation occurs and constructing logic to create a list of conditions that will only be simultaneously true on the desired frame.
+The key to writing solid code is to first understand what in RAM can be used to recognize a particular game event for which a developer intends to award an achievement, use for a leaderboard or Rich Presence.  The next steps are finding the necessary memory addresses and their values to recognize when the event occurs and constructing logic to create a list of conditions that will only be simultaneously true on the intended frame.
