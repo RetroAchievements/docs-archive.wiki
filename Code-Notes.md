@@ -19,6 +19,7 @@ Developers are free to add any code notes to any game without declaring intentio
 
 ## Specifying Memory Addresses Size
 There are multiple ways to specify a memory address that will be recognized by the Memory Inspector highlighting. Any code note that does not specify a valid size will cause the Memory Inspector to highlight the byte the note is for. Any number of bit and byte lengths will be recognized by the Memory Inspector highlighting. Many developers will enclose the address size in square brackets (`[]`) to make it more noticeable in the full note.
+  * `[Lower4]`, `[Upper4]`
   * `[8-bit]`, `[16-bit]`, `[24-bit BE]`, `[32-bit]` 
   * `[1 byte]`, `[2 bytes]`, `[4 bytes]`, `[8-bytes]`
   * `[128 bits]`, `[78 bytes]`, `[428 bits]`, `[1024 bytes]`
@@ -89,15 +90,51 @@ Chapter II
 screen id
 ```
 
+### Scores
+
+There are numerous way a game can store the players scores with memory, as such there are numerous ways to write the score code note out.
+
+#### Good Examples
+
+Good examples here will specify the size, which digits of the score are being represented, how the on screen score is calculated from the value in memory, Binary Coded Decimal (BCD) notation if applicable, as well any any other important details.
+
+```
+[1 byte] 1P display score, digits 0000XX00 in BCD
+```
+```
+[16bit][DEC] P2 Score XXXX0000
+```
+```
+[8-bit] [Buster Bros] Score in hex * 655360 + 0x0c5b4e + 0x0c5b4f
+```
+
+
+#### Bad Example
+```
+Player 1 score
+```
+
+
 ### Bits
 It's very common to run into games that need to store event or item flags. Often these will be stored as individual bits rather than taking up an entire byte per flag. It's assumed that a bit value of 0 is off/no/false, if this is not the case then that should be noted.
 
-#### Good Example
+#### Good Examples
 
 Good examples here will specify each bit as well as what they represent.
 
 ```
-[8-bit] Bonuses Unlocked
+[Bitflags] Requests completed
+Bit1 = No. 01 - Retrieve 1 Beetle Shell.
+Bit2 = No. 02 - Retrieve the first old document.
+Bit3 = No. 03 - I'd like to sip a Muscle Drink.
+Bit4 = No. 04 - Retrieve 3 Old Lanterns.
+Bit5 = No. 05 - Retrieve the second old document.
+Bit6 = No. 06 - Create Jack Frost with Dia.
+Bit7 = No. 07 - Retrieve 1 Lead Metal.
+```
+
+```
+Bonuses Unlocked
 bit0 - All Replay Items
 bit1 - Unlimited Ammo (Mission 1)
 bit2 - Silver Bullets (Mission 3)
@@ -124,9 +161,25 @@ Pointers are more commonly found in newer consoles and their notes typically inc
   * You should specify the size of the data at the offset like any normal code note. Indirect notes and highlighting will use this.
   * If multiple lines are present after the offset value, they will all be part of the indirect note for that address.
 
-#### Good Example
+#### Good Examples
 
 Good examples here will include various address offsets, each of which including details and size of the address being pointed to.
+
+```
+[32 Bit Pointer] Race Root
++10
+++1C
++++4 = [32 Bit] Clashed Check
+--- 02 = Clashed
+--- 03 = Unclashed
++++1C = [32 Bit Float] Single Kart Health
++++2C = [32 Bit Float] Invincibility Frames
++++154 = [32 Bit Float] Single Kart Model X Position
++++158 = [32 Bit Float] Single Kart Model Y Position
++++15C = [32 Bit Float] Single Kart Model Z Position
++++9B4 = [32 Bit] Boost Active
++++9B8 = [32 Bit Float] Total Boost
+```
 
 ```
 *US* Pointer [32-bits]
