@@ -20,7 +20,7 @@ Developers are free to add any code notes to any game without declaring intentio
 ## Specifying Memory Addresses Size
 There are multiple ways to specify a memory address that will be recognized by the Memory Inspector highlighting. Any code note that does not specify a valid size will cause the Memory Inspector to highlight the byte the note is for. Any number of bit and byte lengths will be recognized by the Memory Inspector highlighting. Many developers will enclose the address size in square brackets (`[]`) to make it more noticeable in the full note.
   * `[Lower4]`, `[Upper4]`
-  * `[8-bit]`, `[16-bit]`, `[24-bit BE]`, `[32-bit]` 
+  * `[8-bit]`, `[16-bit]`, `[24-bit BE]`, `[32-bit]`, `[Float]`
   * `[1 byte]`, `[2 bytes]`, `[4 bytes]`, `[8-bytes]`
   * `[128 bits]`, `[78 bytes]`, `[428 bits]`, `[1024 bytes]`
 
