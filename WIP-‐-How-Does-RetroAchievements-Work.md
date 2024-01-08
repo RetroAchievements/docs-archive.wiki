@@ -22,7 +22,9 @@ As a simple example, to award an achievement for obtaining the hammer in Zelda I
 **Room ID = room the hammer is in**<br>
 **Possesion of hammer = changes from not possessed to possessed**
 
---insert achievement editor snip--
+Here is what this achievement would look like in the Achievement Editor
+![image](https://github.com/RetroAchievements/docs/assets/106546659/f59cfd18-452d-45a4-9847-92ac0cd86b29)<br>
+In this example, address 0x0561 is the room ID and its value is 0x15 when the player is in the room with the hammer, address 0x076e is the area ID and its value is 0x02 when in Death Mountain where the hammer is located and Bit0 of address 0x078b indicates if the player has the hammer.  That bit changes from 0 to 1 when the player acquires the hammer, so the achievement checks for a frame where the that bit is 1, but was 0 on the previous frame which is precisely when the hammer is obtained.  If all three conditions are true on the same frame, the achievement is awarded.  This can only happen when the player obtains the hammer while in the hammer room in Death Mountain, not at some other time such as loading a save file.
 
 Every frame that the player is playing the game, the achievement logic is being evaluated to check if all conditions are true on the same frame.  This can only happen when a player is in area and room where the hammer is obtained and the player obtains the hammer.  On the frame when that happens, all of the conditions defined in the logic will be true and thus the achievement will be awarded.
 
