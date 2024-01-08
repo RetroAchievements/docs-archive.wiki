@@ -117,6 +117,12 @@ The bits here represent the unlocked bonuses
 ### Pointers
 
 Pointers are more commonly found in newer consoles and their notes typically include information for various addresses that the pointer can point to. The pointer notes will typically include numerous offset values to the important addresses used by the developer, each of which including information about the added
+  * If offsets with labels are written correctly, the memory inspector and assets editor will generate indirect code notes at the pointer address+offset of the correct size.
+  * Use a plus sign `+` before the offset value.
+  * Use `0x` to indicate a hexadecimal offset value; the memory inspector will treat it as a decimal offset if this is not present.
+  * You can separate the offset value and its label with any number of spaces, and a separator character like an equals sign, a colon, or a vertical pipe.
+  * You should specify the size of the data at the offset like any normal code note. Indirect notes and highlighting will use this.
+  * If multiple lines are present after the offset value, they will all be part of the indirect note for that address.
 
 #### Good Example
 
