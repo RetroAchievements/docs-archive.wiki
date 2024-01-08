@@ -1,0 +1,37 @@
+RetroAchievements (RA) provides users the ability to earn achievements in retro games from an RA achievement set.  It awards achievements by comparing a game’s memory, henceforth referred to as RAM, to achievement code written by an RA developer.  Achievement code, also known as logic, is a list of memory conditions chosen by the developer, that when all are simultaneously true on a single frame, will award an achievement.
+
+## What Is An Achievement Set?
+
+An achievement set is the compilation of individual achievements, rich presence and leaderboards for a particular game.  Achievements are comprised of achievement logic, a title, a description, a point value and a badge.  Additionally, a set must contain a Rich Presence script which provides site users information on where active players are in a game.  Sets may have leaderboards that track how well players perform in certain things in a game such as how quickly they can beat stages, how many points they can score and many other things.  RA users interface with all these components and subcomponents.  Each one is a vital part of the player experience.
+
+## What Is Achievement Code And How Is It Written?
+
+RA code is a custom text based language that is interpreted by RA supporting emulators.  Developers write code using either the Achievement Editor in the RAIntegration toolkit or by using RATools, a standalone executable that provides a scripting language for achievement development.  Both the achievement editor and RATools produce code that is used for all achievements, leaderboards and Rich Presence.
+
+## How Is Achievement Code Processed?
+
+A game’s RAM is its most basic form.  RAM is simply the game's memory addresses and their respective values at any given time.  When processed by a console or emulator, the RAM can be used to recognize what is happening within the game.  Games are processed in a series of frames, generally 60, 50, 30 or 25 per second depending on console and format.  RA processes all unearned achievement logic in a set every frame.  Because of this, developers can create logic such that when all of its conditions are simultaneously true, identify something uniquely precise happening in a game and award an achievement, activate a leaderboard and provide accurate Rich Presence.  It is an achievement developer’s job to understand enough of a game's RAM to be able to construct this logic.
+
+Understanding how the RAM works that a developer intends to use in their logic is essential to creating a stable set that award achievements, submits leaderboard scores and accurately displays Rich Presence only as intended.  RA developers use developer emulator tools to inspect a game's RAM and determine which addresses are responsible for things they intend to use for logic.  Developers have many ways to precisely define exactly which memory conditions must be true in order to construct logic, including retaining knowledge that something occurred previously in memory, but may no longer be true.
+
+## Achievement Logic and Processing Example
+
+As a simple example, to award an achievement for obtaining the hammer in Zelda II: The Adventure of Link, a developer would need to figure out which memory addresses within the game were associated with a few unique things about obtaining the hammer.  There are often many ways to do this.  One way a developer might approach this achievement is to find the addresses for the room ID to ensure the player is in the room with the hammer, also perhaps a area ID to ensure the player is in the right section of the game and lastly an address that indicates whether the player actually gets the hammer.  The reason a room and location ID are important is because when a player loads a save file that has collected the hammer, the memory would indicate that possessed of the hammer goes from untrue to true, but this isn't where the achievement should award.  The area and room ID conditions would ensure that a player needed to be in the correct place when the hammer possession memory changes.  A solid achievement could be constructed to award when the following is true simultaneously:
+
+**Area ID = area of game the hammer is in**<br>
+**Room ID = room the hammer is in**<br>
+**Possesion of hammer = changes from not possessed to possessed**
+
+--insert achievement editor snip--
+
+Every frame that the player is playing the game, the achievement logic is being evaluated to check if all conditions are true on the same frame.  This can only happen when a player is in area and room where the hammer is obtained and the player obtains the hammer.  On the frame when that happens, all of the conditions defined in the logic will be true and thus the achievement will be awarded.
+
+## Leaderboard and Rich Presence Code
+
+Leaderboards function quite similarly to achievements in terms of logic, but need a list of conditions to tell the leaderboard when to activate, when to cancel itself, when and what value to submit to the leaderboard.  Creating a leaderboard is essentially creating a few small achievements that will be processed sequentially.
+
+Rich Presence code is very similar to achievement and leaderboard code, but is written slightly differently due to the way it is handled by the site.  Rich Presence is written and submitted to RA as a script, as opposed to a string of code like achievements and leaderboards.  It still uses the same fundamental code as achievements and leaderboards, but has some additional features such as custom macros that may be used.
+
+## Take Aways
+
+The key to writing solid code is to first understand what in RAM can be used to recognize a particular game situation for which a developer intends to award an achievement, use for a leaderboard or Rich Presence.  The next steps are finding the necessary memory addresses and their values to recognize when that situation occurs and constructing logic to create a list of conditions that will only be simultaneously true on the desired frame.
