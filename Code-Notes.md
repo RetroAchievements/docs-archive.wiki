@@ -8,7 +8,8 @@ Code notes are a vital part of achievement development. They provide valuable co
 
 Code notes are made by the developer in the Memory Inspector as they are RAM digging a game. This allows for easily seeing where sizes of notable addresses as well as areas in the RAM that hold important values. Code notes can be added, deleted and updated from the Memory Inspector. Code notes that are already created can be updated or deleted from the games' "Code Notes" page on the website. This is intended for quick fixes to notes and not intended as the main form of code note modification.
 
-Developers are free to add any code notes to any game without declaring intentions to work on the game. Just be careful to not delete previous notes added by someone else.
+  * Developers are free to add any code notes to any game without declaring intentions to work on the game. Just be careful to not delete previous notes added by someone else unless you are certain they are incorrect.
+  * Junior Developers should limit their code notes to the game they have claimed. Juniors are unable to delete or overwrite notes made by other users.
 
 ## Recommendations
 
@@ -154,7 +155,7 @@ The bits here represent the unlocked bonuses
 Pointers are more commonly found in newer consoles and their notes typically include information for various addresses that the pointer can point to. The pointer notes will typically include numerous offset values to the important addresses used by the developer, each of which including information about the added
   * If offsets with labels are written correctly, the memory inspector and assets editor will generate indirect code notes at the pointer _address + offset_ of the correct size.
   * Use a plus sign `+` before the offset value.
-    * Use additional plus signs for additional pointer layers (these won't be used for indirect notes, but are important to document when you have chained pointers)
+    * For pointers with multiple layers, many people will use additional pluses to indicate that it is an offset of a pointer being pointed to by the original pointer. However, this will break all indirect code notes for that pointer. Consider using a vertical pipe before these layered offsets instead to allow for the top layer to generate indirect code notes.
   * Use `0x` to indicate a hexadecimal offset value; the memory inspector will treat it as a decimal offset if this is not present.
   * You can separate the offset value and its label with any number of spaces, and a separator character like an equals sign, a colon, or a vertical pipe.
   * You should specify the size of the data at the offset like any normal code note. Indirect notes and highlighting will use this.
