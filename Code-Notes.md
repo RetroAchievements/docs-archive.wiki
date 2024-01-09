@@ -106,7 +106,13 @@ Good examples here will specify the size, which digits of the score are being re
 ```
 [16bit][DEC] P2 Score XXXX0000
 ```
-
+```
+Score [24-Bit BE BCD] (Determines Rank)
+0-9=Pauper
+0-99=Peasant
+100-999=Prosperous
+1000+=Professional
+```
 
 #### Bad Example
 ```
