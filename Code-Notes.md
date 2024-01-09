@@ -2,7 +2,7 @@ WIP Page
 
 ## Code Notes
 
-Code notes are an vital part of achievement development. They provide valuable context to memory addresses used in achievement creation. Good code notes can make future achievement troubleshooting a breeze for developers, while bad code notes can make it a nightmare. This guide will help developers create clear, helpful, and consistent code notes that be used by any developer looking at their sets in the future.
+Code notes are a vital part of achievement development. They provide valuable context to memory addresses used in achievement creation. Good code notes can make future achievement troubleshooting a breeze for developers, while bad code notes can make it a nightmare. This guide will help developers create clear, helpful, and consistent code notes that can be used by any developer looking at their sets in the future.
 
 ## How to Make Code Notes
 
@@ -14,7 +14,7 @@ Developers are free to add any code notes to any game without declaring intentio
 
 * **Be Clear and Informative**: Code notes should clearly document what the address represents such that it can easily be understood by other developers.
 * **Specify the Address Size**: Code notes should specify the size of the address being noted. This helps to easily know the address size during achievement logic creation and also to correctly color the address values within the Memory Inspector.
-* **Include Important Values**: Code notes should include all values that are used within the achievement logic. Undocumented values makes debugging much more complicated, especially if you didn't create the note.
+* **Include Important Values**: Code notes should include all values that are used within the achievement logic. Undocumented values make debugging much more complicated, especially if you didn't create the note.
 * **Document Extensively**: It's better to document any useful addresses that you find, even if you know you won't need them in the achievement logic. You never know what addresses may be needed later on if the set is revised.
 
 ## Specifying Memory Addresses Size
@@ -24,11 +24,12 @@ There are multiple ways to specify a memory address that will be recognized by t
   * `[1 byte]`, `[2 bytes]`, `[4 bytes]`, `[8-bytes]`
   * `[128 bits]`, `[78 bytes]`, `[428 bits]`, `[1024 bytes]`
 
-Very often you will run into an addresses that uses bit flags to store data. Bit flags size specifications in the code note won't affect any Memory Inspector highlighting, though each bit should be properly noted in the code note.
+### Bit Fields and Bit Flags
+Very often you will run into an address that uses each bit within the address to store data. Noting the individual bits won't affect any Memory Inspector highlighting, though each bit should be properly noted in the code note. Some people choose to mark the size for these as [Bitfield] instead of [8-Bit].
 
 ## Adding values and labels.
 When you need to label specific values or bit meanings in a note, here are some things to keep in mind.
-  * Always prefix hexadecimal values with `0x` so that it is clear the value is in hex. This is especially important if non of your values use characters A-F.
+  * Always prefix hexadecimal values with `0x` so that it is clear the value is in hex. This is especially important if none of your values use characters A-F.
   * If values are in decimal, consider putting a note in the description to this effect: `(Values below are decimal)`
   * Put each value on a separate line - This is usually the easiest way to visually distinguish each value. You should usually use this when there are more than two values to label.
   * If there are only two values (Example: Yes/No), consider placing them inline with the description, if the description and labels are short.
@@ -103,9 +104,6 @@ Good examples here will specify the size, which digits of the score are being re
 ```
 ```
 [16bit][DEC] P2 Score XXXX0000
-```
-```
-[8-bit] [Buster Bros] Score in hex * 655360 + 0x0c5b4e + 0x0c5b4f
 ```
 
 
