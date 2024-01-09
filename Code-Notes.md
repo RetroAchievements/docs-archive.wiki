@@ -172,19 +172,21 @@ Pointers are more commonly found in newer consoles and their notes typically inc
 Good examples here will include various address offsets, each of which including details and size of the address being pointed to.
 
 ```
-[32 Bit Pointer] Race Root
-+10
-++1C
-+++4 = [32 Bit] Clashed Check
---- 02 = Clashed
---- 03 = Unclashed
-+++1C = [32 Bit Float] Single Kart Health
-+++2C = [32 Bit Float] Invincibility Frames
-+++154 = [32 Bit Float] Single Kart Model X Position
-+++158 = [32 Bit Float] Single Kart Model Y Position
-+++15C = [32 Bit Float] Single Kart Model Z Position
-+++9B4 = [32 Bit] Boost Active
-+++9B8 = [32 Bit Float] Total Boost
+[32-bit] Data Pointer
++0x638 | Pointer to pointer to smells pointer
+++0x6d0 | Pointer to woofs
++++0xb8 | Total Woofs [32-bit]
++++0x380 | Sniff Level [32-bit]
+0x00 = Sniff Apprentice
+0x01 = Sniff Artisan
+0x02 = Sniff Expert
+0x03 = Sniff Master
+0x04 = Grand Sniff Master
++++0x3c8 | Pointer to Racing Data [32-bit]
+++++0x15a8 | Checkpoint Count [32-bit]
+++++0x15ac | Frame Timer [32-bit]
+++0x13d8 | Pointer to smells pointer
++++0x04 | Total Smells [32-bit]
 ```
 
 ```
