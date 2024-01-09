@@ -25,7 +25,7 @@ There are multiple ways to specify a memory address that will be recognized by t
   * `[128 bits]`, `[78 bytes]`, `[428 bits]`, `[1024 bytes]`
 
 ### Bit Fields and Bit Flags
-Very often you will run into an address that uses each bit within the address to store data. Noting the individual bits won't affect any Memory Inspector highlighting, though each bit should be properly noted in the code note. Some people choose to mark the size for these as [Bitfield] instead of [8-Bit].
+Very often you will run into an address that uses each bit within the address to store data. Noting the individual bits won't affect any Memory Inspector highlighting, though each bit should be properly noted in the code note. Some people choose to mark the size for these as [Bitfield] or [Bitflags] instead of [8-Bit].
 
 ## Adding values and labels.
 When you need to label specific values or bit meanings in a note, here are some things to keep in mind.
