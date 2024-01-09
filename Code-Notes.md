@@ -172,6 +172,12 @@ Pointers are more commonly found in newer consoles and their notes typically inc
 Good examples here will include various address offsets, each of which including details and size of the address being pointed to.
 
 ```
+Pointer to P1 Data [16-Bit]
++0x68 P1 Character ID [8-Bit]
++0xba P1 Health [8-Bit]
++0xc4 P1 Move ID [16-Bit]
+```
+```
 [32-bit] Data Pointer
 +0x638 | Pointer to pointer to smells pointer
 ++0x6d0 | Pointer to woofs
