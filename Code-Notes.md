@@ -9,7 +9,7 @@ Code notes are a vital part of achievement development. They provide valuable co
 Code notes are made by the developer in the Memory Inspector as they are RAM digging a game. This allows for easily seeing where sizes of notable addresses as well as areas in the RAM that hold important values. Code notes can be added, deleted and updated from the Memory Inspector. Code notes that are already created can be updated or deleted from the games' "Code Notes" page on the website. This is intended for quick fixes to notes and not intended as the main form of code note modification.
 
   * Developers are free to add any code notes to any game without declaring intentions to work on the game. Just be careful to not delete previous notes added by someone else unless you are certain they are incorrect.
-  * Junior Developers should limit their code notes to the game they have claimed. Juniors are unable to delete or overwrite notes made by other users.
+  * Junior Developers shall limit their code notes to the game they have claimed. Juniors are unable to delete or overwrite notes made by other users.
 
 ## Recommendations
 
