@@ -33,7 +33,8 @@ What is considered fair and legitimate play versus unfair (cheating) on the glob
 ## Hardcore vs Softcore
 
 There are two modes of play: Hardcore and Softcore.
-- Hardcore mode is a feature where the emulator disables **all** save state ability, rewind and slow motion. The [fast-forward feature is the only accepted exception](#allowed-1). Users who take the global leaderboard seriously will most likely earn achievements in hardcore. Also, events will almost always require achievements to be earned in Hardcore.
+- Hardcore mode is a feature where the emulator disables save state loading, rewind and slow motion. The [fast-forward feature is the only accepted exception](#allowed-1). Users who take the global leaderboard seriously will most likely earn achievements in hardcore. Also, events will almost always require achievements to be earned in Hardcore.
+  - Note: Creating save states is allowed in hardcore and can be done to help practice an area later on in softcore, or help developers resolve tickets.
 - Softcore mode allows for emulator features such as save states, rewind, slow motion, emulator cheats, etc. This mode is much less competitive and is geared toward players who just want to do their own thing. This mode can be somewhat problematic when it comes to achievement processing; therefore, error reports are often taken with a grain of salt.
 
 ## Untracked
