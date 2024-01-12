@@ -93,7 +93,6 @@
 - [WIP Content Guidelines](WIP-Content-Guidelines)
 - [WIP-Jr](WIP-Jr)
 - [WIP---Dev-Tips---Code-Notes-En-Masse](WIP---Dev-Tips---Code-Notes-En-Masse)
-- [WIP-‐-How-Does-RetroAchievements-Work](WIP-‐-How-Does-RetroAchievements-Work)
 
 ---
 
