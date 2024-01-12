@@ -128,11 +128,10 @@
 * ✅ libretro core: **Gambatte**<br>
   - Most recommended
 * ✅ libretro core: **Gearboy**
+* ✅ libretro core: **mGBA**
 * ✅ libretro core: **VBA-M**
 * ❓ libretro core: **Emux GB**
 * ❓ libretro core: **fixGB**
-* ❌ libretro core: **mGBA**<br>
-  - 13 May 2020 [crashes when unloading](https://github.com/libretro/mgba/issues/188) the core because RALibretro doesn't implement the camera interface
 * ❓ libretro core: **SameBoy**
 * ❓ libretro core: **TGB Dual**
 
@@ -145,6 +144,7 @@
 * ✅ libretro core: **Gambatte**<br>
   - Most recommended
 * ✅ libretro core: **Gearboy**
+* ✅ libretro core: **mGBA**
 * ✅ libretro core: **VBA-M**
 * ✅ Bizhawk core: **Gambatte**
 * ✅ Bizhawk core: **GBHawk**
