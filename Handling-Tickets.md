@@ -6,25 +6,25 @@ You're expected to keep your work bug free by appropriately resolving tickets. R
 To be allowed to make a primary or collaboration claim on a set, you must not have any unaddressed tickets. A ticket is considered as addressed once the developer has acknowledged the ticket, commented on it explaining the situation but is unable to resolve the problem immediately due to reasons such as waiting for save states or more information from the reporter.
 
 ## Steps to Resolve Tickets
-  * Do your due diligence to investigate the cause of the issue.
-  * Ask detailed questions from the reporter to narrow down possible causes if the initial report is lacking in detail.
-  * If not provided, or if a provided save state is not at a point helpful to diagnoses, ask for one or more save states. Be clear about where the saves should be made. Help the user know what to capture.
-  * Attempt to reproduce the issue on the same core used by the user.
-    * You may need to edit `cores.json` in Ralibretro to remove the `platforms:none` line from a core’s definition in order to test on the core
-  * If resolving a ticket for another developer’s achievement, make a backup of the old logic and leave it in a comment on the ticket. That way if your fix has a further issue, you or another developer will be able to reference the previous logic.
-  * When you have found the issue, develop and test your changes.
+1. Do your due diligence to investigate the cause of the issue.
+2. Ask detailed questions from the reporter to narrow down possible causes if the initial report is lacking in detail.
+3. If not provided, or if a provided save state is not at a point helpful to diagnoses, ask for one or more save states. Be clear about where the saves should be made. Help the user know what to capture.
+4. Attempt to reproduce the issue on the same core used by the user.
+    * You may need to edit `cores.json` in RALibretro to remove the `platforms:none` line from a core’s definition in order to test on the core
+5. If resolving a ticket for another developer’s achievement, make a backup of the old logic and leave it in a comment on the ticket. That way if your fix has a further issue, you or another developer will be able to reference the previous logic.
+6. When you have found the issue, develop and test your changes.
     * Note: For achievements that triggered at the wrong time make sure you test that your changes work to resolve the false trigger and that they still work to trigger the achievement in the correct method.
-  * Leave a summary of what you did to fix the ticket. If possible, explain why the issue occurred, what fixed it, and why the fix works.
+7. Leave a summary of what you did to fix the ticket. If possible, explain why the issue occurred, what fixed it, and why the fix works.
 
 ## Steps to Close Tickets
-  * Perform due diligence in attempting to reproduce the problem.
-  * Do not close tickets without leaving a comment about why closing the ticket is the correct action.
-  * **Unable to Reproduce** should be done only after gathering as much information about the context of the ticket as possible, attempting to reproduce it on the core by approaching the triggering conditions as many ways as you can, and still being unable to reproduce the results.
-  * **Not Enough Information** should be done only after attempting to reproduce the issue as much as possible, but without further information from the reporter are unable to come up with the same result.
+1. Perform due diligence in attempting to reproduce the problem.
+2. Do not close tickets without leaving a comment about why closing the ticket is the correct action.
+3. **Unable to Reproduce** should be done only after gathering as much information about the context of the ticket as possible, attempting to reproduce it on the core by approaching the triggering conditions as many ways as you can, and still being unable to reproduce the results.
+4. **Not Enough Information** should be done only after attempting to reproduce the issue as much as possible, but without further information from the reporter are unable to come up with the same result.
     * Give several days for new information to be given before closing in this fashion.
-  * **Network Problems** should be the close reason if it becomes clear that the issue was caused by the user not having a connection to the server.
-  * A **Mistaken Report** should be used only if it becomes clear that the user did not perform the correct actions to unlock the ticket or reported a ticket for non-ticketable reasons.
-  * **Other Reason** can be used if some other reason for closing a ticket exists. Be sure to properly justify the closure in a ticket comment.
+5. **Network Problems** should be the close reason if it becomes clear that the issue was caused by the user not having a connection to the server.
+6. A **Mistaken Report** should be used only if it becomes clear that the user did not perform the correct actions to unlock the ticket or reported a ticket for non-ticketable reasons.
+7. **Other Reason** can be used if some other reason for closing a ticket exists. Be sure to properly justify the closure in a ticket comment.
 
 ## Handling Tickets for Other Developers
 If you want to resolve tickets or fix bugs on achievements made by another developer, it's always a good practice to try to contact them and check if they are still active before changing their work.
