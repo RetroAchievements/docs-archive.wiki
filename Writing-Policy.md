@@ -251,3 +251,24 @@ Many languages are related to each other, distantly or closely, and have words t
    - An object in a player’s inventory
       - Correct: “item”
       - Incorrect: “iten”
+
+## Username References
+
+Username references are a good way to acknowledge the work of a fellow user in the community. However, the references should be limited as most references are only understood by a small subset of the community. Username references must not carry a negative connotation. Username references must be explicitly requested by the developer and approved by the user being referenced unless otherwise specified below. Username references are appropriate in the following situations:
+ 
+- **Specialty Sets**: In specialty set such as events or community-submitted sets, usernames may be referenced. Username references in these cases implies recognition of the individual's contribution and does not need to be approved by the user whose name is being referenced. Examples of these sets are:
+    - [Irritating Stick [Subset - IrRAtating Custom Courses]](https://retroachievements.org/game/20084)
+    - [Pokemon Mystery Dungeon: Explorers of Sky [Subset - Zero Isle South Runs]](https://retroachievements.org/game/24911)
+    - [\~Hack\~ UzeMaze RA](https://retroachievements.org/game/25084)
+    - [Achievement of the Week 2022 Champions](https://retroachievements.org/game/22094)
+
+- **Subtle References**: Subtle username references may be included. However, these references must be clearly distinguishable from the main text and be relevant to the achievement theme.
+    - [BlazeKickn Hot](https://retroachievements.org/achievement/119372)
+    - [Blended Sea Water](https://retroachievements.org/achievement/270743)
+
+- **Good Reasons**: In cases where there is a compelling reason to reference username, such as a significant achievement or notable contribution to the community, usernames may be included.
+    - **Insert examples here
+
+**Users retain full control over the use of their name.** They have the right to request that their username be removed from any achievement at any time, developers must abide by this. For users who share the their name with an everyday term (Bedtime, Fridge, Gloves, Griffin, etc.), this only applies if their likeliness is directly referenced.
+
+The use of banned users is strictly prohibited. Any achievement that includes a banned username should be updated promptly upon becoming aware of the ban.
