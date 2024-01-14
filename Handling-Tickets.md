@@ -2,8 +2,9 @@
 **After you've published your achievements, be prepared for bug reports.**
 You're expected to keep your work bug free by appropriately resolving tickets. Respond to all tickets as soon as possible. The sooner you respond the better, because the problem is fresh in the player's mind and you can use them to help you to resolve the problem.
 
-## Set Claims and Tickets
-To be allowed to make a primary or collaboration claim on a set, you must not have any unaddressed tickets. A ticket is considered as addressed once the developer has acknowledged the ticket, commented on it explaining the situation but is unable to resolve the problem immediately due to reasons such as waiting for save states or more information from the reporter.
+## Can I Claim a Set If I Have an Open Ticket?
+To be allowed to make a primary or collaboration claim on a set, you must not have any _unaddressed_ tickets.
+  * A ticket is considered as addressed once the developer has acknowledged the ticket, commented on it explaining the situation, but is unable to resolve the problem immediately due to reasons such as waiting for save states or more information from the reporter.
 
 ## Steps to Resolve Tickets
 1. Do your due diligence to investigate the cause of the issue.
