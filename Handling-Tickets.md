@@ -10,9 +10,9 @@ To be allowed to make a primary or collaboration claim on a set, you must not ha
 ## Steps to Resolve Tickets
 1. Do your due diligence to investigate the cause of the issue.
 2. Ask detailed questions from the reporter to narrow down possible causes if the initial report is lacking in detail.
-3. If not provided, or if a provided save state is not at a point helpful to diagnoses, ask for one or more save states. Be clear about where the saves should be made. Help the user know what to capture.
+3. If not provided, or if a provided save state is not at a point helpful to diagnose the issue, ask for one or more save states. Be clear about where in the game the saves should be made. Help the user know what to capture.
 4. Attempt to reproduce the issue on the same core used by the user.
-    * You may need to edit `cores.json` in RALibretro to remove the `platforms:none` line from a core’s definition in order to test on the core
+    * You may need to edit `cores.json` in RALibretro to remove the `platforms:none` line from a core’s definition in order to download  and use the core.
 5. If resolving a ticket for another developer’s achievement, make a backup of the old logic and leave it in a comment on the ticket. That way if your fix has a further issue, you or another developer will be able to reference the previous logic.
 6. When you have found the issue, develop and test your changes.
     * Note: For achievements that triggered at the wrong time make sure you test that your changes work to resolve the false trigger and that they still work to trigger the achievement in the correct method.
