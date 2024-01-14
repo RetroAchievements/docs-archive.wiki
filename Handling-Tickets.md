@@ -30,13 +30,15 @@ To be allowed to make a primary or collaboration claim on a set, you must not ha
     * **Other Reason** can be used if some other reason for closing a ticket exists. Be sure to properly justify the closure in a ticket comment.
 
 ## Handling Tickets for Other Developers
-If you want to resolve tickets or fix bugs on achievements made by another developer, it's always a good practice to try to contact them and check if they are still active before changing their work.
-  * An **inactive developer** is someone who has **10 or more open tickets that are older than two months** (you can see their open tickets from the Ticket Manager).
+You may resolve tickets for another developer under the following guidelines:
 
 ### If the Developer is Active
-If the developer is active, you can assist them in the resolution. That developer should still implement any fixes needed, but you are allowed to suggest logic and help find the causes.
+You may assist them in the resolution. The developer should still implement any code changes needed, but you are allowed to suggest logic and help find the causes.
 
 ### If the Developer is Inactive
+You can work on their tickets on your own.
+  * An **inactive developer** is someone who has **10 or more open tickets that are older than two months** (you can see their open tickets from the Ticket Manager).
+    * Contact a Developer Compliance team member to ensure this is the case before making the judgement on your own if they still have the Developer role.
   * If the developer is inactive, you can freely resolve their tickets through normal resolution processes as stated above.
   * You may change the achievement description to clarify the objective or to match the logic that is present to clarify the intent of the achievement.
 Do not deviate from an achievement's concept or objective in any way without an approved revision vote.
