@@ -83,6 +83,7 @@
 - [Rich Presence](Rich-Presence)
 - [RATools](RATools)
 - [Console Specific Tips](Console-Specific-Tips)
+- [Emulator Hotkeys for Developers](Emulator-Hotkeys-for-Developers)
 - [libretro core support](libretro-core-support)
 
 ## WIP
