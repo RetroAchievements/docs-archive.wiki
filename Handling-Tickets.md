@@ -20,11 +20,12 @@ To be allowed to make a primary or collaboration claim on a set, you must not ha
 1. Perform due diligence in attempting to reproduce the problem.
 2. Do not close tickets without leaving a comment about why closing the ticket is the correct action.
 3. **Unable to Reproduce** should be done only after gathering as much information about the context of the ticket as possible, attempting to reproduce it on the core by approaching the triggering conditions as many ways as you can, and still being unable to reproduce the results.
-4. **Not Enough Information** should be done only after attempting to reproduce the issue as much as possible, but without further information from the reporter are unable to come up with the same result.
-    * Give several days for new information to be given before closing in this fashion.
-5. **Network Problems** should be the close reason if it becomes clear that the issue was caused by the user not having a connection to the server.
-6. A **Mistaken Report** should be used only if it becomes clear that the user did not perform the correct actions to unlock the ticket or reported a ticket for non-ticketable reasons.
-7. **Other Reason** can be used if some other reason for closing a ticket exists. Be sure to properly justify the closure in a ticket comment.
+4. Close with the most appropriate reason
+    * **Not Enough Information** should be done only after attempting to reproduce the issue as much as possible, but without further information from the reporter are unable to come up with the same result.
+      * Give several days for new information to be given before closing in this fashion.
+    * **Network Problems** should be the close reason if it becomes clear that the issue was caused by the user not having a connection to the server.
+    * A **Mistaken Report** should be used only if it becomes clear that the user did not perform the correct actions to unlock the ticket or reported a ticket for non-ticketable reasons.
+    * **Other Reason** can be used if some other reason for closing a ticket exists. Be sure to properly justify the closure in a ticket comment.
 
 ## Handling Tickets for Other Developers
 If you want to resolve tickets or fix bugs on achievements made by another developer, it's always a good practice to try to contact them and check if they are still active before changing their work.
