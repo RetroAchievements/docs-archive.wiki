@@ -5,6 +5,7 @@ You're expected to keep your work bug free by appropriately resolving tickets. R
 ## Can I Claim a Set If I Have an Open Ticket?
 To be allowed to make a primary or collaboration claim on a set, you must not have any _unaddressed_ tickets.
   * A ticket is considered as addressed once the developer has acknowledged the ticket, commented on it explaining the situation, but is unable to resolve the problem immediately due to reasons such as waiting for save states or more information from the reporter.
+  * Tickets that have been properly closed or resolved are, of course, considered addressed.
 
 ## Steps to Resolve Tickets
 1. Do your due diligence to investigate the cause of the issue.
