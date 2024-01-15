@@ -150,6 +150,18 @@ bit6 - Always Sniper
 bit7 - Achilles Head (Mission 6)
 ```
 
+```
+[Treasure Flags 03]
+Bit0=[Altair - Rebel Hideout] Potion
+Bit1=[Fynn - Pub Basement] Scott's Ring
+Bit2=[Castle Deist 1F - South Treasure Room] Stun Tome
+Bit3=[Castle Deist 1F - South Treasure Room] Stop Tome
+Bit4=[Castle Deist 1F - South Treasure Room] Curse Tome
+Bit5=[Cave of Mysidia B4 - Treasure Room] Bell of Silence
+Bit6=[Castle Deist 1F] Phoenix Down
+Bit7=[Castle Deist 1F - NW Treasure Room] Gold Needle
+```
+
 #### Bad Example
 
 ```
