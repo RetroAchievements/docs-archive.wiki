@@ -7,7 +7,7 @@
 ***
 ### Time and Duration
 - Start Date: 2023-10-01<br>
-- Launch Date: 2023-12-31<br>
+- Launch Date: 2024-01-31<br>
 
 ### Point System
 Max Earnable Points: 8
