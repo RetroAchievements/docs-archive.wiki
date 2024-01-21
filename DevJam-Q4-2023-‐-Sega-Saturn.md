@@ -19,9 +19,9 @@ This table details earnable points for the Saturn DevJam:
 | 4 | Licensed RPGs |
 | 3 | Other Licensed Games |
 | 2 | Collaboration<br>• *2 points per dev*<br>• *Must be evenly split* |
-| 2 | Subsets, Homebrews, Unlicensed Games |
-| 1 | Hacks, Prototypes, Demos |
-| 2 | Late Submissions<br>• *Sets can still qualify up until the following DevJam's launch date!* |
+| 2 | Hacks, Prototypes, Demos, Subsets, Homebrews, Unlicensed Games |
+| 2 | Late Submissions (Licensed Games)<br>• *Sets can still qualify up until the following DevJam's launch date!* |
+| 1 | Late Submissions (Collabs, Hacks, Prototypes, Demos, Subsets, Homebrews, Unlicensed) |
 
 ### Quarterly Goals (WIP)
 While the main goal is to promote a bunch of a sets, there are secondary goals that we can work on as a group. If a goal is met, bonus points will be applied *to those who helped reach it*. Current quarterly goals:
