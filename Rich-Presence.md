@@ -9,6 +9,7 @@
 - [Example Lookup Breakdown](#example-lookup-breakdown)
 - [Conditional Display Strings](#conditional-display-strings)
 - [Limits](#limits)
+- [Rich Presence Restrictions](#rich-presence-custom-name-restriction)
 - [Tips and Tricks](#tips-and-tricks)
 - [Value Properties](#value-properties)
 - [Unicode Standard Symbols](#unicode-standard-symbols)
