@@ -40,13 +40,19 @@ Any developer wanting to revise a set need to:
 **Note:** Anonymous revision proposals - If desired, a developer can choose to propose a revision plan while remaining anonymous throughout the voting process.  Simply contact a mod or admin to request that the plan be presented on your behalf.
 
 ### When Making a Revision
-- Try to avoid making copies of existing achievements, or clone and demote existing copies. If there are issues with current achievements make fixes to the existing ones. 
+- Making a revision should always be done with the goal of it being the final revision, with the set fully realized upon completion of the revision.
+
+- Avoid making a revision claim on a set after releasing it 'just in case' you missed anything. Research the game thoroughly before release. Check online resources and consider reaching out to knowledgeable players who may know of hidden content.
+
+- Making a revision in order to attain a higher rank on the mastery leaderboard is prohibited.
+
+- Do not make copies of existing achievements and demote existing equivalent achievements. If there are issues with current achievements make fixes to the existing ones. Doing this is a reauthor and requires permission of [Developer Compliance](https://retroachievements.org/message/create?to=DevCompliance).
 
 - Resolve any open tickets for achievements that will be kept in the set. Tickets for achievements that are being demoted can simply be closed with the demotion cited. In cases where the revision is simply the demotion of one or more achievements, the developer does not need to handle the tickets for other achievements in the set.
 
 - If you are adding a **similar** concept to one found in the set, where possible reuse the old concept and update it rather than make a new one. This prevents players from having to unnecessarily re-earn achievements, restricts needless changes to sets, and preserves good quality developer work and concepts.
 
-- Since revisions vary in the amount of adjusted content, they are treated the same as an achievement set reservation. If three months have passed since your revision plan was approved, you will need to provide an update that details the current progress. Not doing so will invalidate the revision and the plan will need to be approved again with a new vote. 
+- Since revisions vary in the amount of adjusted content, they are treated the same as an achievement set reservation. If three months have passed since your revision plan was approved, you will need to provide an update that details the current progress. Not doing so will invalidate the revision and the plan will need to be approved again with a new vote.
 
 
 ### No Need for Approval Vote
