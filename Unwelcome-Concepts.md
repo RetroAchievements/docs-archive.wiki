@@ -1,6 +1,7 @@
 
 - [Unwelcome Concepts](#unwelcome-concepts)
 - [Unwelcome Game Types](#unwelcome-game-types)
+- [Rich Presence Restrictions](#rich-presence-custom-name-restriction)
 - [Banned Titles](#banned-titles)
 
 ## Unwelcome Concepts
