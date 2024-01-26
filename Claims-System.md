@@ -13,6 +13,7 @@
 - Claims should be made as soon as you want to start working on a set, not as you are finishing your work.
 - Do not claim sets that you are not actually interested in working on and ***especially*** do not do it just to block others from working on it.
 - Only claim games when you are [free of unaddressed tickets](#handling-tickets). If you are not, a prompt will appear when attempting to claim a set.
+- Any claim with no progress during the standard claim duration (3 months since claim/extension) may be subject to a claim drop. A one month cooldown before re-claiming is allowed will be enforced for force-dropped claims.
 
 ### Making a Claim
 To make a claim, go to the Developer panel of a game entry, which will contain one of the following links:
@@ -27,6 +28,9 @@ Dropping a claim is as simple as selecting the "Drop Claim" link in the Develope
 
 ### Extending a Claim
 - When a claim is within a week of expiring, an "Extend Claim" link will become available. Selecting it will extend the claim an additional three months.
+- _Prior_ to extending a claim, **post your progress** in a new forum post. Progress should comment on RAM digging/code notes, a roadmap of achievements and your progress towards them. As further extensions are made, reports are expected to become more detailed and development priority is expected to increase.
+  - At Developer Compliance discretion, additional requirements may be given if there is insufficient progress during a claim period, including claim drop. Game length, total claim duration, and other considerations will factor into any decision.
+  - _Prior_ to the 3rd extension (the one-year mark), a thorough progress report **must** be made and the progress report must also be sent to Developer Compliance for consideration in allowing the extension.
 - Once a claim has expired, the set is available to be claimed by another developer.
 - If a reservation reaches the point where it's more than a year old, a detailed progress report must be sent to `Developer Compliance` for subsequent renewals. The report should provide an overview of the development situation and include details such as:
   - List of planned achievements
