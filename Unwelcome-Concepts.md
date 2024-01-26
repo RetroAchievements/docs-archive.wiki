@@ -110,6 +110,11 @@ If a compilation or multi-cart features games that share the same console, then 
 
 If the game ended up having an official release, then these are generally not allowed unless there is unique content. Games that only existed as betas, demos, or prototypes are typically fine, so long as they're actually playable (some prototypes barely qualify).
 
+## Rich Presence Custom Name Restriction
+Rich Presence that directly displays custom player input text is prohibited.  The most common example being displaying what a player inputs as their character or file name directly into Rich Presence.
+
+This restriction helps in preventing inappropriate or offensive content from showing on various site pages as well as makes the moderation of Rich Presence more manageable, in addition to protection player privacy as players may not realize their text is being displayed publicly.
+
 ## Banned Titles
 
 We generally avoid banning titles, leaving content filtering up to individual users to decide. Even still, some titles are egregious enough to warrant removal from the site, both for the protection of the users and of the site itself. Below is an incomplete list of such titles, to be updated as necessary.
