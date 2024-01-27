@@ -183,7 +183,8 @@
 * ✅ libretro core: **Genesis Plus GX**<br>
   - Most recommended
 * ✅ libretro core: **Picodrive**
-* ✅ libretro core: **Blastem**
+* ❌ libretro core: **Blastem**<br>
+  - While some achievements may work, the core has issues with the Game RAM portion of memory.
 * ✅ Bizhawk core: **Genplus-GX**
 
 #### Intellivision
