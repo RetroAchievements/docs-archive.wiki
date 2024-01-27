@@ -54,7 +54,7 @@ Check the links here for console-specific guidelines and info:
 | :-: | :-: | :-: | :-: | :-: |
 | 01 | 2023-07-01 - 2023-09-30 | [Sega SG-1000](https://github.com/RetroAchievements/docs/wiki/DevJam-I-%E2%80%90-SG%E2%80%901000) | 30 | 60 |
 | 02 | 2023-10-01 - 2024-01-31 | [Sega Saturn](https://github.com/RetroAchievements/docs/wiki/DevJam-II-%E2%80%90-Sega-Saturn) | TBA | TBA |
-| 03 | 2024-02-01 - 2024-04-30 | [PC Engine/PC Engine CD](https://github.com/RetroAchievements/docs/wiki/DevJam-III-PC-Engine-and-PC-Engine-CD) | TBA | TBA |
+| 03 | 2024-02-01 - 2024-04-30 | [PC Engine/PC Engine CD](https://github.com/RetroAchievements/docs/wiki/DevJam-III-‐-PC-Engine-and-PC-Engine-CD) | TBA | TBA |
 | 04 | TBA | TBA | TBA | TBA |
 
 ### Planned DevJams
