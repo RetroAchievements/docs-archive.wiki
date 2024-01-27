@@ -52,10 +52,10 @@ Check the links here for console-specific guidelines and info:
 
 | Number | Quarter | Console(s) | Number of Participants | Sets Promoted | 
 | :-: | :-: | :-: | :-: | :-: |
-| 01 | Q3 2023<br>*2023-07-01 - 2023-09-30* | [Sega SG-1000](https://github.com/RetroAchievements/docs/wiki/DevJam-Q3-2023-%E2%80%90-SG%E2%80%901000) | 30 | 60 |
-| 02 | Q4 2023<br>*2023-10-01 - 2023-12-31* | [Sega Saturn](https://github.com/RetroAchievements/docs/wiki/DevJam-Q4-2023-%E2%80%90-Sega-Saturn) | TBA | TBA |
-| 03 | Q1 2024<br>*2024-01-01 - 2024-03-31* | TBA | TBA | TBA |
-| 04 | Q2 2024<br>*2024-04-01 - 2024-06-30* | TBA | TBA | TBA |
+| 01 | 2023-07-01 - 2023-09-30 | [Sega SG-1000](https://github.com/RetroAchievements/docs/wiki/DevJam-I-%E2%80%90-SG%E2%80%901000) | 30 | 60 |
+| 02 | 2023-10-01 - 2024-01-31 | [Sega Saturn](https://github.com/RetroAchievements/docs/wiki/DevJam-II-%E2%80%90-Sega-Saturn) | TBA | TBA |
+| 03 | 2024-02-01 - 2024-04-30 | [PC Engine/PC Engine CD](https://github.com/RetroAchievements/docs/wiki/DevJam-III-PC-Engine) | TBA | TBA |
+| 04 | TBA | TBA | TBA | TBA |
 
 ### Planned DevJams
 Solo Console DevJams:
@@ -67,7 +67,6 @@ Solo Console DevJams:
 - Famicom Disk System
 
 Multi-Console DevJams:
-- PC Engine | PC Engine CD
 - Sega CD | Sega 32X
 - Master System | Game Gear
 - Neo Geo Pocket | WonderSwan | Atari Lynx
