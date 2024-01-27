@@ -23,15 +23,8 @@ This table details earnable points for the Saturn DevJam:
 | 2 | Late Submissions (Licensed Games)<br>• *Sets can still qualify up until the following DevJam's launch date!* |
 | 1 | Late Submissions (Collabs, Hacks, Prototypes, Demos, Subsets, Homebrews, Unlicensed) |
 
-### Quarterly Goals (WIP)
-While the main goal is to promote a bunch of a sets, there are secondary goals that we can work on as a group. If a goal is met, bonus points will be applied *to those who helped reach it*. Current quarterly goals:
-
-| Point Value | Quarterly Goal | Details |
-| :-: | :-: | :-: |
-| 2 | **Get the Total of Saturn Sets to 100** | 35 sets |
-| 2 | **Develop sets for all Saturn games released in 1995 (North America)** | • ~*Astal*~<br>• *Bases Loaded '96: Double Header*<br>• *BlackFire*<br>• ~*Bug!*~<br>• *Center Ring Boxing*<br>• ~*Clockwork Knight*~<br>• *Clockwork Knight 2*<br>• *Corpse Killer: Graveyard Edition*<br>• *Cyber Speedway*<br>• *Dark Legend*<br>• ~*Daytona USA*~<br>• *Digital Pinball: Last Gladiators*<br>• *Double Switch*<br>• *FIFA Soccer 96*<br>• *Galactic Attack*<br>• *Gex*<br>• *Ghen War*<br>• *Hi-Octane*<br>• *High Velocity*<br>• ~*Mansion of Hidden Souls, The*~<br>• *Minnesota Fats: Pool Legend*<br>• *Myst*<br>• *Mystaria: The Realms of Lore*<br>• *NBA Jam Tournament Edition*<br>• *NHL All-Star Hockey*<br>• *Off-World Interceptor Extreme*<br>• ~*Panzer Dragoon*~<br>• *Pebble Beach Golf Links*<br>• *Quarterback Attack*<br>• *Rayman*<br>• *Robotica*<br>• *Romance of the Three Kingdoms IV: Wall of Fire*<br>• *Sega Rally Championship Plus Netlink Edition*<br>• ~*Shanghai: Triple Threat*~<br>• ~*Shinobi Legions*~<br>• ~*Sim City 2000*~<br>• *Solar Eclipse*<br>• *Street Fighter: The Movie*<br>• *Theme Park*<br>• *Thunderstrike 2*<br>• *Virtua Racing*<br>• *Valora Valley Golf*<br>• *Virtua Cop*<br>• *Virtua Fighter*<br>• ~*Virtua Fighter 2*~<br>• ~*Virtua Fighter Remix*~<br>• *Virtual Hydlide*<br>• *World Series Baseball*<br>• *Worldwide Soccer: Sega International Victory Goal Edition* |
-| 1 | **Develop sets for all Saturn games with at least 10 set requests** | • *Clockwork Knight 2*<br>• *Dark Savior*<br>• *Deep Fear*<br>• *Grandia*<br>• *House of the Dead, The*<br>• *Legend of Oasis, The*<br>• *Magic Knight Rayearth*<br>• *Policenauts*<br>• *Princess Crown*<br>• *Sakura Wars*<br>• *Sega Rally Championship Plus Netlink Edition*<br>• *Tomb Raider*<br>• *Virtua Cop*<br>• *Virtual Hydlide* |
-| 1 | **Develop sets for all Racket Boy Hidden Gems (featured only)** |  • ~*Albert Odyssey*~<br>• *Assault Suit Leynos 2*<br>• ~*Astal*~<br>• *Baku Baku Animal*<br>• *Battle Garegga*<br>• ~*Bulk Slash*~<br>• ~*Dragon Force*~<br>• ~*Mr. Bones*~<br>• *Policenauts*<br>• ~*Powerslave*~<br>• *Princess Crown*<br>• *Sega Touring Car Championship*<br>• ~*Steep Slope Sliders*~<br>• *Tempest 2000*<br>• *Three Dirty Dwarves*<br>• *Touryuu Densetsu Elan Doree*<br>• *Waku Waku 7* |
+### Quarterly Goals
+While the main goal is to promote a bunch of a sets, there are secondary goals that we can work on as a group. If a goal is met, bonus points will be applied *to those who helped reach it*. Goals that are focused on getting the number of sets to a certain number will grant bonus points to everyone who does a set, even after that goal is met. See the Sega Saturn goals [here](https://docs.google.com/spreadsheets/d/e/2PACX-1vQj7NMC0nI5DVx9f4emGC3K5zY-8NjKuFPeuAgQ4g0u_8Rbx5oEqByn3zAK-T5XGN9H_g0eziQwuebA/pubhtml?gid=1785919847&single=true).
 
 ### Stats
 *as of 2023-10-01 (start date)*
