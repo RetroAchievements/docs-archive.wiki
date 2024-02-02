@@ -38,14 +38,12 @@ While the main goal is to promote a bunch of a sets, there are secondary goals t
   - 18 licensed games, 4 homebrews, and 4 unlicensed games.
 - Current number of achievements: 660 worth 5912 points.
 - Current number of leaderboards: 168
-- Current number of open tickets: 0
 
 *as of 2023-09-30 (end date)*
 - Current number of sets: 88
   - 63 licensed games, 1 subset, 14 homebrews, and 10 unlicensed games.
 - Current number of achievements: 1,644 worth 14,511 points.
 - Current number of leaderboards: 272
-- Current number of open tickets: 0
 
 ### See Also
 - [Main DevJam Page](DevJam)
