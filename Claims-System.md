@@ -27,7 +27,7 @@ Dropping a claim is as simple as selecting the "Drop Claim" link in the Develope
 
 ### Extending a Claim
 - When a claim is within a week of expiring, an "Extend Claim" link will become available. Selecting it will extend the claim an additional three months.
-- **Progress Reporting:** _Prior_ to extending a claim, **post your progress** in a new forum post. Progress should comment on RAM digging/code notes, a roadmap of achievements and your progress towards them. As further extensions are made, reports are expected to become more detailed and development priority is expected to increase.
+- **Progress Reporting:** _Prior_ to extending a claim, **post your progress in a *new* forum post**. Progress should comment on RAM digging/code notes, a roadmap of achievements and your progress towards them. As further extensions are made, reports are expected to become more detailed and development priority is expected to increase.
   - At Developer Compliance discretion, additional requirements may be given if there is insufficient progress during a claim period, including claim drop. Game length, total claim duration, and other considerations will factor into any decision.
   - _Prior_ to the 3rd extension (the one-year mark), a thorough progress report **must** be made and the progress report must also be sent to Developer Compliance for consideration in allowing the extension.
   - Any claim with no progress during the standard claim duration (3 months since claim/extension) may be subject to a claim drop.
