@@ -46,7 +46,7 @@ Any developer wanting to revise a set need to:
 
 - Making a revision in order to attain a higher rank on the mastery leaderboard is prohibited.
 
-- Do not make copies of existing achievements and demote existing equivalent achievements. If there are issues with current achievements make fixes to the existing ones. Doing this is a reauthor and requires permission of [Developer Compliance](https://retroachievements.org/message/create?to=DevCompliance).
+- Do not make copies of existing achievements and demote existing equivalent achievements. Doing this is a reauthor and requires permission of [Developer Compliance](https://retroachievements.org/message/create?to=DevCompliance). If there are issues with current achievements make fixes to the existing ones.
 
 - Resolve any open tickets for achievements that will be kept in the set. Tickets for achievements that are being demoted can simply be closed with the demotion cited. In cases where the revision is simply the demotion of one or more achievements, the developer does not need to handle the tickets for other achievements in the set.
 
