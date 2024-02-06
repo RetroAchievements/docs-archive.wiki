@@ -16,7 +16,7 @@
 
 - Basic [Rich Presence](Rich-Presence) (only available for full-devs).
 - Leaderboards for scores and time challenges.
-- Missable achievements flagged, especially for RPGs and long games.
+- Adding the Missable Type to applicable achievements, especially for RPGs and long games.
     - Avoid overuse. If most of an achievement set is marked as missable, the mark becomes meaningless for that set.
     - Prior to the addition of Missable-Typing, the use of `[m]` in the end of achievement's title was the standard format to mark missables. **Do Not** mark missable achievements in this way. Use the achievement-type system instead.
 - An achievement guide. Guides can be created and posted [here](https://github.com/RetroAchievements/guides/wiki). 
