@@ -8,6 +8,8 @@ When excavating the memory of these old consoles it helps to know what the origi
   - [ECHO RAM](#echo-ram)
   - [GBC](#gbc)
   - [GB and GBC BIOS](#gb-and-gbc-bios)
+- [Game Boy Advance](#game-boy-advance)
+  - [Memory Map](#gba-memory-map)
 - [Nintendo 64](#nintendo-64)
   - [Using GameShark Codes for Addresses](#using-gameshark-codes-for-addresses)
 - [Nintendo DS](#nintendo-ds)
@@ -81,6 +83,16 @@ After the BIOS completes, the block is blanked out with FF's, and repurposed for
 ```
 32-bit 0x00FC != 0x50E0013E
 ```
+
+## Game Boy Advance
+
+### GBA Memory Map
+
+Name | Physical Address Range | Virtual Address Range | Offset (Virtual to Physical)
+--- | --- | --- | ---
+On-chip Working RAM (WRAMC) | 0x00000000 - 0x00007fff | 0x03000000 - 0x03007fff | -0x03000000
+On-board Working RAM (WRAMB) | 0x00008000 - 0x00047fff | 0x02000000 - 0x0203ffff | -0x01ff8000
+Game Pak SRAM (SRAM) | 0x00048000 - 0x00057fff | 0x0e000000 - 0x0e00ffff | -0x0dfb8000
 
 ## Nintendo 64
 
