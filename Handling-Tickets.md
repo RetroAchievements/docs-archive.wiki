@@ -59,6 +59,7 @@ You may place a soft claim on ticket investigation and resolution by commenting 
 _Who handles tickets for achievements edited while the developer is Inactive?_
 
 If an inactive developer becomes active again, they are still responsible for their achievements that have been fixed by other developers.
+
 * It is strongly recommended that the newly active dev review any tickets that were resolved during their inactivity period so they can understand the changes made to their achievements.
 * If necessary, reach out to the developer who made the updates that resolved the tickets.
 * If the newly active developer no longer wants to be the owner of the achievements, they can reach out to the Developer Compliance team to inquire about a reauthor of said achievements.
