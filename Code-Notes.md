@@ -18,6 +18,7 @@ Code notes are made by the developer in the Memory Inspector as they are RAM dig
 
 ## Specifying Memory Addresses Size
 There are multiple ways to specify a memory address that will be recognized by the Memory Inspector highlighting. Any code note that does not specify a valid size will cause the Memory Inspector to highlight the byte the note is for. Any number of bit and byte lengths will be recognized by the Memory Inspector highlighting. Many developers will enclose the address size in square brackets (`[]`) to make it more noticeable in the full note.
+
 * `[Lower4]`, `[Upper4]`
 * `[8-bit]`, `[16-bit]`, `[24-bit BE]`, `[32-bit]`, `[Float]`
 * `[1 byte]`, `[2 bytes]`, `[4 bytes]`, `[8-bytes]`
@@ -28,6 +29,7 @@ Very often you will run into an address that uses each bit within the address to
 
 ## Adding values and labels.
 When you need to label specific values or bit meanings in a note, here are some things to keep in mind.
+
 * Always prefix hexadecimal values with `0x` so that it is clear the value is in hex. This is especially important if none of your values use characters A-F.
 * If values are in decimal, consider putting a note in the description to this effect: `(Values below are decimal)`
 * Put each value on a separate line - This is usually the easiest way to visually distinguish each value. You should usually use this when there are more than two values to label.
@@ -168,7 +170,8 @@ The bits here represent the unlocked bonuses
 
 ### Pointers
 
-Pointers are more commonly found in newer consoles and their notes typically include information for various addresses that the pointer can point to. The pointer notes will typically include numerous offset values to the important addresses used by the developer, each of which including information about the added
+Pointers are more commonly found in newer consoles and their notes typically include information for various addresses that the pointer can point to. The pointer notes will typically include numerous offset values to the important addresses used by the developer.
+
 * If offsets with labels are written correctly, the memory inspector and assets editor will generate indirect code notes at the pointer _address + offset_ of the correct size.
 * Use a plus sign `+` before the offset value.
     * For pointers with multiple layers, many people will use additional pluses to indicate that it is an offset of a pointer being pointed to by the original pointer. However, this will break all indirect code notes for that pointer. Consider using a vertical pipe before these layered offsets instead to allow for the top layer to generate indirect code notes.
