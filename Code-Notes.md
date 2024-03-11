@@ -6,8 +6,8 @@ Code notes are a vital part of achievement development. They provide valuable co
 
 Code notes are made by the developer in the Memory Inspector as they are RAM digging a game. This allows for easily seeing where sizes of notable addresses as well as areas in the RAM that hold important values. Code notes can be added, deleted and updated from the Memory Inspector. Code notes that are already created can be updated or deleted from the games' "Code Notes" page on the website. This is intended for quick fixes to notes and not intended as the main form of code note modification.
 
-  * Developers are free to add any code notes to any game without declaring intentions to work on the game. Just be careful to not delete previous notes added by someone else unless you are certain they are incorrect.
-  * Junior Developers shall limit their code notes to the game they have claimed. Juniors are unable to delete or overwrite notes made by other users.
+* Developers are free to add any code notes to any game without declaring intentions to work on the game. Just be careful to not delete previous notes added by someone else unless you are certain they are incorrect.
+* Junior Developers shall limit their code notes to the game they have claimed. Juniors are unable to delete or overwrite notes made by other users.
 
 ## Recommendations
 
@@ -18,21 +18,21 @@ Code notes are made by the developer in the Memory Inspector as they are RAM dig
 
 ## Specifying Memory Addresses Size
 There are multiple ways to specify a memory address that will be recognized by the Memory Inspector highlighting. Any code note that does not specify a valid size will cause the Memory Inspector to highlight the byte the note is for. Any number of bit and byte lengths will be recognized by the Memory Inspector highlighting. Many developers will enclose the address size in square brackets (`[]`) to make it more noticeable in the full note.
-  * `[Lower4]`, `[Upper4]`
-  * `[8-bit]`, `[16-bit]`, `[24-bit BE]`, `[32-bit]`, `[Float]`
-  * `[1 byte]`, `[2 bytes]`, `[4 bytes]`, `[8-bytes]`
-  * `[128 bits]`, `[78 bytes]`, `[428 bits]`, `[1024 bytes]`
+* `[Lower4]`, `[Upper4]`
+* `[8-bit]`, `[16-bit]`, `[24-bit BE]`, `[32-bit]`, `[Float]`
+* `[1 byte]`, `[2 bytes]`, `[4 bytes]`, `[8-bytes]`
+* `[128 bits]`, `[78 bytes]`, `[428 bits]`, `[1024 bytes]`
 
 ### Bit Fields and Bit Flags
 Very often you will run into an address that uses each bit within the address to store data. Noting the individual bits won't affect any Memory Inspector highlighting, though each bit should be properly noted in the code note. Some people choose to mark the size for these as [Bitfield] or [Bitflags] instead of [8-Bit].
 
 ## Adding values and labels.
 When you need to label specific values or bit meanings in a note, here are some things to keep in mind.
-  * Always prefix hexadecimal values with `0x` so that it is clear the value is in hex. This is especially important if none of your values use characters A-F.
-  * If values are in decimal, consider putting a note in the description to this effect: `(Values below are decimal)`
-  * Put each value on a separate line - This is usually the easiest way to visually distinguish each value. You should usually use this when there are more than two values to label.
-  * If there are only two values (Example: Yes/No), consider placing them inline with the description, if the description and labels are short.
-  * Put a separator between the value and its label. This can be an equals sign, a colon, or a dash, and you may put whitespace as needed. Tip: Using an equals sign without spaces lets you easily copy the value list into a [Rich Presence](Rich-Presence) lookup.
+* Always prefix hexadecimal values with `0x` so that it is clear the value is in hex. This is especially important if none of your values use characters A-F.
+* If values are in decimal, consider putting a note in the description to this effect: `(Values below are decimal)`
+* Put each value on a separate line - This is usually the easiest way to visually distinguish each value. You should usually use this when there are more than two values to label.
+* If there are only two values (Example: Yes/No), consider placing them inline with the description, if the description and labels are short.
+* Put a separator between the value and its label. This can be an equals sign, a colon, or a dash, and you may put whitespace as needed. Tip: Using an equals sign without spaces lets you easily copy the value list into a [Rich Presence](Rich-Presence) lookup.
 
 ## Examples
 
@@ -169,13 +169,13 @@ The bits here represent the unlocked bonuses
 ### Pointers
 
 Pointers are more commonly found in newer consoles and their notes typically include information for various addresses that the pointer can point to. The pointer notes will typically include numerous offset values to the important addresses used by the developer, each of which including information about the added
-  * If offsets with labels are written correctly, the memory inspector and assets editor will generate indirect code notes at the pointer _address + offset_ of the correct size.
-  * Use a plus sign `+` before the offset value.
-    * For pointers with multiple layers, many people will use additional pluses to indicate that it is an offset of a pointer being pointed to by the original pointer. However, this will break all indirect code notes for that pointer. Consider using a vertical pipe before these layered offsets instead to allow for the top layer to generate indirect code notes.
-  * Use `0x` to indicate a hexadecimal offset value; the memory inspector will treat it as a decimal offset if this is not present.
-  * You can separate the offset value and its label with any number of spaces, and a separator character like an equals sign, a colon, or a vertical pipe.
-  * You should specify the size of the data at the offset like any normal code note. Indirect notes and highlighting will use this.
-  * If multiple lines are present after the offset value, they will all be part of the indirect note for that address.
+* If offsets with labels are written correctly, the memory inspector and assets editor will generate indirect code notes at the pointer _address + offset_ of the correct size.
+* Use a plus sign `+` before the offset value.
+  * For pointers with multiple layers, many people will use additional pluses to indicate that it is an offset of a pointer being pointed to by the original pointer. However, this will break all indirect code notes for that pointer. Consider using a vertical pipe before these layered offsets instead to allow for the top layer to generate indirect code notes.
+* Use `0x` to indicate a hexadecimal offset value; the memory inspector will treat it as a decimal offset if this is not present.
+* You can separate the offset value and its label with any number of spaces, and a separator character like an equals sign, a colon, or a vertical pipe.
+* You should specify the size of the data at the offset like any normal code note. Indirect notes and highlighting will use this.
+* If multiple lines are present after the offset value, they will all be part of the indirect note for that address.
 
 #### Good Examples
 
