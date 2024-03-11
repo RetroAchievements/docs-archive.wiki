@@ -267,7 +267,6 @@ Username references are a good way to acknowledge the work of a fellow user in t
     - [Blended Sea Water](https://retroachievements.org/achievement/270743)
 
 - **Good Reasons**: In cases where there is a compelling reason to reference username, such as a significant achievement or notable contribution to the community, usernames may be included.
-    - **Insert examples here
 
 **Users retain full control over the use of their name.** They have the right to request that their username be removed from any achievement at any time, developers must abide by this. For users who share the their name with an everyday term (Bedtime, Fridge, Gloves, Griffin, etc.), this only applies if their likeliness is directly referenced.
 
