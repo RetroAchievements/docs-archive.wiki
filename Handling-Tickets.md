@@ -4,10 +4,12 @@ You're expected to keep your work bug free by appropriately resolving tickets. R
 
 ## Can I Claim a Set If I Have an Open Ticket?
 To be allowed to make a primary or collaboration claim on a set, you must not have any _unaddressed_ tickets.
+
 * An open ticket is considered addressed when a developer, who may be unable to immediately resolve an issue, leaves a comment requesting a save file, state or additional information from the reporter.
 * Tickets that have been properly closed or resolved are, of course, considered addressed.
 
 ## Steps to Resolve Tickets
+
 1. Do your due diligence to investigate the cause of the issue.
 2. Ask detailed questions from the reporter to narrow down possible causes if the initial report is lacking in detail.
 3. If not provided, or if a provided save state is not at a point helpful to diagnose the issue, ask for one or more save states. Be clear about where in the game the saves should be made. Help the user know what to capture.
@@ -19,6 +21,7 @@ To be allowed to make a primary or collaboration claim on a set, you must not ha
 7. Leave a summary of what you did to fix the ticket. If possible, explain why the issue occurred, what fixed it, and why the fix works.
 
 ## Steps to Close Tickets
+
 1. Perform due diligence in attempting to reproduce the problem.
 2. Do not close tickets without leaving a comment about why closing the ticket is the correct action.
 3. Close with the most appropriate reason
@@ -37,6 +40,7 @@ You may assist them in the resolution. The developer should still implement any 
 
 ### If the Developer is Inactive
 You can work on their tickets on your own.
+
 * An **inactive developer** is someone who has **10 or more open tickets that are older than two months** (you can see their open tickets from the Ticket Manager).
     * Contact a Developer Compliance team member to ensure this is the case before making the judgement on your own if they still have the Developer role.
 * If the developer is inactive, you can freely resolve their tickets through normal resolution processes as stated above.
@@ -46,12 +50,14 @@ Do not deviate from an achievement's concept or objective in any way without an 
 
 ### Claiming a Ticket
 You may place a soft claim on ticket investigation and resolution by commenting your intent in a ticket comment.
+
 * If someone else has stated their intent to resolve a ticket, you may provide additional insight in a ticket comment.
 * The developer working on a ticket may choose to work with another developer or user for assistance in resolving the ticket.
 * After seven days without action towards a resolution, the ticket will be considered unclaimed, to allow other developers to provide a solution.
 
 ## If a Developer Becomes Active Again
 _Who handles tickets for achievements edited while the developer is Inactive?_
+
 If an inactive developer becomes active again, they are still responsible for their achievements that have been fixed by other developers.
 * It is strongly recommended that the newly active dev review any tickets that were resolved during their inactivity period so they can understand the changes made to their achievements.
 * If necessary, reach out to the developer who made the updates that resolved the tickets.
