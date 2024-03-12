@@ -38,6 +38,8 @@ You may resolve tickets for another developer under the following guidelines:
 ### If the Developer is Active
 You may assist them in the resolution. The developer should still implement any code changes needed, but you are allowed to suggest logic and help find the causes.
 
+Tickets belonging to active Junior Developers should only be handled by members of the Code Reviewer team. If you are asked by a Junior Developer to close or resolve their ticket, please refer them to a Code Reviewer.
+
 ### If the Developer is Inactive
 You can work on their tickets on your own.
 
