@@ -3,6 +3,7 @@ For a libretro core to support RetroAchievements, it must expose memory and it m
 - [Exposing Memory](#exposing-memory)
 - [Immutable Game Data](#immutable-game-data)
 - [Core Settings](#core-settings)
+- [Reset](#reset)
 - [Save States](#save-states)
 - [Disabling Support](#disabling-support)
 
@@ -74,6 +75,10 @@ If a user can manually change settings in the core that could make playing a gam
  * running NTSC games in PAL mode slows them down by 16%
  * disabling layers allows players to see through fog-of-war
  * core provided cheats give infinite health/ammo/etc
+
+### Reset
+
+When enabling hardcore mode, the frontend will ask the core to reset. It is important that the core do this, or users can drop out of hardcore mode for difficult parts of the game and switch back to hardcore mode without penalty just before an achievement triggers.
 
 ### Save States
 
