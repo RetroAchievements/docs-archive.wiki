@@ -66,7 +66,12 @@ When these are acceptable:
 
 ### Requires Complete Perfection
 
-Section Pending
+Achievements that require a long task where the slightest mistake will end in failing the challenge. Especially challenges where randomness and other variation in game behavior makes anticipating actions extra difficult.
+
+When these are acceptable:
+- Subsets for Extreme Challenges, or a typical Bonus set.
+- Games where behavior of enemies or obstacles is highly deterministic or pattern-based.
+- Games where this challenge is a common goal of players or not seen as an extreme challenge by the game's community.
 
 ### Pointless Excessive Grinding
 
