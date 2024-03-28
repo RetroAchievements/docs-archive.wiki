@@ -20,7 +20,7 @@
 
 #### Apple II
 * ✅ Standalone emulator: **[RAppleWin](https://retroachievements.org/download.php#rapplewin)**
-* ⌛ Bizhawk core: **Virtu (Port)**<br>
+* ⌛ BizHawk core: **Virtu**<br>
   - Testing<br>
   - 4 Jun 2023 - woz files are not supported<br>
   - 4 Jun 2023 - joystick not supported. keyboard has to be manually mapped.<br>
@@ -43,7 +43,7 @@
 #### Atari 2600
 * ✅ libretro core: **Stella**
 * ❓ libretro core: **Stella 2014**
-* ✅ Bizhawk core: **AtariHawk**
+* ✅ BizHawk core: **Atari2600Hawk**
 
 #### Atari 5200
 * ❌ _Not supported_ - needs hashing method and memory map
@@ -57,22 +57,22 @@
 
 #### Atari 7800
 * ✅ libretro core: **ProSystem**
-* ✅ Bizhawk core: **A7800Hawk**
+* ✅ BizHawk core: **A7800Hawk**
 
 #### Atari Jaguar
 * ✅ libretro core: **Virtual Jaguar**<br>
   - No save state support<br>
   - [Many issues with emulation](https://github.com/libretro/virtualjaguar-libretro/issues/38)
-* ✅ Bizhawk core: **Virtual Jaguar**
+* ✅ BizHawk core: **Virtual Jaguar**
 
 #### Atari Jaguar CD
-* ✅ Bizhawk core: **Virtual Jaguar**
+* ✅ BizHawk core: **Virtual Jaguar**
 
 #### Atari Lynx
 * ✅ libretro core: **Handy**<br>
   - Most recommended
 * ✅ libretro core: **Beetle Lynx**
-* ✅ Bizhawk core: **Handy (Port)**
+* ✅ BizHawk core: **Handy** (Mednafen's fork)
 
 #### Atari ST
 * ❌ _Not supported_ - needs hashing method and memory map
@@ -93,14 +93,14 @@
 * ❌ libretro core: **vice_x64**<br>
   - NOTE: Joystick is in port 2 by default. Use JOY button on virtual keyboard (select) to switch it to port 1.<br>
   - 1 May 2022 - Reset does not autorun game
-* ⌛ Bizhawk core: C64Hawk<br>
+* ⌛ BizHawk core: C64Hawk<br>
   - Testing
 * ❓ libretro core: **Frodo**
 
 #### ColecoVision
 * ✅ Standalone emulator: **[RAMeka](https://retroachievements.org/download.php#rameka)**
 * ✅ libretro core: **blueMSX**
-* ✅ Bizhawk core: **ColecoHawk**
+* ✅ BizHawk core: **ColecoHawk**
 * ❌ libretro core: **Gearcoleco**
 
 #### Elektor TV Games Computer
@@ -108,7 +108,7 @@
 
 #### Fairchild Channel-F
 * ✅ libretro core: **FreeChaF**
-* ❓ Bizhawk core: **ChannelFHawk**
+* ❓ BizHawk core: **ChannelFHawk**
 
 #### Famicom Disk System
 * ✅ Standalone emulator: **[RANes](https://retroachievements.org/download.php#ranes)**
@@ -146,8 +146,8 @@
 * ✅ libretro core: **Gearboy**
 * ✅ libretro core: **mGBA**
 * ✅ libretro core: **VBA-M**
-* ✅ Bizhawk core: **Gambatte**
-* ✅ Bizhawk core: **GBHawk**
+* ✅ BizHawk core: **Gambatte** (Pokémon speedrunning fork)
+* ✅ BizHawk core: **GBHawk**
 * ❓ libretro core: **Emux GB**
 * ❓ libretro core: **fixGB**
 * ❓ libretro core: **SameBoy**
@@ -163,7 +163,7 @@
 * ✅ libretro core: **VBA Next**
 * ✅ libretro core: **mGBA**<br>
   - Most recommended
-* ✅ Bizhawk core: **mGBA**
+* ✅ BizHawk core: **mGBA**
 * ❓ libretro core: **gpSP**
 * ❓ libretro core: **Meteor**
 * ❓ libretro core: **TempGBA**
@@ -185,13 +185,13 @@
 * ✅ libretro core: **Picodrive**
 * ❌ libretro core: **Blastem**<br>
   - While some achievements may work, the core has issues with the Game RAM portion of memory.
-* ✅ Bizhawk core: **Genplus-GX**
+* ✅ BizHawk core: **Genplus-gx** (Genesis Plus GX)
 
 #### Intellivision
 * ✅ libretro core: **FreeIntV**<br>
   - Crashes when game is reset<br>
   - Some crashes which might be related to Intellivoice
-* ✅ Bizhawk core: **Intellihawk**
+* ✅ BizHawk core: **IntelliHawk**
 
 #### Interton VC 4000
 * ✅ Standalone emulator: **[WinArcadia](https://amigan.1emu.net/releases/)**
@@ -202,14 +202,14 @@
 
 #### Magnavox Odyssey 2
 * ✅ libretro core: **O2EM**
-* ❓ Bizhawk core: **O2Hawk**
+* ❓ BizHawk core: **O2Hawk**
 
 #### Master System | Mark III
 * ✅ Standalone emulator: **[RAMeka](https://retroachievements.org/download.php#rameka)**
 * ✅ libretro core: **Gearsystem**
 * ✅ libretro core: **Genesis Plus GX**
 * ✅ libretro core: **Picodrive**
-* ❓ Bizhawk core: **SMSHawk**
+* ❓ BizHawk core: **SMSHawk**
 * ❓ libretro core: **Emux SMS**
 
 #### Mega Duck
@@ -236,12 +236,12 @@
 #### Neo Geo Pocket
 * ✅ libretro core: **Beetle NeoPop**
 * ❓ libretro core: **RACE**
-* ✅ Bizhawk core: **Beetle NeoPop (Port)**
+* ✅ BizHawk core: **NeoPop** (Mednafen)
 
 #### Neo Geo Pocket Color
 * ✅ libretro core: **Beetle NeoPop**
 * ❓ libretro core: **RACE**
-* ✅ Bizhawk core: **Beetle NeoPop (Port)**
+* ✅ BizHawk core: **NeoPop** (Mednafen)
 
 #### NES / Famicom
 * ✅ Standalone emulator: **[RANes](https://retroachievements.org/download.php#ranes)**
@@ -266,7 +266,7 @@
 * ✅ libretro core: **ParaLLEl N64**
 * ✅ libretro core: **Mupen64Plus-Next**<br>
   - Most recommended
-* ⌛ Bizhawk core: **Mupen64plus**<br>
+* ⌛ BizHawk core: **Mupen64Plus**<br>
   - Testing (there are some graphical issues that can be fixed using the angrylion plugin)
 
 #### Nintendo DS
@@ -274,10 +274,10 @@
 * ✅ libretro core: **DeSmuME**
 * ✅ libretro core: **DeSmuME 2015**
 * ✅ libretro core: **melonDS**
-* ✅ Bizhawk core: **MelonDS**
+* ✅ BizHawk core: **melonDS**
 
 #### Nintendo DSi
-* ✅ Bizhawk core: **melonDS**
+* ✅ BizHawk core: **melonDS**
 * ❌ libretro core: **DeSmuME**
 * ❌ libretro core: **melonDS**
 
@@ -292,13 +292,13 @@
   - SuperGrafx games do not work on the Beetle PCE Fast core
 * ✅ libretro core: **Beetle SuperGrafx**<br>
   - Most recommended
-* ✅ Bizhawk core: **PCEHawk**
+* ✅ BizHawk core: **PCEHawk**
 
 #### PC Engine CD | TurboGrafx-CD
 * ✅ libretro core: **Beetle PCE Fast**
 * ✅ libretro core: **Beetle SuperGrafx**<br>
   - Most recommended
-* ✅ Bizhawk core: **PCEHawk**
+* ✅ BizHawk core: **PCEHawk**
 
 #### PC-6001
 * ❌ _Not supported_ - needs hashing method and memory map
@@ -321,7 +321,7 @@
 
 #### PC-FX
 * ✅ libretro core: **Beetle PC-FX**
-* ✅ Bizhawk core:
+* ✅ BizHawk core: **T.S.T.** (Mednafen)
 
 #### Philips CD-I
 * ❌ _Not supported_ - needs hashing method and memory map
@@ -341,8 +341,8 @@
   - BIOS are not required for this core and will zero out the Kernal RAM.<br>
   - Technically supported; not recommended.
 * ✅ libretro core: **SwanStation**
-* ❓ Bizhawk core: **octoshock**
-* ❓ Bizhawk core: **Nymashock**
+* ❓ BizHawk core: **Octoshock** (Mednafen)
+* ❓ BizHawk core: **Nymashock** (Mednafen)
 * ❓ libretro core: **Rustation**
 
 #### PlayStation 2
@@ -399,7 +399,7 @@
   - Saving and loading states often locks up the UI in RALibretro<br>
   - Technically supported; not recommended.
 * ❓ libretro core: **YabaSanshiro**
-* ⌛ Bizhawk core: **Saturnus**
+* ⌛ BizHawk core: **Saturnus** (Mednafen)
     - Testing
 
 #### SG-1000
@@ -441,8 +441,8 @@
 * ❓ libretro core: **Snes9x 2005+**
 * ❌ libretro core: **Snes9x 2010**<br>
   - PLEASE STOP USING THIS FOR ACHIEVEMENTS!!!!
-* ❓ Bizhawk core: **BSNES**
-* ❓ Bizhawk core: **BSNESv115+**
+* ❓ BizHawk core: **BSNES**
+* ❓ BizHawk core: **BSNESv115+**
 
 #### Super Cassette Vision
 * ❌ libretro core: **EmuSCV**<br>
@@ -458,7 +458,7 @@
 #### TI-83
 * ⌛ libretro core: **Numero**<br>
   - Testing
-* ⌛ Bizhawk core: **TI83Hawk**<br>
+* ⌛ BizHawk core: **TI83Hawk**<br>
   - Testing
 
 #### TIC-80
@@ -467,7 +467,7 @@
   - Doesn't export memory correctly. Can only see 8 bytes.
 
 #### Uzebox
-* ✅ Bizhawk core: **uzem**
+* ✅ BizHawk core: **Uzem**
 * ✅ libretro core: **Uzebox**
 
 #### Vectrex
@@ -479,7 +479,7 @@
 
 #### Virtual Boy
 * ✅ libretro core: **Beetle VB**
-* ✅ Bizhawk core: **VBoy**
+* ✅ BizHawk core: **Virtual Boyee** (Mednafen)
 
 #### VMU
 * ❌ _Not supported_ - needs console ID, hashing method, and memory map
@@ -502,11 +502,11 @@
 
 #### WonderSwan
 * ✅ libretro core: **Beetle Cygne**
-* ✅ Bizhawk core: **Cygne (Port)**
+* ✅ BizHawk core: **Cygne** (Mednafen)
 
 #### WonderSwan Color
 * ✅ libretro core: **Beetle Cygne**
-* ✅ Bizhawk core: **Cygne (Port)**
+* ✅ BizHawk core: **Cygne** (Mednafen)
 
 #### XBOX
 * ❌ _Not supported_ - needs hashing method and memory map
@@ -524,9 +524,9 @@
 * ❌ libretro core: **FUSE**<br>
   - Requires ability to map keyboard to port 3<br>
   - Uncertain about save support. Cannot seem to insert save disk
-* ⌛ - Bizhawk core: **ZXHawk**<br>
+* ⌛ - BizHawk core: **ZXHawk**<br>
   - Hashing needs to be corrected<br>
   - Testing
 
-More details on Bizhawk cores can be found [here](https://tasvideos.org/BizHawk).
+More details on BizHawk cores can be found [here](https://tasvideos.org/BizHawk).
 
