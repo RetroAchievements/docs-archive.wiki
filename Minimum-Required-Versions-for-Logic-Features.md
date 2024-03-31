@@ -33,3 +33,4 @@ Sometimes it's useful to know when a feature was added/changed and the implicati
 | XOR modifier | 1.1<br>(15 Nov 2022) | 1.13.0<br>(19 Nov 2022) | 10.5<br>(12 Nov 2022) |
 | Float BE memory reads | 1.3<br>(TBD) | 1.17.0<br>(3 Feb 2024) | 11.0<br>(2 Nov 2023) |
 | FixedN leaderboard/RP sizes | 1.3<br>(TBD) | 1.17.0<br>(3 Feb 2024) | 11.1<br>(21 Jan 2024) |
+| Double32 memory reads | 1.3<br>(TBD) | TBD | 11.2<br>(31 Mar 2024) |
