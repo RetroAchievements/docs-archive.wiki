@@ -1,7 +1,5 @@
 # Início
 
-[![ra_logo_large](https://retroachievements.github.io/assets/images/retroachievements-logo-large.png)](https://retroachievements.org)
-
 Bem-vindo ao [Projeto de documentação do Retroachievements](https://retroachievements.github.io/docs/)!
 
 Recém chegados, por favor iniciem pelo [Manifesto RetroAchievements](RetroAchievements-Manifesto-pt_BR) e com o [FAQ](FAQ-pt_BR).
