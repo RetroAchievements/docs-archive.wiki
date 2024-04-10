@@ -191,7 +191,7 @@ Before we talk about 16-bit mode and 32-bit mode, it's important to know about e
 >
 > ![littleendian](https://user-images.githubusercontent.com/8508804/52626680-db43b680-2e9a-11e9-83f2-432fd46dc608.png)
 
-Values that need more then 8-bits (in other words: larger than 255) have to be stored in multiple bytes. However, the emulated systems we use store multi-byte values in little-endian order.
+Values that need more than 8-bits (in other words: larger than 255) have to be stored in multiple bytes. However, the emulated systems we use store multi-byte values in little-endian order.
 
 In the [image of the Memory Viewer above](#memory-viewer-modes) you can see that at address `0x0002c0` we have the hex value `ce` and in `0x0002c1` the value is `39`. When you switch the viewer to 16-bit mode, the `ce` and `39` values are grouped at `0x0002c0` and get displayed as `39ce`. This happens because it automatically groups every two bytes and displays them as 16-bit hex values.
 
