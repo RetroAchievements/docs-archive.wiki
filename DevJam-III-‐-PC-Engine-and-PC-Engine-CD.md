@@ -36,9 +36,6 @@ While the main goal is to promote a bunch of a sets, there are secondary goals t
 - Current number of leaderboards:
     - PC Engine: 225
     - PC Engine CD: 91
-- Current number of open tickets: 4
-    - PC Engine: 15
-    - PC Engine CD: 4
 
 ### See Also
 - [Main DevJam Page](DevJam)
