@@ -32,7 +32,7 @@ While the main goal is to promote a bunch of a sets, there are secondary goals t
     - PC Engine CD: 38 (35 licensed games, 1 unlicensed game, and 2 homebrews)
 - Current number of achievements:
     - PC Engine: 3,222 achievements worth 33,103 points
-    - PC Engine CD: 1,782 achievements worth 15,663
+    - PC Engine CD: 1,782 achievements worth 15,663 points
 - Current number of leaderboards:
     - PC Engine: 225
     - PC Engine CD: 91
