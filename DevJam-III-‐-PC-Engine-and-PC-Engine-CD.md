@@ -12,7 +12,7 @@
 ### Point System
 Max Earnable Points: 6
 
-This table details earnable points for the Saturn DevJam:
+This table details earnable points for the PC Engine | PC Engine CD DevJam:
 
 | Points | Set Submission |
 | :-: | :-: |
