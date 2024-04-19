@@ -21,7 +21,11 @@ Upper4        | `0xU`  | `0xU01234`
 32bit BE      | `0xG`  | `0xG01234`
 [BitCount](BitCount-Size) | `0xK`  | `0xK01234`
 Float         | `fF`   | `fF01234`
+Float BE      | `fB`   | `fB01234`
 MBF32         | `fM`   | `fM01234`
+MBF32 LE      | `fL`   | `fL01234`
+Double32      | `fH`   | `fH01234`
+Double32 BE   | `fI`   | `fI01234`
 
 ### Prefixes
 
