@@ -182,3 +182,6 @@ They are stored on site in the following manner and place: `i.retroachievements.
 The actual images are not being resized. The image is scaled by the browser to the display size. Some browsers such as Android's browser will display larger images more clearly. You can also increase your browser zoom to see them more clearly.
 
 It's anticipated that in a future website version, Icons and Badges will be displayed at full size in other places.
+
+## Creating Good Screenshots
+Most emulators have a screenshot function that takes screenshots at the system's native resolution, regardless of your output resolution. It can be helpful to leverage these to get crisp screenshots without added distortion or filters. For example, in RALibretro, the print screen key will take a screenshot in this manner.
