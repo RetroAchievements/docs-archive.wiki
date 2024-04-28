@@ -72,7 +72,6 @@ The number of requests available to a user is determined as follows:
 - 1 for reaching 1250, 2500, 5k, 7500, 10k
 - 1 for every 5k from 10k-100k
 - 1 for every 10k thereafter
-- *Softcore points will count requests up to 10k points for a total of 5
 
 **Note**: All achievement developers are volunteers, requesting a set gives no guarantee that achievements will be made.  The purpose of the request feature is to give developers visibility to what players want most.  You might also consider making achievement suggestions on a game's forum page to help get a set off the ground.
 
