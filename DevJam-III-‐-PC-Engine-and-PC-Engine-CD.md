@@ -37,6 +37,17 @@ While the main goal is to promote a bunch of a sets, there are secondary goals t
     - PC Engine: 225
     - PC Engine CD: 91
 
+*as of 2024-04-30 (end date)*
+- Current number of sets:
+    - PC Engine: 130 (116 licensed games, 2 unlicensed games, 4 subsets, and 8 homebrews)
+    - PC Engine CD: 62 (57 licensed games, 2 unlicensed games, 1 subset, and 2 homebrews)
+- Current number of achievements:
+    - PC Engine: 4,330 achievements worth 41,788 points
+    - PC Engine CD: 2,808 achievements worth 23,347 points
+- Current number of leaderboards:
+    - PC Engine: 439
+    - PC Engine CD: 163
+
 ### See Also
 - [Main DevJam Page](DevJam)
 - [DevJam Event Entry](https://retroachievements.org/game/20000)
