@@ -63,7 +63,6 @@ Solo Console DevJams:
 - PC-8001/8801
 - Apple II
 - MSX
-- Arcade
 - Famicom Disk System
 
 Multi-Console DevJams:
