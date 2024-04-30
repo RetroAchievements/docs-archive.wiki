@@ -14,7 +14,7 @@ DevJam is an ongoing developer event that is heavily inspired by our console rol
 Once we "break even" and run out of consoles, the focus will shift to quarterly goals, completing sets for hubs, genre-specific crunch times, etc.
 
 ### Time and Duration
-DevJams will take place quarterly. The first one started ***July 1st, 2023*** with a launch date of ***September 30th, 2023***, the second one will be *October 1st, 2023* through *December 31st, 2023*, etc.
+A DevJam lasts three months. Some will go on longer if the situation calls for it (Saturn had an extra month due to site outages and multiple dev events going on at the time). Some may be shorter if all claims are signed off.
 
 ### Guidelines
 - Notify the event host(s) when you make a claim!
