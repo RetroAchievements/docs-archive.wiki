@@ -34,8 +34,8 @@ When these are acceptable:
 Achievements for dying, getting a game over, or repeatedly failing a task just for the sake of it are unnecessary. 
 
 When these are acceptable:
-- Many point-and-click adventure games and visual novels often tie a player's death into the story, which can result in unique scenes a player would not witness otherwise.
-- If playing poorly results in a humorous or otherwise interesting in-game acknowledgement such as being awarded a helmet for taking too many head shots.
+  - Many point-and-click adventure games and visual novels often tie a player's death into the story, which can result in unique scenes a player would not witness otherwise.
+  - If playing poorly results in a humorous or otherwise interesting in-game acknowledgement such as being awarded a helmet for taking too many head shots.
 
 ### Zero Effort Without Purpose
 
@@ -69,9 +69,9 @@ When these are acceptable:
 Achievements that require a long task where the slightest mistake will end in failing the challenge. Especially challenges where randomness and other variation in game behavior makes anticipating actions extra difficult.
 
 When these are acceptable:
-- Subsets for Extreme Challenges, or a typical Bonus set.
-- Games where behavior of enemies or obstacles is highly deterministic or pattern-based.
-- Games where this challenge is a common goal of players or not seen as an extreme challenge by the game's community.
+  - Subsets for Extreme Challenges, or a typical Bonus set.
+  - Games where behavior of enemies or obstacles is highly deterministic or pattern-based.
+  - Games where this challenge is a common goal of players or not seen as an extreme challenge by the game's community.
 
 ### Pointless Excessive Grinding
 
