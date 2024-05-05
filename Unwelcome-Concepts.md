@@ -34,8 +34,9 @@ When these are acceptable:
 Achievements for dying, getting a game over, or repeatedly failing a task just for the sake of it are unnecessary. 
 
 When these are acceptable:
-  - Many point-and-click adventure games and visual novels often tie a player's death into the story, which can result in unique scenes a player would not witness otherwise.
-  - If playing poorly results in a humorous or otherwise interesting in-game acknowledgement such as being awarded a helmet for taking too many head shots.
+
+- Many point-and-click adventure games and visual novels often tie a player's death into the story, which can result in unique scenes a player would not witness otherwise.
+- If playing poorly results in a humorous or otherwise interesting in-game acknowledgement such as being awarded a helmet for taking too many head shots.
 
 ### Zero Effort Without Purpose
 
