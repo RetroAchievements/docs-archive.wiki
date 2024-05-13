@@ -22,7 +22,7 @@ See also: [Memory Inspector Overview](Memory-Inspector-Overview).
 
 - If you absolutely cannot reduce the results of a filter, you can try guessing some values or at least how the value is acting (`>` or `<`). For example, no health is usually `0`, Stage 1 is usually value `0`, Stage 2 is usually value `1` depending on the type of game.
 
-- **16/32 bit view**: remember that when working with 16 or 32 bit address the address to the right comes first. Example: if in 8bit it looks like `AB CD WX YZ`, in 16 bit it becomes `CDAB YZWX`. This is called "[big endian byte ordering](https://en.wikipedia.org/wiki/Endianness#Big-endian)". You can safely ignore the geek-speak by just remembering things are stored **backwards** in 16 bit view and above.
+- **16/32 bit view**: remember that when working with 16 or 32 bit address the address to the right comes first. Example: if in 8bit it looks like `AB CD WX YZ`, in 16 bit it becomes `CDAB YZWX` and in 32 bit it becomes `YZWXCDAB`. This is called "[little endian byte ordering](https://en.wikipedia.org/wiki/Little_endian)". You can safely ignore the geek-speak by just remembering things are stored **backwards** in 16 bit view and above.
 
 - **Bit fields**: Use single bits for things that only change a single bit. In the Memory Inspector, when an address is selected, there will be `Bits: 7 6 5 4 3 2 1 0` above the addresses. And below those numbers will be either `0` or `1`, like `0 0 1 0 0 0 1 1` in the image below. If `bit5` has `1` under it, then `bit5=1` for that address. Single bit usage is very common for game items/events/unlocks/etc. This may be confusing, but it's very important to understand. Some games with limited memory space use bit fields a lot! Its an important technique to learn.
 
