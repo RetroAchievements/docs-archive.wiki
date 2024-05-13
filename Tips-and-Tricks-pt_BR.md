@@ -45,7 +45,7 @@ Big data (vista de 16 ou 32 bits): lembre-se de que ao adicionar um endereço de
 
 Exemplo: `AB CD WX YZ` em 8 bits torna-se `CDAB YZWX` em 16 bits e torna-se `YZWXCDAB` em 32 bits.
 
-Isso é chamado de "[[ordenação de bytes little endian|https://pt.wikipedia.org/wiki/Little_endian]]". Você pode tranquilamente ignorar esse papo geek apenas lembrando que as coisas estão armazenadas "de trás pra frente" na vista de 16 bits e acima.
+Isso é chamado de "[ordenação de bytes little endian](https://pt.wikipedia.org/wiki/Little_endian)". Você pode tranquilamente ignorar esse papo geek apenas lembrando que as coisas estão armazenadas "de trás pra frente" na vista de 16 bits e acima.
 
 Lembre-se de que se você estiver vendo memória em pedaços maiores, quando você destaca um valor, esse valor agora representa um "pedaço" de memória de 16 ou 32 bits e não o endereço de memória de 8 bits que você pode estar procurando. Você precisará voltar para a visão de 8 bits e destacar a endereço que te interessa, se você encontrar algo de 8 bits que pareça interessante.
 
