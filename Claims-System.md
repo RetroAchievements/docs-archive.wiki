@@ -16,6 +16,7 @@
 
 ### Making a Claim
 To make a claim, go to the Developer panel of a game entry, which will contain one of the following links:
+
 - Make Claim
 - Make Claim and Forum Topic (Junior Developers require a forum topic to be made on their behalf)
 - Make Revision Claim
@@ -55,6 +56,7 @@ Collaboration claims are made when there is already a primary claim on a game an
 
 ### Viewing Claim Info
 There are several ways to view claim information:
+
 - Every game entry will show if it has a claim or not
 - A developer's profile will show which claims they currently have active.
 - The site navbar contains `New Sets & Revisions`, `Sets in Progress`, `My Claims`, and `Expiring Claims`.
@@ -62,6 +64,7 @@ There are several ways to view claim information:
 
 ### Claim Allotment
 Each developer is allowed four primary claims. Junior developers are allowed one primary claim. However, the following claim types can be marked as free claims and therefore will not take up a slot:
+
 - Claims made specifically for console rollouts. This is due to the unpredictable nature of rollouts as well as a way to reduce stress/pressure on developers.
 - If a developer makes a revision or subset claim, the claim can be set to "Own Revision" depending on criteria I haven't copy-pasted into this section yet.
 - Collaboration claims.
