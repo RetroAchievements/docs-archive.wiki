@@ -43,6 +43,7 @@ The developer status will expire and account type will be set to `[Registered]` 
 It is important for developers to remember that this is **NOT** a punishment and is only done for security reasons!
 
 Inactivity as a developer will be defined as:
+
 - Has not made or renewed a set claim.
 - Has not created new achievements.
 - Has not performed maintenance on existing sets (revisions, rescores, badge changes, etc.)
@@ -57,6 +58,7 @@ Alternatively, developer status will be removed if the developer has 10 or more 
 If a user's developer status was removed due to inactivity and they wish to have it reinstated, they must contact Dev-Compliance. However, before doing so, it is recommended to review any changes that were made to the Developer Code of Conduct, updates to the achievement creation tools, and have a plan to address open tickets for their achievements, if applicable.
 
 The steps involved in reinstatement will vary from user to user depending on the following:
+
 - The amount of time elapsed since developer status was removed.
 - The amount of tickets that may have been opened on their achievements. 
 - Other QA issues that may have come up since developer status was removed.
