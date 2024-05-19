@@ -154,7 +154,7 @@ The team that is more involved with the tech side of things, whether it be the w
 - [Krylan](https://retroachievements.org/user/Krylan)
 - [LootusMaximus](https://retroachievements.org/user/LootusMaximus)
 - [luchaos](https://retroachievements.org/user/luchaos)
-- [meleu](https://retroachievements.org/user/meleu
+- [meleu](https://retroachievements.org/user/meleu)
 - [mosquitobird11](https://retroachievements.org/user/mosquitobird11)
 - [MrOwnership](https://retroachievements.org/user/MrOwnership)
 - [oddgoo](https://retroachievements.org/user/oddgoo)
