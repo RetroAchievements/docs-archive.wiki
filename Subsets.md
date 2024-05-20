@@ -17,16 +17,23 @@ Subsets are typically home to specific types of challenge runs. They have also i
 
 The methods to create a subset and means to play them will change once they become a more integrated feature. As of now, they require a patch to generate a unique hash and are separate entries from the base set, so achievements must be obtained separately as well. Information on creating these patches can be obtained [here](https://github.com/RetroAchievements/RAPatches).
 
+## A Reminder
+Achievements typically found in subsets do not necessarily have to be in subsets; they are just an option. There are plenty of challenges or challenge runs that are perfectly suitable for base sets.
+
 ## Types of Subsets
 ### Bonus Sets
-While Bonus sets are subject to debate amongst both players and achievement creators, the overall purpose of a bonus set is for achievements that were not fit for the base set to have a home and still be obtainable by a devoted player. Think of them as "deluxe" challenges. The following types of achievements are the most suitable for Bonus Sets:<br>
-- **Extreme Challenges**: If it's generally voiced a challenge is **too difficult**, it's a prime candidate for a Bonus set.  However, just because the achievement(s) are possible to code does not mean they are possible to obtain; therefore, the achievement must still be obtainable. A good example of this is the infamous [Mr. Perfect from Mega Man (NES)](https://retroachievements.org/achievement/53290), which requires the player to complete the *entire* game without taking damage.<br>
-- **Grind Sessions**: If achievements involve overly long and frustrating grinds that have no meaningful purpose, they're better suited for Bonus sets. These include leveling characters to the maximum level, maxing out stats, performing a task an absurd amount of times, etc. when none of those things award the player. A good example of something grindy that awards the player, thus making it suitable for a base set, is [One of a Kind from Final Fantasy IV (SNES)](https://retroachievements.org/achievement/108720), which requires a highly RNG-reliant grind for an item to trade for said armor.<br>
-- **Variety Packs** - Want to do a mixture of subset ideas all within one set because you don't want to do several different subsets? Then do it and throw it in a Bonus set. An example of this is the [Suikoden Bonus Set](https://retroachievements.org/game/10536), which contains various challenge runs, rare drops, and extreme challenges within a single subset.<br>
-- **Showcasing of or Abuse of Glitches**: Glitching can have unpredictable effects in a game's memory, which can result in unwanted behavior for some achievements, thus making them not suitable for a base set. Some examples of this are [Replica from Final Fantasy VII (PlayStation)](https://retroachievements.org/achievement/83776) and [Rare Candy Addiction from Pokemon - Red and Blue Versions (Game Boy](https://retroachievements.org/achievement/57643).<br>
+A bonus set is a set with a variety of achievements that do not fit into the base set of a game for various reasons.  These may be extremely difficult challenges that go beyond what is welcome, painful grinds that serve no particular purpose beyond getting stronger or collecting everything, a showcase of glitches, or many other kinds of things that wouldn't be considered good achievements for the base set.<br>
+- Bonus sets do not require Developer Compliance approval if the achievements all fit within existing pre-approved types.<br>
+- A good example of the variety pack nature of a bonus set is the [Suikoden Bonus Set](https://retroachievements.org/game/10536), which contains various challenge runs, rare drops, and extreme challenges within a single subset.<br>
+
+### Extreme or Brutal Challenges
+If it's generally voiced a challenge is **too difficult**, it's a prime candidate for a Bonus set. How difficult is too difficult?  However, just because the achievement(s) are possible to code does not mean they are possible to obtain; therefore, the achievement must still be obtainable. How difficult is too difficult? Something that few players of a set would be able to accomplish. If you expect under a 1% earn rate, it is probably extreme. If it feels unreasonable to require anyone to do an achievement, it is probably brutal.<br>
+- A good example of a single achievement that could be considered extreme or brutal is the infamous [Mr. Perfect from Mega Man (NES)](https://retroachievements.org/achievement/53290), which requires the player to complete the *entire* game without taking damage.<br>
+- A good example of a full subset is [Ninja Gaiden [Subset -Full Game Damageless]](https://retroachievements.org/game/25303)<br>
+- Does not have to be named Brutal Challenge, but that subset type should be referenced in subset plan/any subset vote. If there are any doubts about whether challenges fall into this category, contact Developer Compliance for a quick judgement.<br>
 
 ### Multi Sets
-This one is simple. If an achievement *requires* input from more than one player in order to unlock it, then it cannot be in the base set. 
+This one is simple. If an achievement *requires* input from more than one player in order to unlock it, then it cannot be in the base set. Multi sets must require two or more players to be inputting controls; after all, it's not a multi set if you aren't playing together.
 
 ### Challenge Runs
 While many base sets include plenty of challenges, developers have the option to add challenges that last the duration of a game's playthrough to a Subset. These are typically self-imposed challenges that go against how a game is normally played. Examples:<br>
@@ -49,6 +56,19 @@ If a regional variant of a game does not have enough differences to warrant a "f
 If a game has a feature that allows players to make their own content such as custom levels, then a subset would be an acceptable place to include said content. Examples:<br>
 - [Irritating Stick - IrRAtating Custom Courses](https://retroachievements.org/game/20084) - features custom stages made by various RA community members.<br>
 - [Tony Hawk's Underground - RAdical Custom Goals/Gaps](https://retroachievements.org/game/20476) - Custom goals and gaps made by various RA community members.
+
+### Grind Sessions
+If achievements involve overly long and frustrating grinds that have no meaningful purpose, they're better suited for Bonus sets. These include leveling characters to the maximum level, maxing out stats, performing a task an absurd amount of times, etc. when none of those things award the player. A good grind session subset will have a strong, cohesive theme.
+- Please note that a grind does not automatically mean it's unsuitable for a base set: A good example of something grindy that awards the player, thus making it suitable for a base set, is [One of a Kind from Final Fantasy IV (SNES)](https://retroachievements.org/achievement/108720), which requires a highly RNG-reliant grind for an item to trade for said armor.<br>
+
+### Glitch Showcases
+Glitching can have unpredictable effects in a game's memory, which can result in unwanted behavior for some achievements, thus making them not suitable for a base set. However many glitches can add fun or interesting gameplay, effects, or just silly actions and may be worth highlighting outside of the base set. Some examples of this are [Replica from Final Fantasy VII (PlayStation)](https://retroachievements.org/achievement/83776) and [Rare Candy Addiction from Pokemon - Red and Blue Versions (Game Boy](https://retroachievements.org/achievement/57643).<br>
+
+### Checkpoint Challenges
+A subset where you have to collect or perform a lengthy grind prior each checkpoints, where checkpoints are clear and distributed throughout the game. Such subsets should not be heavily front-loaded, meaning that if most of the achievements are to be done before the first checkpoint, it is likely a poor subset candidate. A good example is most main game Pokemon Professor Oak Challenge subsets.
+
+### Perma-Death Challenges
+Restrictive challenges where player units or equivalent must never be used again if the die, expire, or otherwise lose in some way during play. (Examples: Pokemon Nuzlocke challenges or Strategy RPGs where perma-death isn't already a characteristic of the game). Note: These challenges may need support within the game or hack to be possible with the current toolkit.
 
 ## Naming Scheme
 To prevent players from getting confused, there is a specific naming scheme required for all Subsets:<br>
@@ -74,15 +94,16 @@ The approval process and claiming of a subset will vary depending on if the subs
 ² To Contact Developer Compliance, send them a site message [here](https://retroachievements.org/createmessage.php?t=DevCompliance&s=Subset%20Approval%20Request%20-%20[Game%20Name]%20-%20[Subset%20Name]) and replace the `[Game Name]` and `[Subset Name]` in the subject line with the game name and desired subset name.
 
 ³ *The following are pre-approved subset types and therefore do not require contacting Developer Compliance:*<br>
-- Bonus<br>
+- Bonus (only if composed of other pre-approved types)<br>
 - Multi<br>
 - DLC/Expansions<br>
+- Extreme or Brutal Challenges<br>
 - Glitch Showcases<br>
 - Regional Differences<br>
 - User-Generated Content<br>
 - Challenge Run: Low Level Game/No Leveling Runs<br>
 - Challenge Run: Solo Class/Monotype Runs<br>
-- Challenge Run: Checkpoint Challenges, such as Professor Oak Challenges<br>
+- Challenge Run: Professor Oak Challenges for official Pokemon main series releases<br>
 - Challenge Run: Perma-Death Challenges, such as Nuzlocke Challenges<br>
 
 ⁴ *For now, an admin must be contacted via Discord or by [messaging RAdmin](https://retroachievements.org/user/RAdmin) to mark a claim as free. As a courtesy, please only request this if you actually need the claim slot or if you expect a long development period.*
