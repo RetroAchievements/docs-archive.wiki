@@ -45,7 +45,7 @@ Dropping a claim is as simple as selecting the "Drop Claim" link in the Develope
 ### How to Complete a Claim
 To mark a claim as complete, you can select the "Complete Claim" link in the Developer panel. Doing so will free the claim slot and notify users who have a set request for the game, via email, that new achievements have been added for that game.
 
-When selecting "Complete Claim" within 24 hours of making the claim, a prompt will inform the developer that they should have approval before marking it as complete. Approval must be from someone on the Developer Compliance team.
+When selecting "Complete Claim" within 24 hours of making the claim, a prompt will inform the developer that they should have approval before marking it as complete. Approval must be from someone on the Developer Compliance team. _Revisions_ to your own sets can skip approval for early release.
 
 ### Collaboration Claims
 Collaboration claims are made when there is already a primary claim on a game and acts as a "child" of said primary claim. It will inherit the primary claim's expiration date. Extending or completing a collaboration claim can only be done by the developer with the primary claim.
