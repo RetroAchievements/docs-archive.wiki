@@ -90,7 +90,7 @@
   - May need settings blacklist to prevent lowering speed
 
 #### Commodore 128
-* ❌ _Not supported_ - needs console ID, hashing method and memory map
+* ❌ _Not supported_
 * ❌ libretro core: **VICE x128**
 
 #### Commodore 64
@@ -108,14 +108,14 @@
 * ❌ libretro core: **Gearcoleco**
 
 #### Elektronika BK-0010/0011
-* ❌ _Not supported_ - needs console ID, hashing method and memory map
+* ❌ _Not supported_
 * ❌ libretro core: **M**
 
 #### Elektor TV Games Computer
 * ✅ Standalone emulator: **[WinArcadia](https://amigan.1emu.net/releases/)**
 
 #### Enterprise 128
-* ❌ _Not supported_ - needs console ID, hashing method and memory map
+* ❌ _Not supported_
 * ❌ libretro core: **ep128emu**
 
 #### Fairchild Channel-F
@@ -231,7 +231,7 @@
 * ✅ libretro core: **SameDuck**
 
 #### MicroW8
-* ❌ _Not supported_ - needs hashing method and memory map
+* ❌ _Not supported_
 * ❌ libretro core: **MicroW8**
 
 #### MS-DOS
@@ -358,7 +358,7 @@
 * ❌ libretro core: **SAME CDi**
 
 #### Philips P2000
-* ❌ _Not supported
+* ❌ _Not supported_
 * ❌ libretro core: **M2000**
 
 #### Pico-8
@@ -409,6 +409,7 @@
 * ✅ libretro core: **PokeMini**
 
 #### SAM Coupé
+* ❌ _Not supported_
 * ❌ libretro core: **SimCoupe**
   - Still in alpha state
 
