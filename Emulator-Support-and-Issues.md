@@ -89,6 +89,10 @@
   - 16 Apr 22 - Seems ready when we are<br>
   - May need settings blacklist to prevent lowering speed
 
+#### Commodore 128
+* ❌ _Not supported_ - needs console ID, hashing method and memory map
+* ❌ libretro core: **VICE x128**
+
 #### Commodore 64
 * ❌ libretro core: **vice_x64**<br>
   - NOTE: Joystick is in port 2 by default. Use JOY button on virtual keyboard (select) to switch it to port 1.<br>
@@ -103,8 +107,16 @@
 * ✅ BizHawk core: **ColecoHawk**
 * ❌ libretro core: **Gearcoleco**
 
+#### Elektronika BK-0010/0011
+* ❌ _Not supported_ - needs console ID, hashing method and memory map
+* ❌ libretro core: **M**
+
 #### Elektor TV Games Computer
 * ✅ Standalone emulator: **[WinArcadia](https://amigan.1emu.net/releases/)**
+
+#### Enterprise 128
+* ❌ _Not supported_ - needs console ID, hashing method and memory map
+* ❌ libretro core: **ep128emu**
 
 #### Fairchild Channel-F
 * ✅ libretro core: **FreeChaF**
@@ -130,14 +142,13 @@
 * ✅ libretro core: **Gearboy**
 * ✅ libretro core: **mGBA**
 * ✅ libretro core: **VBA-M**
+* ❓ libretro core: **DoubleCherryGB**
 * ❓ libretro core: **Emux GB**
 * ❓ libretro core: **fixGB**
 * ❓ libretro core: **SameBoy**
 * ❓ libretro core: **TGB Dual**
 
 #### Game Boy Color
-* ✅ Standalone emulator: **[RAVBA](https://retroachievements.org/download.php#ravba)**<br>
-  - Cartridge RAM may appear as all FFs
 * ✅ Standalone emulator: **[Pizza Boy GBC](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboy)**<br>
   - Android devices only<br>
   - Does not support RAIntegration at this time, so achievement developers are unable to troubleshoot potential issues.
@@ -148,6 +159,10 @@
 * ✅ libretro core: **VBA-M**
 * ✅ BizHawk core: **Gambatte** (Pokémon speedrunning fork)
 * ✅ BizHawk core: **GBHawk**
+* ❌ Standalone emulator: **[RAVBA](https://retroachievements.org/download.php#ravba)**<br>
+  - Technically supported, not recommended
+  - Cartridge RAM may appear as all FFs
+* ❓ libretro core: **DoubleCherryGB**
 * ❓ libretro core: **Emux GB**
 * ❓ libretro core: **fixGB**
 * ❓ libretro core: **SameBoy**
@@ -215,6 +230,10 @@
 #### Mega Duck
 * ✅ libretro core: **SameDuck**
 
+#### MicroW8
+* ❌ _Not supported_ - needs hashing method and memory map
+* ❌ libretro core: **MicroW8**
+
 #### MS-DOS
 * ❌ _Not supported_ - needs hashing method and memory map
 * ❌ libretro core: **dosbox-core**
@@ -260,6 +279,8 @@
 * ❌ libretro core: **Citra**<br>
   - Only exposes 64MB of memory - documentation suggests there should be 128MB.<br>
   - Does not support save states
+* ❌ libretro core: **Citra 2018**
+* ❌ libretro core: **Citra Canary**
 
 #### Nintendo 64
 * ✅ Standalone emulator: **[RAProject64](https://retroachievements.org/download.php#rap64)**
@@ -274,9 +295,12 @@
 * ✅ libretro core: **DeSmuME**
 * ✅ libretro core: **DeSmuME 2015**
 * ✅ libretro core: **melonDS**
+* ✅ libretro core: **melonDS DS**
 * ✅ BizHawk core: **melonDS**
 
 #### Nintendo DSi
+* ✅ libretro core: **melonDS DS**
+  - Does not support save states at this time
 * ✅ BizHawk core: **melonDS**
 * ❌ libretro core: **DeSmuME**
 * ❌ libretro core: **melonDS**
@@ -286,6 +310,10 @@
 
 #### Oric
 * ❌ _Not supported_
+
+#### Palm OS
+* ❌ _Not supported_
+* ❌ libretro core: **Mu**
 
 #### PC Engine | TurboGrafx-16 | SuperGrafx
 * ✅ libretro core: **Beetle PCE Fast**<br>
@@ -318,6 +346,7 @@
 * ❌ libretro core: **Neko Project II Kai**<br>
   - Memory is not exposed.<br>
     - It appears to be exposed in some games depending on the RAM size selected, but it seems like the machine RAM and not actually related to the game.
+* ❌ libretro core: **Neko Project II**
 
 #### PC-FX
 * ✅ libretro core: **Beetle PC-FX**
@@ -325,11 +354,17 @@
 
 #### Philips CD-I
 * ❌ _Not supported_ - needs hashing method and memory map
+* ❌ libretro core: **CDi 2015**
 * ❌ libretro core: **SAME CDi**
+
+#### Philips P2000
+* ❌ _Not supported
+* ❌ libretro core: **M2000**
 
 #### Pico-8
 * ❌ _Not supported_ - needs hashing method and memory map
 * ❌ libretro core: **FAKE-08**
+* ❌ libretro core: **Retro8**
 
 #### PlayStation
 * ✅ Standalone emulator: **[DuckStation](https://www.duckstation.org/wiki/Main_Page)**<br>
@@ -337,10 +372,10 @@
 * ✅ libretro core: **Beetle PSX HW**<br>
   - Most recommended
 * ✅ libretro core: **Beetle PSX**
-* ✅ libretro core: **ReARMed**<br>
+* ✅ libretro core: **SwanStation**
+* ❌ libretro core: **PCSX ReARMed**<br>
   - BIOS are not required for this core and will zero out the Kernal RAM.<br>
   - Technically supported; not recommended.
-* ✅ libretro core: **SwanStation**
 * ❓ BizHawk core: **Octoshock** (Mednafen)
 * ❓ BizHawk core: **Nymashock** (Mednafen)
 * ❓ libretro core: **Rustation**
@@ -348,6 +383,9 @@
 #### PlayStation 2
 * ✅ Standalone emulator: **[PCSX2](https://pcsx2.net/)**<br>
   - PCSX2 is currently **the only officially supported** option for earning achievements.
+* ❌ Standalone emulator: AetherSX2
+  - No longer being developed, has known incompatiblities
+* ❌ Standalone emulator: NetherSX2
 * ❌ libretro core: **LRPS2**<br>
   - Still in alpha state<br>
   - Does not expose memory
@@ -369,6 +407,10 @@
 
 #### Pokemon Mini
 * ✅ libretro core: **PokeMini**
+
+#### SAM Coupé
+* ❌ libretro core: **SimCoupe**
+  - Still in alpha state
 
 #### Sega 32X
 * ✅ libretro core: **PicoDrive**<br>
@@ -407,6 +449,8 @@
 * ✅ libretro core: **Genesis Plus GX**<br>
   - Most recommended
 * ✅ libretro core: **blueMSX**
+* ❌ libretro core: **Gearsystem**
+  - Has significant unexposed memory
 
 #### Sharp X1
 * ❌ _Not supported_ - needs hashing method and memory map
@@ -443,6 +487,10 @@
   - PLEASE STOP USING THIS FOR ACHIEVEMENTS!!!!
 * ❓ BizHawk core: **BSNES**
 * ❓ BizHawk core: **BSNESv115+**
+
+#### SpectraVideo SVI 318/328
+* ❌ _Not supported_
+* ❌ libretro core: **blueMSX**
 
 #### Super Cassette Vision
 * ❌ libretro core: **EmuSCV**<br>
@@ -510,6 +558,8 @@
 
 #### XBOX
 * ❌ _Not supported_ - needs hashing method and memory map
+* ❌ libretro core: **DirectXbox**
+  - Still in alpha state
 
 #### Zeebo
 * ❌ _Not supported_ - needs hashing method and memory map
