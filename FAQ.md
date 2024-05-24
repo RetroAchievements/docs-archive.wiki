@@ -117,7 +117,7 @@ If you use the [Official RetroAchevement emulators](#official-retroachievementso
 
 #### What details *I have to add* to a broken achievement report?
 
-You have to add those information in order for a developer to recognize an issue:
+You have to add the following information in order for a developer to recognize an issue:
 
 - Type of issue (doesn't trigger or triggers at the wrong time)
 - Emulator you were using (and core if using RALib/Retroarch)
