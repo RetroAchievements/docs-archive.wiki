@@ -94,6 +94,7 @@
 - [WIP Content Guidelines](WIP-Content-Guidelines)
 - [WIP-Jr](WIP-Jr)
 - [WIP---Dev-Tips---Code-Notes-En-Masse](WIP---Dev-Tips---Code-Notes-En-Masse)
+- [WIP-‐-Reauthorship-Policy](WIP-‐-Reauthorship-Policy)
 
 ---
 
