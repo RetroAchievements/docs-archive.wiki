@@ -25,16 +25,16 @@ In these examples we use the following convention **0xLEVEL** is the memory addr
 
 There are some situations where you want to award an achievement for collecting an item (like a coin or a ring) N times. You'll need to find in the memory the address responsible to count how much of the item you have. Once you have the address, this logic usually does the job:
 
-ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
----|----------|----------|-----|-------|---------|-----
- 1 |          | 0xCOUNT  | >   | Delta | 0xCOUNT | (N)
+ID | Flag | Type | Memory   | Cmp | Type  | Mem/Val | Hits
+---|------| ---- |----------|-----|-------|---------|-----
+ 1 |      | Mem  | 0xCOUNT  | >   | Delta | 0xCOUNT | (N)
 
 But you most likely will want to be more specific, for example "get item N times without dying". Then you should use another condition with a `ResetIf`, like this:
 
-ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
----|----------|----------|-----|-------|---------|-----
- 1 |          | 0xCOUNT  | >   | Delta | 0xCOUNT | (N)
- 2 | ResetIf  | 0xLIVES  | <   | Delta | 0xLIVES |
+ID | Flag     | Type | Memory   | Cmp | Type  | Mem/Val | Hits
+---|----------| ---- |----------|-----|-------|---------|-----
+ 1 |          | Mem  | 0xCOUNT  | >   | Delta | 0xCOUNT | (N)
+ 2 | ResetIf  | Mem  | 0xLIVES  | <   | Delta | 0xLIVES |
  
 The `ResetIf` condition could be "while in level X", "without using a bomb", etc.
 
@@ -43,36 +43,17 @@ The `ResetIf` condition could be "while in level X", "without using a bomb", etc
 
 In this example we want to award when the player finish the level `N` and goes to level `N+1`.
 
-ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
----|----------|----------|-----|-------|---------|-----
- 1 |          | 0xLEVEL  | =   | Value | N       | (1)
- 2 |          | 0xLEVEL  | =   | Value | N+1     |
- 3 |          | 0xLEVEL  | >   | Delta | 0xLEVEL |
- 4 | ResetIf  | 0xLEVEL  | =   | Value | TITLE   |
+ID | Flag     | Type  | Memory   | Cmp | Type  | Mem/Val | Hits
+---|----------| ----- |----------|-----|-------|---------|------
+ 1 |          | Delta | 0xLEVEL  | =   | Value | N       | (0)
+ 2 |          | Mem   | 0xLEVEL  | =   | Value | N+1     | (0)
 
 **Requirements**
 
-- 1: On level `N` at least one time
-- 2: Currently at level `N+1`
-- 3: The level has been increased
-- 4: Reset the hit counter when back to title screen
+- 1: On Level `N` in previous frame.
+- 2: Now at level `N+1` on current frame.
 
-The value **0xTITLE** means "at game's title screen". You need to `ResetIf` going to the title screen to avoid the awarding at a wrong time.
-
-Here is an example of game flow that could make the achievement trigger at a wrong time if it wasn't for that ResetIf:
-
-1. Start the game and reach level 2 (this make the hit counter goes to 1)
-2. Get a game over while on level 2
-3. Go back to the title screen
-4. Use a password for level 3
-
-If not using the ResetIf we will have these conditions:
-
-1. Hit level 2: TRUE
-2. Current level = level 3: TRUE
-3. Level increased (from title/password screen to level 3): TRUE
-
-And it would be enough to trigger the cheevo (at a wrong time). That's why we're using the `ResetIf` in this example.
+This logic is true only on the exact frame the level advances from `N` to `N+1`, which makes it safe from being triggered by a level select cheat or loading a password to Level `N+1`.
 
 
 ## Finish Level N Before Time Reaches T
@@ -81,102 +62,114 @@ In this example we consider a game where the time decreases (e.g.: Super Mario B
 
 We want to award if the player finishes the level `N` while time is greater than `T`.
 
-ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
----|----------|----------|-----|-------|---------|-----
- 1 |          | 0xLEVEL  | =   | Value | N       | (1)
- 2 |          | 0xLEVEL  | =   | Value | N+1     |
- 3 |          | 0xLEVEL  | >   | Delta | 0xLEVEL |
- 4 | ResetIf  | 0xLEVEL  | =   | Value | TITLE   |
- 5 |          | 0xTIME   | >=  | Value | T       |
+ID | Flag     | Type  | Memory   | Cmp | Type  | Mem/Val | Hits
+---|----------| ----- |----------|-----|-------|-----------|------
+ 1 | And Next | Mem   | 0xLEVEL  | =   | Value | N         |
+ 2 |          | Mem   | 0xTIME   | =   | Value | STARTTIME | (1)
+ 3 |          | Delta | 0xLEVEL  | =   | Value | N         |
+ 4 | Trigger  | Mem   | 0xLEVEL  | =   | Value | N+1       |
+ 5 | Reset If | Mem   | 0xLEVEL  | =   | Value | TITLE     |
+ 6 | And Next | Mem   | 0xLEVEL  | =   | Value | N         |
+ 7 | Reset If | Mem   | 0xTIME   | <=  | Value | T         |
 
 **Requirements**
 
-Requirements 1-4 are the same as [Finish Level N](#finish-level-n) template.
+- 1-2: Set a checkpoint hit when the `LEVEL` address is `N` and `TIME` address has the value of the level's `STARTTIME`.
+- 3-4: Functionally the same as conditions 1-2 from the [Finish Level N](#finish-level-n) template., but with a Trigger on the final line so that the challenge icon shows to the player while the challenge is active.
+- 5: Reset the start checkpoint if we game over and return to the title screen (or if able to quite game by some other means)
+- 6-7: Reset the start checkpoint it when the `LEVEL` address is `N` and the `TIME` address has a value at or lower than the failure time.
 
-- 5: timer is greater than `T`.
+**Notes**
 
-**Keep in mind that besides knowing how the time behaves in game you also need to research how it behaves in memory.**
-
+- Keep in mind that besides knowing how the time behaves in game you also need to research how it behaves in memory.**
+- You may need other conditions to detect the true start of the Level.
 
 ## Finish Level N without Dying (or getting hit, using a weapon, etc.)
 
-ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
----|----------|----------|-----|-------|---------|-----
- 1 |          | 0xLEVEL  | =   | Value | N       | (1)
- 2 |          | 0xLEVEL  | =   | Value | N+1     |
- 3 |          | 0xLEVEL  | >   | Delta | 0xLEVEL |
- 4 | ResetIf  | 0xLEVEL  | =   | Value | TITLE   |
- 5 |          | 0xSCREEN | =   | Value |LVL_N_INTRO| (1)
- 6 | ResetIf  | 0xLIFE   | <   | Delta | 0xLIFE  |
+ID | Flag     | Type  | Memory   | Cmp | Type  | Mem/Val | Hits
+---|----------| ----- |----------|-----|-------|-----------|------
+ 1 | And Next | Mem   | 0xLEVEL  | =   | Value | N         |
+ 2 |          | Mem   | 0xLVL_STATE   | =   | Value | LVL_N_INTRO | (1)
+ 3 |          | Delta | 0xLEVEL  | =   | Value | N         |
+ 4 | Trigger  | Mem   | 0xLEVEL  | =   | Value | N+1       |
+ 5 | Reset If | Mem   | 0xLEVEL  | =   | Value | TITLE     |
+ 6 | And Next | Mem   | 0xLEVEL  | =   | Value | N         |
+ 7 | Reset If | Mem   | 0xLIVES  | <   | Delta | 0xLIVES   |
 
 **Requirements**
 
-Requirements 1-4 are the same as [Finish Level N](#finish-level-n) template.
+- 1-2 Supposes there is a level state that has values like "In Level Intro Screen," "Paying Level," etc and sets a checkpoint hit when you are in the correct level's intro. This is a stand in for some checkpoint where you want the challenge to start. You will need to determine the proper conditions and timing and set up your own appropriate start checkpoint.
+- 3-5 are the same as [Finish Level N Before Time Reaches T](#finish-level-n-before-time-reaches-t) template.
+- 6-7: A Reset for when the `LEVEL` address has the value of level `N` and the `LIVES` address is less than it was on the previous frame, indicating the player lost a life.
 
-- 5: a checkpoint to represent the point from where the player is suposed to start the chalenge of not losing a life. If the game has a level intro screen, it can be a good checkpoint.
-- 6: reset hit count if life decreased.
+**Notes**
 
-The requirement 6 can also be used to reset hit count if a weapon was used, damage taken, or anything else that you want the player to NOT do.
-
-
+- The requirement 6-7 can also be used to reset hit count if a weapon was used, damage taken, or anything else that you want the player to NOT do.
 
 ## Finish Level N with Item
 
-ID | Special? | Memory   | Cmp | Type  | Mem/Val | Hits
----|----------|----------|-----|-------|---------|-----
- 1 |          | 0xLEVEL  | =   | Value | N       | (1)
- 2 |          | 0xLEVEL  | =   | Value | N+1     |
- 3 |          | 0xLEVEL  | >   | Delta | 0xLEVEL |
- 4 | ResetIf  | 0xLEVEL  | =   | Value | TITLE   |
- 5 |          | 0xITEM   | =   | Value | TRUE    |
+ID | Flag     | Type  | Memory   | Cmp | Type  | Mem/Val | Hits
+---|----------| ----- |----------|-----|-------|---------|------
+ 1 |          | Delta | 0xLEVEL  | =   | Value | N       | (0)
+ 2 | Trigger  | Mem   | 0xLEVEL  | =   | Value | N+1     | (0)
+ 5 | Trigger  | Mem   | 0xITEM   | =   | Value | TRUE    | (0)
 
 **Requirements**
 
-Requirements 1-4 are the same as [Finish Level N](#finish-level-n) template.
-
-- 5: the player have the item
+- 1-2: Functionally the same as conditions 1-2 from the [Finish Level N](#finish-level-n) template., but with a Trigger on the final line so that the challenge icon shows to the player while the challenge is active.
+- 3: Value that is true when the player has the correct item. Trigger flag here allows the icon to appear while the player has the item, and disappear when the player does not have it.
 
 
 ## Collect an Item In a Specific Level
 
 This template is for battery save or password protection for items. It avoids awarding "get item X" by loading to where player already has the item. It checks that an item is collected in the level/room ID it is supposed to be collected, and only allows it be earned at that time.
 
-ID | Special? | Memory   | Cmp | Type  | Mem/Val      | Hits
----|----------|----------|-----|-------|--------------|-----
- 1 |          | 0xITEM   | =   | Value | FALSE        | (1)
- 2 |          | 0xITEM   | =   | Value | TRUE         |
- 3 | ResetIf  | 0xLEVEL  | !=  | Value | collect level|
-
+ID | Flag     | Type  | Memory   | Cmp | Type  | Mem/Val | Hits
+---|----------| ----- |----------|-----|-------|---------|------
+ 1 |          | Mem   | 0xLEVEL  | =   | Value | COLLECT_LEVEL | (0)
+ 2 |          | Mem   | 0xLEVEL  | =   | Delta | 0xLEVEL | (0)
+ 3 |          | Delta | 0xITEM   | =   | Value | FALSE   | (0)
+ 4 |          | Mem   | 0xITEM   | =   | Value | TRUE    | (0)
 
 **Requirements**
 
-- 1: Do not have the item when entered the collect level, the hit is a checkpoint so 1&2 can both be true at once.
-- 2: Have the item
-- 3: Reset hit counter if in a level different than the one where the item must be obtained
+- 1-2: Be in the correct Level (`COLLECT_LEVEL`) for multiple frames.during the frame at which the item status changes, preventing the following conditions from triggering the logic on load.
+- 3: Did not have the item last frame
+- 4: Have the item on the current frame.
 
+**Notes**
 
-Requirements 1 and 3 together mean "arrived the level/Room ID without the item".
-
-Even if the player loads a savestate and goes to the required level they will not be able to add hits to condition 1, thus they can't get it except in normal gameplay.  
-
-It does not necessarily have to be level/Room ID. There are other ways to approach this problem, for example a unique Mem/Val that only occurs on collection. Etc.
+- Requirements 1 and 2 together mean you have to have been in the level for at least two frames. The frame at which you load the data (from password or save) will be considered false, so any change in the item status at this time won't cause the trigger.
+- It does not necessarily have to be level/Room ID. There are other ways to approach this problem, for example a unique Mem/Val that only occurs on collection. Etc.
 
 
 ## Collected 100 Percent of Something
 
 This is limited battery save /password protection for when a player will collect 100% of something like clearing each stage in Super Mario world, or getting a 100% collection rate in Super Metroid. It's necessary so that a player cannot just load a save at 100% and get the achievement for free. (As usual there are other ways to approach this problem too.)
 
-ID | Special? | Type | Memory   | Cmp | Type  | Mem/Val      | Hits
----|----------|------|----------|-----|-------|--------------|-----
+ID | Flag     | Type  | Memory        | Cmp | Type  | Mem/Val | Hits
+---|----------| ----- |---------------|-----|-------|---------|------
  1 |          | Delta| 0xCollectPercent  | <  | Value | 100% value   |
  2 |          | Mem  | 0xCollectPercent  | =  | Value | 100% value   |
- 3 | PauseIf  | Mem  |0xPlayerState | !=  | Value | Specific mode/point in game where % is increased|
+ 3 |          | Mem  | 0xGuardConditions | =  | Value | When to Check for Increase |
 
-Using the correct address value for condition 3 is especially important. You need to find an address that represents a unique time in the game where this percent increases. You'd not want the achievement to trigger when the player is loading their in game save file, which means this achievement must be paused at that time.
+Using the correct condition or conditions for requirement 3 and is especially important. You need to find an address or addresses that represents a unique time in the game where this percent increases. You'd not want the achievement to trigger when the player is loading their in game save file, which means this achievement must evaluate to `False` at that time.
 
-**Example**: In Super Mario World this change happens while the player sees the world map after completing a stage.
+**Examples**
 
-**Note:** This is similar in behavior and result to [Collect an Item in a specific Level](#collect-an-item-in-a-specific-level).
+- Check for an in-game state and look for it being active for multiple frames, similar to the level check in [Collect an Item in a specific Level](#collect-an-item-in-a-specific-level:
+
+ID | Flag     | Type  | Memory        | Cmp | Type  | Mem/Val | Hits
+---|----------| ----- |---------------|-----|-------|---------|------
+ 3 |          | Mem   | 0xGAME_STATE  | =   | Value | IN_GAME | (0)
+ 4 |          | Mem   | 0xGAME_STATE  | =   | Delta | 0xGAME_STATE | (0)
+
+- In Super Mario World this change happens while the player sees the world map after completing a stage. So you construct your conditions for this timing in a way to distinguish that from loading a save. Here the player state would be 
+
+ID | Flag     | Type  | Memory        | Cmp | Type  | Mem/Val | Hits
+---|----------| ----- |---------------|-----|-------|---------|------
+ 3 |          | Mem   | 0xPlayerState | =   | Value | Returned to map from completed |
+
 
 
 ## Circumvent the Problem of a Counter Incrementing Twice in the Same Frame
@@ -185,17 +178,17 @@ In the [Collecting an Item N times](#collecting-an-item-n-times) we are counting
 
 The technique used here relies on two other ones:
 
-- [using `SubSource` to count specific increments](SubSource-Flag#using-subsource-to-count-increments)
+- [Using `SubSource` to count specific increments](SubSource-Flag#using-subsource-to-count-increments)
 - [`AddHits` Flag](AddHits-and-SubHits-Flag)
 
 Here's the trick:
 
-ID | Special? | Type | Memory   | Cmp | Type  | Mem/Val | Hits
----|----------|------|----------|-----|-------|---------|-----
- 1 | SubSource| Delta| 0xCOUNT  |     |       |         |
- 2 | AddHits  | Mem  | 0xCOUNT  | =   | Value | 0x02    |
- 3 |          | Mem  | 0xCOUNT  | >   | Delta | 0xCOUNT | (N)
- 4 | ResetIf  | Mem  | 0xLIVES  | <   | Delta | 0xLIVES |
+ID | Flag      | Type | Memory   | Cmp | Type  | Mem/Val | Hits
+---|-----------|------|----------|-----|-------|---------|-----
+ 1 | Sub Source| Delta| 0xCOUNT  |     |       |         |
+ 2 | Add Hits  | Mem  | 0xCOUNT  | =   | Value | 0x02    |
+ 3 |           | Mem  | 0xCOUNT  | >   | Delta | 0xCOUNT | (N)
+ 4 | Reset If  | Mem  | 0xLIVES  | <   | Delta | 0xLIVES |
 
 It can looks a bit confusing at a first sight, but maybe using a real example it can be more clear. Check the [Circumvent the Problem of a Counter Incrementing Twice in the Same Frame](Circumvent-the-Problem-of-a-Counter-Incrementing-Twice-in-the-Same-Frame).
 
@@ -204,9 +197,9 @@ It can looks a bit confusing at a first sight, but maybe using a real example it
 
 In this example we want to detect a value changing from `V1` to `V2` ten times:
 
-ID | Special? | Type | Memory   | Cmp | Type  | Mem/Val      | Hits
+ID | Flag     | Type | Memory   | Cmp | Type  | Mem/Val      | Hits
 ---|----------|------|----------|-----|-------|--------------|-----
- 1 | AndNext  | Delta| 0xADDRESS| =   | Value | 0xV1         | 
+ 1 | And Next | Delta| 0xADDRESS| =   | Value | 0xV1         | 
  2 |          | Mem  | 0xADDRESS| =   | Value | 0xV2         | (10)
 
 **Requirements**
@@ -226,20 +219,20 @@ Lets say you want to have a reset if a player enters a certain X and Y zone of a
 
 **ALT1**
 
-ID | Special? | Type | Memory     | Cmp | Type  | Mem/Val      
+ID | Flag     | Type | Memory     | Cmp | Type  | Mem/Val      
 ---|----------|------|------------|-----|-------|-------------
- 1 | ResetIf  | Mem  | 0xLEVEL    | =   | Value | LEVELID     
- 2 | PauseIf  | Mem  | 0xX-COORDS | >   | Value | RESET-X-ZONE
- 3 | PauseIf  | Mem  | 0xX-COORDS | <   | Value | RESET-X-ZONE
- 4 | PauseIf  | Mem  | 0xY-COORDS | >   | Value | RESET-Y-ZONE
- 5 | PauseIf  | Mem  | 0xY-COORDS | <   | Value | RESET-Y-ZONE
+ 1 | Reset If | Mem  | 0xLEVEL    | =   | Value | LEVELID     
+ 2 | Pause If | Mem  | 0xX-COORDS | >   | Value | RESET-X-ZONE
+ 3 | Pause If | Mem  | 0xX-COORDS | <   | Value | RESET-X-ZONE
+ 4 | Pause If | Mem  | 0xY-COORDS | >   | Value | RESET-Y-ZONE
+ 5 | Pause If | Mem  | 0xY-COORDS | <   | Value | RESET-Y-ZONE
 
-- The reset will only happen if all of the Pauseif conditions are not true.
+- The reset will only happen if all of the Pause If conditions are not true.
 - The pause is local to the alt but the reset resets the entire achievement.
 
 **ALT2**
 
-ID | Special? | Type | Memory | Cmp | Type  | Mem/Val 
+ID | Flag     | Type | Memory | Cmp | Type  | Mem/Val 
 ---|----------|------|--------|-----|-------|---------
  1 |          | Mem  |    0x1 | =   | Mem   |     0x1 
 
