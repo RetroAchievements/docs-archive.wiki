@@ -53,7 +53,7 @@ ID | Flag     | Type  | Memory   | Cmp | Type  | Mem/Val | Hits
 - 1: On Level `N` in previous frame.
 - 2: Now at level `N+1` on current frame.
 
-This logic is true only on the exact frame the level advances from `N` to `N+1`, which makes it safe from being triggered by a level select cheat or loading a password to Level `N+1`.
+This logic is true only on the exact frame the level advances from `N` to `N+1`, which makes it safe from being triggered by a level select cheat or loading a password to Level `N+1`. For robust achievement logic, you'll want other conditions too, such as checking the player is in-game or there is no demo active.
 
 
 ## Finish Level N Before Time Reaches T
@@ -65,7 +65,7 @@ We want to award if the player finishes the level `N` while time is greater than
 ID | Flag     | Type  | Memory   | Cmp | Type  | Mem/Val | Hits
 ---|----------| ----- |----------|-----|-------|-----------|------
  1 | And Next | Mem   | 0xLEVEL  | =   | Value | N         |
- 2 |          | Mem   | 0xTIME   | =   | Value | STARTTIME | (1)
+ 2 |          | Mem   | 0xTIME   | =   | Value | START_TIME | (1)
  3 |          | Delta | 0xLEVEL  | =   | Value | N         |
  4 | Trigger  | Mem   | 0xLEVEL  | =   | Value | N+1       |
  5 | Reset If | Mem   | 0xLEVEL  | =   | Value | TITLE     |
@@ -74,10 +74,10 @@ ID | Flag     | Type  | Memory   | Cmp | Type  | Mem/Val | Hits
 
 **Requirements**
 
-- 1-2: Set a checkpoint hit when the `LEVEL` address is `N` and `TIME` address has the value of the level's `STARTTIME`.
-- 3-4: Functionally the same as conditions 1-2 from the [Finish Level N](#finish-level-n) template., but with a Trigger on the final line so that the challenge icon shows to the player while the challenge is active.
+- 1-2: Set a checkpoint hit when the `LEVEL` address is `N` and `TIME` address has the value of the level's `START_TIME`.
+- 3-4: Functionally the same as conditions 1-2 from the [Finish Level N](#finish-level-n) template, but with a Trigger on the final line so that the challenge icon shows to the player while the challenge is active.
 - 5: Reset the start checkpoint if we game over and return to the title screen (or if able to quite game by some other means)
-- 6-7: Reset the start checkpoint it when the `LEVEL` address is `N` and the `TIME` address has a value at or lower than the failure time.
+- 6-7: Reset the start checkpoint hit when the `LEVEL` address is `N` and the `TIME` address has a value at or lower than the failure time.
 
 **Notes**
 
@@ -98,13 +98,13 @@ ID | Flag     | Type  | Memory   | Cmp | Type  | Mem/Val | Hits
 
 **Requirements**
 
-- 1-2 Supposes there is a level state that has values like "In Level Intro Screen," "Paying Level," etc and sets a checkpoint hit when you are in the correct level's intro. This is a stand in for some checkpoint where you want the challenge to start. You will need to determine the proper conditions and timing and set up your own appropriate start checkpoint.
+- 1-2 Supposes there is a `LEVEL_STATE` address that has values like "In Level Intro Screen," "Playing Level," etc and sets a checkpoint hit when you are in the correct level's intro. This is a stand in for some "checkpoint" where you want the challenge to start. You will need to determine the proper conditions and timing and set up your own appropriate start checkpoint.
 - 3-5 are the same as [Finish Level N Before Time Reaches T](#finish-level-n-before-time-reaches-t) template.
-- 6-7: A Reset for when the `LEVEL` address has the value of level `N` and the `LIVES` address is less than it was on the previous frame, indicating the player lost a life.
+- 6-7: A Reset for when the `LEVEL` address has the value of level `N` and the `LIVES` address is less than it was on the previous frame, indicating the player lost a life. Clears the starting checkpoint hit and so fails the challenge.
 
 **Notes**
 
-- The requirement 6-7 can also be used to reset hit count if a weapon was used, damage taken, or anything else that you want the player to NOT do.
+- The requirements in 6-7 can also be modified to reset hit count if a weapon was used, damage taken, or anything else that you want the player to NOT do.
 
 ## Finish Level N with Item
 
@@ -116,13 +116,13 @@ ID | Flag     | Type  | Memory   | Cmp | Type  | Mem/Val | Hits
 
 **Requirements**
 
-- 1-2: Functionally the same as conditions 1-2 from the [Finish Level N](#finish-level-n) template., but with a Trigger on the final line so that the challenge icon shows to the player while the challenge is active.
+- 1-2: Functionally the same as conditions 1-2 from the [Finish Level N](#finish-level-n) template, but with a Trigger on the final line so that the challenge icon shows to the player while the challenge is active.
 - 3: Value that is true when the player has the correct item. Trigger flag here allows the icon to appear while the player has the item, and disappear when the player does not have it.
 
 
 ## Collect an Item In a Specific Level
 
-This template is for battery save or password protection for items. It avoids awarding "get item X" by loading to where player already has the item. It checks that an item is collected in the level/room ID it is supposed to be collected, and only allows it be earned at that time.
+This template is for battery save or password protection for items. It avoids awarding "get item X" by loading a password or save where the player already has the item. It checks that an item is collected in the level/room ID it is supposed to be collected, and only allows it be earned at that time.
 
 ID | Flag     | Type  | Memory   | Cmp | Type  | Mem/Val | Hits
 ---|----------| ----- |----------|-----|-------|---------|------
@@ -145,15 +145,15 @@ ID | Flag     | Type  | Memory   | Cmp | Type  | Mem/Val | Hits
 
 ## Collected 100 Percent of Something
 
-This is limited battery save /password protection for when a player will collect 100% of something like clearing each stage in Super Mario world, or getting a 100% collection rate in Super Metroid. It's necessary so that a player cannot just load a save at 100% and get the achievement for free. (As usual there are other ways to approach this problem too.)
+This is limited battery save/password protection for when a player will collect 100% of something like clearing each stage in Super Mario world, or getting a 100% collection rate in Super Metroid. It's necessary so that a player cannot just load a save at 100% and get the achievement for free. (As usual there are other ways to approach this problem too.)
 
-ID | Flag     | Type  | Memory        | Cmp | Type  | Mem/Val | Hits
----|----------| ----- |---------------|-----|-------|---------|------
- 1 |          | Delta| 0xCollectPercent  | <  | Value | 100% value   |
- 2 |          | Mem  | 0xCollectPercent  | =  | Value | 100% value   |
- 3 |          | Mem  | 0xGuardConditions | =  | Value | When to Check for Increase |
+ID | Flag     | Type  | Memory           | Cmp | Type  | Mem/Val    | Hits
+---|----------| ----- |------------------|-----|-------|------------|------
+ 1 |          | Delta| 0xCollectPercent  |  <  | Value | 100% value |
+ 2 |          | Mem  | 0xCollectPercent  |  =  | Value | 100% value |
+ 3 |          | Mem  | 0xGuardConditions |  =  | Value | When to Check for Increase |
 
-Using the correct condition or conditions for requirement 3 and is especially important. You need to find an address or addresses that represents a unique time in the game where this percent increases. You'd not want the achievement to trigger when the player is loading their in game save file, which means this achievement must evaluate to `False` at that time.
+Using the correct condition or conditions for requirement 3+ is especially important. You need to find an address or addresses that represents a unique time in the game where this percent increases. You'd not want the achievement to trigger when the player is loading their in game save file, which means this achievement must evaluate to `False` at that time.
 
 **Examples**
 
