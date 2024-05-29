@@ -72,7 +72,7 @@ ID | Flag     | Type  | Memory   | Cmp | Type  | Mem/Val | Hits
 **Requirements**
 
 - 1-2: Functionally the same as conditions 1-2 from the [Finish Level N](#finish-level-n) template, but with a Trigger on the final line so that the challenge icon shows to the player while the challenge is active.
-- 3: Ensure the `TIME` address has a value at or lower than the failure time. When the time is at or below this value, a non-Trigger-flagged condition is now false and the challenge icon will disappear, indicating a failure to the user.
+- 3: Ensure the `TIME` address has a value greater than the failure time. When the time is at or below this value, a non-Trigger-flagged condition is now false and the challenge icon will disappear, indicating a failure to the user.
 
 **Notes**
 
