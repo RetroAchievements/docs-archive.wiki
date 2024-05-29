@@ -138,7 +138,7 @@ ID | Flag     | Type  | Memory   | Cmp | Type  | Mem/Val | Hits
 **Requirements**
 
 - 1-2: Functionally the same as conditions 1-2 from the [Finish Level N](#finish-level-n) template, but with a Trigger on the final line so that the challenge icon shows to the player while the challenge is active.
-- 3: Value that is true when the player has the correct item. The lack of aTrigger flag here allows the icon to appear while the player has the item, and disappear when the player does not have it.
+- 3: Value that is true when the player has the correct item. The lack of a Trigger flag here allows the icon to appear while the player has the item, and disappear when the player does not have it.
 
 
 ## Collect an Item In a Specific Level
