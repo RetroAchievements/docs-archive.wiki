@@ -83,7 +83,7 @@ ID | Flag     | Type  | Memory   | Cmp | Type  | Mem/Val | Hits
 
 In this example we consider a game where there is no in-game timer to use for a speed run.
 
-We want to award if the player finishes the level `N` before a number of frames `FRAMES` in the level have passed.
+We want to award if the player finishes the level `N` before a a time `T` in the level, calculated as number of frames, has passed.
 
 ID | Flag     | Type  | Memory   | Cmp | Type  | Mem/Val | Hits
 ---|----------| ----- |----------|-----|-------|---------|------
