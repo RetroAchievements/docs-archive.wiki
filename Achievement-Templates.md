@@ -118,7 +118,8 @@ ID | Flag     | Type  | Memory   | Cmp | Type  | Mem/Val | Hits
 **Requirements**
 
 - 1-2 Supposes there is a `LEVEL_STATE` address that has values like "In Level Intro Screen," "Playing Level," etc and sets a checkpoint hit when you are in the correct level's intro. This is a stand in for some "checkpoint" where you want the challenge to start. You will need to determine the proper conditions and timing and set up your own appropriate start checkpoint.
-- 3-5 are the same as [Finish Level N Before Time Reaches T](#finish-level-n-before-time-reaches-t) template.
+- 3-4: Functionally the same as conditions 1-2 from the [Finish Level N](#finish-level-n) template, but with a Trigger on the final line so that the challenge icon shows to the player while the challenge is active.
+- 5: Resets the start checkpoint if the player has a game over or otherwise is able to quit back to the title screen early. Prevents the checkpoint hit from sticking around when it shouldn't.
 - 6-7: A Reset for when the `LEVEL` address has the value of level `N` and the `LIVES` address is less than it was on the previous frame, indicating the player lost a life. Clears the starting checkpoint hit and so fails the challenge.
 
 **Notes**
