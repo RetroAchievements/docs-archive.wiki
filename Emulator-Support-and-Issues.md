@@ -149,6 +149,7 @@
 * ❓ libretro core: **TGB Dual**
 
 #### Game Boy Color
+* ✅ Standalone emulator: **[RAVBA](https://retroachievements.org/download.php#ravba)**<br>
 * ✅ Standalone emulator: **[Pizza Boy GBC](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboy)**<br>
   - Android devices only<br>
   - Does not support RAIntegration at this time, so achievement developers are unable to troubleshoot potential issues.
@@ -159,9 +160,6 @@
 * ✅ libretro core: **VBA-M**
 * ✅ BizHawk core: **Gambatte** (Pokémon speedrunning fork)
 * ✅ BizHawk core: **GBHawk**
-* ❌ Standalone emulator: **[RAVBA](https://retroachievements.org/download.php#ravba)**<br>
-  - Technically supported, not recommended
-  - Cartridge RAM may appear as all FFs
 * ❓ libretro core: **DoubleCherryGB**
 * ❓ libretro core: **Emux GB**
 * ❓ libretro core: **fixGB**
