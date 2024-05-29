@@ -10,9 +10,10 @@ So do **NOT** take these templates as a rule. They are here just for educational
 
 In these examples we use the following convention **0xLEVEL** is the memory address with the level ID; **0xLIFE** is the address used for the character life; **0xTIME** for time, **0xITEM** for getting an item, etc...
 
-- [Collecing an Item N Times](#collecting-an-item-n-times)
+- [Collecting an Item N Times](#collecting-an-item-n-times)
 - [Finish Level N](#finish-level-n)
 - [Finish Level N Before Time Reaches T](#finish-level-n-before-time-reaches-t)
+- [Finish Level N In Under Time T When There Is No In-Game Timer](#finish-level-n-in-under-time-t-when-there-is-no-in-game-timer)
 - [Finish Level N without Dying (or getting hit, using a weapon, etc.)](#finish-level-n-without-dying)
 - [Finish Level N with Item](#finish-level-n-with-item)
 - [Collect an Item in a Specific Level](#collect-an-item-in-a-specific-level)
@@ -64,27 +65,45 @@ We want to award if the player finishes the level `N` while time is greater than
 
 ID | Flag     | Type  | Memory   | Cmp | Type  | Mem/Val | Hits
 ---|----------| ----- |----------|-----|-------|-----------|------
- 1 | And Next | Mem   | 0xLEVEL  | =   | Value | N         |
- 2 |          | Mem   | 0xTIME   | =   | Value | START_TIME | (1)
- 3 |          | Delta | 0xLEVEL  | =   | Value | N         |
- 4 | Trigger  | Mem   | 0xLEVEL  | =   | Value | N+1       |
- 5 | Reset If | Mem   | 0xLEVEL  | =   | Value | TITLE     |
- 6 | And Next | Mem   | 0xLEVEL  | =   | Value | N         |
- 7 | Reset If | Mem   | 0xTIME   | <=  | Value | T         |
+ 1 |          | Delta | 0xLEVEL  | =   | Value | N         |
+ 2 | Trigger  | Mem   | 0xLEVEL  | =   | Value | N+1       |
+ 3 |          | Mem   | 0xTIME   | >   | Value | T         |
 
 **Requirements**
 
-- 1-2: Set a checkpoint hit when the `LEVEL` address is `N` and `TIME` address has the value of the level's `START_TIME`.
-- 3-4: Functionally the same as conditions 1-2 from the [Finish Level N](#finish-level-n) template, but with a Trigger on the final line so that the challenge icon shows to the player while the challenge is active.
-- 5: Reset the start checkpoint if we game over and return to the title screen (or if able to quite game by some other means)
-- 6-7: Reset the start checkpoint hit when the `LEVEL` address is `N` and the `TIME` address has a value at or lower than the failure time.
+- 1-2: Functionally the same as conditions 1-2 from the [Finish Level N](#finish-level-n) template, but with a Trigger on the final line so that the challenge icon shows to the player while the challenge is active.
+- 3: Ensure the `TIME` address has a value at or lower than the failure time. When the time is at or below this value, a non-Trigger-flagged condition is now false and the challenge icon will disappear, indicating a failure to the user.
 
 **Notes**
 
-- Keep in mind that besides knowing how the time behaves in game you also need to research how it behaves in memory.**
-- You may need other conditions to detect the true start of the Level.
+- Keep in mind that besides knowing how the time behaves in game you also need to research how it behaves in memory.
 
-## Finish Level N without Dying (or getting hit, using a weapon, etc.)
+
+## Finish Level N In Under Time T When There Is No In-Game Timer
+
+In this example we consider a game where there is no in-game timer to use for a speed run.
+
+We want to award if the player finishes the level `N` before a number of frames `FRAMES` in the level have passed.
+
+ID | Flag     | Type  | Memory   | Cmp | Type  | Mem/Val | Hits
+---|----------| ----- |----------|-----|-------|---------|------
+ 1 |          | Delta | 0xLEVEL  | =   | Value | N       |
+ 2 | Trigger  | Mem   | 0xLEVEL  | =   | Value | N+1     |
+ 3 | Pause If | Mem   | 0xLEVEL  | =   | Value | N       | (T*FRAMERATE)
+
+**Requirements**
+
+- 1-2: Functionally the same as conditions 1-2 from the [Finish Level N](#finish-level-n) template, but with a Trigger on the final line so that the challenge icon shows to the player while the challenge is active.
+- 3: The hit target `T*FRAMERATE` should be set equal to the number of frames that equal the time at which the challenge fails.  For a system that runs at 60 frames per second, `T*FRAMERATE = TimeInSeconds x 60`. When the player is in the level for that many frames, the Pause If will become true and locked achievement processing in the core group until a Reset occurs (see Notes, below).
+
+**Notes**
+
+- A player should be able to re-try this challenge.  You will need a Reset to clear the pause lock at an appropriate time, such as dying.  You can use a `Reset If` in an alt group (an active `Pause If` will prevent a reset in the core group from working), or you can attach a Reset Next If right before the Pause If.
+- You may want some other conditions on the `Pause If`. You can link more using `And Next` flag.  If a game has a flag that indicates the player has control of the character, this may be a good choice. Experiment!
+
+
+## Finish Level N without Dying
+(or getting hit, using a weapon, etc.)
 
 ID | Flag     | Type  | Memory   | Cmp | Type  | Mem/Val | Hits
 ---|----------| ----- |----------|-----|-------|-----------|------
@@ -105,6 +124,7 @@ ID | Flag     | Type  | Memory   | Cmp | Type  | Mem/Val | Hits
 **Notes**
 
 - The requirements in 6-7 can also be modified to reset hit count if a weapon was used, damage taken, or anything else that you want the player to NOT do.
+-The requirements in 1-2 may vary widely depending on the game.
 
 ## Finish Level N with Item
 
@@ -112,12 +132,12 @@ ID | Flag     | Type  | Memory   | Cmp | Type  | Mem/Val | Hits
 ---|----------| ----- |----------|-----|-------|---------|------
  1 |          | Delta | 0xLEVEL  | =   | Value | N       | (0)
  2 | Trigger  | Mem   | 0xLEVEL  | =   | Value | N+1     | (0)
- 5 | Trigger  | Mem   | 0xITEM   | =   | Value | TRUE    | (0)
+ 3 |          | Mem   | 0xITEM   | =   | Value | TRUE    | (0)
 
 **Requirements**
 
 - 1-2: Functionally the same as conditions 1-2 from the [Finish Level N](#finish-level-n) template, but with a Trigger on the final line so that the challenge icon shows to the player while the challenge is active.
-- 3: Value that is true when the player has the correct item. Trigger flag here allows the icon to appear while the player has the item, and disappear when the player does not have it.
+- 3: Value that is true when the player has the correct item. The lack of aTrigger flag here allows the icon to appear while the player has the item, and disappear when the player does not have it.
 
 
 ## Collect an Item In a Specific Level
@@ -133,7 +153,7 @@ ID | Flag     | Type  | Memory   | Cmp | Type  | Mem/Val | Hits
 
 **Requirements**
 
-- 1-2: Be in the correct Level (`COLLECT_LEVEL`) for multiple frames.during the frame at which the item status changes, preventing the following conditions from triggering the logic on load.
+- 1-2: Must be in the correct Level (`COLLECT_LEVEL`) for at least two frames during the frame at which the item status changes, preventing the following conditions from triggering the logic on load.
 - 3: Did not have the item last frame
 - 4: Have the item on the current frame.
 
@@ -157,7 +177,7 @@ Using the correct condition or conditions for requirement 3+ is especially impor
 
 **Examples**
 
-- Check for an in-game state and look for it being active for multiple frames, similar to the level check in [Collect an Item in a specific Level](#collect-an-item-in-a-specific-level:
+- Check for an in-game state and look for it being active for multiple frames, similar to the level check in [Collect an Item in a specific Level](#collect-an-item-in-a-specific-level):
 
 ID | Flag     | Type  | Memory        | Cmp | Type  | Mem/Val | Hits
 ---|----------| ----- |---------------|-----|-------|---------|------
@@ -190,7 +210,7 @@ ID | Flag      | Type | Memory   | Cmp | Type  | Mem/Val | Hits
  3 |           | Mem  | 0xCOUNT  | >   | Delta | 0xCOUNT | (N)
  4 | Reset If  | Mem  | 0xLIVES  | <   | Delta | 0xLIVES |
 
-It can looks a bit confusing at a first sight, but maybe using a real example it can be more clear. Check the [Circumvent the Problem of a Counter Incrementing Twice in the Same Frame](Circumvent-the-Problem-of-a-Counter-Incrementing-Twice-in-the-Same-Frame).
+It can look a bit confusing at a first sight, but maybe using a real example it can be more clear. Check the [Circumvent the Problem of a Counter Incrementing Twice in the Same Frame](Circumvent-the-Problem-of-a-Counter-Incrementing-Twice-in-the-Same-Frame).
 
 
 ## Check for a Specific Value Changing to Another Specific Value Ten Times
@@ -238,4 +258,6 @@ ID | Flag     | Type | Memory | Cmp | Type  | Mem/Val
 
 - Any true condition. (to satisfy alt behavior having an always true alt is needed)
 
-- **Note:** You can use multiple conditional resets, each one in their own alt group to have far greater control of reset behavior.
+**Notes**
+
+- You can use multiple conditional resets, each one in their own alt group to have far greater control of reset behavior.
