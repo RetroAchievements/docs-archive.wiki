@@ -201,24 +201,17 @@ However, more people have an issue with the usage of the unspecific articles, �
 
 ---
 
-**Plural/Possessive/Contraction**<br>
-Another common mistake is with words that use an apostrophe, such as “you’re” and “it’s”, or plurals. These are very commonly used in the English language, but removing the apostrophe 
-can change the entire meaning of the word. Therefore, it is good to check beforehand if you are using it as a plural, a possessive form, or as a contraction of multiple words.
+**Possessive/Contraction**<br>
+Another common mistake is with words that use an apostrophe, such as "you’re" and "it’s". These are very commonly used in the English language, but removing the apostrophe 
+changes the entire meaning of the word. Therefore, it is good to check beforehand if you are using it as a possessive form, or as a contraction of multiple words.
 
-- When a word is pluralized (that is, denoting more than one of something), an apostrophe is never used. Most words are pluralized by adding an “s” or “es” to the end of the singular noun, but [several exceptions exist](https://en.wikipedia.org/wiki/English_plurals#Irregular_plurals). Check a dictionary if you aren’t sure.
-   - Example 1: Collect all of the bonus stars in Level 1. (Not “bonus star’s”)
-   - Example 2: Defeat five mice with flame spells. (Not “mouses” or “mouse’s”, or “spell’s”)
+- When you are not using the apostrophe, you are using the word in a possessive form. The word you are describing afterwards belongs to something- or someone.
+   - Example 1: Use your sword to defeat the enemy. The sword is in your possession.
+   - Example 2: The magic book has its pages torn out. The pages belong to the book.
 
-- When a word is possessive (that is, denoting the owner of something), an apostrophe is almost always used. **Note:** the possessive “its” is spelled without an apostrophe. This is an exception to this rule.
-   - Example 1: Collect all 100 notes in Clanker’s Cavern. (The Cavern belongs to Clanker)
-   - Example 2: The magic book has its pages torn out. (The pages belong to the book)
-
-- If a word is both plural and possessive, the apostrophe is usually written after the “s”.
-   - Example 1: Upgrade all of your party members’ Power levels to 99. (Your party members each own a Power level, and they are mentioned collectively)
-
-- When a word is a contraction (that is, shortening two or more words into one by mashing them together), an apostrophe is always used.
-   - Example 1: You’re the hero of this story. (It combines the words “you” and “are”)
-   - Example 2: It’s super effective. (It combines the words “it” and “is”)
+- When you are using the apostrophe, you are combining two words into one as a contraction. The rule of thumb is always that when you are using an apostrophe, it is not a singular word. Note that it is always allowed (and sometimes even preferred!) to separate the words in writing rather than using them as a contraction.
+   - Example 1: You’re the hero of this story. It combines the words “you” and “are”.
+   - Example 2: It’s super effective. It combines the words “it” and “is”. 
 
 ---
 
