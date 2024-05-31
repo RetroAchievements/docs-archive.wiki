@@ -11,6 +11,9 @@ Each reauthor proposal is unique and, therefore, handled on a case-by-case basis
 - **Set Protection**
   - Updates to safeguard against in-game cheat codes.
   - Updates to adequately protect against in-game saves or passwords.
+- **Hash Support**
+  - Updates to support additional hashes.
+  - Updates to remove unused logic from previously supported hashes.
 - **General Set Fixes**
   - Updates to use more stable and appropriate addresses.
   - Comprehensive logic rewrites resulting from years of band-aid fixes.
