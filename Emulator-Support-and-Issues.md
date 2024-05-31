@@ -33,6 +33,8 @@
   - Used for Atomiswave, NAOMI, and NAOMI2
 * ❌ libretro core: **FB Alpha**<br>
   - Deprecated
+* ❌ libretro core: **MAME**
+* ❌ BizHawk core: **MAME**
 
 #### Arcadia 2001
 * ✅ Standalone emulator: **[WinArcadia](https://amigan.1emu.net/releases/)**
@@ -44,6 +46,7 @@
 * ✅ libretro core: **Stella**
 * ❓ libretro core: **Stella 2014**
 * ✅ BizHawk core: **Atari2600Hawk**
+  - Achievements that require emulator resets do not work - if you see one, please open a ticket so the achievement can be fixed.
 
 #### Atari 5200
 * ❌ _Not supported_ - needs hashing method and memory map
@@ -325,6 +328,8 @@
 * ✅ libretro core: **Beetle SuperGrafx**<br>
   - Most recommended
 * ✅ BizHawk core: **PCEHawk**
+* ❌ libretro core: **Beetle PCE**
+  - Does not expose RAM needed for PC Engine CD
 
 #### PC-6001
 * ❌ _Not supported_ - needs hashing method and memory map
@@ -381,9 +386,9 @@
 #### PlayStation 2
 * ✅ Standalone emulator: **[PCSX2](https://pcsx2.net/)**<br>
   - PCSX2 is currently **the only officially supported** option for earning achievements.
-* ❌ Standalone emulator: AetherSX2
-  - No longer being developed, has known incompatiblities
-* ❌ Standalone emulator: NetherSX2
+* ❌ Standalone emulator: **AetherSX2**
+  - No longer being developed, has known incompatibilities
+* ❌ Standalone emulator: **NetherSX2**
 * ❌ libretro core: **LRPS2**<br>
   - Still in alpha state<br>
   - Does not expose memory
@@ -412,9 +417,11 @@
   - Still in alpha state
 
 #### Sega 32X
-* ✅ libretro core: **PicoDrive**<br>
-  - Several games are problematic<br>
+* ✅ libretro core: **PicoDrive**
+  - Several games are problematic, use BizHawk if an achievement shows as Unsupported
   - Appears to still have unmapped RAM
+* ✅ BizHawk core: **PicoDrive**
+  - Most recommended
 
 #### Sega CD
 * Appears to still have unmapped RAM
